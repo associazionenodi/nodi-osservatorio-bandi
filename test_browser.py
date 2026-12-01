@@ -1,0 +1,27 @@
+from pathlib import Path
+from threading import Thread
+from http.server import ThreadingHTTPServer,SimpleHTTPRequestHandler
+from playwright.sync_api import sync_playwright
+import json
+server=ThreadingHTTPServer(("127.0.0.1",0),SimpleHTTPRequestHandler)
+Thread(target=server.serve_forever,daemon=True).start()
+with sync_playwright() as p:
+    browser=p.chromium.launch()
+    for width,height in [(1440,1000),(390,844)]:
+        page=browser.new_page(viewport={"width":width,"height":height})
+        errors=[]
+        page.on("pageerror",lambda e: errors.append(str(e)))
+        page.goto(f"http://127.0.0.1:{server.server_port}/index.html")
+        page.wait_for_selector("#results .grant-kpis",timeout=30000)
+        assert page.locator("#results .grant-kpi").count()>=6
+        page.locator("#template-demo summary").click()
+        assert page.locator("#template-demo").evaluate("(e)=>e.open")
+        assert page.locator("#template-demo .grant-kpi").count()>=4
+        assert page.evaluate("document.documentElement.scrollWidth <= innerWidth+2"),"overflow orizzontale"
+        assert not errors,errors
+        Path("qa").mkdir(exist_ok=True)
+        page.screenshot(path=f"qa/template-{width}.png",full_page=False)
+        page.close()
+    browser.close()
+server.shutdown()
+print("Browser desktop e mobile: OK")
