@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-01T15:59:22+00:00",
+  "checked": "2026-12-01T16:06:57+00:00",
   "sources": [
     {
       "name": "CSVnet",
@@ -7,14 +7,13 @@
       "found": 0,
       "errors": 0,
       "candidates": 16,
-      "rechecked": 11
+      "rechecked": 12
     },
     {
       "name": "Regione Campania",
-      "status": "nessun candidato nel campione",
+      "status": "accesso non riuscito: ValueError",
       "found": 0,
-      "errors": 0,
-      "candidates": 0
+      "errors": 0
     },
     {
       "name": "BURC",
@@ -83,10 +82,9 @@
     },
     {
       "name": "Agenzia Italiana Gioventù",
-      "status": "campione esaminato",
+      "status": "accesso non riuscito: SSLError",
       "found": 0,
-      "errors": 0,
-      "candidates": 3
+      "errors": 0
     },
     {
       "name": "Erasmus+",
