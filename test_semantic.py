@@ -6,7 +6,6 @@ class SemanticTests(unittest.TestCase):
             self.assertEqual(sem.normal_money(raw),"€ 100.000")
     def test_multilingual(self):
         for raw in ("Maximum grant: EUR 100,000","Maximum grant: €100,000","La sovvenzione riconoscibile non potrà eccedere €100.000"):
-            if raw.startswith("Maximum grant: EUR"): continue
             self.assertTrue(any(x["field"]=="max" and x["value"]=="€ 100.000" for x in sem.extract_rules(raw)))
         self.assertTrue(any(x["field"]=="grant" and x["value"]=="90%" for x in sem.extract_rules("The grant covers 90% of eligible costs")))
     def test_procedure(self):
