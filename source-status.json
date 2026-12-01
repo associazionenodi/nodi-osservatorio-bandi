@@ -1,19 +1,20 @@
 {
-  "checked": "2026-12-01T16:06:57+00:00",
+  "checked": "2026-12-01T17:17:33+00:00",
   "sources": [
     {
       "name": "CSVnet",
       "status": "campione esaminato",
       "found": 0,
       "errors": 0,
-      "candidates": 16,
+      "candidates": 14,
       "rechecked": 12
     },
     {
       "name": "Regione Campania",
-      "status": "accesso non riuscito: ValueError",
+      "status": "nessun candidato nel campione",
       "found": 0,
-      "errors": 0
+      "errors": 0,
+      "candidates": 0
     },
     {
       "name": "BURC",
@@ -82,9 +83,10 @@
     },
     {
       "name": "Agenzia Italiana Gioventù",
-      "status": "accesso non riuscito: SSLError",
+      "status": "campione esaminato",
       "found": 0,
-      "errors": 0
+      "errors": 0,
+      "candidates": 3
     },
     {
       "name": "Erasmus+",
@@ -109,10 +111,9 @@
     },
     {
       "name": "Corpo europeo solidarietà",
-      "status": "nessun candidato nel campione",
+      "status": "accesso non riuscito: HTTPError",
       "found": 0,
-      "errors": 0,
-      "candidates": 0
+      "errors": 0
     },
     {
       "name": "Otto per Mille Valdese",
