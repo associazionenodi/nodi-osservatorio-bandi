@@ -3,7 +3,7 @@ import re, os, unicodedata
 from decimal import Decimal, InvalidOperation
 from functools import lru_cache
 MODEL="intfloat/multilingual-e5-small"
-MONEY=r"(?:€\s*\d[\d.,]*(?:\s*(?:milion[ei]|mila|million|thousand))?|\d[\d.,]*(?:\s*(?:milion[ei]|mila|million|thousand))?\s*(?:euro|EUR|€))"
+MONEY=r"(?:(?:€|EUR)\s*\d[\d.,]*(?:\s*(?:milion[ei]|mila|million|thousand))?|\d[\d.,]*(?:\s*(?:milion[ei]|mila|million|thousand))?\s*(?:euro|EUR|€))"
 RULES={
 "max":[r"(?:contributo|sovvenzione|finanziamento|agevolazione|grant|award|subvención|subvention)[^.!?;]{0,95}?(?:massimo|non (?:potrà |può )?(?:superare|eccedere)|non superiore|fino a|maximum|up to|not exceed|máximo|maximum de)\s*(?:di|a|of|de|:|pari a|è di)?\s*("+MONEY+r")",r"(?:maximum grant|grant ceiling|contributo massimo|massimale per progetto)\s*[:=]?\s*("+MONEY+r")"],
 "budget":[r"(?:dotazione(?: finanziaria)?(?: complessiva| disponibile)?|risorse (?:finanziarie )?complessive|ammontare complessivo|total budget|overall budget|budget total|presupuesto total)[^.!?;]{0,85}?("+MONEY+r")",r"("+MONEY+r")\s+(?:di dotazione complessiva|complessivamente disponibili|total budget)"],
@@ -30,7 +30,7 @@ def chunks(text):
             if snippet.strip():out.append((article.group(1) if article else "",snippet))
     return out
 def normal_money(s):
-    s=s.lower().replace("€","").replace("eur","").replace("o "," ").strip()
+    s=s.lower().replace("€","").replace("eur","").strip()
     m=re.search(r"\d[\d.,]*",s)
     if not m:return None
     n=m.group().rstrip(".,")
