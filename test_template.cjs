@@ -24,3 +24,10 @@ assert.equal(c.finance({documentEvidence:{fundingEvidence:'Il contributo massimo
 assert.equal(c.finance({documentEvidence:{financeEvidence:{grant:{value:'75%'}}}}).grant,'75%');
 assert.equal(c.finance({documentEvidence:{financeEvidence:{max:{conflict:true}}}}).max,'Valori discordanti');
 console.log('Template 9.1: syntax, finance, score, deadline, links and seven sections OK');
+
+assert.equal(c.procedureInfo({documentReview:{fields:{procedure:{value:'A graduatoria'}}}}).type,'A graduatoria');
+assert.equal(c.procedureInfo({documentReview:{fields:{procedure:{conflict:true}}}}).type,'Da verificare');
+assert.equal(c.finance({funding:'Dotazione complessiva € 25 milioni'}).budget,'€ 25 milioni');
+assert.equal(c.financePrimary(c.finance({funding:'Dotazione complessiva € 25 milioni'}))[0],'Dotazione complessiva (non per progetto)');
+assert.equal(c.finance({funding:'Dotazione complessiva € 25 milioni'}).max,'Non rilevato');
+assert(html.includes('id="procedure"'));
