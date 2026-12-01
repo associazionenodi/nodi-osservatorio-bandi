@@ -23,7 +23,7 @@
     "report": "Archivio 6.0 · non riverificato in questa edizione",
     "documentReview": {
       "semanticCandidates": [],
-      "checked": "2026-12-01T18:09:11+00:00",
+      "checked": "2026-12-01T18:51:19+00:00",
       "status": "nessun riferimento specifico; riscontri precedenti conservati",
       "documents": [],
       "fields": {
@@ -36,6 +36,11 @@
       },
       "partial": false,
       "validation": "estrazione automatica da verificare"
+    },
+    "profileAssessment": {
+      "profileSource": "Statuto artt. 2–5, pp. 5–8; date amministrative già comunicate, da riscontrare con visura RUNTS",
+      "hardBlock": false,
+      "alerts": []
     }
   },
   {
@@ -133,13 +138,13 @@
           "role": "riferimento ufficiale riportato"
         }
       ],
-      "checked": "2026-12-01T18:09:13+00:00",
+      "checked": "2026-12-01T18:51:21+00:00",
       "status": "riesame tentato",
       "documents": [
         {
           "url": "https://axafoundation.org/en/calls-for-projects",
           "role": "riferimento ufficiale riportato",
-          "sha256": "8e05b4b8189e397383d56827442d7f2c687031c1fbfb694a99acaba4ac0c4682",
+          "sha256": "b736dfd01ba573bf4ecd4d5fc44862ef78c9472cbc712689b8052490989d83be",
           "pagesRead": 1,
           "pagesTotal": 1,
           "ocrPages": 0,
@@ -157,6 +162,11 @@
       },
       "partial": false,
       "validation": "estrazione automatica da verificare"
+    },
+    "profileAssessment": {
+      "profileSource": "Statuto artt. 2–5, pp. 5–8; date amministrative già comunicate, da riscontrare con visura RUNTS",
+      "hardBlock": false,
+      "alerts": []
     }
   },
   {
@@ -183,7 +193,7 @@
     "report": "Archivio 6.0 · non riverificato in questa edizione",
     "documentReview": {
       "semanticCandidates": [],
-      "checked": "2026-12-01T18:09:14+00:00",
+      "checked": "2026-12-01T18:51:22+00:00",
       "status": "riesame tentato; riscontri precedenti conservati",
       "documents": [
         {
@@ -202,6 +212,11 @@
       },
       "partial": false,
       "validation": "estrazione automatica da verificare"
+    },
+    "profileAssessment": {
+      "profileSource": "Statuto artt. 2–5, pp. 5–8; date amministrative già comunicate, da riscontrare con visura RUNTS",
+      "hardBlock": false,
+      "alerts": []
     }
   },
   {
@@ -228,7 +243,7 @@
     "report": "Archivio 6.0 · non riverificato in questa edizione",
     "documentReview": {
       "semanticCandidates": [],
-      "checked": "2026-12-01T18:09:16+00:00",
+      "checked": "2026-12-01T18:51:23+00:00",
       "status": "riesame tentato; riscontri precedenti conservati",
       "documents": [
         {
@@ -247,6 +262,11 @@
       },
       "partial": false,
       "validation": "estrazione automatica da verificare"
+    },
+    "profileAssessment": {
+      "profileSource": "Statuto artt. 2–5, pp. 5–8; date amministrative già comunicate, da riscontrare con visura RUNTS",
+      "hardBlock": false,
+      "alerts": []
     }
   },
   {
@@ -404,7 +424,7 @@
           "role": "riferimento ufficiale riportato"
         }
       ],
-      "checked": "2026-12-01T18:09:17+00:00",
+      "checked": "2026-12-01T18:51:24+00:00",
       "status": "riesame tentato",
       "documents": [
         {
@@ -428,6 +448,11 @@
       },
       "partial": false,
       "validation": "estrazione automatica da verificare"
+    },
+    "profileAssessment": {
+      "profileSource": "Statuto artt. 2–5, pp. 5–8; date amministrative già comunicate, da riscontrare con visura RUNTS",
+      "hardBlock": false,
+      "alerts": []
     }
   },
   {
@@ -585,13 +610,13 @@
           "role": "riferimento ufficiale riportato"
         }
       ],
-      "checked": "2026-12-01T18:09:21+00:00",
+      "checked": "2026-12-01T18:51:29+00:00",
       "status": "riesame tentato",
       "documents": [
         {
           "url": "https://www.eraseindifference.org/challenge/",
           "role": "riferimento ufficiale riportato",
-          "sha256": "131a8b9ea5886b7563dc691871e182e1d9160079d96bbe06c20c4f8421eb6f70",
+          "sha256": "618a4250dcd5300be9d9900196e3c8cebc26102d062c2e96d84e14a339f3ae76",
           "pagesRead": 1,
           "pagesTotal": 1,
           "ocrPages": 0,
@@ -646,6 +671,11 @@
       },
       "partial": false,
       "validation": "estrazione automatica da verificare"
+    },
+    "profileAssessment": {
+      "profileSource": "Statuto artt. 2–5, pp. 5–8; date amministrative già comunicate, da riscontrare con visura RUNTS",
+      "hardBlock": false,
+      "alerts": []
     }
   },
   {
@@ -674,9 +704,9 @@
       "semanticCandidates": [
         {
           "field": "max",
-          "quote": "sone di età non inferiore a 10 fino agli 80 anni . Nave Italia non può essere utilizzata da persone non deambulanti per la presenza di barriere strutturali a bordo. Gli enti che hanno sviluppato un progetto nella stagione precedente, dovranno impegnarsi a coinvolgere nuovi beneficiari per almeno l’80% del numero di partecipanti salvo specifiche motivazioni metodologiche. I tempi di imbarco sono previsti nella primavera – estate 2027 . ENTI AMMISSIBILI Il bando è aperto a: enti non profit dedicati a disabilità, disagio educazione e formazione enti pubblici o privati dedicati a disabilità, disagio educazione e formazione scuole, ospedali, servi",
+          "quote": " progetto è di 1.800 euro per persona , dei quali 900 sono pagati da TTNI . I proponenti si impegnano a raccogliere i restanti 900 euro per persona. TTNI si riserva di erogare una somma superiore al 50% qualora il progetto venga ritenuto meritevole dal Comitato di selezione progetti. MODALITÀ E PROCEDURE PER LA PRESENTAZIONE I progetti devono pervenire per via digitale inviandoli – completi degli allegati richiesti – inviandoli via mail all’indirizzo progetti2027@naveitalia.org entro la data del 7 dicembre 2026. ULTERIORI INFORMAZIONI Link alla pagina web del bando Per informazioni e chiarimenti sui documenti del progetto e la compilazione sc",
           "article": "",
-          "similarity": 0.849,
+          "similarity": 0.85,
           "method": "ricerca semantica; da verificare",
           "url": "https://infobandi.csvnet.it/nave-italia-preselezione-dei-progetti-da-realizzarsi-nel-2027/",
           "page": null,
@@ -746,7 +776,7 @@
           "field": "costs",
           "quote": " progetto è di 1.800 euro per persona , dei quali 900 sono pagati da TTNI . I proponenti si impegnano a raccogliere i restanti 900 euro per persona. TTNI si riserva di erogare una somma superiore al 50% qualora il progetto venga ritenuto meritevole dal Comitato di selezione progetti. MODALITÀ E PROCEDURE PER LA PRESENTAZIONE I progetti devono pervenire per via digitale inviandoli – completi degli allegati richiesti – inviandoli via mail all’indirizzo progetti2027@naveitalia.org entro la data del 7 dicembre 2026. ULTERIORI INFORMAZIONI Link alla pagina web del bando Per informazioni e chiarimenti sui documenti del progetto e la compilazione sc",
           "article": "",
-          "similarity": 0.801,
+          "similarity": 0.802,
           "method": "ricerca semantica; da verificare",
           "url": "https://infobandi.csvnet.it/nave-italia-preselezione-dei-progetti-da-realizzarsi-nel-2027/",
           "page": null,
@@ -793,7 +823,7 @@
           "role": "riferimento ufficiale riportato"
         }
       ],
-      "checked": "2026-12-01T18:09:26+00:00",
+      "checked": "2026-12-01T18:51:34+00:00",
       "status": "riesame tentato",
       "documents": [
         {
@@ -809,7 +839,7 @@
         {
           "url": "https://infobandi.csvnet.it/nave-italia-preselezione-dei-progetti-da-realizzarsi-nel-2027/",
           "role": "segnalazione",
-          "sha256": "000b7a3fc693ddf9a7e9d1e4fc410db7cafbdee06a97f45ec3390fc1ef2edc74",
+          "sha256": "5fbeba5f3a9fd8b50f900170a498aae1c2a2c2e437a835e953fbe4b7ba99d6a3",
           "pagesRead": 1,
           "pagesTotal": 1,
           "ocrPages": 0,
@@ -901,6 +931,11 @@
       },
       "partial": false,
       "validation": "estrazione automatica da verificare"
+    },
+    "profileAssessment": {
+      "profileSource": "Statuto artt. 2–5, pp. 5–8; date amministrative già comunicate, da riscontrare con visura RUNTS",
+      "hardBlock": false,
+      "alerts": []
     }
   },
   {
@@ -988,13 +1023,13 @@
           "role": "riferimento ufficiale riportato"
         }
       ],
-      "checked": "2026-12-01T18:09:29+00:00",
+      "checked": "2026-12-01T18:51:36+00:00",
       "status": "riesame tentato",
       "documents": [
         {
           "url": "https://fondazioneconilsud.it/bandi/iniziativa-2026-per-la-valorizzazione-dei-beni-confiscati-alle-mafie/",
           "role": "riferimento ufficiale riportato",
-          "sha256": "2f5fc277d1d5e85ff960fd82c4a7658ee386e32a35a5b1d9f01ce303907d20ac",
+          "sha256": "7eebc60763565d8f616fea32b863a8640fcfafc6e6301632620f9035485830a1",
           "pagesRead": 1,
           "pagesTotal": 1,
           "ocrPages": 0,
@@ -1038,6 +1073,11 @@
       },
       "partial": false,
       "validation": "estrazione automatica da verificare"
+    },
+    "profileAssessment": {
+      "profileSource": "Statuto artt. 2–5, pp. 5–8; date amministrative già comunicate, da riscontrare con visura RUNTS",
+      "hardBlock": false,
+      "alerts": []
     }
   },
   {
@@ -1185,7 +1225,7 @@
           "role": "riferimento ufficiale riportato"
         }
       ],
-      "checked": "2026-12-01T18:09:34+00:00",
+      "checked": "2026-12-01T18:51:43+00:00",
       "status": "riesame tentato",
       "documents": [
         {
@@ -1360,6 +1400,11 @@
       },
       "partial": false,
       "validation": "estrazione automatica da verificare"
+    },
+    "profileAssessment": {
+      "profileSource": "Statuto artt. 2–5, pp. 5–8; date amministrative già comunicate, da riscontrare con visura RUNTS",
+      "hardBlock": false,
+      "alerts": []
     }
   },
   {
@@ -1487,7 +1532,7 @@
           "role": "segnalazione"
         }
       ],
-      "checked": "2026-12-01T18:09:38+00:00",
+      "checked": "2026-12-01T18:51:47+00:00",
       "status": "riesame tentato",
       "documents": [
         {
@@ -1498,7 +1543,7 @@
         {
           "url": "https://bandi.sportesalute.eu/bandi/6a99495d253e6e2d6f8c49ed",
           "role": "segnalazione",
-          "sha256": "13946a8fa7cd4bc564a7abe8567d143bd065e121c01815f23c3342f74470e785",
+          "sha256": "1bd7e31257ebf173fde8f54344c28d3af96da66ea13974b5973fb0e21b8ddf20",
           "pagesRead": 1,
           "pagesTotal": 1,
           "ocrPages": 0,
@@ -1607,6 +1652,11 @@
       },
       "partial": false,
       "validation": "estrazione automatica da verificare"
+    },
+    "profileAssessment": {
+      "profileSource": "Statuto artt. 2–5, pp. 5–8; date amministrative già comunicate, da riscontrare con visura RUNTS",
+      "hardBlock": false,
+      "alerts": []
     }
   },
   {
@@ -1764,13 +1814,13 @@
           "role": "riferimento ufficiale riportato"
         }
       ],
-      "checked": "2026-12-01T18:09:46+00:00",
+      "checked": "2026-12-01T18:51:56+00:00",
       "status": "riesame tentato",
       "documents": [
         {
           "url": "https://www.rameplatform.com/articoli/premio-edufin-index-2026-2027-donne-che-contano/",
           "role": "riferimento ufficiale riportato",
-          "sha256": "a52532c722ab802c5bf4be3e42524461a844ee181ea4af1dbd4fa84f0fd849e4",
+          "sha256": "0805cb32053d1788281e3d774a69d5847889a9dbe99bdd026dc98240b7986183",
           "pagesRead": 1,
           "pagesTotal": 1,
           "ocrPages": 0,
@@ -1780,7 +1830,7 @@
         {
           "url": "https://infobandi.csvnet.it/premio-edufin-index-2026-2027-donne-che-contano/",
           "role": "segnalazione",
-          "sha256": "c32982d6bc925bfdb79753edeff2024b4f9b901c83993eaf1a1ec3d67659fe5c",
+          "sha256": "9b73f1d4db662e10a27cb7d3c61c635fd3099ddd62a8a11c752cb7a531abddee",
           "pagesRead": 1,
           "pagesTotal": 1,
           "ocrPages": 0,
@@ -1885,6 +1935,33 @@
       },
       "partial": false,
       "validation": "estrazione automatica da verificare"
+    },
+    "profileAssessment": {
+      "profileSource": "Statuto artt. 2–5, pp. 5–8; date amministrative già comunicate, da riscontrare con visura RUNTS",
+      "hardBlock": false,
+      "alerts": [
+        {
+          "criterion": "requisiti",
+          "status": "RUNTS menzionato; verificare condizioni complete",
+          "evidence": "RUNTS Enti del Terzo Settore (ETS) iscritti al RUNTS, incluse le cooperative sociali di tipo A e di tipo B Cooperative sociali iscritte all’albo regionale delle cooperative sociali ex L. 381/1991 Associazioni regolarmente costituite con codice fiscale, anche non is",
+          "source": "https://www.rameplatform.com/articoli/premio-edufin-index-2026-2027-donne-che-contano/",
+          "page": null
+        },
+        {
+          "criterion": "requisiti",
+          "status": "RUNTS menzionato; verificare condizioni complete",
+          "evidence": "RUNTS ; Enti del Terzo Settore (ETS) iscritti al RUNTS, incluse le cooperative sociali di tipo A e di tipo B ; Cooperative sociali iscritte all’albo regionale delle cooperative sociali ex L. 381/1991 ; Associazioni regolarmente costituite con codice fiscale, anche ",
+          "source": "https://infobandi.csvnet.it/premio-edufin-index-2026-2027-donne-che-contano/",
+          "page": null
+        },
+        {
+          "criterion": "requisiti",
+          "status": "RUNTS menzionato; verificare condizioni complete",
+          "evidence": "RUNTS ● Enti del Terzo Settore (ETS) iscritti al RUNTS, incluse le cooperative sociali di tipo A e di tipo B ● Cooperative sociali iscritte all'albo regionale delle cooperative sociali ex L. 381/1991 ● Associazioni regolarmente costituite con codice fiscale, anche ",
+          "source": "https://www.rameplatform.com/wp-content/uploads/2026/10/Bando-Premio-Edufin-Index-Donne-che-contano.pdf",
+          "page": 1
+        }
+      ]
     }
   },
   {
@@ -1909,7 +1986,7 @@
     "verified": "Archivio precedente · non riverificato il 30/11/2026",
     "acquisition": "CSVnet (archivio)",
     "report": "Report 01/12/2026 · segnalazione da approfondire; fonte primaria e scadenza da riverificare",
-    "lastScan": "2026-12-01T18:02:44+00:00",
+    "lastScan": "2026-12-01T18:45:21+00:00",
     "documents": [],
     "documentEvidence": {
       "category": "Giovani",
@@ -2046,7 +2123,7 @@
           "role": "allegato collegato"
         }
       ],
-      "checked": "2026-12-01T18:09:54+00:00",
+      "checked": "2026-12-01T18:52:05+00:00",
       "status": "riesame tentato",
       "documents": [
         {
@@ -2212,6 +2289,11 @@
       },
       "partial": false,
       "validation": "estrazione automatica da verificare"
+    },
+    "profileAssessment": {
+      "profileSource": "Statuto artt. 2–5, pp. 5–8; date amministrative già comunicate, da riscontrare con visura RUNTS",
+      "hardBlock": false,
+      "alerts": []
     }
   },
   {
@@ -2363,7 +2445,7 @@
           "role": "segnalazione"
         }
       ],
-      "checked": "2026-12-01T18:09:56+00:00",
+      "checked": "2026-12-01T18:52:07+00:00",
       "status": "riesame tentato",
       "documents": [
         {
@@ -2413,6 +2495,11 @@
       },
       "partial": false,
       "validation": "estrazione automatica da verificare"
+    },
+    "profileAssessment": {
+      "profileSource": "Statuto artt. 2–5, pp. 5–8; date amministrative già comunicate, da riscontrare con visura RUNTS",
+      "hardBlock": false,
+      "alerts": []
     }
   },
   {
@@ -2521,9 +2608,9 @@
         },
         {
           "field": "opening",
-          "quote": "Fondo ne darà comunicazione pubblica. II° FASE – La fase di progettazione esecutiva prevede la progettazione e l’invio della proposta esecutiva, completa di tutti gli allegati, tramite la piattaforma Re@dy, entro 30 giorni dalla comunicazione da parte degli Uffici dell’Impresa Sociale di avvenuto accesso dell’idea progettuale alla seconda fase. ULTERIORI INFORMAZIONI Link alla pagina web del bando Regolamento Iniziative in cofinanziamento Per chiarimenti è possibile scrivere all’indirizzo email cofinanziamento@fondorepubblicadigitale.it . Tag Fondo per la Repubblica Digitale Formazione Digitale Le informazioni contenute in questo sito sono tr",
+          "quote": "Fondo ne darà comunicazione pubblica. II° FASE – La fase di progettazione esecutiva prevede la progettazione e l’invio della proposta esecutiva, completa di tutti gli allegati, tramite la piattaforma Re@dy, entro 30 giorni dalla comunicazione da parte degli Uffici dell’Impresa Sociale di avvenuto accesso dell’idea progettuale alla seconda fase. ULTERIORI INFORMAZIONI Link alla pagina web del bando Regolamento Iniziative in cofinanziamento Per chiarimenti è possibile scrivere all’indirizzo email cofinanziamento@fondorepubblicadigitale.it . Tag Formazione Digitale Fondo per la Repubblica Digitale Le informazioni contenute in questo sito sono tr",
           "article": "",
-          "similarity": 0.791,
+          "similarity": 0.79,
           "method": "ricerca semantica; da verificare",
           "url": "https://infobandi.csvnet.it/iniziative-in-cofinanziamento-per-linclusione-digitale-regolamento-2026/",
           "page": null,
@@ -2560,7 +2647,7 @@
           "role": "allegato collegato"
         }
       ],
-      "checked": "2026-12-01T18:10:03+00:00",
+      "checked": "2026-12-01T18:52:15+00:00",
       "status": "riesame tentato",
       "documents": [
         {
@@ -2576,7 +2663,7 @@
         {
           "url": "https://infobandi.csvnet.it/iniziative-in-cofinanziamento-per-linclusione-digitale-regolamento-2026/",
           "role": "segnalazione",
-          "sha256": "a008b0597c79a59ed8e4a8b5112b3292ab103cf67f3124bc3959a16f5a37777c",
+          "sha256": "5c139ab9d140cc5655011be86eac0f6526eb4f87a562b4609ca2d1ea2587438b",
           "pagesRead": 1,
           "pagesTotal": 1,
           "ocrPages": 0,
@@ -2737,6 +2824,11 @@
       },
       "partial": false,
       "validation": "estrazione automatica da verificare"
+    },
+    "profileAssessment": {
+      "profileSource": "Statuto artt. 2–5, pp. 5–8; date amministrative già comunicate, da riscontrare con visura RUNTS",
+      "hardBlock": false,
+      "alerts": []
     }
   },
   {
@@ -2854,7 +2946,7 @@
           "role": "segnalazione"
         }
       ],
-      "checked": "2026-12-01T18:10:12+00:00",
+      "checked": "2026-12-01T18:52:21+00:00",
       "status": "riesame tentato",
       "documents": [
         {
@@ -2933,6 +3025,11 @@
       },
       "partial": false,
       "validation": "estrazione automatica da verificare"
+    },
+    "profileAssessment": {
+      "profileSource": "Statuto artt. 2–5, pp. 5–8; date amministrative già comunicate, da riscontrare con visura RUNTS",
+      "hardBlock": false,
+      "alerts": []
     }
   },
   {
@@ -2957,7 +3054,7 @@
     "verified": "Archivio precedente · non riverificato il 30/11/2026",
     "acquisition": "CSVnet (archivio)",
     "report": "Archivio 6.0 · non riverificato in questa edizione",
-    "lastScan": "2026-12-01T18:02:44+00:00",
+    "lastScan": "2026-12-01T18:45:21+00:00",
     "documents": [],
     "documentEvidence": {
       "category": "Cultura",
@@ -2977,7 +3074,7 @@
           "field": "max",
           "quote": "etto impatto locale e a iniziative orientate a promuovere la condivisione di progetti di solidarietà internazionale; esse sono gestite e autorizzate, in modo decentrato , dalla Divisione Banca dei Territori attraverso le Direzioni Regionali. MODALITÀ E PROCEDURE PER LA PRESENTAZIONE Le richieste possono essere presentate lungo tutto il corso dell’anno . I soggetti interessati sono tuttavia invitati a presentare la domanda quanto prima possibile e preferibilmente entro e non oltre i primi giorni di settembre dell’anno di riferimento per consentire un adeguato tempo per le valutazioni e le eventuali istruttorie utilizzando il sistema online ded",
           "article": "",
-          "similarity": 0.866,
+          "similarity": 0.862,
           "method": "ricerca semantica; da verificare",
           "url": "https://infobandi.csvnet.it/linee-guida-2025-2026-per-le-richieste-di-contributo-al-fondo-di-beneficenza-di-intesa-sanpaolo/",
           "page": null,
@@ -2997,7 +3094,7 @@
           "field": "min",
           "quote": "etto impatto locale e a iniziative orientate a promuovere la condivisione di progetti di solidarietà internazionale; esse sono gestite e autorizzate, in modo decentrato , dalla Divisione Banca dei Territori attraverso le Direzioni Regionali. MODALITÀ E PROCEDURE PER LA PRESENTAZIONE Le richieste possono essere presentate lungo tutto il corso dell’anno . I soggetti interessati sono tuttavia invitati a presentare la domanda quanto prima possibile e preferibilmente entro e non oltre i primi giorni di settembre dell’anno di riferimento per consentire un adeguato tempo per le valutazioni e le eventuali istruttorie utilizzando il sistema online ded",
           "article": "",
-          "similarity": 0.827,
+          "similarity": 0.823,
           "method": "ricerca semantica; da verificare",
           "url": "https://infobandi.csvnet.it/linee-guida-2025-2026-per-le-richieste-di-contributo-al-fondo-di-beneficenza-di-intesa-sanpaolo/",
           "page": null,
@@ -3005,7 +3102,7 @@
         },
         {
           "field": "grant",
-          "quote": "). ULTERIORI INFORMAZIONI Sezione dedicata al Fondo sul sito web della Banca Linee Guida 2025-2026 Pagina delle FAQ Piattaforma per presentare una richiesta Tag Migranti Gruppo Intesa san Paolo Fondo di beneficenza Disabilità Cooperazione allo sviluppo Cultura Inclusione sociale Salute Anziani Ricerca Sport Mezzogiorno Le informazioni contenute in questo sito sono tratte dalle fonte ufficiali degli enti erogatori, vengono ricontrollate più volte e con cura dalla redazione. Infobandi non è responsabile di eventuali inesattezze dovute a sviste o cambiamenti di procedure e scadenze non tempestivamente segnalate. Si invitano i lettori a usare Inf",
+          "quote": "). ULTERIORI INFORMAZIONI Sezione dedicata al Fondo sul sito web della Banca Linee Guida 2025-2026 Pagina delle FAQ Piattaforma per presentare una richiesta Tag Gruppo Intesa san Paolo Fondo di beneficenza Disabilità Cooperazione allo sviluppo Cultura Inclusione sociale Salute Anziani Ricerca Sport Mezzogiorno Migranti Le informazioni contenute in questo sito sono tratte dalle fonte ufficiali degli enti erogatori, vengono ricontrollate più volte e con cura dalla redazione. Infobandi non è responsabile di eventuali inesattezze dovute a sviste o cambiamenti di procedure e scadenze non tempestivamente segnalate. Si invitano i lettori a usare Inf",
           "article": "",
           "similarity": 0.837,
           "method": "ricerca semantica; da verificare",
@@ -3015,9 +3112,9 @@
         },
         {
           "field": "co",
-          "quote": "). ULTERIORI INFORMAZIONI Sezione dedicata al Fondo sul sito web della Banca Linee Guida 2025-2026 Pagina delle FAQ Piattaforma per presentare una richiesta Tag Migranti Gruppo Intesa san Paolo Fondo di beneficenza Disabilità Cooperazione allo sviluppo Cultura Inclusione sociale Salute Anziani Ricerca Sport Mezzogiorno Le informazioni contenute in questo sito sono tratte dalle fonte ufficiali degli enti erogatori, vengono ricontrollate più volte e con cura dalla redazione. Infobandi non è responsabile di eventuali inesattezze dovute a sviste o cambiamenti di procedure e scadenze non tempestivamente segnalate. Si invitano i lettori a usare Inf",
+          "quote": "). ULTERIORI INFORMAZIONI Sezione dedicata al Fondo sul sito web della Banca Linee Guida 2025-2026 Pagina delle FAQ Piattaforma per presentare una richiesta Tag Gruppo Intesa san Paolo Fondo di beneficenza Disabilità Cooperazione allo sviluppo Cultura Inclusione sociale Salute Anziani Ricerca Sport Mezzogiorno Migranti Le informazioni contenute in questo sito sono tratte dalle fonte ufficiali degli enti erogatori, vengono ricontrollate più volte e con cura dalla redazione. Infobandi non è responsabile di eventuali inesattezze dovute a sviste o cambiamenti di procedure e scadenze non tempestivamente segnalate. Si invitano i lettori a usare Inf",
           "article": "",
-          "similarity": 0.82,
+          "similarity": 0.817,
           "method": "ricerca semantica; da verificare",
           "url": "https://infobandi.csvnet.it/linee-guida-2025-2026-per-le-richieste-di-contributo-al-fondo-di-beneficenza-di-intesa-sanpaolo/",
           "page": null,
@@ -3027,7 +3124,7 @@
           "field": "procedure",
           "quote": "etto impatto locale e a iniziative orientate a promuovere la condivisione di progetti di solidarietà internazionale; esse sono gestite e autorizzate, in modo decentrato , dalla Divisione Banca dei Territori attraverso le Direzioni Regionali. MODALITÀ E PROCEDURE PER LA PRESENTAZIONE Le richieste possono essere presentate lungo tutto il corso dell’anno . I soggetti interessati sono tuttavia invitati a presentare la domanda quanto prima possibile e preferibilmente entro e non oltre i primi giorni di settembre dell’anno di riferimento per consentire un adeguato tempo per le valutazioni e le eventuali istruttorie utilizzando il sistema online ded",
           "article": "",
-          "similarity": 0.795,
+          "similarity": 0.799,
           "method": "ricerca semantica; da verificare",
           "url": "https://infobandi.csvnet.it/linee-guida-2025-2026-per-le-richieste-di-contributo-al-fondo-di-beneficenza-di-intesa-sanpaolo/",
           "page": null,
@@ -3067,7 +3164,7 @@
           "field": "duration",
           "quote": "etto impatto locale e a iniziative orientate a promuovere la condivisione di progetti di solidarietà internazionale; esse sono gestite e autorizzate, in modo decentrato , dalla Divisione Banca dei Territori attraverso le Direzioni Regionali. MODALITÀ E PROCEDURE PER LA PRESENTAZIONE Le richieste possono essere presentate lungo tutto il corso dell’anno . I soggetti interessati sono tuttavia invitati a presentare la domanda quanto prima possibile e preferibilmente entro e non oltre i primi giorni di settembre dell’anno di riferimento per consentire un adeguato tempo per le valutazioni e le eventuali istruttorie utilizzando il sistema online ded",
           "article": "",
-          "similarity": 0.809,
+          "similarity": 0.808,
           "method": "ricerca semantica; da verificare",
           "url": "https://infobandi.csvnet.it/linee-guida-2025-2026-per-le-richieste-di-contributo-al-fondo-di-beneficenza-di-intesa-sanpaolo/",
           "page": null,
@@ -3075,19 +3172,9 @@
         },
         {
           "field": "advance",
-          "quote": " pari o superiore a € 70.000 relative a progetti di emergenza non prevedono il Monitoraggio e la Valutazione esterna da parte di un’istituzione universitaria. Come presentare una richiesta Verificare che la tipologia di ente sia ammissibile Fonti: Art. 8 del Regolamento e pagina 24 delle Linee Guida Verificare che la tipologia di progetto per il quale si intende chiedere la liberalità sia ammissibile Fonte: da pagina 8 a pagina 22 delle Linee Guida Sottoporre la richiesta tramite l’apposita piattaforma A questo link Attendere l’esito della valutazione da parte del Fondo di Beneficenza Per maggiori informazioni consultare il documento integral",
+          "quote": "etto impatto locale e a iniziative orientate a promuovere la condivisione di progetti di solidarietà internazionale; esse sono gestite e autorizzate, in modo decentrato , dalla Divisione Banca dei Territori attraverso le Direzioni Regionali. MODALITÀ E PROCEDURE PER LA PRESENTAZIONE Le richieste possono essere presentate lungo tutto il corso dell’anno . I soggetti interessati sono tuttavia invitati a presentare la domanda quanto prima possibile e preferibilmente entro e non oltre i primi giorni di settembre dell’anno di riferimento per consentire un adeguato tempo per le valutazioni e le eventuali istruttorie utilizzando il sistema online ded",
           "article": "",
-          "similarity": 0.785,
-          "method": "ricerca semantica; da verificare",
-          "url": "https://group.intesasanpaolo.com/it/sociale/fondo-di-beneficenza/linee-guida",
-          "page": null,
-          "role": "riferimento ufficiale riportato"
-        },
-        {
-          "field": "guarantee",
-          "quote": "). ULTERIORI INFORMAZIONI Sezione dedicata al Fondo sul sito web della Banca Linee Guida 2025-2026 Pagina delle FAQ Piattaforma per presentare una richiesta Tag Migranti Gruppo Intesa san Paolo Fondo di beneficenza Disabilità Cooperazione allo sviluppo Cultura Inclusione sociale Salute Anziani Ricerca Sport Mezzogiorno Le informazioni contenute in questo sito sono tratte dalle fonte ufficiali degli enti erogatori, vengono ricontrollate più volte e con cura dalla redazione. Infobandi non è responsabile di eventuali inesattezze dovute a sviste o cambiamenti di procedure e scadenze non tempestivamente segnalate. Si invitano i lettori a usare Inf",
-          "article": "",
-          "similarity": 0.782,
+          "similarity": 0.786,
           "method": "ricerca semantica; da verificare",
           "url": "https://infobandi.csvnet.it/linee-guida-2025-2026-per-le-richieste-di-contributo-al-fondo-di-beneficenza-di-intesa-sanpaolo/",
           "page": null,
@@ -3095,16 +3182,16 @@
         },
         {
           "field": "partnership",
-          "quote": "). ULTERIORI INFORMAZIONI Sezione dedicata al Fondo sul sito web della Banca Linee Guida 2025-2026 Pagina delle FAQ Piattaforma per presentare una richiesta Tag Migranti Gruppo Intesa san Paolo Fondo di beneficenza Disabilità Cooperazione allo sviluppo Cultura Inclusione sociale Salute Anziani Ricerca Sport Mezzogiorno Le informazioni contenute in questo sito sono tratte dalle fonte ufficiali degli enti erogatori, vengono ricontrollate più volte e con cura dalla redazione. Infobandi non è responsabile di eventuali inesattezze dovute a sviste o cambiamenti di procedure e scadenze non tempestivamente segnalate. Si invitano i lettori a usare Inf",
+          "quote": "). ULTERIORI INFORMAZIONI Sezione dedicata al Fondo sul sito web della Banca Linee Guida 2025-2026 Pagina delle FAQ Piattaforma per presentare una richiesta Tag Gruppo Intesa san Paolo Fondo di beneficenza Disabilità Cooperazione allo sviluppo Cultura Inclusione sociale Salute Anziani Ricerca Sport Mezzogiorno Migranti Le informazioni contenute in questo sito sono tratte dalle fonte ufficiali degli enti erogatori, vengono ricontrollate più volte e con cura dalla redazione. Infobandi non è responsabile di eventuali inesattezze dovute a sviste o cambiamenti di procedure e scadenze non tempestivamente segnalate. Si invitano i lettori a usare Inf",
           "article": "",
-          "similarity": 0.793,
+          "similarity": 0.79,
           "method": "ricerca semantica; da verificare",
           "url": "https://infobandi.csvnet.it/linee-guida-2025-2026-per-le-richieste-di-contributo-al-fondo-di-beneficenza-di-intesa-sanpaolo/",
           "page": null,
           "role": "segnalazione"
         }
       ],
-      "checked": "2026-12-01T18:10:17+00:00",
+      "checked": "2026-12-01T18:52:26+00:00",
       "status": "riesame tentato",
       "documents": [
         {
@@ -3120,7 +3207,7 @@
         {
           "url": "https://infobandi.csvnet.it/linee-guida-2025-2026-per-le-richieste-di-contributo-al-fondo-di-beneficenza-di-intesa-sanpaolo/",
           "role": "segnalazione",
-          "sha256": "ad3fb4e93b6343cf9be9d807612f6573d08f70afaabbb226a4a5e42f8233e7db",
+          "sha256": "53f3fad428ea3006a33ca3da338badd07117b87c51dc2a9ec00d9fb316fac6b7",
           "pagesRead": 1,
           "pagesTotal": 1,
           "ocrPages": 0,
@@ -3195,6 +3282,11 @@
       },
       "partial": false,
       "validation": "estrazione automatica da verificare"
+    },
+    "profileAssessment": {
+      "profileSource": "Statuto artt. 2–5, pp. 5–8; date amministrative già comunicate, da riscontrare con visura RUNTS",
+      "hardBlock": false,
+      "alerts": []
     }
   },
   {
@@ -3352,7 +3444,7 @@
           "role": "segnalazione"
         }
       ],
-      "checked": "2026-12-01T18:10:19+00:00",
+      "checked": "2026-12-01T18:52:27+00:00",
       "status": "riesame tentato",
       "documents": [
         {
@@ -3453,6 +3545,11 @@
       },
       "partial": false,
       "validation": "estrazione automatica da verificare"
+    },
+    "profileAssessment": {
+      "profileSource": "Statuto artt. 2–5, pp. 5–8; date amministrative già comunicate, da riscontrare con visura RUNTS",
+      "hardBlock": false,
+      "alerts": []
     }
   },
   {
@@ -3477,7 +3574,7 @@
     "verified": "Archivio precedente · non riverificato il 30/11/2026",
     "acquisition": "CSVnet (archivio)",
     "report": "Archivio 6.0 · non riverificato in questa edizione",
-    "lastScan": "2026-12-01T18:02:44+00:00",
+    "lastScan": "2026-12-01T18:45:21+00:00",
     "documents": [],
     "documentEvidence": {
       "category": "Formazione",
@@ -3614,7 +3711,7 @@
           "role": "allegato collegato"
         }
       ],
-      "checked": "2026-12-01T18:10:36+00:00",
+      "checked": "2026-12-01T18:52:46+00:00",
       "status": "riesame tentato",
       "documents": [
         {
@@ -3630,7 +3727,7 @@
         {
           "url": "https://infobandi.csvnet.it/bando-polaris-iniziative-per-lorientamento-e-la-formazione-di-studenti-e-studentesse-in-ambito-stem-2/",
           "role": "segnalazione",
-          "sha256": "d0a9d33f175c457daa637a68a2f6a24139406fb9b3c83a68bab62fbb9f229d17",
+          "sha256": "ed9b106ce220278e6f9e55592cf3941264789982a34b029768dd1127f9f9f46b",
           "pagesRead": 1,
           "pagesTotal": 1,
           "ocrPages": 0,
@@ -3891,6 +3988,11 @@
       },
       "partial": false,
       "validation": "estrazione automatica da verificare"
+    },
+    "profileAssessment": {
+      "profileSource": "Statuto artt. 2–5, pp. 5–8; date amministrative già comunicate, da riscontrare con visura RUNTS",
+      "hardBlock": false,
+      "alerts": []
     }
   },
   {
@@ -4028,7 +4130,7 @@
           "role": "segnalazione"
         }
       ],
-      "checked": "2026-12-01T18:10:38+00:00",
+      "checked": "2026-12-01T18:52:48+00:00",
       "status": "riesame tentato",
       "documents": [
         {
@@ -4115,6 +4217,11 @@
       },
       "partial": false,
       "validation": "estrazione automatica da verificare"
+    },
+    "profileAssessment": {
+      "profileSource": "Statuto artt. 2–5, pp. 5–8; date amministrative già comunicate, da riscontrare con visura RUNTS",
+      "hardBlock": false,
+      "alerts": []
     }
   },
   {
@@ -4139,7 +4246,7 @@
     "verified": "Archivio precedente · non riverificato il 30/11/2026",
     "acquisition": "CSVnet (archivio)",
     "report": "Report 01/12/2026 · segnalazione da approfondire; fonte primaria e scadenza da riverificare",
-    "lastScan": "2026-12-01T18:02:44+00:00",
+    "lastScan": "2026-12-01T18:45:21+00:00",
     "documents": [],
     "documentEvidence": {
       "category": "Cultura",
@@ -4162,9 +4269,9 @@
       "semanticCandidates": [
         {
           "field": "max",
-          "quote": "Gli enti esterni all’ordinamento metodista e valdese possono presentare alternativamente: una richiesta per un progetto in Italia; una richiesta per un progetto in Italia e una per un progetto all’estero; due richieste per progetti all’estero. La lista dei progetti finanziati sarà pubblicata sul sito web dopo la prima settimana del mese di settembre . ULTERIORI INFORMAZIONI Link alla pagina web del bando Linee Guida per le Richieste di Finanziamento 2027 Sono inoltre disponibili sul sito (tra gli allegati scaricabili) alcuni chiarimenti sotto forma di FAQ. Tag Salute Anziani Ambiente Migranti Salute mentale Cooperazione internazionale Minori ",
+          "quote": "Gli enti esterni all’ordinamento metodista e valdese possono presentare alternativamente: una richiesta per un progetto in Italia; una richiesta per un progetto in Italia e una per un progetto all’estero; due richieste per progetti all’estero. La lista dei progetti finanziati sarà pubblicata sul sito web dopo la prima settimana del mese di settembre . ULTERIORI INFORMAZIONI Link alla pagina web del bando Linee Guida per le Richieste di Finanziamento 2027 Sono inoltre disponibili sul sito (tra gli allegati scaricabili) alcuni chiarimenti sotto forma di FAQ. Tag Salute mentale Cooperazione internazionale Minori Disabilità Cultura Inclusione soc",
           "article": "",
-          "similarity": 0.868,
+          "similarity": 0.867,
           "method": "ricerca semantica; da verificare",
           "url": "https://infobandi.csvnet.it/bando-2027-otto-per-mille-valdese/",
           "page": null,
@@ -4182,7 +4289,7 @@
         },
         {
           "field": "min",
-          "quote": "Gli enti esterni all’ordinamento metodista e valdese possono presentare alternativamente: una richiesta per un progetto in Italia; una richiesta per un progetto in Italia e una per un progetto all’estero; due richieste per progetti all’estero. La lista dei progetti finanziati sarà pubblicata sul sito web dopo la prima settimana del mese di settembre . ULTERIORI INFORMAZIONI Link alla pagina web del bando Linee Guida per le Richieste di Finanziamento 2027 Sono inoltre disponibili sul sito (tra gli allegati scaricabili) alcuni chiarimenti sotto forma di FAQ. Tag Salute Anziani Ambiente Migranti Salute mentale Cooperazione internazionale Minori ",
+          "quote": "Gli enti esterni all’ordinamento metodista e valdese possono presentare alternativamente: una richiesta per un progetto in Italia; una richiesta per un progetto in Italia e una per un progetto all’estero; due richieste per progetti all’estero. La lista dei progetti finanziati sarà pubblicata sul sito web dopo la prima settimana del mese di settembre . ULTERIORI INFORMAZIONI Link alla pagina web del bando Linee Guida per le Richieste di Finanziamento 2027 Sono inoltre disponibili sul sito (tra gli allegati scaricabili) alcuni chiarimenti sotto forma di FAQ. Tag Salute mentale Cooperazione internazionale Minori Disabilità Cultura Inclusione soc",
           "article": "",
           "similarity": 0.841,
           "method": "ricerca semantica; da verificare",
@@ -4192,9 +4299,9 @@
         },
         {
           "field": "grant",
-          "quote": "Gli enti esterni all’ordinamento metodista e valdese possono presentare alternativamente: una richiesta per un progetto in Italia; una richiesta per un progetto in Italia e una per un progetto all’estero; due richieste per progetti all’estero. La lista dei progetti finanziati sarà pubblicata sul sito web dopo la prima settimana del mese di settembre . ULTERIORI INFORMAZIONI Link alla pagina web del bando Linee Guida per le Richieste di Finanziamento 2027 Sono inoltre disponibili sul sito (tra gli allegati scaricabili) alcuni chiarimenti sotto forma di FAQ. Tag Salute Anziani Ambiente Migranti Salute mentale Cooperazione internazionale Minori ",
+          "quote": "Gli enti esterni all’ordinamento metodista e valdese possono presentare alternativamente: una richiesta per un progetto in Italia; una richiesta per un progetto in Italia e una per un progetto all’estero; due richieste per progetti all’estero. La lista dei progetti finanziati sarà pubblicata sul sito web dopo la prima settimana del mese di settembre . ULTERIORI INFORMAZIONI Link alla pagina web del bando Linee Guida per le Richieste di Finanziamento 2027 Sono inoltre disponibili sul sito (tra gli allegati scaricabili) alcuni chiarimenti sotto forma di FAQ. Tag Salute mentale Cooperazione internazionale Minori Disabilità Cultura Inclusione soc",
           "article": "",
-          "similarity": 0.828,
+          "similarity": 0.827,
           "method": "ricerca semantica; da verificare",
           "url": "https://infobandi.csvnet.it/bando-2027-otto-per-mille-valdese/",
           "page": null,
@@ -4202,9 +4309,9 @@
         },
         {
           "field": "co",
-          "quote": "Gli enti esterni all’ordinamento metodista e valdese possono presentare alternativamente: una richiesta per un progetto in Italia; una richiesta per un progetto in Italia e una per un progetto all’estero; due richieste per progetti all’estero. La lista dei progetti finanziati sarà pubblicata sul sito web dopo la prima settimana del mese di settembre . ULTERIORI INFORMAZIONI Link alla pagina web del bando Linee Guida per le Richieste di Finanziamento 2027 Sono inoltre disponibili sul sito (tra gli allegati scaricabili) alcuni chiarimenti sotto forma di FAQ. Tag Salute Anziani Ambiente Migranti Salute mentale Cooperazione internazionale Minori ",
+          "quote": "Gli enti esterni all’ordinamento metodista e valdese possono presentare alternativamente: una richiesta per un progetto in Italia; una richiesta per un progetto in Italia e una per un progetto all’estero; due richieste per progetti all’estero. La lista dei progetti finanziati sarà pubblicata sul sito web dopo la prima settimana del mese di settembre . ULTERIORI INFORMAZIONI Link alla pagina web del bando Linee Guida per le Richieste di Finanziamento 2027 Sono inoltre disponibili sul sito (tra gli allegati scaricabili) alcuni chiarimenti sotto forma di FAQ. Tag Salute mentale Cooperazione internazionale Minori Disabilità Cultura Inclusione soc",
           "article": "",
-          "similarity": 0.809,
+          "similarity": 0.811,
           "method": "ricerca semantica; da verificare",
           "url": "https://infobandi.csvnet.it/bando-2027-otto-per-mille-valdese/",
           "page": null,
@@ -4212,9 +4319,9 @@
         },
         {
           "field": "procedure",
-          "quote": "Gli enti esterni all’ordinamento metodista e valdese possono presentare alternativamente: una richiesta per un progetto in Italia; una richiesta per un progetto in Italia e una per un progetto all’estero; due richieste per progetti all’estero. La lista dei progetti finanziati sarà pubblicata sul sito web dopo la prima settimana del mese di settembre . ULTERIORI INFORMAZIONI Link alla pagina web del bando Linee Guida per le Richieste di Finanziamento 2027 Sono inoltre disponibili sul sito (tra gli allegati scaricabili) alcuni chiarimenti sotto forma di FAQ. Tag Salute Anziani Ambiente Migranti Salute mentale Cooperazione internazionale Minori ",
+          "quote": "Gli enti esterni all’ordinamento metodista e valdese possono presentare alternativamente: una richiesta per un progetto in Italia; una richiesta per un progetto in Italia e una per un progetto all’estero; due richieste per progetti all’estero. La lista dei progetti finanziati sarà pubblicata sul sito web dopo la prima settimana del mese di settembre . ULTERIORI INFORMAZIONI Link alla pagina web del bando Linee Guida per le Richieste di Finanziamento 2027 Sono inoltre disponibili sul sito (tra gli allegati scaricabili) alcuni chiarimenti sotto forma di FAQ. Tag Salute mentale Cooperazione internazionale Minori Disabilità Cultura Inclusione soc",
           "article": "",
-          "similarity": 0.79,
+          "similarity": 0.789,
           "method": "ricerca semantica; da verificare",
           "url": "https://infobandi.csvnet.it/bando-2027-otto-per-mille-valdese/",
           "page": null,
@@ -4222,7 +4329,7 @@
         },
         {
           "field": "requirements",
-          "quote": "Gli enti esterni all’ordinamento metodista e valdese possono presentare alternativamente: una richiesta per un progetto in Italia; una richiesta per un progetto in Italia e una per un progetto all’estero; due richieste per progetti all’estero. La lista dei progetti finanziati sarà pubblicata sul sito web dopo la prima settimana del mese di settembre . ULTERIORI INFORMAZIONI Link alla pagina web del bando Linee Guida per le Richieste di Finanziamento 2027 Sono inoltre disponibili sul sito (tra gli allegati scaricabili) alcuni chiarimenti sotto forma di FAQ. Tag Salute Anziani Ambiente Migranti Salute mentale Cooperazione internazionale Minori ",
+          "quote": "Gli enti esterni all’ordinamento metodista e valdese possono presentare alternativamente: una richiesta per un progetto in Italia; una richiesta per un progetto in Italia e una per un progetto all’estero; due richieste per progetti all’estero. La lista dei progetti finanziati sarà pubblicata sul sito web dopo la prima settimana del mese di settembre . ULTERIORI INFORMAZIONI Link alla pagina web del bando Linee Guida per le Richieste di Finanziamento 2027 Sono inoltre disponibili sul sito (tra gli allegati scaricabili) alcuni chiarimenti sotto forma di FAQ. Tag Salute mentale Cooperazione internazionale Minori Disabilità Cultura Inclusione soc",
           "article": "",
           "similarity": 0.813,
           "method": "ricerca semantica; da verificare",
@@ -4232,9 +4339,9 @@
         },
         {
           "field": "costs",
-          "quote": "Gli enti esterni all’ordinamento metodista e valdese possono presentare alternativamente: una richiesta per un progetto in Italia; una richiesta per un progetto in Italia e una per un progetto all’estero; due richieste per progetti all’estero. La lista dei progetti finanziati sarà pubblicata sul sito web dopo la prima settimana del mese di settembre . ULTERIORI INFORMAZIONI Link alla pagina web del bando Linee Guida per le Richieste di Finanziamento 2027 Sono inoltre disponibili sul sito (tra gli allegati scaricabili) alcuni chiarimenti sotto forma di FAQ. Tag Salute Anziani Ambiente Migranti Salute mentale Cooperazione internazionale Minori ",
+          "quote": "Gli enti esterni all’ordinamento metodista e valdese possono presentare alternativamente: una richiesta per un progetto in Italia; una richiesta per un progetto in Italia e una per un progetto all’estero; due richieste per progetti all’estero. La lista dei progetti finanziati sarà pubblicata sul sito web dopo la prima settimana del mese di settembre . ULTERIORI INFORMAZIONI Link alla pagina web del bando Linee Guida per le Richieste di Finanziamento 2027 Sono inoltre disponibili sul sito (tra gli allegati scaricabili) alcuni chiarimenti sotto forma di FAQ. Tag Salute mentale Cooperazione internazionale Minori Disabilità Cultura Inclusione soc",
           "article": "",
-          "similarity": 0.821,
+          "similarity": 0.82,
           "method": "ricerca semantica; da verificare",
           "url": "https://infobandi.csvnet.it/bando-2027-otto-per-mille-valdese/",
           "page": null,
@@ -4242,7 +4349,7 @@
         },
         {
           "field": "opening",
-          "quote": "Gli enti esterni all’ordinamento metodista e valdese possono presentare alternativamente: una richiesta per un progetto in Italia; una richiesta per un progetto in Italia e una per un progetto all’estero; due richieste per progetti all’estero. La lista dei progetti finanziati sarà pubblicata sul sito web dopo la prima settimana del mese di settembre . ULTERIORI INFORMAZIONI Link alla pagina web del bando Linee Guida per le Richieste di Finanziamento 2027 Sono inoltre disponibili sul sito (tra gli allegati scaricabili) alcuni chiarimenti sotto forma di FAQ. Tag Salute Anziani Ambiente Migranti Salute mentale Cooperazione internazionale Minori ",
+          "quote": "Gli enti esterni all’ordinamento metodista e valdese possono presentare alternativamente: una richiesta per un progetto in Italia; una richiesta per un progetto in Italia e una per un progetto all’estero; due richieste per progetti all’estero. La lista dei progetti finanziati sarà pubblicata sul sito web dopo la prima settimana del mese di settembre . ULTERIORI INFORMAZIONI Link alla pagina web del bando Linee Guida per le Richieste di Finanziamento 2027 Sono inoltre disponibili sul sito (tra gli allegati scaricabili) alcuni chiarimenti sotto forma di FAQ. Tag Salute mentale Cooperazione internazionale Minori Disabilità Cultura Inclusione soc",
           "article": "",
           "similarity": 0.801,
           "method": "ricerca semantica; da verificare",
@@ -4252,9 +4359,9 @@
         },
         {
           "field": "duration",
-          "quote": "Gli enti esterni all’ordinamento metodista e valdese possono presentare alternativamente: una richiesta per un progetto in Italia; una richiesta per un progetto in Italia e una per un progetto all’estero; due richieste per progetti all’estero. La lista dei progetti finanziati sarà pubblicata sul sito web dopo la prima settimana del mese di settembre . ULTERIORI INFORMAZIONI Link alla pagina web del bando Linee Guida per le Richieste di Finanziamento 2027 Sono inoltre disponibili sul sito (tra gli allegati scaricabili) alcuni chiarimenti sotto forma di FAQ. Tag Salute Anziani Ambiente Migranti Salute mentale Cooperazione internazionale Minori ",
+          "quote": "Gli enti esterni all’ordinamento metodista e valdese possono presentare alternativamente: una richiesta per un progetto in Italia; una richiesta per un progetto in Italia e una per un progetto all’estero; due richieste per progetti all’estero. La lista dei progetti finanziati sarà pubblicata sul sito web dopo la prima settimana del mese di settembre . ULTERIORI INFORMAZIONI Link alla pagina web del bando Linee Guida per le Richieste di Finanziamento 2027 Sono inoltre disponibili sul sito (tra gli allegati scaricabili) alcuni chiarimenti sotto forma di FAQ. Tag Salute mentale Cooperazione internazionale Minori Disabilità Cultura Inclusione soc",
           "article": "",
-          "similarity": 0.832,
+          "similarity": 0.831,
           "method": "ricerca semantica; da verificare",
           "url": "https://infobandi.csvnet.it/bando-2027-otto-per-mille-valdese/",
           "page": null,
@@ -4262,9 +4369,9 @@
         },
         {
           "field": "advance",
-          "quote": "Gli enti esterni all’ordinamento metodista e valdese possono presentare alternativamente: una richiesta per un progetto in Italia; una richiesta per un progetto in Italia e una per un progetto all’estero; due richieste per progetti all’estero. La lista dei progetti finanziati sarà pubblicata sul sito web dopo la prima settimana del mese di settembre . ULTERIORI INFORMAZIONI Link alla pagina web del bando Linee Guida per le Richieste di Finanziamento 2027 Sono inoltre disponibili sul sito (tra gli allegati scaricabili) alcuni chiarimenti sotto forma di FAQ. Tag Salute Anziani Ambiente Migranti Salute mentale Cooperazione internazionale Minori ",
+          "quote": "Gli enti esterni all’ordinamento metodista e valdese possono presentare alternativamente: una richiesta per un progetto in Italia; una richiesta per un progetto in Italia e una per un progetto all’estero; due richieste per progetti all’estero. La lista dei progetti finanziati sarà pubblicata sul sito web dopo la prima settimana del mese di settembre . ULTERIORI INFORMAZIONI Link alla pagina web del bando Linee Guida per le Richieste di Finanziamento 2027 Sono inoltre disponibili sul sito (tra gli allegati scaricabili) alcuni chiarimenti sotto forma di FAQ. Tag Salute mentale Cooperazione internazionale Minori Disabilità Cultura Inclusione soc",
           "article": "",
-          "similarity": 0.8,
+          "similarity": 0.799,
           "method": "ricerca semantica; da verificare",
           "url": "https://infobandi.csvnet.it/bando-2027-otto-per-mille-valdese/",
           "page": null,
@@ -4272,7 +4379,7 @@
         },
         {
           "field": "partnership",
-          "quote": "Gli enti esterni all’ordinamento metodista e valdese possono presentare alternativamente: una richiesta per un progetto in Italia; una richiesta per un progetto in Italia e una per un progetto all’estero; due richieste per progetti all’estero. La lista dei progetti finanziati sarà pubblicata sul sito web dopo la prima settimana del mese di settembre . ULTERIORI INFORMAZIONI Link alla pagina web del bando Linee Guida per le Richieste di Finanziamento 2027 Sono inoltre disponibili sul sito (tra gli allegati scaricabili) alcuni chiarimenti sotto forma di FAQ. Tag Salute Anziani Ambiente Migranti Salute mentale Cooperazione internazionale Minori ",
+          "quote": "Gli enti esterni all’ordinamento metodista e valdese possono presentare alternativamente: una richiesta per un progetto in Italia; una richiesta per un progetto in Italia e una per un progetto all’estero; due richieste per progetti all’estero. La lista dei progetti finanziati sarà pubblicata sul sito web dopo la prima settimana del mese di settembre . ULTERIORI INFORMAZIONI Link alla pagina web del bando Linee Guida per le Richieste di Finanziamento 2027 Sono inoltre disponibili sul sito (tra gli allegati scaricabili) alcuni chiarimenti sotto forma di FAQ. Tag Salute mentale Cooperazione internazionale Minori Disabilità Cultura Inclusione soc",
           "article": "",
           "similarity": 0.803,
           "method": "ricerca semantica; da verificare",
@@ -4281,7 +4388,7 @@
           "role": "segnalazione"
         }
       ],
-      "checked": "2026-12-01T18:10:43+00:00",
+      "checked": "2026-12-01T18:52:53+00:00",
       "status": "riesame tentato",
       "documents": [
         {
@@ -4297,7 +4404,7 @@
         {
           "url": "https://infobandi.csvnet.it/bando-2027-otto-per-mille-valdese/",
           "role": "segnalazione",
-          "sha256": "a83f1aafc70da477eaba40948e52e75d022fe103ce7c6f52d2d4d9b84292e8d3",
+          "sha256": "5a6eb72abfa4a07e42d8815744c466f997690f4fe1697b5e6f980b5a90cec8da",
           "pagesRead": 1,
           "pagesTotal": 1,
           "ocrPages": 0,
@@ -4423,6 +4530,11 @@
       },
       "partial": false,
       "validation": "estrazione automatica da verificare"
+    },
+    "profileAssessment": {
+      "profileSource": "Statuto artt. 2–5, pp. 5–8; date amministrative già comunicate, da riscontrare con visura RUNTS",
+      "hardBlock": false,
+      "alerts": []
     }
   },
   {
@@ -4560,7 +4672,7 @@
           "role": "riferimento ufficiale riportato"
         }
       ],
-      "checked": "2026-12-01T18:10:50+00:00",
+      "checked": "2026-12-01T18:53:00+00:00",
       "status": "riesame tentato",
       "documents": [
         {
@@ -4651,6 +4763,11 @@
       },
       "partial": false,
       "validation": "estrazione automatica da verificare"
+    },
+    "profileAssessment": {
+      "profileSource": "Statuto artt. 2–5, pp. 5–8; date amministrative già comunicate, da riscontrare con visura RUNTS",
+      "hardBlock": false,
+      "alerts": []
     }
   },
   {
@@ -4677,7 +4794,7 @@
     "report": "Archivio 6.0 · non riverificato in questa edizione",
     "documentReview": {
       "semanticCandidates": [],
-      "checked": "2026-12-01T18:10:52+00:00",
+      "checked": "2026-12-01T18:53:02+00:00",
       "status": "nessun riferimento specifico; riscontri precedenti conservati",
       "documents": [],
       "fields": {
@@ -4690,6 +4807,11 @@
       },
       "partial": false,
       "validation": "estrazione automatica da verificare"
+    },
+    "profileAssessment": {
+      "profileSource": "Statuto artt. 2–5, pp. 5–8; date amministrative già comunicate, da riscontrare con visura RUNTS",
+      "hardBlock": false,
+      "alerts": []
     }
   },
   {
@@ -4716,7 +4838,7 @@
     "report": "Archivio 6.0 · non riverificato in questa edizione",
     "documentReview": {
       "semanticCandidates": [],
-      "checked": "2026-12-01T18:10:52+00:00",
+      "checked": "2026-12-01T18:53:02+00:00",
       "status": "nessun riferimento specifico; riscontri precedenti conservati",
       "documents": [],
       "fields": {
@@ -4729,6 +4851,11 @@
       },
       "partial": false,
       "validation": "estrazione automatica da verificare"
+    },
+    "profileAssessment": {
+      "profileSource": "Statuto artt. 2–5, pp. 5–8; date amministrative già comunicate, da riscontrare con visura RUNTS",
+      "hardBlock": false,
+      "alerts": []
     }
   },
   {
@@ -4876,7 +5003,7 @@
           "role": "allegato collegato"
         }
       ],
-      "checked": "2026-12-01T18:11:02+00:00",
+      "checked": "2026-12-01T18:53:13+00:00",
       "status": "riesame tentato",
       "documents": [
         {
@@ -5021,6 +5148,11 @@
       },
       "partial": false,
       "validation": "estrazione automatica da verificare"
+    },
+    "profileAssessment": {
+      "profileSource": "Statuto artt. 2–5, pp. 5–8; date amministrative già comunicate, da riscontrare con visura RUNTS",
+      "hardBlock": false,
+      "alerts": []
     }
   },
   {
@@ -5158,7 +5290,7 @@
           "role": "riferimento candidato da ricerca titolo"
         }
       ],
-      "checked": "2026-12-01T18:11:05+00:00",
+      "checked": "2026-12-01T18:53:15+00:00",
       "status": "riesame tentato",
       "documents": [
         {
@@ -5208,6 +5340,11 @@
       },
       "partial": false,
       "validation": "estrazione automatica da verificare"
+    },
+    "profileAssessment": {
+      "profileSource": "Statuto artt. 2–5, pp. 5–8; date amministrative già comunicate, da riscontrare con visura RUNTS",
+      "hardBlock": false,
+      "alerts": []
     }
   },
   {
@@ -5234,7 +5371,7 @@
     "report": "Archivio 6.0 · non riverificato in questa edizione",
     "documentReview": {
       "semanticCandidates": [],
-      "checked": "2026-12-01T18:11:05+00:00",
+      "checked": "2026-12-01T18:53:15+00:00",
       "status": "nessun riferimento specifico; riscontri precedenti conservati",
       "documents": [],
       "fields": {
@@ -5247,6 +5384,11 @@
       },
       "partial": false,
       "validation": "estrazione automatica da verificare"
+    },
+    "profileAssessment": {
+      "profileSource": "Statuto artt. 2–5, pp. 5–8; date amministrative già comunicate, da riscontrare con visura RUNTS",
+      "hardBlock": false,
+      "alerts": []
     }
   },
   {
@@ -5384,7 +5526,7 @@
           "role": "riferimento candidato da ricerca titolo"
         }
       ],
-      "checked": "2026-12-01T18:11:07+00:00",
+      "checked": "2026-12-01T18:53:17+00:00",
       "status": "riesame tentato",
       "documents": [
         {
@@ -5434,6 +5576,11 @@
       },
       "partial": false,
       "validation": "estrazione automatica da verificare"
+    },
+    "profileAssessment": {
+      "profileSource": "Statuto artt. 2–5, pp. 5–8; date amministrative già comunicate, da riscontrare con visura RUNTS",
+      "hardBlock": false,
+      "alerts": []
     }
   },
   {
@@ -5581,7 +5728,7 @@
           "role": "riferimento candidato da ricerca titolo"
         }
       ],
-      "checked": "2026-12-01T18:11:09+00:00",
+      "checked": "2026-12-01T18:53:19+00:00",
       "status": "riesame tentato",
       "documents": [
         {
@@ -5631,6 +5778,11 @@
       },
       "partial": false,
       "validation": "estrazione automatica da verificare"
+    },
+    "profileAssessment": {
+      "profileSource": "Statuto artt. 2–5, pp. 5–8; date amministrative già comunicate, da riscontrare con visura RUNTS",
+      "hardBlock": false,
+      "alerts": []
     }
   },
   {
@@ -5657,7 +5809,7 @@
     "report": "Archivio 6.0 · non riverificato in questa edizione",
     "documentReview": {
       "semanticCandidates": [],
-      "checked": "2026-12-01T18:11:09+00:00",
+      "checked": "2026-12-01T18:53:19+00:00",
       "status": "nessun riferimento specifico; riscontri precedenti conservati",
       "documents": [],
       "fields": {
@@ -5670,6 +5822,11 @@
       },
       "partial": false,
       "validation": "estrazione automatica da verificare"
+    },
+    "profileAssessment": {
+      "profileSource": "Statuto artt. 2–5, pp. 5–8; date amministrative già comunicate, da riscontrare con visura RUNTS",
+      "hardBlock": false,
+      "alerts": []
     }
   },
   {
@@ -5696,7 +5853,7 @@
     "report": "Archivio 6.0 · non riverificato in questa edizione",
     "documentReview": {
       "semanticCandidates": [],
-      "checked": "2026-12-01T18:11:09+00:00",
+      "checked": "2026-12-01T18:53:19+00:00",
       "status": "nessun riferimento specifico; riscontri precedenti conservati",
       "documents": [],
       "fields": {
@@ -5709,6 +5866,11 @@
       },
       "partial": false,
       "validation": "estrazione automatica da verificare"
+    },
+    "profileAssessment": {
+      "profileSource": "Statuto artt. 2–5, pp. 5–8; date amministrative già comunicate, da riscontrare con visura RUNTS",
+      "hardBlock": false,
+      "alerts": []
     }
   },
   {
@@ -5866,7 +6028,7 @@
           "role": "allegato collegato"
         }
       ],
-      "checked": "2026-12-01T18:11:18+00:00",
+      "checked": "2026-12-01T18:53:28+00:00",
       "status": "riesame tentato",
       "documents": [
         {
@@ -5974,6 +6136,11 @@
       },
       "partial": false,
       "validation": "estrazione automatica da verificare"
+    },
+    "profileAssessment": {
+      "profileSource": "Statuto artt. 2–5, pp. 5–8; date amministrative già comunicate, da riscontrare con visura RUNTS",
+      "hardBlock": false,
+      "alerts": []
     }
   },
   {
@@ -6000,7 +6167,7 @@
     "report": "Archivio 6.0 · non riverificato in questa edizione",
     "documentReview": {
       "semanticCandidates": [],
-      "checked": "2026-12-01T18:12:33+00:00",
+      "checked": "2026-12-01T18:54:44+00:00",
       "status": "nessun riferimento specifico; riscontri precedenti conservati",
       "documents": [],
       "fields": {
@@ -6013,6 +6180,11 @@
       },
       "partial": false,
       "validation": "estrazione automatica da verificare"
+    },
+    "profileAssessment": {
+      "profileSource": "Statuto artt. 2–5, pp. 5–8; date amministrative già comunicate, da riscontrare con visura RUNTS",
+      "hardBlock": false,
+      "alerts": []
     }
   },
   {
@@ -6090,13 +6262,13 @@
           "role": "riferimento ufficiale riportato"
         }
       ],
-      "checked": "2026-12-01T18:12:35+00:00",
+      "checked": "2026-12-01T18:54:47+00:00",
       "status": "riesame tentato",
       "documents": [
         {
           "url": "https://www.fondazioneconilsud.it/bandi/iniziative-in-cofinanziamento/",
           "role": "riferimento ufficiale riportato",
-          "sha256": "95a2e2dc2696f3c8d77190925f4335e2722614a295755ba7ed430d99b529f2cb",
+          "sha256": "5903260bcce36ccca706c4e75242792aecfe93acdaba73383e4728e4cc378556",
           "pagesRead": 1,
           "pagesTotal": 1,
           "ocrPages": 0,
@@ -6127,6 +6299,11 @@
       },
       "partial": false,
       "validation": "estrazione automatica da verificare"
+    },
+    "profileAssessment": {
+      "profileSource": "Statuto artt. 2–5, pp. 5–8; date amministrative già comunicate, da riscontrare con visura RUNTS",
+      "hardBlock": false,
+      "alerts": []
     }
   },
   {
@@ -6177,7 +6354,7 @@
           "field": "min",
           "quote": "ese a carattere di co-finanziamento o a copertura totale dei costi progettuali. Tuttavia vengono privilegiati progetti per cui sia stata effettuata una ricerca fondi al fine di garantire sostenibilità economica in un’ottica di programmazione pluriennale e di ricerca di autonomia. MODALITÀ E PROCEDURE PER LA PRESENTAZIONE I progetti possono essere inviati in ogni momento dell’anno accedendo previa registrazione al modulo online . Entro 5 settimane la Fondazione invierà una risposta via email. Se l’iniziativa ricadrà ricadrà nelle attività di azione e interesse, la Fondazione chiederà di formalizzare la richiesta di finanziamento su apposita mo",
           "article": "",
-          "similarity": 0.811,
+          "similarity": 0.812,
           "method": "ricerca semantica; da verificare",
           "url": "https://infobandi.csvnet.it/contributi-negli-ambiti-educazione-e-lavoro/",
           "page": null,
@@ -6187,7 +6364,7 @@
           "field": "grant",
           "quote": "ese a carattere di co-finanziamento o a copertura totale dei costi progettuali. Tuttavia vengono privilegiati progetti per cui sia stata effettuata una ricerca fondi al fine di garantire sostenibilità economica in un’ottica di programmazione pluriennale e di ricerca di autonomia. MODALITÀ E PROCEDURE PER LA PRESENTAZIONE I progetti possono essere inviati in ogni momento dell’anno accedendo previa registrazione al modulo online . Entro 5 settimane la Fondazione invierà una risposta via email. Se l’iniziativa ricadrà ricadrà nelle attività di azione e interesse, la Fondazione chiederà di formalizzare la richiesta di finanziamento su apposita mo",
           "article": "",
-          "similarity": 0.825,
+          "similarity": 0.824,
           "method": "ricerca semantica; da verificare",
           "url": "https://infobandi.csvnet.it/contributi-negli-ambiti-educazione-e-lavoro/",
           "page": null,
@@ -6204,10 +6381,30 @@
           "role": "riferimento candidato da ricerca titolo"
         },
         {
+          "field": "procedure",
+          "quote": "ese a carattere di co-finanziamento o a copertura totale dei costi progettuali. Tuttavia vengono privilegiati progetti per cui sia stata effettuata una ricerca fondi al fine di garantire sostenibilità economica in un’ottica di programmazione pluriennale e di ricerca di autonomia. MODALITÀ E PROCEDURE PER LA PRESENTAZIONE I progetti possono essere inviati in ogni momento dell’anno accedendo previa registrazione al modulo online . Entro 5 settimane la Fondazione invierà una risposta via email. Se l’iniziativa ricadrà ricadrà nelle attività di azione e interesse, la Fondazione chiederà di formalizzare la richiesta di finanziamento su apposita mo",
+          "article": "",
+          "similarity": 0.781,
+          "method": "ricerca semantica; da verificare",
+          "url": "https://infobandi.csvnet.it/contributi-negli-ambiti-educazione-e-lavoro/",
+          "page": null,
+          "role": "riferimento candidato da ricerca titolo"
+        },
+        {
+          "field": "requirements",
+          "quote": "ese a carattere di co-finanziamento o a copertura totale dei costi progettuali. Tuttavia vengono privilegiati progetti per cui sia stata effettuata una ricerca fondi al fine di garantire sostenibilità economica in un’ottica di programmazione pluriennale e di ricerca di autonomia. MODALITÀ E PROCEDURE PER LA PRESENTAZIONE I progetti possono essere inviati in ogni momento dell’anno accedendo previa registrazione al modulo online . Entro 5 settimane la Fondazione invierà una risposta via email. Se l’iniziativa ricadrà ricadrà nelle attività di azione e interesse, la Fondazione chiederà di formalizzare la richiesta di finanziamento su apposita mo",
+          "article": "",
+          "similarity": 0.78,
+          "method": "ricerca semantica; da verificare",
+          "url": "https://infobandi.csvnet.it/contributi-negli-ambiti-educazione-e-lavoro/",
+          "page": null,
+          "role": "riferimento candidato da ricerca titolo"
+        },
+        {
           "field": "costs",
           "quote": "ese a carattere di co-finanziamento o a copertura totale dei costi progettuali. Tuttavia vengono privilegiati progetti per cui sia stata effettuata una ricerca fondi al fine di garantire sostenibilità economica in un’ottica di programmazione pluriennale e di ricerca di autonomia. MODALITÀ E PROCEDURE PER LA PRESENTAZIONE I progetti possono essere inviati in ogni momento dell’anno accedendo previa registrazione al modulo online . Entro 5 settimane la Fondazione invierà una risposta via email. Se l’iniziativa ricadrà ricadrà nelle attività di azione e interesse, la Fondazione chiederà di formalizzare la richiesta di finanziamento su apposita mo",
           "article": "",
-          "similarity": 0.802,
+          "similarity": 0.803,
           "method": "ricerca semantica; da verificare",
           "url": "https://infobandi.csvnet.it/contributi-negli-ambiti-educazione-e-lavoro/",
           "page": null,
@@ -6217,20 +6414,20 @@
           "field": "duration",
           "quote": "ese a carattere di co-finanziamento o a copertura totale dei costi progettuali. Tuttavia vengono privilegiati progetti per cui sia stata effettuata una ricerca fondi al fine di garantire sostenibilità economica in un’ottica di programmazione pluriennale e di ricerca di autonomia. MODALITÀ E PROCEDURE PER LA PRESENTAZIONE I progetti possono essere inviati in ogni momento dell’anno accedendo previa registrazione al modulo online . Entro 5 settimane la Fondazione invierà una risposta via email. Se l’iniziativa ricadrà ricadrà nelle attività di azione e interesse, la Fondazione chiederà di formalizzare la richiesta di finanziamento su apposita mo",
           "article": "",
-          "similarity": 0.802,
+          "similarity": 0.804,
           "method": "ricerca semantica; da verificare",
           "url": "https://infobandi.csvnet.it/contributi-negli-ambiti-educazione-e-lavoro/",
           "page": null,
           "role": "riferimento candidato da ricerca titolo"
         }
       ],
-      "checked": "2026-12-01T18:12:37+00:00",
+      "checked": "2026-12-01T18:54:48+00:00",
       "status": "riesame tentato",
       "documents": [
         {
           "url": "https://infobandi.csvnet.it/contributi-negli-ambiti-educazione-e-lavoro/",
           "role": "riferimento candidato da ricerca titolo",
-          "sha256": "37b2470857ba108bacdb18710681349b51e5ed085f3251878a89f1c4eec12acd",
+          "sha256": "4514e5b8d00ac1e237da0161078a955777f24e482c22c4e4d197eae9f31cd0bc",
           "pagesRead": 1,
           "pagesTotal": 1,
           "ocrPages": 0,
@@ -6261,6 +6458,11 @@
       },
       "partial": false,
       "validation": "estrazione automatica da verificare"
+    },
+    "profileAssessment": {
+      "profileSource": "Statuto artt. 2–5, pp. 5–8; date amministrative già comunicate, da riscontrare con visura RUNTS",
+      "hardBlock": false,
+      "alerts": []
     }
   },
   {
@@ -6408,13 +6610,13 @@
           "role": "allegato collegato"
         }
       ],
-      "checked": "2026-12-01T18:12:42+00:00",
+      "checked": "2026-12-01T18:54:54+00:00",
       "status": "riesame tentato",
       "documents": [
         {
           "url": "https://www.caritas.it/microprogetti-di-sviluppo/",
           "role": "riferimento ufficiale riportato",
-          "sha256": "7d5720b584a90875258fc01a33c486705d14ffbd72c75bb72add6278f6ac5569",
+          "sha256": "1df2eda7cd3a3cda5b07744dacc8d644d24162a7f6b2c2dd0e5eb46b648163d8",
           "pagesRead": 1,
           "pagesTotal": 1,
           "ocrPages": 0,
@@ -6478,6 +6680,11 @@
       },
       "partial": false,
       "validation": "estrazione automatica da verificare"
+    },
+    "profileAssessment": {
+      "profileSource": "Statuto artt. 2–5, pp. 5–8; date amministrative già comunicate, da riscontrare con visura RUNTS",
+      "hardBlock": false,
+      "alerts": []
     }
   },
   {
@@ -6503,20 +6710,120 @@
     "acquisition": "CSVnet (archivio)",
     "report": "Archivio 6.0 · non riverificato in questa edizione",
     "documentReview": {
-      "semanticCandidates": [],
-      "checked": "2026-12-01T18:12:42+00:00",
-      "status": "nessun riferimento specifico; riscontri precedenti conservati",
-      "documents": [],
+      "semanticCandidates": [
+        {
+          "field": "max",
+          "quote": "pubblici o privati (es. associazioni, comitati, fondazioni, cooperative sociali, imprese sociali, enti religiosi…) che operano nell’area di intervento riconducibile esclusivamente al Territorio Nazionale ed ai Paesi del Mediterraneo e che non hanno fini di lucro . ENTIITÀ DEL CONTRIBUTO I contributi sono per un importo da un minimo di 50.000 euro ad un massimo di 100.000 euro . Verranno prese in considerazione solo le iniziative che prevedono una compartecipazione – con fondi propri o con contributo di terzi – pari ad un minimo del 10% del costo totale previsto. MODALITÀ E PROCEDURE PER LA PRESENTAZIONE Per presentare un progetto occorre util",
+          "article": "",
+          "similarity": 0.843,
+          "method": "ricerca semantica; da verificare",
+          "url": "https://infobandi.csvnet.it/bando-aperto-sportello-della-solidarieta/",
+          "page": null,
+          "role": "riferimento candidato da ricerca titolo"
+        },
+        {
+          "field": "budget",
+          "quote": "ietà opera tramite un BANDO APERTO, senza scadenza. Ogni soggetto interessato può presentare una sola domanda di contributo all’anno. ULTERIORI INFORMAZIONI Sezione dedicata allo Sportello sul sito web della Fondazione Qualsiasi informazione deve essere richiesta tramite e-mail al seguente account: sportellosolidarieta@fondazioneterzopilastrointernazionale.it Tag Lavoro Salute Ricerca Migranti malattie rare Disabilità Cultura Giovani Inclusione sociale Le informazioni contenute in questo sito sono tratte dalle fonte ufficiali degli enti erogatori, vengono ricontrollate più volte e con cura dalla redazione. Infobandi non è responsabile di even",
+          "article": "",
+          "similarity": 0.806,
+          "method": "ricerca semantica; da verificare",
+          "url": "https://infobandi.csvnet.it/bando-aperto-sportello-della-solidarieta/",
+          "page": null,
+          "role": "riferimento candidato da ricerca titolo"
+        },
+        {
+          "field": "min",
+          "quote": "pubblici o privati (es. associazioni, comitati, fondazioni, cooperative sociali, imprese sociali, enti religiosi…) che operano nell’area di intervento riconducibile esclusivamente al Territorio Nazionale ed ai Paesi del Mediterraneo e che non hanno fini di lucro . ENTIITÀ DEL CONTRIBUTO I contributi sono per un importo da un minimo di 50.000 euro ad un massimo di 100.000 euro . Verranno prese in considerazione solo le iniziative che prevedono una compartecipazione – con fondi propri o con contributo di terzi – pari ad un minimo del 10% del costo totale previsto. MODALITÀ E PROCEDURE PER LA PRESENTAZIONE Per presentare un progetto occorre util",
+          "article": "",
+          "similarity": 0.798,
+          "method": "ricerca semantica; da verificare",
+          "url": "https://infobandi.csvnet.it/bando-aperto-sportello-della-solidarieta/",
+          "page": null,
+          "role": "riferimento candidato da ricerca titolo"
+        },
+        {
+          "field": "grant",
+          "quote": "ietà opera tramite un BANDO APERTO, senza scadenza. Ogni soggetto interessato può presentare una sola domanda di contributo all’anno. ULTERIORI INFORMAZIONI Sezione dedicata allo Sportello sul sito web della Fondazione Qualsiasi informazione deve essere richiesta tramite e-mail al seguente account: sportellosolidarieta@fondazioneterzopilastrointernazionale.it Tag Lavoro Salute Ricerca Migranti malattie rare Disabilità Cultura Giovani Inclusione sociale Le informazioni contenute in questo sito sono tratte dalle fonte ufficiali degli enti erogatori, vengono ricontrollate più volte e con cura dalla redazione. Infobandi non è responsabile di even",
+          "article": "",
+          "similarity": 0.813,
+          "method": "ricerca semantica; da verificare",
+          "url": "https://infobandi.csvnet.it/bando-aperto-sportello-della-solidarieta/",
+          "page": null,
+          "role": "riferimento candidato da ricerca titolo"
+        },
+        {
+          "field": "requirements",
+          "quote": "ietà opera tramite un BANDO APERTO, senza scadenza. Ogni soggetto interessato può presentare una sola domanda di contributo all’anno. ULTERIORI INFORMAZIONI Sezione dedicata allo Sportello sul sito web della Fondazione Qualsiasi informazione deve essere richiesta tramite e-mail al seguente account: sportellosolidarieta@fondazioneterzopilastrointernazionale.it Tag Lavoro Salute Ricerca Migranti malattie rare Disabilità Cultura Giovani Inclusione sociale Le informazioni contenute in questo sito sono tratte dalle fonte ufficiali degli enti erogatori, vengono ricontrollate più volte e con cura dalla redazione. Infobandi non è responsabile di even",
+          "article": "",
+          "similarity": 0.787,
+          "method": "ricerca semantica; da verificare",
+          "url": "https://infobandi.csvnet.it/bando-aperto-sportello-della-solidarieta/",
+          "page": null,
+          "role": "riferimento candidato da ricerca titolo"
+        },
+        {
+          "field": "costs",
+          "quote": "ietà opera tramite un BANDO APERTO, senza scadenza. Ogni soggetto interessato può presentare una sola domanda di contributo all’anno. ULTERIORI INFORMAZIONI Sezione dedicata allo Sportello sul sito web della Fondazione Qualsiasi informazione deve essere richiesta tramite e-mail al seguente account: sportellosolidarieta@fondazioneterzopilastrointernazionale.it Tag Lavoro Salute Ricerca Migranti malattie rare Disabilità Cultura Giovani Inclusione sociale Le informazioni contenute in questo sito sono tratte dalle fonte ufficiali degli enti erogatori, vengono ricontrollate più volte e con cura dalla redazione. Infobandi non è responsabile di even",
+          "article": "",
+          "similarity": 0.787,
+          "method": "ricerca semantica; da verificare",
+          "url": "https://infobandi.csvnet.it/bando-aperto-sportello-della-solidarieta/",
+          "page": null,
+          "role": "riferimento candidato da ricerca titolo"
+        },
+        {
+          "field": "duration",
+          "quote": "ietà opera tramite un BANDO APERTO, senza scadenza. Ogni soggetto interessato può presentare una sola domanda di contributo all’anno. ULTERIORI INFORMAZIONI Sezione dedicata allo Sportello sul sito web della Fondazione Qualsiasi informazione deve essere richiesta tramite e-mail al seguente account: sportellosolidarieta@fondazioneterzopilastrointernazionale.it Tag Lavoro Salute Ricerca Migranti malattie rare Disabilità Cultura Giovani Inclusione sociale Le informazioni contenute in questo sito sono tratte dalle fonte ufficiali degli enti erogatori, vengono ricontrollate più volte e con cura dalla redazione. Infobandi non è responsabile di even",
+          "article": "",
+          "similarity": 0.792,
+          "method": "ricerca semantica; da verificare",
+          "url": "https://infobandi.csvnet.it/bando-aperto-sportello-della-solidarieta/",
+          "page": null,
+          "role": "riferimento candidato da ricerca titolo"
+        }
+      ],
+      "checked": "2026-12-01T18:54:55+00:00",
+      "status": "riesame tentato",
+      "documents": [
+        {
+          "url": "https://infobandi.csvnet.it/bando-aperto-sportello-della-solidarieta/",
+          "role": "riferimento candidato da ricerca titolo",
+          "sha256": "f1eb63bcbf2e47b3abc0368a51b105d92ae2c1676bd07373d363f113fbb2a0e4",
+          "pagesRead": 1,
+          "pagesTotal": 1,
+          "ocrPages": 0,
+          "tableRows": 0,
+          "status": "letto"
+        }
+      ],
       "fields": {
         "max": {},
         "grant": {},
         "co": {},
         "min": {},
         "budget": {},
+        "deadline": {
+          "references": [
+            {
+              "field": "deadline",
+              "value": "SCADENZA Lo sportello opera attraverso un bando aperto, senza scadenza. OBIETTIVO La Fondazione Terzo Pilastro Internazionale opera a livello internazionale, senza alcun vincolo territoriale e con una prospettiva mediterraneocentrica – approdando dal Meridione d’Itali",
+              "quote": "SCADENZA Lo sportello opera attraverso un bando aperto, senza scadenza. OBIETTIVO La Fondazione Terzo Pilastro Internazionale opera a livello internazionale, senza alcun vincolo territoriale e con una prospettiva mediterraneocentrica – approdando dal Meridione d’Itali",
+              "url": "https://infobandi.csvnet.it/bando-aperto-sportello-della-solidarieta/",
+              "page": null,
+              "method": "HTML",
+              "role": "riferimento candidato da ricerca titolo"
+            }
+          ]
+        },
         "procedure": {}
       },
       "partial": false,
       "validation": "estrazione automatica da verificare"
+    },
+    "profileAssessment": {
+      "profileSource": "Statuto artt. 2–5, pp. 5–8; date amministrative già comunicate, da riscontrare con visura RUNTS",
+      "hardBlock": false,
+      "alerts": []
     }
   },
   {
@@ -6543,7 +6850,7 @@
     "report": "Archivio 6.0 · non riverificato in questa edizione",
     "documentReview": {
       "semanticCandidates": [],
-      "checked": "2026-12-01T18:12:42+00:00",
+      "checked": "2026-12-01T18:54:55+00:00",
       "status": "nessun riferimento specifico; riscontri precedenti conservati",
       "documents": [],
       "fields": {
@@ -6556,6 +6863,11 @@
       },
       "partial": false,
       "validation": "estrazione automatica da verificare"
+    },
+    "profileAssessment": {
+      "profileSource": "Statuto artt. 2–5, pp. 5–8; date amministrative già comunicate, da riscontrare con visura RUNTS",
+      "hardBlock": false,
+      "alerts": []
     }
   },
   {
@@ -6713,13 +7025,13 @@
           "role": "riferimento ufficiale riportato"
         }
       ],
-      "checked": "2026-12-01T18:12:44+00:00",
+      "checked": "2026-12-01T18:54:57+00:00",
       "status": "riesame tentato",
       "documents": [
         {
           "url": "https://www.opentech.fund/funds/internet-freedom-fund/",
           "role": "riferimento ufficiale riportato",
-          "sha256": "7803da13278246a978887b11a28a938c533115a8a0896a1d13311f629619043e",
+          "sha256": "8c883c8268c516cb2b0a5bdb0d910a135ac2c84f3aa710639136e1d3b48cb2cb",
           "pagesRead": 1,
           "pagesTotal": 1,
           "ocrPages": 0,
@@ -6737,6 +7049,11 @@
       },
       "partial": false,
       "validation": "estrazione automatica da verificare"
+    },
+    "profileAssessment": {
+      "profileSource": "Statuto artt. 2–5, pp. 5–8; date amministrative già comunicate, da riscontrare con visura RUNTS",
+      "hardBlock": false,
+      "alerts": []
     }
   },
   {
@@ -6763,7 +7080,7 @@
     "report": "Archivio 6.0 · non riverificato in questa edizione",
     "documentReview": {
       "semanticCandidates": [],
-      "checked": "2026-12-01T18:12:44+00:00",
+      "checked": "2026-12-01T18:54:57+00:00",
       "status": "nessun riferimento specifico; riscontri precedenti conservati",
       "documents": [],
       "fields": {
@@ -6776,6 +7093,11 @@
       },
       "partial": false,
       "validation": "estrazione automatica da verificare"
+    },
+    "profileAssessment": {
+      "profileSource": "Statuto artt. 2–5, pp. 5–8; date amministrative già comunicate, da riscontrare con visura RUNTS",
+      "hardBlock": false,
+      "alerts": []
     }
   },
   {
@@ -6802,7 +7124,7 @@
     "report": "Archivio 6.0 · non riverificato in questa edizione",
     "documentReview": {
       "semanticCandidates": [],
-      "checked": "2026-12-01T18:12:44+00:00",
+      "checked": "2026-12-01T18:54:57+00:00",
       "status": "nessun riferimento specifico; riscontri precedenti conservati",
       "documents": [],
       "fields": {
@@ -6815,6 +7137,11 @@
       },
       "partial": false,
       "validation": "estrazione automatica da verificare"
+    },
+    "profileAssessment": {
+      "profileSource": "Statuto artt. 2–5, pp. 5–8; date amministrative già comunicate, da riscontrare con visura RUNTS",
+      "hardBlock": false,
+      "alerts": []
     }
   },
   {
@@ -6962,7 +7289,7 @@
           "role": "riferimento ufficiale riportato"
         }
       ],
-      "checked": "2026-12-01T18:11:21+00:00",
+      "checked": "2026-12-01T18:53:32+00:00",
       "status": "riesame tentato",
       "documents": [
         {
@@ -6999,6 +7326,11 @@
       },
       "partial": false,
       "validation": "estrazione automatica da verificare"
+    },
+    "profileAssessment": {
+      "profileSource": "Statuto artt. 2–5, pp. 5–8; date amministrative già comunicate, da riscontrare con visura RUNTS",
+      "hardBlock": false,
+      "alerts": []
     }
   },
   {
@@ -7146,7 +7478,7 @@
           "role": "riferimento ufficiale riportato"
         }
       ],
-      "checked": "2026-12-01T18:11:25+00:00",
+      "checked": "2026-12-01T18:53:35+00:00",
       "status": "riesame tentato",
       "documents": [
         {
@@ -7183,6 +7515,11 @@
       },
       "partial": false,
       "validation": "estrazione automatica da verificare"
+    },
+    "profileAssessment": {
+      "profileSource": "Statuto artt. 2–5, pp. 5–8; date amministrative già comunicate, da riscontrare con visura RUNTS",
+      "hardBlock": false,
+      "alerts": []
     }
   },
   {
@@ -7271,13 +7608,13 @@
         },
         {
           "field": "requirements",
-          "quote": "026 Quality Label (ESC 50) sample , Call 2027 Volunteering projects (ESC 51) sample , Call 2027 Solidarity projects (ESC 30) sample You can also download a blank Declaration on Honour template. This document is already included in the application form; a separate blank version is provided here for reference. For the centralised activities managed by the European Education and Culture Executive Agency information about the application forms and selection procedure will be available on the EACEA's website and Funding & tender opportunities portal . Registering your organisation First you need to obtain a valid EU login. The EU Login Authenticat",
+          "quote": "Call 2022 Round 1 SPR ESC30-SOL - Solidarity projects Form ID ESC30-SOL-BA87CBB0 Deadline (Brussels Time) 23 Feb 2022 12:00:00 Checklist Before submitting your application form to the National Agency, please make sure that: It fulfils the eligibility criteria listed in the European Solidarity Corps Guide. All relevant fields in the application form have been filled in correctly. You have chosen the correct National Agency of the country in which your organisation is established. Currently selected NA is: Protection of Personal Data Please read our privacy statement to understand how we process and protect your personal data EN 11 / 12",
           "article": "",
-          "similarity": 0.854,
+          "similarity": 0.843,
           "method": "ricerca semantica; da verificare",
-          "url": "https://youth.europa.eu/solidarity/organisations/calls-for-proposals_en/",
-          "page": null,
-          "role": "segnalazione"
+          "url": "https://agenziagioventu.gov.it/wp-content/uploads/2022/02/Call-2022-Solidarity-projects-ESC30-SOL-applications-sample_watermark.pdf",
+          "page": 11,
+          "role": "allegato collegato"
         },
         {
           "field": "costs",
@@ -7340,7 +7677,7 @@
           "role": "allegato collegato"
         }
       ],
-      "checked": "2026-12-01T18:11:30+00:00",
+      "checked": "2026-12-01T18:53:40+00:00",
       "status": "riesame tentato",
       "documents": [
         {
@@ -7356,12 +7693,7 @@
         {
           "url": "https://youth.europa.eu/solidarity/organisations/calls-for-proposals_en/",
           "role": "segnalazione",
-          "sha256": "76c2c92b317fdcd406f8cf449587420c0c73cca18e1922df9ffe7ddbd5f7bc80",
-          "pagesRead": 1,
-          "pagesTotal": 1,
-          "ocrPages": 0,
-          "tableRows": 0,
-          "status": "letto"
+          "status": "errore: HTTPError"
         },
         {
           "url": "https://agenziagioventu.gov.it/wp-content/uploads/2022/02/Call-2022-Solidarity-projects-ESC30-SOL-applications-sample_watermark.pdf",
@@ -7456,8 +7788,13 @@
         },
         "procedure": {}
       },
-      "partial": true,
+      "partial": false,
       "validation": "estrazione automatica da verificare"
+    },
+    "profileAssessment": {
+      "profileSource": "Statuto artt. 2–5, pp. 5–8; date amministrative già comunicate, da riscontrare con visura RUNTS",
+      "hardBlock": false,
+      "alerts": []
     }
   },
   {
@@ -7615,7 +7952,7 @@
           "role": "allegato collegato"
         }
       ],
-      "checked": "2026-12-01T18:11:33+00:00",
+      "checked": "2026-12-01T18:53:45+00:00",
       "status": "riesame tentato",
       "documents": [
         {
@@ -7631,7 +7968,7 @@
         {
           "url": "https://youth.europa.eu/solidarity/organisations/calls-for-proposals_en/",
           "role": "segnalazione",
-          "sha256": "76c2c92b317fdcd406f8cf449587420c0c73cca18e1922df9ffe7ddbd5f7bc80",
+          "sha256": "2866b4e6ff42333888314ffd25171c7f55226504c9285c51b04c4d9f6abac1ed",
           "pagesRead": 1,
           "pagesTotal": 1,
           "ocrPages": 0,
@@ -7733,6 +8070,11 @@
       },
       "partial": true,
       "validation": "estrazione automatica da verificare"
+    },
+    "profileAssessment": {
+      "profileSource": "Statuto artt. 2–5, pp. 5–8; date amministrative già comunicate, da riscontrare con visura RUNTS",
+      "hardBlock": false,
+      "alerts": []
     }
   },
   {
@@ -7881,22 +8223,22 @@
         },
         {
           "field": "partnership",
-          "quote": "Call 2026 Quality label decentralised (ESC50-QLA) Form ID: ESC50-QLA-B48DAB28 Deadline (Brussels Time): 31 Oct 2026 12:00:00 About your organisation Organisation details Organisation ID Legal name Country City Profile, motivation and experience Your organisation already holds a Quality Label. This section is therefore not relevant for you and you do not have to fill it in. 0 Types of projects identified in the organisation's past participation record As Applicant As Partner or Consortium Member Action Number of project Number of granted Number of project Number of granted Type applications projects applications projects EN 4 / 9 About your or",
+          "quote": "Version 2020 Version 2019 Version 2018 Activity type Deadline Where to apply Quality Label for Volunteering (Call for accreditation of new applicants and Call for reaccreditation of existing Quality Label holders) 30 September 2027 National Agency Volunteering projects 18 February 2027 5 October 2027 (optional round) National Agency Solidarity Projects 18 February 2027 5 October 2027 (optional round) 5 October 2027 National Agency Quality Label for Humanitarian Aid Volunteering 21 September 2027 European Education and Culture Executive Agency Volunteer teams in high-priority areas 4 March 2027 European Education and Culture Executive Agency V",
           "article": "",
-          "similarity": 0.828,
+          "similarity": 0.826,
           "method": "ricerca semantica; da verificare",
-          "url": "https://youth.europa.eu/sites/default/files/inline-files/Call-2026-Quality-label-decentralised-ESC50-QLA_watermark.pdf",
-          "page": 4,
-          "role": "allegato collegato"
+          "url": "https://youth.europa.eu/solidarity/organisations/calls-for-proposals_en/",
+          "page": null,
+          "role": "riferimento ufficiale riportato"
         }
       ],
-      "checked": "2026-12-01T18:11:41+00:00",
+      "checked": "2026-12-01T18:53:51+00:00",
       "status": "riesame tentato",
       "documents": [
         {
           "url": "https://youth.europa.eu/solidarity/organisations/calls-for-proposals_en/",
           "role": "riferimento ufficiale riportato",
-          "sha256": "76c2c92b317fdcd406f8cf449587420c0c73cca18e1922df9ffe7ddbd5f7bc80",
+          "sha256": "2866b4e6ff42333888314ffd25171c7f55226504c9285c51b04c4d9f6abac1ed",
           "pagesRead": 1,
           "pagesTotal": 1,
           "ocrPages": 0,
@@ -7906,12 +8248,7 @@
         {
           "url": "https://youth.europa.eu/sites/default/files/inline-files/Call-2026-Quality-label-decentralised-ESC50-QLA_watermark.pdf",
           "role": "allegato collegato",
-          "sha256": "04ba4e97db23b470bea537bbe6df99163147cc16d3772eacd2d8ebb81a5a216f",
-          "pagesRead": 9,
-          "pagesTotal": 9,
-          "ocrPages": 0,
-          "tableRows": 18,
-          "status": "letto"
+          "status": "errore: HTTPError"
         },
         {
           "url": "https://youth.europa.eu/sites/default/files/inline-files/ESC51-VTJ-5B8C2150_watermark.pdf",
@@ -7954,15 +8291,6 @@
           "references": [
             {
               "field": "requirements",
-              "value": "eligibility criteria listed in the Programme Guide. All relevant fields in the application form have been completed. You have chosen the correct National Agency of the country in which your organisation is established. Currently selected NA is: EN 7 / 9 Application conditions EU ",
-              "quote": "eligibility criteria listed in the Programme Guide. All relevant fields in the application form have been completed. You have chosen the correct National Agency of the country in which your organisation is established. Currently selected NA is: EN 7 / 9 Application conditions EU ",
-              "url": "https://youth.europa.eu/sites/default/files/inline-files/Call-2026-Quality-label-decentralised-ESC50-QLA_watermark.pdf",
-              "page": 7,
-              "method": "testo",
-              "role": "allegato collegato"
-            },
-            {
-              "field": "requirements",
               "value": "eligibility criteria listed in the Programme Guide. All relevant fields in the application form have been completed. EN 10 / 12 Application conditions EU values",
               "quote": "eligibility criteria listed in the Programme Guide. All relevant fields in the application form have been completed. EN 10 / 12 Application conditions EU values",
               "url": "https://youth.europa.eu/sites/default/files/inline-files/ESC51-VTJ-5B8C2150_watermark.pdf",
@@ -7976,6 +8304,11 @@
       },
       "partial": true,
       "validation": "estrazione automatica da verificare"
+    },
+    "profileAssessment": {
+      "profileSource": "Statuto artt. 2–5, pp. 5–8; date amministrative già comunicate, da riscontrare con visura RUNTS",
+      "hardBlock": false,
+      "alerts": []
     }
   },
   {
@@ -8123,7 +8456,7 @@
           "role": "allegato collegato"
         }
       ],
-      "checked": "2026-12-01T18:11:58+00:00",
+      "checked": "2026-12-01T18:54:07+00:00",
       "status": "riesame tentato",
       "documents": [
         {
@@ -8398,6 +8731,11 @@
       },
       "partial": false,
       "validation": "estrazione automatica da verificare"
+    },
+    "profileAssessment": {
+      "profileSource": "Statuto artt. 2–5, pp. 5–8; date amministrative già comunicate, da riscontrare con visura RUNTS",
+      "hardBlock": false,
+      "alerts": []
     }
   },
   {
@@ -8545,7 +8883,7 @@
           "role": "riferimento ufficiale riportato"
         }
       ],
-      "checked": "2026-12-01T18:12:02+00:00",
+      "checked": "2026-12-01T18:54:11+00:00",
       "status": "riesame tentato",
       "documents": [
         {
@@ -8595,6 +8933,11 @@
       },
       "partial": false,
       "validation": "estrazione automatica da verificare"
+    },
+    "profileAssessment": {
+      "profileSource": "Statuto artt. 2–5, pp. 5–8; date amministrative già comunicate, da riscontrare con visura RUNTS",
+      "hardBlock": false,
+      "alerts": []
     }
   },
   {
@@ -8742,7 +9085,7 @@
           "role": "riferimento ufficiale riportato"
         }
       ],
-      "checked": "2026-12-01T18:12:06+00:00",
+      "checked": "2026-12-01T18:54:15+00:00",
       "status": "riesame tentato",
       "documents": [
         {
@@ -8792,6 +9135,11 @@
       },
       "partial": false,
       "validation": "estrazione automatica da verificare"
+    },
+    "profileAssessment": {
+      "profileSource": "Statuto artt. 2–5, pp. 5–8; date amministrative già comunicate, da riscontrare con visura RUNTS",
+      "hardBlock": false,
+      "alerts": []
     }
   },
   {
@@ -8949,13 +9297,13 @@
           "role": "riferimento ufficiale riportato"
         }
       ],
-      "checked": "2026-12-01T18:12:10+00:00",
+      "checked": "2026-12-01T18:54:20+00:00",
       "status": "riesame tentato",
       "documents": [
         {
           "url": "https://erasmus-plus.ec.europa.eu/programme-guide/part-b/key-action-1/youth-participation",
           "role": "riferimento ufficiale riportato",
-          "sha256": "35033c923b1e5458a913d005bc9d1f3afe27f652f9b7fa12a97a2d2453df6736",
+          "sha256": "2dbe503710717699c7ea9ec398f498014d9ee9b45a0d5573fdf357dcd00a8c49",
           "pagesRead": 1,
           "pagesTotal": 1,
           "ocrPages": 0,
@@ -8999,6 +9347,11 @@
       },
       "partial": false,
       "validation": "estrazione automatica da verificare"
+    },
+    "profileAssessment": {
+      "profileSource": "Statuto artt. 2–5, pp. 5–8; date amministrative già comunicate, da riscontrare con visura RUNTS",
+      "hardBlock": false,
+      "alerts": []
     }
   },
   {
@@ -9156,7 +9509,7 @@
           "role": "riferimento ufficiale riportato"
         }
       ],
-      "checked": "2026-12-01T18:12:12+00:00",
+      "checked": "2026-12-01T18:54:23+00:00",
       "status": "riesame tentato",
       "documents": [
         {
@@ -9206,6 +9559,11 @@
       },
       "partial": false,
       "validation": "estrazione automatica da verificare"
+    },
+    "profileAssessment": {
+      "profileSource": "Statuto artt. 2–5, pp. 5–8; date amministrative già comunicate, da riscontrare con visura RUNTS",
+      "hardBlock": false,
+      "alerts": []
     }
   },
   {
@@ -9323,7 +9681,7 @@
           "role": "riferimento candidato da ricerca titolo"
         }
       ],
-      "checked": "2026-12-01T18:12:15+00:00",
+      "checked": "2026-12-01T18:54:26+00:00",
       "status": "riesame tentato",
       "documents": [
         {
@@ -9360,6 +9718,11 @@
       },
       "partial": false,
       "validation": "estrazione automatica da verificare"
+    },
+    "profileAssessment": {
+      "profileSource": "Statuto artt. 2–5, pp. 5–8; date amministrative già comunicate, da riscontrare con visura RUNTS",
+      "hardBlock": false,
+      "alerts": []
     }
   },
   {
@@ -9507,13 +9870,13 @@
           "role": "riferimento ufficiale riportato"
         }
       ],
-      "checked": "2026-12-01T18:12:17+00:00",
+      "checked": "2026-12-01T18:54:28+00:00",
       "status": "riesame tentato",
       "documents": [
         {
           "url": "https://bandi.sportesalute.eu/bandi/6ac4fb40dc055c152ef00b7c",
           "role": "riferimento ufficiale riportato",
-          "sha256": "4790bd7c31f9caffe6101ba916257287bfa3d7f2ee85ce82614b98b2b598255f",
+          "sha256": "7c52411a8980936dd34c6f440369dc52d6411f62c6a72719eee04f22f3a93dc0",
           "pagesRead": 1,
           "pagesTotal": 1,
           "ocrPages": 0,
@@ -9596,6 +9959,11 @@
       },
       "partial": false,
       "validation": "estrazione automatica da verificare"
+    },
+    "profileAssessment": {
+      "profileSource": "Statuto artt. 2–5, pp. 5–8; date amministrative già comunicate, da riscontrare con visura RUNTS",
+      "hardBlock": false,
+      "alerts": []
     }
   },
   {
@@ -9743,7 +10111,7 @@
           "role": "allegato collegato"
         }
       ],
-      "checked": "2026-12-01T18:12:31+00:00",
+      "checked": "2026-12-01T18:54:43+00:00",
       "status": "riesame tentato",
       "documents": [
         {
@@ -10068,6 +10436,19 @@
       },
       "partial": false,
       "validation": "estrazione automatica da verificare"
+    },
+    "profileAssessment": {
+      "profileSource": "Statuto artt. 2–5, pp. 5–8; date amministrative già comunicate, da riscontrare con visura RUNTS",
+      "hardBlock": false,
+      "alerts": [
+        {
+          "criterion": "requisiti",
+          "status": "RUNTS menzionato; verificare condizioni complete",
+          "evidence": "RUNTS), aventi sede legale e/o operativa in Campania. Per partecipare, gli enti devono obbligatoriamente costituirsi in partenariato ed essere regolarmente iscritte al RUNTS. I finanziamenti prevedono un contributo pubblico massimo pari all’80% del costo complessiv",
+          "source": "https://www.regione.campania.it/regione-informa/notizie/terzo-settore-richiesta-contributi-iniziative-rilevanza-locale-al-servizio-digitale",
+          "page": null
+        }
+      ]
     }
   },
   {
@@ -10092,7 +10473,7 @@
     "verified": "2026-12-01T15:21:21+00:00 · pagina consultata, contenuto non validato",
     "report": "Segnalazione automatica",
     "page": 0,
-    "lastScan": "2026-12-01T18:02:44+00:00",
+    "lastScan": "2026-12-01T18:45:21+00:00",
     "documents": [],
     "documentEvidence": {
       "category": "Da classificare",
@@ -10149,13 +10530,13 @@
           "role": "segnalazione"
         }
       ],
-      "checked": "2026-12-01T18:12:46+00:00",
+      "checked": "2026-12-01T18:54:59+00:00",
       "status": "riesame tentato",
       "documents": [
         {
           "url": "https://fondazioneconilsud.it/bandi/bando-volontariato-2026/",
           "role": "segnalazione",
-          "sha256": "43c0ad5a6452067e913a384b181ee7a10259a6db7faa9413120f492c9df0c978",
+          "sha256": "f4d185ab474651d49c193720c0446bd6ccd0af92e5d29c471ede46f4e2a2240c",
           "pagesRead": 1,
           "pagesTotal": 1,
           "ocrPages": 0,
@@ -10186,6 +10567,11 @@
       },
       "partial": false,
       "validation": "estrazione automatica da verificare"
+    },
+    "profileAssessment": {
+      "profileSource": "Statuto artt. 2–5, pp. 5–8; date amministrative già comunicate, da riscontrare con visura RUNTS",
+      "hardBlock": false,
+      "alerts": []
     }
   },
   {
@@ -10210,7 +10596,7 @@
     "verified": "2026-12-01T15:21:21+00:00 · pagina consultata, contenuto non validato",
     "report": "Segnalazione automatica",
     "page": 0,
-    "lastScan": "2026-12-01T18:02:44+00:00",
+    "lastScan": "2026-12-01T18:45:21+00:00",
     "documents": [],
     "documentEvidence": {
       "category": "Cultura",
@@ -10237,13 +10623,13 @@
           "role": "segnalazione"
         }
       ],
-      "checked": "2026-12-01T18:12:48+00:00",
+      "checked": "2026-12-01T18:55:00+00:00",
       "status": "riesame tentato",
       "documents": [
         {
           "url": "https://fondazioneconilsud.it/bandi/bando-storico-artistico-e-culturale/",
           "role": "segnalazione",
-          "sha256": "46ef9b33ab410d550790380e8e1195d1108dc2b4a6c876ccad7c70f33fc76822",
+          "sha256": "b84c5223f0846c98d103bdcce0ed2163698689f1b9833f000b6e2e8a0191b2d2",
           "pagesRead": 1,
           "pagesTotal": 1,
           "ocrPages": 0,
@@ -10274,6 +10660,11 @@
       },
       "partial": false,
       "validation": "estrazione automatica da verificare"
+    },
+    "profileAssessment": {
+      "profileSource": "Statuto artt. 2–5, pp. 5–8; date amministrative già comunicate, da riscontrare con visura RUNTS",
+      "hardBlock": false,
+      "alerts": []
     }
   },
   {
@@ -10298,7 +10689,7 @@
     "verified": "2026-12-01T15:21:21+00:00 · pagina consultata, contenuto non validato",
     "report": "Segnalazione automatica",
     "page": 0,
-    "lastScan": "2026-12-01T18:02:44+00:00",
+    "lastScan": "2026-12-01T18:45:21+00:00",
     "documents": [],
     "documentEvidence": {
       "category": "Cultura",
@@ -10375,13 +10766,13 @@
           "role": "segnalazione"
         }
       ],
-      "checked": "2026-12-01T18:12:50+00:00",
+      "checked": "2026-12-01T18:55:02+00:00",
       "status": "riesame tentato",
       "documents": [
         {
           "url": "https://fondazioneconilsud.it/bandi/avviso-per-la-valorizzazione-della-biblioteca-multimediale-peter-mozino-di-montebello-jonico-rc/",
           "role": "segnalazione",
-          "sha256": "a549a6884a96fdffe6eb9cdcaf53878c54ae6e096c10c63ee9ff8dbcd69914c2",
+          "sha256": "6fbcc1169123a5b88d29a48146ae6af1b9d906e64f588d764b17679b2dc40fd6",
           "pagesRead": 1,
           "pagesTotal": 1,
           "ocrPages": 0,
@@ -10412,6 +10803,11 @@
       },
       "partial": false,
       "validation": "estrazione automatica da verificare"
+    },
+    "profileAssessment": {
+      "profileSource": "Statuto artt. 2–5, pp. 5–8; date amministrative già comunicate, da riscontrare con visura RUNTS",
+      "hardBlock": false,
+      "alerts": []
     }
   },
   {
@@ -10436,7 +10832,7 @@
     "verified": "2026-12-01T15:21:21+00:00 · pagina consultata, contenuto non validato",
     "report": "Segnalazione automatica",
     "page": 0,
-    "lastScan": "2026-12-01T18:02:44+00:00",
+    "lastScan": "2026-12-01T18:45:21+00:00",
     "documents": [],
     "documentEvidence": {
       "category": "Cultura",
@@ -10513,13 +10909,13 @@
           "role": "segnalazione"
         }
       ],
-      "checked": "2026-12-01T18:12:51+00:00",
+      "checked": "2026-12-01T18:55:03+00:00",
       "status": "riesame tentato",
       "documents": [
         {
           "url": "https://fondazioneconilsud.it/bandi/avviso-pubblico-per-la-valorizzazione-del-complesso-monumentale-del-san-giovanni-di-catanzaro/",
           "role": "segnalazione",
-          "sha256": "681958a2e0cb1cf53c614de130aceae09f66aff66cbdbbe1b58fe28a8948e316",
+          "sha256": "824254306b818eea70fbfcc17fac63ad33cab5d25c04cbc3f1ebcf764cb7db20",
           "pagesRead": 1,
           "pagesTotal": 1,
           "ocrPages": 0,
@@ -10550,6 +10946,11 @@
       },
       "partial": false,
       "validation": "estrazione automatica da verificare"
+    },
+    "profileAssessment": {
+      "profileSource": "Statuto artt. 2–5, pp. 5–8; date amministrative già comunicate, da riscontrare con visura RUNTS",
+      "hardBlock": false,
+      "alerts": []
     }
   },
   {
@@ -10574,7 +10975,7 @@
     "verified": "2026-12-01T15:21:21+00:00 · pagina consultata, contenuto non validato",
     "report": "Segnalazione automatica",
     "page": 0,
-    "lastScan": "2026-12-01T18:02:44+00:00",
+    "lastScan": "2026-12-01T18:45:21+00:00",
     "documents": [],
     "documentEvidence": {
       "category": "Formazione",
@@ -10641,13 +11042,13 @@
           "role": "segnalazione"
         }
       ],
-      "checked": "2026-12-01T18:12:53+00:00",
+      "checked": "2026-12-01T18:55:05+00:00",
       "status": "riesame tentato",
       "documents": [
         {
           "url": "https://fondazioneconilsud.it/bandi/bando-per-leconomia-circolare-al-sud/",
           "role": "segnalazione",
-          "sha256": "f88c98258fc59917651703409214b86b64e92dadf253aec0fae37c402ca4af62",
+          "sha256": "126707e2e98f8aa5cbc7fd5bbbd698b4d24ca6090b9701b063b9246161b73b1b",
           "pagesRead": 1,
           "pagesTotal": 1,
           "ocrPages": 0,
@@ -10678,6 +11079,11 @@
       },
       "partial": false,
       "validation": "estrazione automatica da verificare"
+    },
+    "profileAssessment": {
+      "profileSource": "Statuto artt. 2–5, pp. 5–8; date amministrative già comunicate, da riscontrare con visura RUNTS",
+      "hardBlock": false,
+      "alerts": []
     }
   },
   {
@@ -10702,7 +11108,7 @@
     "verified": "2026-12-01T15:21:21+00:00 · pagina consultata, contenuto non validato",
     "report": "Segnalazione automatica",
     "page": 0,
-    "lastScan": "2026-12-01T18:02:44+00:00",
+    "lastScan": "2026-12-01T18:45:21+00:00",
     "documents": [],
     "documentEvidence": {
       "category": "Giovani",
@@ -10789,13 +11195,13 @@
           "role": "segnalazione"
         }
       ],
-      "checked": "2026-12-01T18:12:54+00:00",
+      "checked": "2026-12-01T18:55:09+00:00",
       "status": "riesame tentato",
       "documents": [
         {
           "url": "https://www.politichegiovanili.gov.it/politiche-giovanili/avvisi-pubblici-e-progetti-di-politiche-giovanili/",
           "role": "segnalazione",
-          "sha256": "eff8400ae649836774775a40c2212a2a8609c2b84b38466e6334856e891d8a7e",
+          "sha256": "40e8023cf9496b6026bf0a1725f78bac0a4069c36f38668e08f686c901d8c275",
           "pagesRead": 1,
           "pagesTotal": 1,
           "ocrPages": 0,
@@ -10826,6 +11232,11 @@
       },
       "partial": false,
       "validation": "estrazione automatica da verificare"
+    },
+    "profileAssessment": {
+      "profileSource": "Statuto artt. 2–5, pp. 5–8; date amministrative già comunicate, da riscontrare con visura RUNTS",
+      "hardBlock": false,
+      "alerts": []
     }
   },
   {
@@ -10867,7 +11278,7 @@
       }
     },
     "documents": [],
-    "lastScan": "2026-12-01T18:02:44+00:00",
+    "lastScan": "2026-12-01T18:45:21+00:00",
     "ageReview": "",
     "documentReview": {
       "semanticCandidates": [
@@ -10933,9 +11344,9 @@
         },
         {
           "field": "requirements",
-          "quote": "g Giovani Inclusione sociale Lavoro Volontariato Sport Disabilità Cultura Le informazioni contenute in questo sito sono tratte dalle fonti ufficiali degli enti erogatori, vengono ricontrollate più volte e con cura dalla redazione. Infobandi non è responsabile di eventuali inesattezze dovute a sviste o cambiamenti di procedure e scadenze non tempestivamente segnalate. Si invitano i lettori a usare Infobandi come uno strumento di consultazione e di ricerca e di riferirsi alle fonti originali per reperire la documentazione e verificare le procedure ufficiali. Immagine dal sito web di Allianz Umana Mente",
+          "quote": "g Lavoro Volontariato Sport Disabilità Cultura Giovani Inclusione sociale Le informazioni contenute in questo sito sono tratte dalle fonti ufficiali degli enti erogatori, vengono ricontrollate più volte e con cura dalla redazione. Infobandi non è responsabile di eventuali inesattezze dovute a sviste o cambiamenti di procedure e scadenze non tempestivamente segnalate. Si invitano i lettori a usare Infobandi come uno strumento di consultazione e di ricerca e di riferirsi alle fonti originali per reperire la documentazione e verificare le procedure ufficiali. Immagine dal sito web di Allianz Umana Mente",
           "article": "",
-          "similarity": 0.811,
+          "similarity": 0.81,
           "method": "ricerca semantica; da verificare",
           "url": "https://infobandi.csvnet.it/call-for-ideas-2026-di-fondazione-allianz-umanamente/",
           "page": null,
@@ -10992,13 +11403,13 @@
           "role": "riferimento candidato da ricerca titolo"
         }
       ],
-      "checked": "2026-12-01T18:12:59+00:00",
+      "checked": "2026-12-01T18:55:13+00:00",
       "status": "riesame tentato",
       "documents": [
         {
           "url": "https://infobandi.csvnet.it/call-for-ideas-2026-di-fondazione-allianz-umanamente/",
           "role": "segnalazione",
-          "sha256": "c9b378c235881877c9ed98eab9180e91954dbc45734ce6ef4cd11b13bdc134d5",
+          "sha256": "2d32b555ecdb8db34103a65c36ed5df243cfd8a644a9a433bd5fdd9555486b31",
           "pagesRead": 1,
           "pagesTotal": 1,
           "ocrPages": 0,
@@ -11199,6 +11610,11 @@
       },
       "partial": false,
       "validation": "estrazione automatica da verificare"
+    },
+    "profileAssessment": {
+      "profileSource": "Statuto artt. 2–5, pp. 5–8; date amministrative già comunicate, da riscontrare con visura RUNTS",
+      "hardBlock": false,
+      "alerts": []
     }
   },
   {
@@ -11235,7 +11651,7 @@
       "financeEvidence": {}
     },
     "documents": [],
-    "lastScan": "2026-12-01T18:02:44+00:00",
+    "lastScan": "2026-12-01T18:45:21+00:00",
     "ageReview": "",
     "documentReview": {
       "semanticCandidates": [
@@ -11360,7 +11776,7 @@
           "role": "allegato collegato"
         }
       ],
-      "checked": "2026-12-01T18:13:09+00:00",
+      "checked": "2026-12-01T18:55:26+00:00",
       "status": "riesame tentato",
       "documents": [
         {
@@ -11381,7 +11797,7 @@
         {
           "url": "https://bandi.sportesalute.eu/bandi/6a99495d253e6e2d6f8c49ed",
           "role": "riferimento candidato da ricerca titolo",
-          "sha256": "13946a8fa7cd4bc564a7abe8567d143bd065e121c01815f23c3342f74470e785",
+          "sha256": "1bd7e31257ebf173fde8f54344c28d3af96da66ea13974b5973fb0e21b8ddf20",
           "pagesRead": 1,
           "pagesTotal": 1,
           "ocrPages": 0,
@@ -11652,6 +12068,11 @@
       },
       "partial": false,
       "validation": "estrazione automatica da verificare"
+    },
+    "profileAssessment": {
+      "profileSource": "Statuto artt. 2–5, pp. 5–8; date amministrative già comunicate, da riscontrare con visura RUNTS",
+      "hardBlock": false,
+      "alerts": []
     }
   },
   {
@@ -11688,7 +12109,7 @@
       "financeEvidence": {}
     },
     "documents": [],
-    "lastScan": "2026-12-01T18:02:44+00:00",
+    "lastScan": "2026-12-01T18:45:21+00:00",
     "ageReview": "",
     "documentReview": {
       "semanticCandidates": [
@@ -11803,7 +12224,7 @@
           "role": "riferimento candidato da ricerca titolo"
         }
       ],
-      "checked": "2026-12-01T18:13:14+00:00",
+      "checked": "2026-12-01T18:55:31+00:00",
       "status": "riesame tentato",
       "documents": [
         {
@@ -11917,6 +12338,11 @@
       },
       "partial": false,
       "validation": "estrazione automatica da verificare"
+    },
+    "profileAssessment": {
+      "profileSource": "Statuto artt. 2–5, pp. 5–8; date amministrative già comunicate, da riscontrare con visura RUNTS",
+      "hardBlock": false,
+      "alerts": []
     }
   },
   {
@@ -11953,7 +12379,7 @@
       "financeEvidence": {}
     },
     "documents": [],
-    "lastScan": "2026-12-01T18:02:44+00:00",
+    "lastScan": "2026-12-01T18:45:21+00:00",
     "ageReview": "",
     "documentReview": {
       "semanticCandidates": [
@@ -12078,7 +12504,7 @@
           "role": "allegato collegato"
         }
       ],
-      "checked": "2026-12-01T18:13:19+00:00",
+      "checked": "2026-12-01T18:55:37+00:00",
       "status": "riesame tentato",
       "documents": [
         {
@@ -12223,6 +12649,11 @@
       },
       "partial": false,
       "validation": "estrazione automatica da verificare"
+    },
+    "profileAssessment": {
+      "profileSource": "Statuto artt. 2–5, pp. 5–8; date amministrative già comunicate, da riscontrare con visura RUNTS",
+      "hardBlock": false,
+      "alerts": []
     }
   },
   {
@@ -12259,7 +12690,7 @@
       "financeEvidence": {}
     },
     "documents": [],
-    "lastScan": "2026-12-01T18:02:44+00:00",
+    "lastScan": "2026-12-01T18:45:21+00:00",
     "ageReview": "",
     "documentReview": {
       "semanticCandidates": [
@@ -12384,7 +12815,7 @@
           "role": "segnalazione"
         }
       ],
-      "checked": "2026-12-01T18:13:20+00:00",
+      "checked": "2026-12-01T18:55:38+00:00",
       "status": "riesame tentato",
       "documents": [
         {
@@ -12434,6 +12865,11 @@
       },
       "partial": false,
       "validation": "estrazione automatica da verificare"
+    },
+    "profileAssessment": {
+      "profileSource": "Statuto artt. 2–5, pp. 5–8; date amministrative già comunicate, da riscontrare con visura RUNTS",
+      "hardBlock": false,
+      "alerts": []
     }
   },
   {
@@ -12475,7 +12911,7 @@
       }
     },
     "documents": [],
-    "lastScan": "2026-12-01T18:02:44+00:00",
+    "lastScan": "2026-12-01T18:45:21+00:00",
     "ageReview": "",
     "documentReview": {
       "semanticCandidates": [
@@ -12590,7 +13026,7 @@
           "role": "segnalazione"
         }
       ],
-      "checked": "2026-12-01T18:13:22+00:00",
+      "checked": "2026-12-01T18:55:40+00:00",
       "status": "riesame tentato",
       "documents": [
         {
@@ -12676,6 +13112,11 @@
       },
       "partial": false,
       "validation": "estrazione automatica da verificare"
+    },
+    "profileAssessment": {
+      "profileSource": "Statuto artt. 2–5, pp. 5–8; date amministrative già comunicate, da riscontrare con visura RUNTS",
+      "hardBlock": false,
+      "alerts": []
     }
   },
   {
@@ -12712,7 +13153,7 @@
       "financeEvidence": {}
     },
     "documents": [],
-    "lastScan": "2026-12-01T18:02:44+00:00",
+    "lastScan": "2026-12-01T18:45:21+00:00",
     "ageReview": "",
     "documentReview": {
       "semanticCandidates": [
@@ -12807,7 +13248,7 @@
           "role": "segnalazione"
         }
       ],
-      "checked": "2026-12-01T18:13:24+00:00",
+      "checked": "2026-12-01T18:55:41+00:00",
       "status": "riesame tentato",
       "documents": [
         {
@@ -12857,6 +13298,11 @@
       },
       "partial": false,
       "validation": "estrazione automatica da verificare"
+    },
+    "profileAssessment": {
+      "profileSource": "Statuto artt. 2–5, pp. 5–8; date amministrative già comunicate, da riscontrare con visura RUNTS",
+      "hardBlock": false,
+      "alerts": []
     }
   },
   {
@@ -12893,7 +13339,7 @@
       "financeEvidence": {}
     },
     "documents": [],
-    "lastScan": "2026-12-01T18:02:44+00:00",
+    "lastScan": "2026-12-01T18:45:21+00:00",
     "ageReview": "",
     "documentReview": {
       "semanticCandidates": [
@@ -12958,13 +13404,13 @@
           "role": "segnalazione"
         }
       ],
-      "checked": "2026-12-01T18:13:26+00:00",
+      "checked": "2026-12-01T18:55:43+00:00",
       "status": "riesame tentato",
       "documents": [
         {
           "url": "https://fondazioneconilsud.it/bandi/bando-per-la-valorizzazione-di-palazzo-amati/",
           "role": "segnalazione",
-          "sha256": "79a63436c28cd6bbe69db421a9a2ff11badb17fcc2df81f9212d044065bcca62",
+          "sha256": "552330aabc51d11c436a78b40b89b4f7e3937db2ce34d892c32070130f3e2240",
           "pagesRead": 1,
           "pagesTotal": 1,
           "ocrPages": 0,
@@ -12995,6 +13441,11 @@
       },
       "partial": false,
       "validation": "estrazione automatica da verificare"
+    },
+    "profileAssessment": {
+      "profileSource": "Statuto artt. 2–5, pp. 5–8; date amministrative già comunicate, da riscontrare con visura RUNTS",
+      "hardBlock": false,
+      "alerts": []
     }
   },
   {
@@ -13031,7 +13482,7 @@
       "financeEvidence": {}
     },
     "documents": [],
-    "lastScan": "2026-12-01T18:02:44+00:00",
+    "lastScan": "2026-12-01T18:45:21+00:00",
     "ageReview": "",
     "documentReview": {
       "semanticCandidates": [
@@ -13086,13 +13537,13 @@
           "role": "segnalazione"
         }
       ],
-      "checked": "2026-12-01T18:13:27+00:00",
+      "checked": "2026-12-01T18:55:45+00:00",
       "status": "riesame tentato",
       "documents": [
         {
           "url": "https://fondazioneconilsud.it/bandi/bando-volontariato-2024/",
           "role": "segnalazione",
-          "sha256": "d717615a06102508fab559826c5da643d28b2796aa8a67d433ea28690e867396",
+          "sha256": "792740db74030ba052232ef45e2739c5162cabd3e10b202226bbd45b81e7a9d5",
           "pagesRead": 1,
           "pagesTotal": 1,
           "ocrPages": 0,
@@ -13123,6 +13574,11 @@
       },
       "partial": false,
       "validation": "estrazione automatica da verificare"
+    },
+    "profileAssessment": {
+      "profileSource": "Statuto artt. 2–5, pp. 5–8; date amministrative già comunicate, da riscontrare con visura RUNTS",
+      "hardBlock": false,
+      "alerts": []
     }
   },
   {
@@ -13159,7 +13615,7 @@
       "financeEvidence": {}
     },
     "documents": [],
-    "lastScan": "2026-12-01T18:02:44+00:00",
+    "lastScan": "2026-12-01T18:45:21+00:00",
     "ageReview": "",
     "documentReview": {
       "semanticCandidates": [
@@ -13224,13 +13680,13 @@
           "role": "segnalazione"
         }
       ],
-      "checked": "2026-12-01T18:13:29+00:00",
+      "checked": "2026-12-01T18:55:47+00:00",
       "status": "riesame tentato",
       "documents": [
         {
           "url": "https://fondazioneconilsud.it/bandi/bando-biblioteche-e-comunita-terza-edizione/",
           "role": "segnalazione",
-          "sha256": "d9cf78ade2329b1e9296c95221a0a96a154691c0c42425f4f5827c117431e58e",
+          "sha256": "280e4bf6901a38925168aaeb76102969c12989c21582429b061e507bd2c0e1f7",
           "pagesRead": 1,
           "pagesTotal": 1,
           "ocrPages": 0,
@@ -13261,6 +13717,11 @@
       },
       "partial": false,
       "validation": "estrazione automatica da verificare"
+    },
+    "profileAssessment": {
+      "profileSource": "Statuto artt. 2–5, pp. 5–8; date amministrative già comunicate, da riscontrare con visura RUNTS",
+      "hardBlock": false,
+      "alerts": []
     }
   },
   {
@@ -13297,7 +13758,7 @@
       "financeEvidence": {}
     },
     "documents": [],
-    "lastScan": "2026-12-01T18:02:44+00:00",
+    "lastScan": "2026-12-01T18:45:21+00:00",
     "ageReview": "",
     "documentReview": {
       "semanticCandidates": [
@@ -13332,13 +13793,13 @@
           "role": "segnalazione"
         }
       ],
-      "checked": "2026-12-01T18:13:31+00:00",
+      "checked": "2026-12-01T18:55:48+00:00",
       "status": "riesame tentato",
       "documents": [
         {
           "url": "https://fondazioneconilsud.it/bandi/bando-per-la-valorizzazione-dei-beni-confiscati-alle-mafie/",
           "role": "segnalazione",
-          "sha256": "8c6febed833570580292fd022690a64c9cdf832ce9ba20f7779db0f8c52d8eae",
+          "sha256": "0c298e2413d4625f8e5a007d359737e07c7e80c578d040609a0b0b3c1a022b52",
           "pagesRead": 1,
           "pagesTotal": 1,
           "ocrPages": 0,
@@ -13382,6 +13843,11 @@
       },
       "partial": false,
       "validation": "estrazione automatica da verificare"
+    },
+    "profileAssessment": {
+      "profileSource": "Statuto artt. 2–5, pp. 5–8; date amministrative già comunicate, da riscontrare con visura RUNTS",
+      "hardBlock": false,
+      "alerts": []
     }
   },
   {
@@ -13420,7 +13886,7 @@
     "documents": [
       "https://www.fondazionecattolica.it/wp-content/uploads/2026/05/Bando Grest Verona 2026.pdf"
     ],
-    "lastScan": "2026-12-01T18:02:44+00:00",
+    "lastScan": "2026-12-01T18:45:21+00:00",
     "ageReview": "",
     "documentReview": {
       "semanticCandidates": [
@@ -13495,13 +13961,13 @@
           "role": "allegato già censito"
         }
       ],
-      "checked": "2026-12-01T18:13:35+00:00",
+      "checked": "2026-12-01T18:55:52+00:00",
       "status": "riesame tentato",
       "documents": [
         {
           "url": "https://www.fondazionecattolica.it/grest-2026/",
           "role": "segnalazione",
-          "sha256": "3ecc8854813a90280505fda58adb2255e85adaa3d1f383210f06d2c1d31678e9",
+          "sha256": "31f798e16be5440669fe11405324a3ca3cf7638d4aba1067fc5d276a04e1c93e",
           "pagesRead": 1,
           "pagesTotal": 1,
           "ocrPages": 0,
@@ -13529,6 +13995,11 @@
       },
       "partial": false,
       "validation": "estrazione automatica da verificare"
+    },
+    "profileAssessment": {
+      "profileSource": "Statuto artt. 2–5, pp. 5–8; date amministrative già comunicate, da riscontrare con visura RUNTS",
+      "hardBlock": false,
+      "alerts": []
     }
   },
   {
@@ -13567,7 +14038,7 @@
     "documents": [
       "https://www.irpiniasannio.camcom.it/sites/default/files/contenuto_redazione/notizie/file/Avviso%20partecipazione%20Cibo%20%26%20Dintorni%202026.pdf"
     ],
-    "lastScan": "2026-12-01T18:02:44+00:00",
+    "lastScan": "2026-12-01T18:45:21+00:00",
     "ageReview": "",
     "documentReview": {
       "semanticCandidates": [
@@ -13692,13 +14163,13 @@
           "role": "segnalazione"
         }
       ],
-      "checked": "2026-12-01T18:13:42+00:00",
+      "checked": "2026-12-01T18:55:59+00:00",
       "status": "riesame tentato",
       "documents": [
         {
           "url": "https://www.irpiniasannio.camcom.it/notizie/pubblicato-lavviso-partecipazione-cibodintorni-programma-salerno-dall11-al-13-settembre-2026",
           "role": "segnalazione",
-          "sha256": "c7f3b74daa304822b4f17b943751eb0122bb5e98cac8b9dd430853db630da8ac",
+          "sha256": "bf271a06082531e187712cca1ed84a4eb71c0447af376eed6cd581fb0fb82a50",
           "pagesRead": 1,
           "pagesTotal": 1,
           "ocrPages": 0,
@@ -13753,6 +14224,11 @@
       },
       "partial": false,
       "validation": "estrazione automatica da verificare"
+    },
+    "profileAssessment": {
+      "profileSource": "Statuto artt. 2–5, pp. 5–8; date amministrative già comunicate, da riscontrare con visura RUNTS",
+      "hardBlock": false,
+      "alerts": []
     }
   },
   {
@@ -13794,7 +14270,7 @@
       }
     },
     "documents": [],
-    "lastScan": "2026-12-01T18:02:44+00:00",
+    "lastScan": "2026-12-01T18:45:21+00:00",
     "ageReview": "",
     "documentReview": {
       "semanticCandidates": [
@@ -13919,13 +14395,13 @@
           "role": "segnalazione"
         }
       ],
-      "checked": "2026-12-01T18:13:45+00:00",
+      "checked": "2026-12-01T18:56:00+00:00",
       "status": "riesame tentato",
       "documents": [
         {
           "url": "https://www.irpiniasannio.camcom.it/notizie/bando-voucher-fieristico-ii-semestre-2026",
           "role": "segnalazione",
-          "sha256": "815cc38c007ccfdf6bd9615e68cc24539ed016e2d2f067bcaf9d71f09ceccb94",
+          "sha256": "ad41f6b02615ee4ff753acb38a58340509e6be4101924cbbefe50314e28f9928",
           "pagesRead": 1,
           "pagesTotal": 1,
           "ocrPages": 0,
@@ -14006,6 +14482,11 @@
       },
       "partial": false,
       "validation": "estrazione automatica da verificare"
+    },
+    "profileAssessment": {
+      "profileSource": "Statuto artt. 2–5, pp. 5–8; date amministrative già comunicate, da riscontrare con visura RUNTS",
+      "hardBlock": false,
+      "alerts": []
     }
   },
   {
@@ -14044,7 +14525,7 @@
     "documents": [
       "https://www.irpiniasannio.camcom.it/sites/default/files/contenuto_redazione/notizie/file/Avviso%20Ospitalit%C3%A0%20Italiana%20CCIAA%20IS%20-%202026.pdf"
     ],
-    "lastScan": "2026-12-01T18:02:44+00:00",
+    "lastScan": "2026-12-01T18:45:21+00:00",
     "ageReview": "",
     "documentReview": {
       "semanticCandidates": [
@@ -14159,13 +14640,13 @@
           "role": "allegato già censito"
         }
       ],
-      "checked": "2026-12-01T18:13:53+00:00",
+      "checked": "2026-12-01T18:56:08+00:00",
       "status": "riesame tentato",
       "documents": [
         {
           "url": "https://www.irpiniasannio.camcom.it/notizie/avviso-pubblico-lassegnazione-del-marchio-ospitalita-italiana-anno-2026",
           "role": "segnalazione",
-          "sha256": "40d05fa111b4b04de19f9f22baa80f71f4450c3550a6c550174ef52064853333",
+          "sha256": "d56163fdea908320e757a7dd3881d35dd6251c04c8375b6f6bc8d0374f15bf24",
           "pagesRead": 1,
           "pagesTotal": 1,
           "ocrPages": 0,
@@ -14229,6 +14710,11 @@
       },
       "partial": false,
       "validation": "estrazione automatica da verificare"
+    },
+    "profileAssessment": {
+      "profileSource": "Statuto artt. 2–5, pp. 5–8; date amministrative già comunicate, da riscontrare con visura RUNTS",
+      "hardBlock": false,
+      "alerts": []
     }
   },
   {
@@ -14268,7 +14754,7 @@
       "https://www.compagniadisanpaolo.it/wp-content/uploads/Linee-applicative-Regolamento-Attivita-Istituzionali_ottobre-2021.pdf",
       "https://www.compagniadisanpaolo.it/wp-content/uploads/Bando-per-lanticipazione-degli-effetti-sui-territori-delle-trasformazioni-geopolitiche-demografiche-e-tecnologiche.pdf"
     ],
-    "lastScan": "2026-12-01T18:02:44+00:00",
+    "lastScan": "2026-12-01T18:45:21+00:00",
     "ageReview": "",
     "documentReview": {
       "semanticCandidates": [
@@ -14403,13 +14889,13 @@
           "role": "allegato collegato"
         }
       ],
-      "checked": "2026-12-01T18:14:07+00:00",
+      "checked": "2026-12-01T18:56:24+00:00",
       "status": "riesame tentato",
       "documents": [
         {
           "url": "https://www.compagniadisanpaolo.it/it/contributi/bando-per-lanticipazione-degli-effetti-sui-territori-delle-trasformazioni-geopolitiche-demografiche-e-tecnologiche/",
           "role": "segnalazione",
-          "sha256": "6be894c33ec185928900ca32bb00efa2a9d04faf85c27578222fd8fa6083a87e",
+          "sha256": "3cf7bb7b1189144ab0b644339d3e77b1abcc63f6ff955cd58c20d2a5bf8dbfc2",
           "pagesRead": 1,
           "pagesTotal": 1,
           "ocrPages": 0,
@@ -14728,6 +15214,11 @@
       },
       "partial": false,
       "validation": "estrazione automatica da verificare"
+    },
+    "profileAssessment": {
+      "profileSource": "Statuto artt. 2–5, pp. 5–8; date amministrative già comunicate, da riscontrare con visura RUNTS",
+      "hardBlock": false,
+      "alerts": []
     }
   },
   {
@@ -14771,7 +15262,7 @@
       "https://www.compagniadisanpaolo.it/wp-content/uploads/Bando-MISSIONE-Accelerare-linnovazione-Bando-per-lo-sviluppo-di-strategie-e-percorsi-di-uso-responsabile-e-sicuro-dellintelligenza-artificiale-nelleconomia-sociale-formazione.pdf",
       "https://www.compagniadisanpaolo.it/wp-content/uploads/CSP-Bando-uso-responsabile-e-sicuro-dellAI-nelleconomia-sociale.pdf"
     ],
-    "lastScan": "2026-12-01T18:02:44+00:00",
+    "lastScan": "2026-12-01T18:45:21+00:00",
     "ageReview": "",
     "documentReview": {
       "semanticCandidates": [
@@ -14896,13 +15387,13 @@
           "role": "segnalazione"
         }
       ],
-      "checked": "2026-12-01T18:14:29+00:00",
+      "checked": "2026-12-01T18:56:48+00:00",
       "status": "riesame tentato",
       "documents": [
         {
           "url": "https://www.compagniadisanpaolo.it/it/contributi/bando-per-lo-sviluppo-di-strategie-e-percorsi-di-uso-responsabile-e-sicuro-dellintelligenza-artificiale-nelleconomia-sociale/",
           "role": "segnalazione",
-          "sha256": "a0fc73331caf03a6ac763434862aa8fb8a9cf08da508645371c5ad76c31d7141",
+          "sha256": "1073e1cf1215607036bd8ca391a67556522e57923ba9d96208e1e75efd6f2297",
           "pagesRead": 1,
           "pagesTotal": 1,
           "ocrPages": 0,
@@ -15283,6 +15774,11 @@
       },
       "partial": false,
       "validation": "estrazione automatica da verificare"
+    },
+    "profileAssessment": {
+      "profileSource": "Statuto artt. 2–5, pp. 5–8; date amministrative già comunicate, da riscontrare con visura RUNTS",
+      "hardBlock": false,
+      "alerts": []
     }
   }
 ]

@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-01T18:14:29+00:00",
+  "checked": "2026-12-01T18:56:48+00:00",
   "total": 76,
   "reviewedThisRun": 76,
   "everReviewed": 76,
@@ -11,8 +11,8 @@
     "budget": 9,
     "procedure": 4
   },
-  "readable": 63,
-  "semanticReviewed": 63,
+  "readable": 64,
+  "semanticReviewed": 64,
   "coveragePercent": {
     "max": 6.58,
     "grant": 5.26,
@@ -29,5 +29,8 @@
     "advance": 7,
     "guarantee": 4,
     "partnership": 15
-  }
+  },
+  "profileAssessed": 76,
+  "verifiedFields": 0,
+  "possibleBlocks": 0
 }
