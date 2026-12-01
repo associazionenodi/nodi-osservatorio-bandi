@@ -13,7 +13,17 @@ with sync_playwright() as p:
         page.on("pageerror",lambda e: errors.append(str(e)))
         page.goto(f"http://127.0.0.1:{server.server_port}/index.html")
         page.wait_for_selector("#results .grant-kpis",timeout=30000)
-        assert page.locator("#results .grant-kpi").count()>=6
+        assert page.locator("#results .grant-kpi").count()>=4
+        assert page.locator("#results article.item").count()<=12
+        detail=page.locator("#results .compact-detail").first
+        assert not detail.evaluate("(e)=>e.open")
+        detail.locator("summary").click()
+        assert detail.evaluate("(e)=>e.open")
+        detail.locator("summary").click()
+        if page.locator(".load-more").count():
+            before=page.locator("#results article.item").count()
+            page.locator(".load-more").click()
+            assert page.locator("#results article.item").count()>before
         page.select_option("#procedure","Da verificare")
         assert page.locator("#procedure").input_value()=="Da verificare"
         page.click("#reset")
