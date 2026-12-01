@@ -14,6 +14,9 @@ on:
       - 'sources.json'
       - 'index.html'
       - 'test_template.cjs'
+      - 'document_intelligence.py'
+      - 'test_documents.py'
+      - 'test_browser.py'
 permissions:
   contents: write
   pages: write
@@ -24,21 +27,29 @@ concurrency:
 jobs:
   update:
     runs-on: ubuntu-latest
-    timeout-minutes: 45
+    timeout-minutes: 75
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
       - run: pip install -r requirements.txt
+      - run: sudo apt-get update && sudo apt-get install -y tesseract-ocr tesseract-ocr-ita tesseract-ocr-eng
+      - run: python -m playwright install --with-deps chromium
       - run: python -m unittest -v
       - run: node test_template.cjs
       - run: python update_bandi.py
+      - run: python document_intelligence.py
+      - run: python test_browser.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: collaudo-grafico
+          path: qa/
       - name: Save archive
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add bandi.json source-status.json
+          git add bandi.json source-status.json document-status.json
           if ! git diff --cached --quiet; then
             git commit -m "Aggiornamento automatico NODI"
             git push
@@ -46,7 +57,7 @@ jobs:
       - name: Prepare site
         run: |
           mkdir -p public
-          cp index.html bandi.json source-status.json public/
+          cp index.html bandi.json source-status.json document-status.json public/
       - uses: actions/upload-pages-artifact@v3
         with:
           path: public
