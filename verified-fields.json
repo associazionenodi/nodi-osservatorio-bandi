@@ -1,4 +1,13 @@
 {
+  "9": {
+    "max": {
+      "value": "€ 150.000",
+      "source": "https://umanamente.allianz.it/content/dam/onemarketing/azit/faum-it/call-for-ideas-2026/Call-for-Ideas-2026_FINAL2.pdf#page=9",
+      "quote": "Il contributo massimo concedibile sarà pari a 150.000 € per ciascun progetto.",
+      "reviewed": "2026-12-01",
+      "scope": "Edizione 2026"
+    }
+  },
   "10": {
     "max": {
       "value": "€ 250.000",
@@ -13,6 +22,43 @@
       "quote": "L'importo del finanziamento richiesto deve essere compreso tra un minimo di 150.000 euro e un massimo di 250.000 euro.",
       "reviewed": "2026-12-01",
       "scope": "Avviso specifico 2026"
+    }
+  },
+  "24": {
+    "max": {
+      "value": "€ 20.000",
+      "source": "https://www.unamanoachisostiene.it/wp-content/uploads/2026/10/Bando-Una-mano-a-chi-sostiene-2026-1.pdf#page=1",
+      "quote": "Il contributo massimo per progetto sarà di 20.000 euro",
+      "reviewed": "2026-12-01",
+      "scope": "Edizione 2026"
+    },
+    "budget": {
+      "value": "€ 500.000",
+      "source": "https://www.unamanoachisostiene.it/wp-content/uploads/2026/10/Bando-Una-mano-a-chi-sostiene-2026-1.pdf#page=1",
+      "quote": "Le risorse stanziate ammontano a 500.000 euro.",
+      "reviewed": "2026-12-01",
+      "scope": "Edizione 2026"
+    },
+    "grant": {
+      "value": "80%",
+      "source": "https://www.unamanoachisostiene.it/wp-content/uploads/2026/10/Bando-Una-mano-a-chi-sostiene-2026-1.pdf#page=1",
+      "quote": "non potrà superare l’80% dei costi complessivi",
+      "reviewed": "2026-12-01",
+      "scope": "Edizione 2026"
+    },
+    "co": {
+      "value": "20% minimo",
+      "source": "https://www.unamanoachisostiene.it/wp-content/uploads/2026/10/Bando-Una-mano-a-chi-sostiene-2026-1.pdf#page=1",
+      "quote": "non potrà superare l’80% dei costi complessivi",
+      "reviewed": "2026-12-01",
+      "scope": "Complemento aritmetico minimo a carico di altre risorse; non necessariamente risorse proprie NODI"
+    },
+    "advanceRate": {
+      "value": "0%",
+      "source": "https://www.unamanoachisostiene.it/wp-content/uploads/2026/10/Bando-Una-mano-a-chi-sostiene-2026-1.pdf#page=3",
+      "quote": "I Soggetti ammessi al contributo riceveranno i fondi a conclusione del progetto",
+      "reviewed": "2026-12-01",
+      "scope": "Edizione 2026"
     }
   },
   "53": {
@@ -45,6 +91,52 @@
       "quote": "L'importo del finanziamento richiesto deve essere compreso tra un minimo di 150.000 euro e un massimo di 250.000 euro.",
       "reviewed": "2026-12-01",
       "scope": "Avviso specifico 2026"
+    }
+  },
+  "auto-0bf6ec0389c15eb0f305": {
+    "max": {
+      "value": "€ 150.000",
+      "source": "https://umanamente.allianz.it/content/dam/onemarketing/azit/faum-it/call-for-ideas-2026/Call-for-Ideas-2026_FINAL2.pdf#page=9",
+      "quote": "Il contributo massimo concedibile sarà pari a 150.000 € per ciascun progetto.",
+      "reviewed": "2026-12-01",
+      "scope": "Edizione 2026"
+    }
+  },
+  "auto-6c1771774cd066dcc381": {
+    "max": {
+      "value": "€ 20.000",
+      "source": "https://www.unamanoachisostiene.it/wp-content/uploads/2026/10/Bando-Una-mano-a-chi-sostiene-2026-1.pdf#page=1",
+      "quote": "Il contributo massimo per progetto sarà di 20.000 euro",
+      "reviewed": "2026-12-01",
+      "scope": "Edizione 2026"
+    },
+    "budget": {
+      "value": "€ 500.000",
+      "source": "https://www.unamanoachisostiene.it/wp-content/uploads/2026/10/Bando-Una-mano-a-chi-sostiene-2026-1.pdf#page=1",
+      "quote": "Le risorse stanziate ammontano a 500.000 euro.",
+      "reviewed": "2026-12-01",
+      "scope": "Edizione 2026"
+    },
+    "grant": {
+      "value": "80%",
+      "source": "https://www.unamanoachisostiene.it/wp-content/uploads/2026/10/Bando-Una-mano-a-chi-sostiene-2026-1.pdf#page=1",
+      "quote": "non potrà superare l’80% dei costi complessivi",
+      "reviewed": "2026-12-01",
+      "scope": "Edizione 2026"
+    },
+    "co": {
+      "value": "20% minimo",
+      "source": "https://www.unamanoachisostiene.it/wp-content/uploads/2026/10/Bando-Una-mano-a-chi-sostiene-2026-1.pdf#page=1",
+      "quote": "non potrà superare l’80% dei costi complessivi",
+      "reviewed": "2026-12-01",
+      "scope": "Complemento aritmetico minimo a carico di altre risorse; non necessariamente risorse proprie NODI"
+    },
+    "advanceRate": {
+      "value": "0%",
+      "source": "https://www.unamanoachisostiene.it/wp-content/uploads/2026/10/Bando-Una-mano-a-chi-sostiene-2026-1.pdf#page=3",
+      "quote": "I Soggetti ammessi al contributo riceveranno i fondi a conclusione del progetto",
+      "reviewed": "2026-12-01",
+      "scope": "Edizione 2026"
     }
   }
 }
