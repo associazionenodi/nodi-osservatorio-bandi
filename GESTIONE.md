@@ -10,3 +10,6 @@ Riesame a rotazione delle schede, prima quelle mai analizzate. Massimo 6 URL spe
 
 ## 9.4 FREE
 La dotazione complessiva viene evidenziata quando manca il massimale, senza sostituirlo numericamente. Classificazione della procedura da riscontri testuali, conflitti da verificare; click day può coesistere con altre procedure. Apertura, durata, anticipi, fideiussioni, partenariato ed esaurimento sono estratti documentali, non condizioni certificate. Il filtro e il CSV includono la procedura. Le indicazioni operative sono suggerimenti, non disposizioni del bando.
+
+## 10.0 Semantic Intelligence
+Modello intfloat/multilingual-e5-small su CPU, solo recupero passaggi: nessuna generazione di valori. Fino a 80 segmenti per scheda, soglia 0,78 non calibrata, da validare. Regole multilingue e normalizzazione importi; conflitti non risolti automaticamente. Ricerca fonti candidate mediante titoli simili nell'archivio e negli indici originali, collegamenti esterni identificati nelle pagine; non equivale a ricerca web universale né verifica ufficialità. DOCX e riferimenti per articolo se rilevati. Riesame limitato a 30 minuti oltre alla scansione; statistiche in document-status.json. GitHub pubblico, CPU standard, nessuna API commerciale. Copertura misura estrazione e non correttezza giuridica.
