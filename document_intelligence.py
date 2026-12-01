@@ -7,6 +7,7 @@ import pytesseract
 from bs4 import BeautifulSoup
 import update_bandi as core
 import semantic_intelligence as sem
+import smart_funding as smart
 from difflib import SequenceMatcher
 from docx import Document
 ROOT=Path(__file__).resolve().parent
@@ -208,6 +209,7 @@ def review(item,cache,deadline,discovered=()):
     return dict(semanticCandidates=semantic,checked=datetime.datetime.now(datetime.timezone.utc).isoformat(timespec="seconds"),status="riesame tentato" if attempted else "nessun riferimento specifico",documents=records,fields=fields,partial=bool(queue),validation="estrazione automatica da verificare")
 def run():
     data=json.loads((ROOT/"bandi.json").read_text())
+    ledger=json.loads((ROOT/"verified-fields.json").read_text())
     cache={}; discovery_cache={}; end=time.monotonic()+1800
     # Oldest unreviewed first, then least recently reviewed; no record silently omitted.
     order=sorted(data,key=lambda x:(x.get("documentReview",{}).get("checked",""), not bool(x.get("date"))))
@@ -219,13 +221,18 @@ def run():
         if old.get("fields") and not any(d.get("status")=="letto" for d in fresh["documents"]):
             fresh["fields"]=old["fields"]
             fresh["status"]+="; riscontri precedenti conservati"
-        x["documentReview"]=fresh
+        x["documentReview"]=smart.preserve(old,fresh)
+        x["profileAssessment"]=smart.assess(x)
+        smart.apply_verified(x,ledger)
         reviewed+=1
         print("Review",x["id"],x["documentReview"]["status"],flush=True)
     stats=dict(checked=datetime.datetime.now(datetime.timezone.utc).isoformat(timespec="seconds"),total=len(data),reviewedThisRun=reviewed,everReviewed=sum("documentReview" in x for x in data),fields={k:sum(bool(x.get("documentReview",{}).get("fields",{}).get(k,{}).get("value")) for x in data) for k in ("max","grant","co","min","budget","procedure")},readable=sum(any(d.get("status")=="letto" for d in x.get("documentReview",{}).get("documents",[])) for x in data))
     stats["semanticReviewed"]=sum(any("similarity" in v for v in x.get("documentReview",{}).get("semanticCandidates",[])) for x in data)
     stats["coveragePercent"]={k:round(v*100/max(1,len(data)),2) for k,v in stats["fields"].items()}
     stats["operationalCoverage"]={k:sum(bool(x.get("documentReview",{}).get("fields",{}).get(k,{}).get("references")) for x in data) for k in ("requirements","costs","opening","duration","advance","guarantee","partnership")}
+    stats["profileAssessed"]=sum("profileAssessment" in x for x in data)
+    stats["verifiedFields"]=sum(len(x.get("verifiedFields",{})) for x in data)
+    stats["possibleBlocks"]=sum(any(a.get("status")=="possibile vincolo ostativo" for a in x.get("profileAssessment",{}).get("alerts",[])) for x in data)
     (ROOT/"bandi.json").write_text(json.dumps(data,ensure_ascii=False,indent=2)+"\n")
     (ROOT/"document-status.json").write_text(json.dumps(stats,ensure_ascii=False,indent=2)+"\n")
     print(json.dumps(stats,ensure_ascii=False))

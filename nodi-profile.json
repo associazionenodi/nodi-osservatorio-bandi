@@ -1,0 +1,38 @@
+{
+  "name": "NODI APS",
+  "municipality": "Avellino",
+  "network": "ACLI",
+  "constitution": "2025-05-02",
+  "runts": "2025-09-08",
+  "repertorio": "155715",
+  "source": "Statuto artt. 2–5, pp. 5–8; date amministrative già comunicate, da riscontrare con visura RUNTS",
+  "activities": {
+    "a": "Servizi sociali",
+    "b": "Educazione, istruzione, formazione",
+    "c": "Ambiente",
+    "d": "Patrimonio culturale e paesaggistico",
+    "e": "Formazione universitaria",
+    "f": "Ricerca scientifica sociale",
+    "g": "Cultura, arte, ricreazione",
+    "h": "Turismo sociale, culturale, religioso",
+    "i": "Formazione extrascolastica e povertà educativa",
+    "l": "Cooperazione allo sviluppo",
+    "m": "Sport dilettantistico",
+    "n": "Legalità e pace",
+    "o": "Diritti e pari opportunità",
+    "p": "Beni pubblici inutilizzati o confiscati",
+    "q": "Inserimento lavorativo",
+    "r": "Accoglienza e integrazione migranti"
+  },
+  "constraints": [
+    "Art. 4.2: attività diverse secondarie e strumentali",
+    "Art. 4.3: strutture proprie e di terzi nel rispetto delle norme",
+    "Art. 5: prevalenza volontariato; lavoro nei limiti del CTS"
+  ],
+  "unknown": [
+    "bilanci",
+    "capacità finanziaria",
+    "esperienza documentata",
+    "partenariati effettivi"
+  ]
+}
