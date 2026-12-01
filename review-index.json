@@ -1,0 +1,2593 @@
+[
+  {
+    "id": 1,
+    "title": "Premio Giancarlo Pignone 2026",
+    "funder": "Harambee Italia",
+    "official": "",
+    "url": "https://infobandi.csvnet.it/home/bandi-attivi/",
+    "funding": "Importo non documentato nella scheda disponibile",
+    "documents": [],
+    "fields": {},
+    "candidates": []
+  },
+  {
+    "id": 2,
+    "title": "Tackling Violence Against Children",
+    "funder": "AXA Foundation",
+    "official": "https://axafoundation.org/en/calls-for-projects",
+    "url": "https://infobandi.csvnet.it/home/bandi-attivi/",
+    "funding": "Importo non documentato nella scheda disponibile",
+    "documents": [
+      "https://axafoundation.org/en/calls-for-projects"
+    ],
+    "fields": {},
+    "candidates": []
+  },
+  {
+    "id": 3,
+    "title": "Otto per mille statale straordinario cultura e scienza",
+    "funder": "Presidenza del Consiglio",
+    "official": "",
+    "url": "https://infobandi.csvnet.it/otto-per-mille-a-gestione-diretta-statale-bando-straordinario-culturascienza/",
+    "funding": "Importo non documentato nella scheda disponibile",
+    "documents": [],
+    "fields": {},
+    "candidates": []
+  },
+  {
+    "id": 4,
+    "title": "Otto per mille Unione Induista Italiana 2026",
+    "funder": "Unione Induista Italiana",
+    "official": "",
+    "url": "https://infobandi.csvnet.it/otto-per-mille-dellunione-induista-italiana-anno-2026/",
+    "funding": "Importo non documentato nella scheda disponibile",
+    "documents": [],
+    "fields": {},
+    "candidates": []
+  },
+  {
+    "id": 5,
+    "title": "International Trans Fund 2026",
+    "funder": "International Trans Fund",
+    "official": "https://www.transfund.org/news/11th-cycle-deadline-extended-to-7th-december",
+    "url": "https://infobandi.csvnet.it/home/bandi-attivi/",
+    "funding": "Importo non documentato nella scheda disponibile",
+    "documents": [
+      "https://www.transfund.org/news/11th-cycle-deadline-extended-to-7th-december"
+    ],
+    "fields": {},
+    "candidates": []
+  },
+  {
+    "id": 6,
+    "title": "Erase Indifference Challenge 2026",
+    "funder": "Auschwitz Pledge Foundation",
+    "official": "https://www.eraseindifference.org/challenge/",
+    "url": "https://infobandi.csvnet.it/erase-indifference-challenge-2026/",
+    "funding": "Importo non documentato nella scheda disponibile",
+    "documents": [
+      "https://www.eraseindifference.org/challenge/",
+      "https://infobandi.csvnet.it/erase-indifference-challenge-2026/"
+    ],
+    "fields": {
+      "budget": "€ 90.000"
+    },
+    "candidates": [
+      {
+        "field": "unclassified",
+        "value": "€ 90.000",
+        "quote": "imination? Submit it, connect with external experts and join a global movement turning indifference into action. Awards €90,000 distributed among winners 1 × €20,000 – main award 7 × €10,000 – additional awards Open call Octobe",
+        "kind": "money",
+        "method": "importo prima del contesto",
+        "url": "https://www.eraseindifference.org/challenge/",
+        "page": null,
+        "role": "riferimento ufficiale riportato",
+        "documentMethod": "HTML",
+        "sha256": "654b7eacc462fa6e11589aa9f5ff38af315fdd06166d5201d99cc5081a9aeaf3"
+      },
+      {
+        "field": "unclassified",
+        "value": "€ 20.000",
+        "quote": "ernal experts and join a global movement turning indifference into action. Awards €90,000 distributed among winners 1 × €20,000 – main award 7 × €10,000 – additional awards Open call October 30, 2026 Submission Deadline Decembe",
+        "kind": "money",
+        "method": "importo prima del contesto",
+        "url": "https://www.eraseindifference.org/challenge/",
+        "page": null,
+        "role": "riferimento ufficiale riportato",
+        "documentMethod": "HTML",
+        "sha256": "654b7eacc462fa6e11589aa9f5ff38af315fdd06166d5201d99cc5081a9aeaf3"
+      },
+      {
+        "field": "unclassified",
+        "value": "€ 10.000",
+        "quote": "global movement turning indifference into action. Awards €90,000 distributed among winners 1 × €20,000 – main award 7 × €10,000 – additional awards Open call October 30, 2026 Submission Deadline December 4, 2026 Meetings with f",
+        "kind": "money",
+        "method": "importo prima del contesto",
+        "url": "https://www.eraseindifference.org/challenge/",
+        "page": null,
+        "role": "riferimento ufficiale riportato",
+        "documentMethod": "HTML",
+        "sha256": "654b7eacc462fa6e11589aa9f5ff38af315fdd06166d5201d99cc5081a9aeaf3"
+      }
+    ]
+  },
+  {
+    "id": 7,
+    "title": "Nave Italia progetti 2027",
+    "funder": "Nave Italia",
+    "official": "https://www.naveitalia.org/progetti/presenta-il-tuo-progetto/",
+    "url": "https://infobandi.csvnet.it/nave-italia-preselezione-dei-progetti-da-realizzarsi-nel-2027/",
+    "funding": "Importo non documentato nella scheda disponibile",
+    "documents": [
+      "https://www.naveitalia.org/progetti/presenta-il-tuo-progetto/",
+      "https://infobandi.csvnet.it/nave-italia-preselezione-dei-progetti-da-realizzarsi-nel-2027/"
+    ],
+    "fields": {},
+    "candidates": [
+      {
+        "field": "unclassified",
+        "value": "€ 1.800",
+        "quote": "o della Fondazione Contributo Partecipazione Il costo per la realizzazione del progetto a bordo di Nave Italia è pari a € 1.800,00 per ciascun partecipante (beneficiari e operatori). Per rendere questo percorso accessibile, Fondaz",
+        "kind": "money",
+        "method": "importo prima del contesto",
+        "url": "https://www.naveitalia.org/progetti/presenta-il-tuo-progetto/",
+        "page": null,
+        "role": "riferimento ufficiale riportato",
+        "documentMethod": "HTML",
+        "sha256": "53160e67a6b13a322ab59d632303b0a435850f39ffef345fe7cd3851611711a4"
+      },
+      {
+        "field": "unclassified",
+        "value": "50%",
+        "quote": "0 per ciascun partecipante (beneficiari e operatori). Per rendere questo percorso accessibile, Fondazione TTNI eroga il 50% di tale importo , coprendo € 900,00 a persona. La Fondazione si riserva inoltre di incrementare que",
+        "kind": "percent",
+        "method": "importo prima del contesto",
+        "url": "https://www.naveitalia.org/progetti/presenta-il-tuo-progetto/",
+        "page": null,
+        "role": "riferimento ufficiale riportato",
+        "documentMethod": "HTML",
+        "sha256": "53160e67a6b13a322ab59d632303b0a435850f39ffef345fe7cd3851611711a4"
+      },
+      {
+        "field": "unclassified",
+        "value": "€ 900",
+        "quote": "eficiari e operatori). Per rendere questo percorso accessibile, Fondazione TTNI eroga il 50% di tale importo , coprendo € 900,00 a persona. La Fondazione si riserva inoltre di incrementare questo contributo per i progetti ritenu",
+        "kind": "money",
+        "method": "importo prima del contesto",
+        "url": "https://www.naveitalia.org/progetti/presenta-il-tuo-progetto/",
+        "page": null,
+        "role": "riferimento ufficiale riportato",
+        "documentMethod": "HTML",
+        "sha256": "53160e67a6b13a322ab59d632303b0a435850f39ffef345fe7cd3851611711a4"
+      }
+    ]
+  },
+  {
+    "id": 8,
+    "title": "Iniziativa Beni confiscati 2026",
+    "funder": "Fondazione CON IL SUD",
+    "official": "https://fondazioneconilsud.it/bandi/iniziativa-2026-per-la-valorizzazione-dei-beni-confiscati-alle-mafie/",
+    "url": "https://fondazioneconilsud.it/bandi/iniziativa-2026-per-la-valorizzazione-dei-beni-confiscati-alle-mafie/",
+    "funding": "Importo non documentato nella scheda disponibile",
+    "documents": [
+      "https://fondazioneconilsud.it/bandi/iniziativa-2026-per-la-valorizzazione-dei-beni-confiscati-alle-mafie/"
+    ],
+    "fields": {},
+    "candidates": [
+      {
+        "field": "unclassified",
+        "value": "€ 2.000.000",
+        "quote": "il triennio 2025 -2027, una nuova modalità di sostegno a interventi per la valorizzazione di beni confiscati… Risorse: 2.000.000 € Scadenza: 30/09/2025 Scopri di più Scaduto",
+        "kind": "money",
+        "method": "importo prima del contesto",
+        "url": "https://fondazioneconilsud.it/bandi/iniziativa-2026-per-la-valorizzazione-dei-beni-confiscati-alle-mafie/",
+        "page": null,
+        "role": "riferimento ufficiale riportato",
+        "documentMethod": "HTML",
+        "sha256": "4eab6ef7f7c7685fe9a98528cf4bab5508d2ae626c62be4fd19c565495181bb1"
+      }
+    ]
+  },
+  {
+    "id": 9,
+    "title": "Call for ideas Allianz Umana Mente 2026",
+    "funder": "Fondazione Allianz Umana Mente",
+    "official": "https://umanamente.allianz.it/content/dam/onemarketing/azit/faum-it/call-for-ideas-2026/Call-for-Ideas-2026_FINAL2.pdf",
+    "url": "https://umanamente.allianz.it/content/dam/onemarketing/azit/faum-it/call-for-ideas-2026/Call-for-Ideas-2026_FINAL2.pdf",
+    "funding": "Importo non documentato nella scheda disponibile",
+    "documents": [
+      "https://umanamente.allianz.it/content/dam/onemarketing/azit/faum-it/call-for-ideas-2026/Call-for-Ideas-2026_FINAL2.pdf"
+    ],
+    "fields": {},
+    "candidates": [
+      {
+        "field": "unclassified",
+        "value": "€ 150.000",
+        "quote": "11 novembre 2026 10 dicembre 2026 ore 12.00 ore 12.00 CONTRIBUTO MASSIMO CANDIDATURE PER ENTE TERRITORIO DI RIFERIMENTO 150.000 € 1 Italia per ciascun progetto Ogni ente potrà progetti da presentare una realizzare in Italia sola",
+        "kind": "money",
+        "method": "importo prima del contesto",
+        "url": "https://umanamente.allianz.it/content/dam/onemarketing/azit/faum-it/call-for-ideas-2026/Call-for-Ideas-2026_FINAL2.pdf",
+        "page": 2,
+        "role": "riferimento ufficiale riportato",
+        "documentMethod": "testo",
+        "sha256": "03d04d1962fd5b3d4a264aff2d91922630d3f12b98f6c02977f1111859daae98"
+      },
+      {
+        "field": "unclassified",
+        "value": "€ 150.000",
+        "quote": "ntribuiranno direttamente alla realizzazione degli obiettivi progettuali. Il contributo massimo concedibile sarà pari a 150.000 € per ciascun progetto. La Fondazione si riserva di finanziare un numero variabile di progetti, in fu",
+        "kind": "money",
+        "method": "importo prima del contesto",
+        "url": "https://umanamente.allianz.it/content/dam/onemarketing/azit/faum-it/call-for-ideas-2026/Call-for-Ideas-2026_FINAL2.pdf",
+        "page": 9,
+        "role": "riferimento ufficiale riportato",
+        "documentMethod": "testo",
+        "sha256": "03d04d1962fd5b3d4a264aff2d91922630d3f12b98f6c02977f1111859daae98"
+      },
+      {
+        "field": "unclassified",
+        "value": "100%",
+        "quote": "caldamento Acqua Luce b. Utenze telefoniche I costi relativi al telefono fisso vengono finanziati per un ammontare: del 100% se il telefono è utilizzato esclusivamente per attività inerenti al Progetto massimo del 50% se si",
+        "kind": "percent",
+        "method": "importo prima del contesto",
+        "url": "https://umanamente.allianz.it/content/dam/onemarketing/azit/faum-it/call-for-ideas-2026/Call-for-Ideas-2026_FINAL2.pdf",
+        "page": 15,
+        "role": "riferimento ufficiale riportato",
+        "documentMethod": "testo",
+        "sha256": "03d04d1962fd5b3d4a264aff2d91922630d3f12b98f6c02977f1111859daae98"
+      }
+    ]
+  },
+  {
+    "id": 10,
+    "title": "Fabbrica Spazi Civici per la Gioventù",
+    "funder": "Sport e Salute",
+    "official": "https://www.politichegiovanili.pcm.gov.it/comunicazione/avvisi-e-bandi/politiche-giovanili/fabbrica/",
+    "url": "https://bandi.sportesalute.eu/bandi/6a99495d253e6e2d6f8c49ed",
+    "funding": "Dotazione complessiva indicata nel report: €27 milioni. Importo per progetto e cofinanziamento da verificare nel disciplinare.",
+    "documents": [
+      "https://bandi.sportesalute.eu/bandi/6a99495d253e6e2d6f8c49ed"
+    ],
+    "fields": {},
+    "candidates": [
+      {
+        "field": "unclassified",
+        "value": "€ 150.000",
+        "quote": "to del finanziamento che si può richiedere? L'importo del finanziamento richiesto deve essere compreso tra un minimo di 150.000 euro e un massimo di 250.000 euro. L'importo deve essere coerente con la durata, le attività e le risors",
+        "kind": "money",
+        "method": "importo prima del contesto",
+        "url": "https://bandi.sportesalute.eu/bandi/6a99495d253e6e2d6f8c49ed",
+        "page": null,
+        "role": "segnalazione",
+        "documentMethod": "HTML",
+        "sha256": "3644cee1df57e027fc078b4e41e9bc36ded78f19532174789808bdbb5af04125"
+      },
+      {
+        "field": "unclassified",
+        "value": "€ 250.000",
+        "quote": "uò richiedere? L'importo del finanziamento richiesto deve essere compreso tra un minimo di 150.000 euro e un massimo di 250.000 euro. L'importo deve essere coerente con la durata, le attività e le risorse necessarie alla realizzazio",
+        "kind": "money",
+        "method": "importo prima del contesto",
+        "url": "https://bandi.sportesalute.eu/bandi/6a99495d253e6e2d6f8c49ed",
+        "page": null,
+        "role": "segnalazione",
+        "documentMethod": "HTML",
+        "sha256": "3644cee1df57e027fc078b4e41e9bc36ded78f19532174789808bdbb5af04125"
+      }
+    ]
+  },
+  {
+    "id": 11,
+    "title": "Premio Edufin Index Donne che contano",
+    "funder": "Generali Italia e Fondazione Alleanza",
+    "official": "https://www.rameplatform.com/articoli/premio-edufin-index-2026-2027-donne-che-contano/",
+    "url": "https://infobandi.csvnet.it/premio-edufin-index-2026-2027-donne-che-contano/",
+    "funding": "Importo non documentato nella scheda disponibile",
+    "documents": [
+      "https://www.rameplatform.com/articoli/premio-edufin-index-2026-2027-donne-che-contano/",
+      "https://infobandi.csvnet.it/premio-edufin-index-2026-2027-donne-che-contano/",
+      "https://www.rameplatform.com/wp-content/uploads/2026/10/Bando-Premio-Edufin-Index-Donne-che-contano.pdf",
+      "https://www.rameplatform.com/wp-content/uploads/2026/10/Regolamento-Premio-Edufin-Index-Donne-che-contano.pdf"
+    ],
+    "fields": {
+      "budget": "€ 15.000"
+    },
+    "candidates": [
+      {
+        "field": "unclassified",
+        "value": "€ 15.000",
+        "quote": "15.000 euro per progetti di educazione finanziaria per le donne Al via il Premio Edufin Index 2026/2027 | Donne",
+        "kind": "money",
+        "method": "importo prima del contesto",
+        "url": "https://www.rameplatform.com/articoli/premio-edufin-index-2026-2027-donne-che-contano/",
+        "page": null,
+        "role": "riferimento ufficiale riportato",
+        "documentMethod": "HTML",
+        "sha256": "805c6b265c0d2378918dca09a327fe06edd6e50bf5db58b74d0217e773d7490b"
+      },
+      {
+        "field": "unclassified",
+        "value": "30%",
+        "quote": "i lettura: 2 minuti di La redazione Budgeting e risparmio In Italia le donne vanno in pensione con un assegno medio del 30% più basso di quello degli uomini. Hanno contratti part-time il doppio rispetto ai colleghi, spesso",
+        "kind": "percent",
+        "method": "importo prima del contesto",
+        "url": "https://www.rameplatform.com/articoli/premio-edufin-index-2026-2027-donne-che-contano/",
+        "page": null,
+        "role": "riferimento ufficiale riportato",
+        "documentMethod": "HTML",
+        "sha256": "805c6b265c0d2378918dca09a327fe06edd6e50bf5db58b74d0217e773d7490b"
+      },
+      {
+        "field": "unclassified",
+        "value": "€ 15.000",
+        "quote": ": è utile avere a disposizione lo statuto o l’atto costitutivo e l’ultimo bilancio approvato. I riconoscimenti In palio 15.000 euro complessivi: un primo riconoscimento da 5.000 euro al miglior progetto e fino a quattro menzioni sp",
+        "kind": "money",
+        "method": "importo prima del contesto",
+        "url": "https://www.rameplatform.com/articoli/premio-edufin-index-2026-2027-donne-che-contano/",
+        "page": null,
+        "role": "riferimento ufficiale riportato",
+        "documentMethod": "HTML",
+        "sha256": "805c6b265c0d2378918dca09a327fe06edd6e50bf5db58b74d0217e773d7490b"
+      }
+    ]
+  },
+  {
+    "id": 12,
+    "title": "Natura di prossimità",
+    "funder": "NOPLANETB",
+    "official": "https://noplanetb.puntosud.org/calls-for-ideas/natura-di-prossimita-spazi-verdi-come-porta-di-ingresso-per-chi-non-partecipa/",
+    "url": "https://infobandi.csvnet.it/bando-natura-di-prossimita/",
+    "funding": "Importo non documentato nella scheda disponibile",
+    "documents": [
+      "https://noplanetb.puntosud.org/calls-for-ideas/natura-di-prossimita-spazi-verdi-come-porta-di-ingresso-per-chi-non-partecipa/",
+      "https://infobandi.csvnet.it/bando-natura-di-prossimita/",
+      "https://noplanetb.puntosud.org/wp-content/uploads/Linee-guida_Bando-Natura-di-prossimita.pdf"
+    ],
+    "fields": {
+      "co": "100%",
+      "budget": "€ 70.000"
+    },
+    "candidates": [
+      {
+        "field": "unclassified",
+        "value": "€ 150.000",
+        "quote": "il fatturato medio degli ultimi 3 anni (o degli anni di attività per gli enti costituiti da meno di 3 anni) inferiore a 150.000 euro . REQUISITI DEI PROGETTI I progetti dovranno: essere sviluppati nella regione in cui l’ente ha sede",
+        "kind": "money",
+        "method": "importo prima del contesto",
+        "url": "https://noplanetb.puntosud.org/calls-for-ideas/natura-di-prossimita-spazi-verdi-come-porta-di-ingresso-per-chi-non-partecipa/",
+        "page": null,
+        "role": "riferimento ufficiale riportato",
+        "documentMethod": "HTML",
+        "sha256": "df6d577af41597aad3f1f8355e0b8f7ff0efee7085d4f058b0cec537f92eacc0"
+      },
+      {
+        "field": "unclassified",
+        "value": "€ 7.000",
+        "quote": "essere sviluppati nella regione in cui l’ente ha sede; avere una durata di 6 mesi; avere un budget compreso tra 6.000 e 7.000 euro; iniziare il 1° febbraio 2027. DOTAZIONE FINANZIARIA DEL BANDO 70.000 EURO FINANZIAMENTO 100% del b",
+        "kind": "money",
+        "method": "importo prima del contesto",
+        "url": "https://noplanetb.puntosud.org/calls-for-ideas/natura-di-prossimita-spazi-verdi-come-porta-di-ingresso-per-chi-non-partecipa/",
+        "page": null,
+        "role": "riferimento ufficiale riportato",
+        "documentMethod": "HTML",
+        "sha256": "df6d577af41597aad3f1f8355e0b8f7ff0efee7085d4f058b0cec537f92eacc0"
+      },
+      {
+        "field": "budget",
+        "value": "€ 70.000",
+        "quote": "6 mesi; avere un budget compreso tra 6.000 e 7.000 euro; iniziare il 1° febbraio 2027. DOTAZIONE FINANZIARIA DEL BANDO 70.000 EURO FINANZIAMENTO 100% del budget totale del progetto. Non è richiesto alcun cofinanziamento DEADLINE M",
+        "kind": "money",
+        "method": "importo prima del contesto",
+        "url": "https://noplanetb.puntosud.org/calls-for-ideas/natura-di-prossimita-spazi-verdi-come-porta-di-ingresso-per-chi-non-partecipa/",
+        "page": null,
+        "role": "riferimento ufficiale riportato",
+        "documentMethod": "HTML",
+        "sha256": "df6d577af41597aad3f1f8355e0b8f7ff0efee7085d4f058b0cec537f92eacc0"
+      }
+    ]
+  },
+  {
+    "id": 13,
+    "title": "Contributi di utilità sociale 2026",
+    "funder": "Fondazione Intesa Sanpaolo",
+    "official": "",
+    "url": "https://infobandi.csvnet.it/contributi-per-progetti-di-utilita-sociale-direttrici-di-intervento-2026/",
+    "funding": "Importo non documentato nella scheda disponibile",
+    "documents": [
+      "https://infobandi.csvnet.it/contributi-per-progetti-di-utilita-sociale-direttrici-di-intervento-2026/"
+    ],
+    "fields": {},
+    "candidates": []
+  },
+  {
+    "id": 14,
+    "title": "Iniziative in cofinanziamento inclusione digitale",
+    "funder": "Fondo per la Repubblica Digitale",
+    "official": "https://www.fondorepubblicadigitale.it/iniziative-cofinanziamento/",
+    "url": "https://infobandi.csvnet.it/iniziative-in-cofinanziamento-per-linclusione-digitale-regolamento-2026/",
+    "funding": "Importo non documentato nella scheda disponibile",
+    "documents": [
+      "https://www.fondorepubblicadigitale.it/iniziative-cofinanziamento/",
+      "https://infobandi.csvnet.it/iniziative-in-cofinanziamento-per-linclusione-digitale-regolamento-2026/",
+      "https://www.fondorepubblicadigitale.it/wp-content/uploads/2026/03/Regolamento-iniziative-in-cofinanziamento_Seconda-edizione.pdf"
+    ],
+    "fields": {
+      "budget": "€ 9.480.452"
+    },
+    "candidates": [
+      {
+        "field": "unclassified",
+        "value": "50%",
+        "quote": "tiche di interesse comune; progetti proposti direttamente da un ente privato senza scopo di lucro e sostenuti almeno al 50% da uno o più cofinanziatori in funzione di enti erogatori; progetti individuati congiuntamente dal",
+        "kind": "percent",
+        "method": "importo prima del contesto",
+        "url": "https://www.fondorepubblicadigitale.it/iniziative-cofinanziamento/",
+        "page": null,
+        "role": "riferimento ufficiale riportato",
+        "documentMethod": "HTML",
+        "sha256": "d6e30eeeb1e472307f27715b3a0169b669f101224b292ffe7d6be7772542b16b"
+      },
+      {
+        "field": "unclassified",
+        "value": "50%",
+        "quote": "la Repubblica Digitale con altri cofinanziatori, realizzati da enti privati senza scopo di lucro e sostenuti almeno al 50% dai cofinanziatori. La presentazione delle proposte sarà possibile fino al 31 dicembre 2026 , salvo",
+        "kind": "percent",
+        "method": "importo prima del contesto",
+        "url": "https://www.fondorepubblicadigitale.it/iniziative-cofinanziamento/",
+        "page": null,
+        "role": "riferimento ufficiale riportato",
+        "documentMethod": "HTML",
+        "sha256": "d6e30eeeb1e472307f27715b3a0169b669f101224b292ffe7d6be7772542b16b"
+      },
+      {
+        "field": "unclassified",
+        "value": "50%",
+        "quote": "tiche di interesse comune. Progetti proposti direttamente da un ente privato senza scopo di lucro e sostenuti almeno al 50% da risorse interne e/o esterne provenienti da uno o più cofinanziatori. Progetti individuati congiu",
+        "kind": "percent",
+        "method": "importo prima del contesto",
+        "url": "https://infobandi.csvnet.it/iniziative-in-cofinanziamento-per-linclusione-digitale-regolamento-2026/",
+        "page": null,
+        "role": "segnalazione",
+        "documentMethod": "HTML",
+        "sha256": "a008b0597c79a59ed8e4a8b5112b3292ab103cf67f3124bc3959a16f5a37777c"
+      }
+    ]
+  },
+  {
+    "id": 15,
+    "title": "Incentivi ETS assunzioni persone con disabilità under 35",
+    "funder": "Ministero per le disabilità",
+    "official": "https://disabilita.governo.it/it/avvisi-e-bandi/pubblicato-il-decreto-per-gli-incentivi-al-lavoro-delle-persone-con-disabilita-negli-enti-del-terzo-settore/",
+    "url": "https://infobandi.csvnet.it/incentivi-agli-ets-per-assunzione-persone-con-disabilita-under-35/",
+    "funding": "Importo non documentato nella scheda disponibile",
+    "documents": [
+      "https://disabilita.governo.it/it/avvisi-e-bandi/pubblicato-il-decreto-per-gli-incentivi-al-lavoro-delle-persone-con-disabilita-negli-enti-del-terzo-settore/",
+      "https://infobandi.csvnet.it/incentivi-agli-ets-per-assunzione-persone-con-disabilita-under-35/",
+      "https://disabilita.governo.it/media/433hhqat/dm-inclusione-lavorativa-finale-dopo-cu_signed.pdf"
+    ],
+    "fields": {},
+    "candidates": [
+      {
+        "field": "unclassified",
+        "value": "€ 12.000",
+        "quote": "25 milioni di euro . ENTITÀ DEL CONTRIBUTO Per ciascuna assunzione il contributo è riconosciuto nella misura massima di 12.000 euro una tantum , cui si aggiungono 1.000 euro per ogni mese , dalla data di assunzione fino al 31 dicem",
+        "kind": "money",
+        "method": "importo prima del contesto",
+        "url": "https://infobandi.csvnet.it/incentivi-agli-ets-per-assunzione-persone-con-disabilita-under-35/",
+        "page": null,
+        "role": "segnalazione",
+        "documentMethod": "HTML",
+        "sha256": "71a803ccc98c3f64ada5cc72de42f558322d5e036a24f5af97616a0aff5c6178"
+      },
+      {
+        "field": "unclassified",
+        "value": "€ 1.000",
+        "quote": "Per ciascuna assunzione il contributo è riconosciuto nella misura massima di 12.000 euro una tantum , cui si aggiungono 1.000 euro per ogni mese , dalla data di assunzione fino al 31 dicembre 2026. L’importo complessivo del contri",
+        "kind": "money",
+        "method": "importo prima del contesto",
+        "url": "https://infobandi.csvnet.it/incentivi-agli-ets-per-assunzione-persone-con-disabilita-under-35/",
+        "page": null,
+        "role": "segnalazione",
+        "documentMethod": "HTML",
+        "sha256": "71a803ccc98c3f64ada5cc72de42f558322d5e036a24f5af97616a0aff5c6178"
+      }
+    ]
+  },
+  {
+    "id": 16,
+    "title": "Fondo di beneficenza Intesa Sanpaolo 2025-2026",
+    "funder": "Gruppo Intesa Sanpaolo",
+    "official": "https://group.intesasanpaolo.com/it/sociale/fondo-di-beneficenza/linee-guida",
+    "url": "https://infobandi.csvnet.it/linee-guida-2025-2026-per-le-richieste-di-contributo-al-fondo-di-beneficenza-di-intesa-sanpaolo/",
+    "funding": "Importo non documentato nella scheda disponibile",
+    "documents": [
+      "https://group.intesasanpaolo.com/it/sociale/fondo-di-beneficenza/linee-guida",
+      "https://infobandi.csvnet.it/linee-guida-2025-2026-per-le-richieste-di-contributo-al-fondo-di-beneficenza-di-intesa-sanpaolo/"
+    ],
+    "fields": {},
+    "candidates": [
+      {
+        "field": "unclassified",
+        "value": "€ 5.000",
+        "quote": "per il sostegno dei loro progetti attraverso due tipologie di liberalità: • LIBERALITÀ TERRITORIALI , di importo fino a euro 5.000; • LIBERALITÀ CENTRALI , di importo superiore a euro 5.000. Per maggiori dettagli sulle caratterist",
+        "kind": "money",
+        "method": "importo prima del contesto",
+        "url": "https://group.intesasanpaolo.com/it/sociale/fondo-di-beneficenza/linee-guida",
+        "page": null,
+        "role": "riferimento ufficiale riportato",
+        "documentMethod": "HTML",
+        "sha256": "6606fad30169214874085c317f394735d01acf156222f056c366941b22fbf33b"
+      },
+      {
+        "field": "unclassified",
+        "value": "€ 5.000",
+        "quote": "di liberalità: • LIBERALITÀ TERRITORIALI , di importo fino a euro 5.000; • LIBERALITÀ CENTRALI , di importo superiore a euro 5.000. Per maggiori dettagli sulle caratteristiche generali delle liberalità e sulle tipologie di erogazi",
+        "kind": "money",
+        "method": "importo prima del contesto",
+        "url": "https://group.intesasanpaolo.com/it/sociale/fondo-di-beneficenza/linee-guida",
+        "page": null,
+        "role": "riferimento ufficiale riportato",
+        "documentMethod": "HTML",
+        "sha256": "6606fad30169214874085c317f394735d01acf156222f056c366941b22fbf33b"
+      },
+      {
+        "field": "unclassified",
+        "value": "25%",
+        "quote": "ostenere progetti di natura sociale generale, riservando una quota significativa delle proprie risorse (pari a circa il 25%) per il sostegno a progetti rientranti nelle tematiche specifiche dei 3 focus. Welfare sanitario di",
+        "kind": "percent",
+        "method": "importo prima del contesto",
+        "url": "https://group.intesasanpaolo.com/it/sociale/fondo-di-beneficenza/linee-guida",
+        "page": null,
+        "role": "riferimento ufficiale riportato",
+        "documentMethod": "HTML",
+        "sha256": "6606fad30169214874085c317f394735d01acf156222f056c366941b22fbf33b"
+      }
+    ]
+  },
+  {
+    "id": 17,
+    "title": "Progetti transfrontalieri di alfabetizzazione mediatica",
+    "funder": "Commissione europea DG CONNECT",
+    "official": "",
+    "url": "https://infobandi.csvnet.it/progetti-transfrontalieri-di-alfabetizzazione-mediatica/",
+    "funding": "Importo non documentato nella scheda disponibile",
+    "documents": [
+      "https://infobandi.csvnet.it/progetti-transfrontalieri-di-alfabetizzazione-mediatica/"
+    ],
+    "fields": {
+      "max": "€ 500.000",
+      "grant": "70%",
+      "budget": "€ 3.500.000"
+    },
+    "candidates": [
+      {
+        "field": "budget",
+        "value": "€ 3.500.000",
+        "quote": "logia, con provata esperienza nell’alfabetizzazione mediatica e/o sui media digitali. DOTAZIONE FINANZIARIA DISPONIBILE 3.500.000 euro. ENTITÀ DEL CONTRIBUTO La sovvenzione UE può coprire fino al 70% dei costi ammissibili e sostenuti",
+        "kind": "money",
+        "method": "importo prima del contesto",
+        "url": "https://infobandi.csvnet.it/progetti-transfrontalieri-di-alfabetizzazione-mediatica/",
+        "page": null,
+        "role": "segnalazione",
+        "documentMethod": "HTML",
+        "sha256": "c7940672fcebc6b51c7251be9ad01bc4f93078b450d43a2d005302d7e0a25e69"
+      },
+      {
+        "field": "unclassified",
+        "value": "70%",
+        "quote": "digitali. DOTAZIONE FINANZIARIA DISPONIBILE 3.500.000 euro. ENTITÀ DEL CONTRIBUTO La sovvenzione UE può coprire fino al 70% dei costi ammissibili e sostenuti del progetto, per un importo massimo di 500.000 euro . MODALITÀ E",
+        "kind": "percent",
+        "method": "importo prima del contesto",
+        "url": "https://infobandi.csvnet.it/progetti-transfrontalieri-di-alfabetizzazione-mediatica/",
+        "page": null,
+        "role": "segnalazione",
+        "documentMethod": "HTML",
+        "sha256": "c7940672fcebc6b51c7251be9ad01bc4f93078b450d43a2d005302d7e0a25e69"
+      },
+      {
+        "field": "unclassified",
+        "value": "€ 500.000",
+        "quote": "UTO La sovvenzione UE può coprire fino al 70% dei costi ammissibili e sostenuti del progetto, per un importo massimo di 500.000 euro . MODALITÀ E PROCEDURE PER LA PRESENTAZIONE I progetti devono essere presentati da un consorzio cos",
+        "kind": "money",
+        "method": "importo prima del contesto",
+        "url": "https://infobandi.csvnet.it/progetti-transfrontalieri-di-alfabetizzazione-mediatica/",
+        "page": null,
+        "role": "segnalazione",
+        "documentMethod": "HTML",
+        "sha256": "c7940672fcebc6b51c7251be9ad01bc4f93078b450d43a2d005302d7e0a25e69"
+      }
+    ]
+  },
+  {
+    "id": 18,
+    "title": "Polaris+ formazione e orientamento STEM",
+    "funder": "Fondo per la Repubblica Digitale",
+    "official": "https://www.fondorepubblicadigitale.it/bandi/bando-polaris-2/",
+    "url": "https://infobandi.csvnet.it/bando-polaris-iniziative-per-lorientamento-e-la-formazione-di-studenti-e-studentesse-in-ambito-stem-2/",
+    "funding": "€25 milioni di dotazione complessiva (dato di archivio)",
+    "documents": [
+      "https://www.fondorepubblicadigitale.it/bandi/bando-polaris-2/",
+      "https://infobandi.csvnet.it/bando-polaris-iniziative-per-lorientamento-e-la-formazione-di-studenti-e-studentesse-in-ambito-stem-2/",
+      "https://www.fondorepubblicadigitale.it/wp-content/uploads/2026/11/Polaris_Bando_rettifica-del-19-11-2026.pdf",
+      "https://www.fondorepubblicadigitale.it/wp-content/uploads/2026/09/Presentazione-Bando-Polaris.pdf",
+      "https://www.fondorepubblicadigitale.it/wp-content/uploads/2026/09/Polaris_Bando.pdf"
+    ],
+    "fields": {},
+    "candidates": [
+      {
+        "field": "unclassified",
+        "value": "54,3%",
+        "quote": "da presentazione progetti Manuale di Registrazione COLLEGATI A RE@DY Secondo i più recenti dati Istat, nel 2025 solo il 54,3% della popolazione tra i 16 e i 74 anni possiede competenze digitali di base . Gli specialisti ICT r",
+        "kind": "percent",
+        "method": "importo prima del contesto",
+        "url": "https://www.fondorepubblicadigitale.it/bandi/bando-polaris-2/",
+        "page": null,
+        "role": "riferimento ufficiale riportato",
+        "documentMethod": "HTML",
+        "sha256": "ce3ebd5aa63ee89372696bca435fea5048b031ba0c9aa565c8bf7ed2a6272a79"
+      },
+      {
+        "field": "unclassified",
+        "value": "4,1%",
+        "quote": "ella popolazione tra i 16 e i 74 anni possiede competenze digitali di base . Gli specialisti ICT rappresentano circa il 4,1% della forza lavoro complessiva e il Paese registra un’incidenza di laureati nel settore tra le più",
+        "kind": "percent",
+        "method": "importo prima del contesto",
+        "url": "https://www.fondorepubblicadigitale.it/bandi/bando-polaris-2/",
+        "page": null,
+        "role": "riferimento ufficiale riportato",
+        "documentMethod": "HTML",
+        "sha256": "ce3ebd5aa63ee89372696bca435fea5048b031ba0c9aa565c8bf7ed2a6272a79"
+      },
+      {
+        "field": "unclassified",
+        "value": "1,5%",
+        "quote": "lavoro complessiva e il Paese registra un’incidenza di laureati nel settore tra le più basse in Europa, pari a circa l’1,5%, a fronte di una media europea del 4,5%. A questi dati si aggiunge, inoltre, un marcato gender gap",
+        "kind": "percent",
+        "method": "importo prima del contesto",
+        "url": "https://www.fondorepubblicadigitale.it/bandi/bando-polaris-2/",
+        "page": null,
+        "role": "riferimento ufficiale riportato",
+        "documentMethod": "HTML",
+        "sha256": "ce3ebd5aa63ee89372696bca435fea5048b031ba0c9aa565c8bf7ed2a6272a79"
+      }
+    ]
+  },
+  {
+    "id": 19,
+    "title": "Risposta rapida per la libertà dei media",
+    "funder": "Commissione europea DG CONNECT",
+    "official": "",
+    "url": "https://infobandi.csvnet.it/meccanismo-di-risposta-rapida-per-la-liberta-dei-media/",
+    "funding": "Importo non documentato nella scheda disponibile",
+    "documents": [
+      "https://infobandi.csvnet.it/meccanismo-di-risposta-rapida-per-la-liberta-dei-media/"
+    ],
+    "fields": {
+      "grant": "90%",
+      "budget": "€ 3.000.000"
+    },
+    "candidates": [
+      {
+        "field": "budget",
+        "value": "€ 3.000.000",
+        "quote": "rganizzazioni internazionali, università, istituti di istruzione e centri di ricerca. DOTAZIONE FINANZIARIA DISPONIBILE 3.000.000 euro. ENTITÀ DEL CONTRIBUTO La sovvenzione UE può coprire fino al 90% dei costi ammissibili e sostenuti",
+        "kind": "money",
+        "method": "importo prima del contesto",
+        "url": "https://infobandi.csvnet.it/meccanismo-di-risposta-rapida-per-la-liberta-dei-media/",
+        "page": null,
+        "role": "segnalazione",
+        "documentMethod": "HTML",
+        "sha256": "d725841415bbd0cd0834de4af6694847b397161732e0079b59339bd7ad255540"
+      },
+      {
+        "field": "unclassified",
+        "value": "90%",
+        "quote": "ricerca. DOTAZIONE FINANZIARIA DISPONIBILE 3.000.000 euro. ENTITÀ DEL CONTRIBUTO La sovvenzione UE può coprire fino al 90% dei costi ammissibili e sostenuti del progetto. Nessun limite di importo. MODALITÀ E PROCEDURE PER",
+        "kind": "percent",
+        "method": "importo prima del contesto",
+        "url": "https://infobandi.csvnet.it/meccanismo-di-risposta-rapida-per-la-liberta-dei-media/",
+        "page": null,
+        "role": "segnalazione",
+        "documentMethod": "HTML",
+        "sha256": "d725841415bbd0cd0834de4af6694847b397161732e0079b59339bd7ad255540"
+      }
+    ]
+  },
+  {
+    "id": 20,
+    "title": "Otto per Mille Valdese 2027",
+    "funder": "Chiesa Evangelica Valdese",
+    "official": "https://www.ottopermillevaldese.org/bando-ordinario/",
+    "url": "https://infobandi.csvnet.it/bando-2027-otto-per-mille-valdese/",
+    "funding": "Importo non documentato nella scheda disponibile",
+    "documents": [
+      "https://www.ottopermillevaldese.org/bando-ordinario/",
+      "https://infobandi.csvnet.it/bando-2027-otto-per-mille-valdese/"
+    ],
+    "fields": {},
+    "candidates": [
+      {
+        "field": "unclassified",
+        "value": "€ 44.889.161,37",
+        "quote": "ella scorsa edizione del bando sono stati 1.396 (996 in Italia e 400 all’estero) i progetti finanziati per un totale di € 44.889.161,37 . ENTITÀ DEL CONTRIBUTO Il bando non indica un importo minimo richiedibile. Sono tuttavia previsti",
+        "kind": "money",
+        "method": "importo prima del contesto",
+        "url": "https://infobandi.csvnet.it/bando-2027-otto-per-mille-valdese/",
+        "page": null,
+        "role": "segnalazione",
+        "documentMethod": "HTML",
+        "sha256": "e66636f1bce66fbb55ce74e23bdec5a0bd70f59bbe7463969f08791f833524ac"
+      },
+      {
+        "field": "max",
+        "value": "€ 20.000",
+        "quote": "cevuto finanziamenti Otto per Mille nei cinque bandi precedenti (2022-2026) possono richiedere un contributo massimo di 20.000 euro , indipendentemente dalle entrate risultanti dall’ultimo bilancio. Per i progetti da realizzare in",
+        "kind": "money",
+        "method": "importo prima del contesto",
+        "url": "https://infobandi.csvnet.it/bando-2027-otto-per-mille-valdese/",
+        "page": null,
+        "role": "segnalazione",
+        "documentMethod": "HTML",
+        "sha256": "e66636f1bce66fbb55ce74e23bdec5a0bd70f59bbe7463969f08791f833524ac"
+      },
+      {
+        "field": "max",
+        "value": "€ 100.000",
+        "quote": "risultanti dall’ultimo bilancio. Per i progetti da realizzare in Italia , gli enti con entrate annue pari o inferiori a 100.000 euro possono richiedere un contributo massimo di 20.000 euro . In ogni caso, l’importo richiesto non può",
+        "kind": "money",
+        "method": "importo prima del contesto",
+        "url": "https://infobandi.csvnet.it/bando-2027-otto-per-mille-valdese/",
+        "page": null,
+        "role": "segnalazione",
+        "documentMethod": "HTML",
+        "sha256": "e66636f1bce66fbb55ce74e23bdec5a0bd70f59bbe7463969f08791f833524ac"
+      }
+    ]
+  },
+  {
+    "id": 21,
+    "title": "Fondo nazionale rievocazione storica 2027",
+    "funder": "Ministero della Cultura",
+    "official": "https://spettacolo.cultura.gov.it/bando-fondo-nazionale-rievocazione-storica-2027-attivazione-della-modulistica-online-per-la-presentazione-delle-domande-di-contributo/",
+    "url": "https://spettacolo.cultura.gov.it/bando-fondo-nazionale-rievocazione-storica-2027-attivazione-della-modulistica-online-per-la-presentazione-delle-domande-di-contributo/",
+    "funding": "Importi da verificare nel D.M. 75/2025",
+    "documents": [
+      "https://spettacolo.cultura.gov.it/bando-fondo-nazionale-rievocazione-storica-2027-attivazione-della-modulistica-online-per-la-presentazione-delle-domande-di-contributo/",
+      "https://spettacolo.cultura.gov.it/wp-content/uploads/2026/11/BANDO-DM-20.03.2025-n.-75_Accesso-modalita-e-criteri-attribuzione-e-erogazione-risorse-a-valere-sul-Fondo-nazionale-rievocazione-storica-signed.pdf"
+    ],
+    "fields": {},
+    "candidates": [
+      {
+        "field": "unclassified",
+        "value": "20%",
+        "quote": "2. L'importo del contributo sarà proporzionalmente ridotto in caso di scostamento dei costi a consuntivo superiore del 20 per cento rispetto al progetto presentato a preventivo. 3. Il Direttore generale Spettacolo, in presenza di u",
+        "kind": "percent",
+        "method": "importo prima del contesto",
+        "url": "https://spettacolo.cultura.gov.it/wp-content/uploads/2026/11/BANDO-DM-20.03.2025-n.-75_Accesso-modalita-e-criteri-attribuzione-e-erogazione-risorse-a-valere-sul-Fondo-nazionale-rievocazione-storica-signed.pdf",
+        "page": 5,
+        "role": "allegato collegato",
+        "documentMethod": "testo",
+        "sha256": "e1bd3209330a6c3e928e3bf9c8bf7377fd5eefba13d580e5987c3c34a187749d"
+      }
+    ]
+  },
+  {
+    "id": 22,
+    "title": "Partenariati per il giornalismo",
+    "funder": "Commissione europea DG CONNECT",
+    "official": "",
+    "url": "https://infobandi.csvnet.it/home/bandi-attivi/?sf_paged=3",
+    "funding": "Importo non documentato nella scheda disponibile",
+    "documents": [],
+    "fields": {},
+    "candidates": []
+  },
+  {
+    "id": 23,
+    "title": "KA1 mobilità personale nello sport",
+    "funder": "Commissione europea Erasmus+",
+    "official": "",
+    "url": "https://infobandi.csvnet.it/home/bandi-attivi/?sf_paged=3",
+    "funding": "Importo non documentato nella scheda disponibile",
+    "documents": [],
+    "fields": {},
+    "candidates": []
+  },
+  {
+    "id": 24,
+    "title": "Una mano a chi sostiene 2026-27",
+    "funder": "Fondazione Cattolica",
+    "official": "",
+    "url": "https://infobandi.csvnet.it/home/bandi-attivi/?sf_paged=3",
+    "funding": "Importo non documentato nella scheda disponibile",
+    "documents": [
+      "https://infobandi.csvnet.it/bando-una-mano-a-chi-sostiene-nuova-edizione-2026-27/",
+      "https://www.unamanoachisostiene.it/wp-content/uploads/2026/10/Bando-Una-mano-a-chi-sostiene-2026-1.pdf"
+    ],
+    "fields": {
+      "max": "€ 20.000",
+      "budget": "€ 500.000"
+    },
+    "candidates": [
+      {
+        "field": "budget",
+        "value": "€ 500.000",
+        "quote": "esentando un solo progetto. DOTAZIONE FINANZIARIA DISPONIBILE Il bando mette a disposizione un ammontare complessivo di 500 mila euro . ENTITÀ DEL CONTRIBUTO Il contributo massimo per progetto sarà di 20.000 euro e non potrà superare",
+        "kind": "money",
+        "method": "importo prima del contesto",
+        "url": "https://infobandi.csvnet.it/bando-una-mano-a-chi-sostiene-nuova-edizione-2026-27/",
+        "page": null,
+        "role": "riferimento candidato da ricerca titolo",
+        "documentMethod": "HTML",
+        "sha256": "bfe41b89e090594ebfcc50634d1b3e9c3539e30d64b3bc17dd2cdf86ec4ea55d"
+      },
+      {
+        "field": "max",
+        "value": "€ 20.000",
+        "quote": "sposizione un ammontare complessivo di 500 mila euro . ENTITÀ DEL CONTRIBUTO Il contributo massimo per progetto sarà di 20.000 euro e non potrà superare l ’80% dei costi complessivi. MODALITÀ E PROCEDURE PER LA PRESENTAZIONE Il ban",
+        "kind": "money",
+        "method": "importo prima del contesto",
+        "url": "https://infobandi.csvnet.it/bando-una-mano-a-chi-sostiene-nuova-edizione-2026-27/",
+        "page": null,
+        "role": "riferimento candidato da ricerca titolo",
+        "documentMethod": "HTML",
+        "sha256": "bfe41b89e090594ebfcc50634d1b3e9c3539e30d64b3bc17dd2cdf86ec4ea55d"
+      },
+      {
+        "field": "unclassified",
+        "value": "80%",
+        "quote": "di 500 mila euro . ENTITÀ DEL CONTRIBUTO Il contributo massimo per progetto sarà di 20.000 euro e non potrà superare l ’80% dei costi complessivi. MODALITÀ E PROCEDURE PER LA PRESENTAZIONE Il bando si suddivide in quattro f",
+        "kind": "percent",
+        "method": "importo prima del contesto",
+        "url": "https://infobandi.csvnet.it/bando-una-mano-a-chi-sostiene-nuova-edizione-2026-27/",
+        "page": null,
+        "role": "riferimento candidato da ricerca titolo",
+        "documentMethod": "HTML",
+        "sha256": "bfe41b89e090594ebfcc50634d1b3e9c3539e30d64b3bc17dd2cdf86ec4ea55d"
+      }
+    ]
+  },
+  {
+    "id": 25,
+    "title": "KA1 mobilità istruzione e formazione professionale",
+    "funder": "Commissione europea Erasmus+",
+    "official": "",
+    "url": "https://infobandi.csvnet.it/home/bandi-attivi/?sf_paged=3",
+    "funding": "Importo non documentato nella scheda disponibile",
+    "documents": [
+      "https://infobandi.csvnet.it/ka1-mobilita-nel-settore-dellistruzione-e-formazione-professionale-5-2/"
+    ],
+    "fields": {},
+    "candidates": []
+  },
+  {
+    "id": 26,
+    "title": "KA1 mobilità educazione adulti",
+    "funder": "Commissione europea Erasmus+",
+    "official": "",
+    "url": "https://infobandi.csvnet.it/home/bandi-attivi/?sf_paged=3",
+    "funding": "Importo non documentato nella scheda disponibile",
+    "documents": [],
+    "fields": {},
+    "candidates": []
+  },
+  {
+    "id": 27,
+    "title": "KA1 mobilità nel settore scuola",
+    "funder": "Commissione europea Erasmus+",
+    "official": "",
+    "url": "https://infobandi.csvnet.it/home/bandi-attivi/?sf_paged=3",
+    "funding": "Importo non documentato nella scheda disponibile",
+    "documents": [
+      "https://infobandi.csvnet.it/ka1-mobilita-nel-settore-della-scuola-2/"
+    ],
+    "fields": {},
+    "candidates": []
+  },
+  {
+    "id": 28,
+    "title": "Bando 2026 Memoria europea",
+    "funder": "Commissione europea CERV",
+    "official": "",
+    "url": "https://infobandi.csvnet.it/home/bandi-attivi/?sf_paged=3",
+    "funding": "Importo non documentato nella scheda disponibile",
+    "documents": [
+      "https://infobandi.csvnet.it/bando-2026-sulla-memoria-europea/"
+    ],
+    "fields": {},
+    "candidates": [
+      {
+        "field": "unclassified",
+        "value": "€ 4.000.000",
+        "quote": "democratiche e rafforzamento della società fondata sullo Stato di diritto, sulla democrazia e sui diritti fondamentali (4.000.000 Euro); Ambito 2 : Rafforzare la memoria dell’Olocausto perpetrato contro il popolo ebraico (14.000.000 E",
+        "kind": "money",
+        "method": "importo prima del contesto",
+        "url": "https://infobandi.csvnet.it/bando-2026-sulla-memoria-europea/",
+        "page": null,
+        "role": "riferimento candidato da ricerca titolo",
+        "documentMethod": "HTML",
+        "sha256": "02b29ccae8bd63f819f0dfc52b6fe970617ab99856536c4fc995436e5f5b4abb"
+      },
+      {
+        "field": "unclassified",
+        "value": "€ 14.000.000",
+        "quote": "tti fondamentali (4.000.000 Euro); Ambito 2 : Rafforzare la memoria dell’Olocausto perpetrato contro il popolo ebraico (14.000.000 Euro); Ambito 3 : Rafforzare la memoria dell’Olocausto, degli atti di genocidio, dei crimini di guerra e",
+        "kind": "money",
+        "method": "importo prima del contesto",
+        "url": "https://infobandi.csvnet.it/bando-2026-sulla-memoria-europea/",
+        "page": null,
+        "role": "riferimento candidato da ricerca titolo",
+        "documentMethod": "HTML",
+        "sha256": "02b29ccae8bd63f819f0dfc52b6fe970617ab99856536c4fc995436e5f5b4abb"
+      },
+      {
+        "field": "unclassified",
+        "value": "€ 5.000.000",
+        "quote": "o, degli atti di genocidio, dei crimini di guerra e dei crimini contro l’umanità per consolidare la democrazia nell’UE (5 000 000 Euro): Priorità 3.1 – Rafforzare la memoria delle vittime rom (2 500 000 Euro); Priorità 3.2 – Rafforzar",
+        "kind": "money",
+        "method": "importo prima del contesto",
+        "url": "https://infobandi.csvnet.it/bando-2026-sulla-memoria-europea/",
+        "page": null,
+        "role": "riferimento candidato da ricerca titolo",
+        "documentMethod": "HTML",
+        "sha256": "02b29ccae8bd63f819f0dfc52b6fe970617ab99856536c4fc995436e5f5b4abb"
+      }
+    ]
+  },
+  {
+    "id": 29,
+    "title": "Supporto OSC per promuovere valori UE",
+    "funder": "Commissione europea CERV",
+    "official": "",
+    "url": "https://infobandi.csvnet.it/home/bandi-attivi/?sf_paged=3",
+    "funding": "Importo non documentato nella scheda disponibile",
+    "documents": [],
+    "fields": {},
+    "candidates": []
+  },
+  {
+    "id": 30,
+    "title": "Formazione per professionisti della giustizia",
+    "funder": "Commissione europea DG Giustizia",
+    "official": "",
+    "url": "https://infobandi.csvnet.it/home/bandi-attivi/?sf_paged=3",
+    "funding": "Importo non documentato nella scheda disponibile",
+    "documents": [],
+    "fields": {},
+    "candidates": []
+  },
+  {
+    "id": 31,
+    "title": "Corpo europeo di solidarietà – Marchio di qualità",
+    "funder": "Agenzia Italiana per la Gioventù",
+    "official": "https://agenziagioventu.gov.it/new-presenta-un-progetto/",
+    "url": "https://agenziagioventu.gov.it/new-presenta-un-progetto/",
+    "funding": "Non è un contributo diretto",
+    "documents": [
+      "https://agenziagioventu.gov.it/new-presenta-un-progetto/",
+      "https://agenziagioventu.gov.it/wp-content/uploads/2022/02/Call-2022-Solidarity-projects-ESC30-SOL-applications-sample_watermark.pdf",
+      "https://agenziagioventu.gov.it/wp-content/uploads/2022/02/Call-2022-Volunteering-projects-ESC51-VTJ-applications-sample_watermark.pdf",
+      "https://agenziagioventu.gov.it/wp-content/uploads/2023/12/OJ_C_202301263_IT_TXT.pdf",
+      "https://agenziagioventu.gov.it/wp-content/uploads/2022/12/CELEX_C2022_446_06_IT_TXT.pdf"
+    ],
+    "fields": {},
+    "candidates": [
+      {
+        "field": "unclassified",
+        "value": "€ 145.000.000",
+        "quote": "ta dei progetti La dotazione di bilancio complessiva stanziata per il presente invito a presentare proposte è stimata a 145 000 000 EUR. La dotazione di bilancio complessiva stanziata per l'invito a presentare proposte nonché la sua ri",
+        "kind": "money",
+        "method": "importo prima del contesto",
+        "url": "https://agenziagioventu.gov.it/wp-content/uploads/2023/12/OJ_C_202301263_IT_TXT.pdf",
+        "page": 1,
+        "role": "allegato collegato",
+        "documentMethod": "testo",
+        "sha256": "e3f366fd387fe77973dd544803f3c9dfe96cb0308c00420ecab27a73cae6f9c1"
+      },
+      {
+        "field": "unclassified",
+        "value": "€ 142.200.000",
+        "quote": "ta dei progetti La dotazione di bilancio complessiva stanziata per il presente invito a presentare proposte è stimata a 142 200 000EUR. La dotazione di bilancio complessiva stanziata per l'invito a presentare proposte nonché la sua ri",
+        "kind": "money",
+        "method": "importo prima del contesto",
+        "url": "https://agenziagioventu.gov.it/wp-content/uploads/2022/12/CELEX_C2022_446_06_IT_TXT.pdf",
+        "page": 2,
+        "role": "allegato collegato",
+        "documentMethod": "testo",
+        "sha256": "ca30045f35f357a4235e93178a702285c32986e155d4195068a94e6b81944171"
+      }
+    ]
+  },
+  {
+    "id": 32,
+    "title": "Presentazione progetti a Enel Cuore",
+    "funder": "Enel Cuore",
+    "official": "",
+    "url": "https://infobandi.csvnet.it/home/bandi-attivi/?sf_paged=4",
+    "funding": "Importo non documentato nella scheda disponibile",
+    "documents": [],
+    "fields": {},
+    "candidates": []
+  },
+  {
+    "id": 33,
+    "title": "Cofinanziamento infrastrutturazione sociale Mezzogiorno",
+    "funder": "Fondazione CON IL SUD",
+    "official": "https://www.fondazioneconilsud.it/bandi/iniziative-in-cofinanziamento/",
+    "url": "https://infobandi.csvnet.it/home/bandi-attivi/?sf_paged=4",
+    "funding": "Importo non documentato nella scheda disponibile",
+    "documents": [
+      "https://www.fondazioneconilsud.it/bandi/iniziative-in-cofinanziamento/"
+    ],
+    "fields": {},
+    "candidates": []
+  },
+  {
+    "id": 34,
+    "title": "Contributi educazione e lavoro",
+    "funder": "Fondazione San Zeno",
+    "official": "",
+    "url": "https://infobandi.csvnet.it/home/bandi-attivi/?sf_paged=4",
+    "funding": "Importo non documentato nella scheda disponibile",
+    "documents": [
+      "https://infobandi.csvnet.it/contributi-negli-ambiti-educazione-e-lavoro/"
+    ],
+    "fields": {},
+    "candidates": []
+  },
+  {
+    "id": 35,
+    "title": "MicroProgetti di sviluppo",
+    "funder": "Caritas Italiana",
+    "official": "https://www.caritas.it/microprogetti-di-sviluppo/",
+    "url": "https://infobandi.csvnet.it/home/bandi-attivi/?sf_paged=4",
+    "funding": "Fino a €5.000 (dato di archivio)",
+    "documents": [
+      "https://www.caritas.it/microprogetti-di-sviluppo/",
+      "https://www.caritas.it/wp-content/uploads/sites/2/2025/12/ENG_Guidelines.pdf"
+    ],
+    "fields": {
+      "max": "€ 5.000"
+    },
+    "candidates": [
+      {
+        "field": "max",
+        "value": "€ 5.000",
+        "quote": "150 paesi, con un investimento complessivo che supera i 40 milioni di euro. COME | Attraverso un contributo massimo di 5.000 euro , Caritas Italiana innesca un processo di auto sviluppo umano e sociale della comunità che chiede a",
+        "kind": "money",
+        "method": "importo prima del contesto",
+        "url": "https://www.caritas.it/microprogetti-di-sviluppo/",
+        "page": null,
+        "role": "riferimento ufficiale riportato",
+        "documentMethod": "HTML",
+        "sha256": "51b38411ab52351efbefc252c98d7e3603cc00bb1c805fc281938176f60c4ddd"
+      },
+      {
+        "field": "unclassified",
+        "value": "€ 5.000",
+        "quote": "to be community based; ➢ to be sustainable; ➢ to valorize local human and material resources. Requested funding Maximum € 5.000,00= for each MP Eligible Organizations The local Churches through their charitable bodies: parishes, a",
+        "kind": "money",
+        "method": "importo prima del contesto",
+        "url": "https://www.caritas.it/wp-content/uploads/sites/2/2025/12/ENG_Guidelines.pdf",
+        "page": 1,
+        "role": "allegato collegato",
+        "documentMethod": "testo",
+        "sha256": "c6e09713ec9b191c366c155a399dbe34ab0d5b1ff3fd03f64c515374f503f25c"
+      },
+      {
+        "field": "unclassified",
+        "value": "40%",
+        "quote": "re incurred prior to approval of the MP. The items detailed below can be funded in limited percentage and not more than 40% compared to the cost of the project: ➢ Purchase of small means of transport (except cars). ➢ Requal",
+        "kind": "percent",
+        "method": "importo prima del contesto",
+        "url": "https://www.caritas.it/wp-content/uploads/sites/2/2025/12/ENG_Guidelines.pdf",
+        "page": 2,
+        "role": "allegato collegato",
+        "documentMethod": "testo",
+        "sha256": "c6e09713ec9b191c366c155a399dbe34ab0d5b1ff3fd03f64c515374f503f25c"
+      }
+    ]
+  },
+  {
+    "id": 36,
+    "title": "Sportello della solidarietà",
+    "funder": "Fondazione Terzo Pilastro",
+    "official": "",
+    "url": "https://infobandi.csvnet.it/home/bandi-attivi/?sf_paged=4",
+    "funding": "Importo non documentato nella scheda disponibile",
+    "documents": [],
+    "fields": {},
+    "candidates": []
+  },
+  {
+    "id": 37,
+    "title": "Contributi Reale Foundation",
+    "funder": "Reale Foundation",
+    "official": "",
+    "url": "https://infobandi.csvnet.it/home/bandi-attivi/?sf_paged=4",
+    "funding": "Importo non documentato nella scheda disponibile",
+    "documents": [],
+    "fields": {},
+    "candidates": []
+  },
+  {
+    "id": 38,
+    "title": "Internet Freedom Fund",
+    "funder": "Open Technology Fund",
+    "official": "https://www.opentech.fund/funds/internet-freedom-fund/",
+    "url": "https://infobandi.csvnet.it/home/bandi-attivi/?sf_paged=4",
+    "funding": "Importo non documentato nella scheda disponibile",
+    "documents": [
+      "https://www.opentech.fund/funds/internet-freedom-fund/"
+    ],
+    "fields": {},
+    "candidates": []
+  },
+  {
+    "id": 39,
+    "title": "Peace First Challenge",
+    "funder": "Peace First",
+    "official": "",
+    "url": "https://infobandi.csvnet.it/home/bandi-attivi/?sf_paged=4",
+    "funding": "Importo non documentato nella scheda disponibile",
+    "documents": [],
+    "fields": {},
+    "candidates": []
+  },
+  {
+    "id": 40,
+    "title": "A Grant Everyday",
+    "funder": "Pollination Project",
+    "official": "",
+    "url": "https://infobandi.csvnet.it/home/bandi-attivi/?sf_paged=4",
+    "funding": "Importo non documentato nella scheda disponibile",
+    "documents": [],
+    "fields": {},
+    "candidates": []
+  },
+  {
+    "id": 41,
+    "title": "Erasmus+ 2027 – partenariati su piccola scala",
+    "funder": "Erasmus+",
+    "official": "https://erasmus-plus.ec.europa.eu/programme-guide/part-b/key-action-2/small-scale-partnerships",
+    "url": "https://erasmus-plus.ec.europa.eu/programme-guide/part-b/key-action-2/small-scale-partnerships",
+    "funding": "Importo non documentato nella scheda disponibile",
+    "documents": [
+      "https://erasmus-plus.ec.europa.eu/programme-guide/part-b/key-action-2/small-scale-partnerships"
+    ],
+    "fields": {},
+    "candidates": [
+      {
+        "field": "unclassified",
+        "value": "70%",
+        "quote": "sidered for funding, proposals must score at least 60 points out of 100 in total. Furthermore, they must score at least 70% of the maximum points for the criterion “relevance” (i.e. a minimum 21 points) and at least 50% of",
+        "kind": "percent",
+        "method": "importo prima del contesto",
+        "url": "https://erasmus-plus.ec.europa.eu/programme-guide/part-b/key-action-2/small-scale-partnerships",
+        "page": null,
+        "role": "riferimento ufficiale riportato",
+        "documentMethod": "HTML",
+        "sha256": "a7e8cda2351fa3b1eff1b08988a17fb47e94ca38fdc43b15b58f85527a16e6a3"
+      },
+      {
+        "field": "unclassified",
+        "value": "50%",
+        "quote": "hey must score at least 70% of the maximum points for the criterion “relevance” (i.e. a minimum 21 points) and at least 50% of the maximum points for the rest of the award criteria mentioned above (i.e. a minimum 10 points",
+        "kind": "percent",
+        "method": "importo prima del contesto",
+        "url": "https://erasmus-plus.ec.europa.eu/programme-guide/part-b/key-action-2/small-scale-partnerships",
+        "page": null,
+        "role": "riferimento ufficiale riportato",
+        "documentMethod": "HTML",
+        "sha256": "a7e8cda2351fa3b1eff1b08988a17fb47e94ca38fdc43b15b58f85527a16e6a3"
+      },
+      {
+        "field": "unclassified",
+        "value": "€ 30.000",
+        "quote": "levance of the project\", followed by “impact”. What are the funding rules? There are two pre-defined lump sums grants : EUR 30 000 and EUR 60 000. Applicants will choose between the 2 pre-defined amounts according to the activitie",
+        "kind": "money",
+        "method": "importo prima del contesto",
+        "url": "https://erasmus-plus.ec.europa.eu/programme-guide/part-b/key-action-2/small-scale-partnerships",
+        "page": null,
+        "role": "riferimento ufficiale riportato",
+        "documentMethod": "HTML",
+        "sha256": "a7e8cda2351fa3b1eff1b08988a17fb47e94ca38fdc43b15b58f85527a16e6a3"
+      }
+    ]
+  },
+  {
+    "id": 42,
+    "title": "Erasmus+ 2027 – partenariati di cooperazione",
+    "funder": "Erasmus+",
+    "official": "https://erasmus-plus.ec.europa.eu/programme-guide/part-b/key-action-2/cooperation-partnerships",
+    "url": "https://erasmus-plus.ec.europa.eu/programme-guide/part-b/key-action-2/cooperation-partnerships",
+    "funding": "Importo non documentato nella scheda disponibile",
+    "documents": [
+      "https://erasmus-plus.ec.europa.eu/programme-guide/part-b/key-action-2/cooperation-partnerships"
+    ],
+    "fields": {},
+    "candidates": [
+      {
+        "field": "unclassified",
+        "value": "70%",
+        "quote": "sidered for funding, proposals must score at least 70 points out of 100 in total. Furthermore, they must score at least 70% of the maximum points for the criterion “relevance” (i.e. a minimum 18 points) and at least 50% of",
+        "kind": "percent",
+        "method": "importo prima del contesto",
+        "url": "https://erasmus-plus.ec.europa.eu/programme-guide/part-b/key-action-2/cooperation-partnerships",
+        "page": null,
+        "role": "riferimento ufficiale riportato",
+        "documentMethod": "HTML",
+        "sha256": "4e90f6c6732c27ac81cf1b95937293e912a7a782b5da27dd47eff3b4faa5eb6f"
+      },
+      {
+        "field": "unclassified",
+        "value": "50%",
+        "quote": "hey must score at least 70% of the maximum points for the criterion “relevance” (i.e. a minimum 18 points) and at least 50% of the maximum points for the rest of the award criteria mentioned above (i.e. a minimum 13 points",
+        "kind": "percent",
+        "method": "importo prima del contesto",
+        "url": "https://erasmus-plus.ec.europa.eu/programme-guide/part-b/key-action-2/cooperation-partnerships",
+        "page": null,
+        "role": "riferimento ufficiale riportato",
+        "documentMethod": "HTML",
+        "sha256": "4e90f6c6732c27ac81cf1b95937293e912a7a782b5da27dd47eff3b4faa5eb6f"
+      },
+      {
+        "field": "unclassified",
+        "value": "€ 120.000",
+        "quote": "rules? There are three pre-defined lump sums grants available, corresponding to the total grant amount for the project: EUR 120 000, EUR 250 000 and EUR 400 000. Applicants will choose between the 3 pre-defined amounts according to",
+        "kind": "money",
+        "method": "importo prima del contesto",
+        "url": "https://erasmus-plus.ec.europa.eu/programme-guide/part-b/key-action-2/cooperation-partnerships",
+        "page": null,
+        "role": "riferimento ufficiale riportato",
+        "documentMethod": "HTML",
+        "sha256": "4e90f6c6732c27ac81cf1b95937293e912a7a782b5da27dd47eff3b4faa5eb6f"
+      }
+    ]
+  },
+  {
+    "id": 43,
+    "title": "Corpo europeo di solidarietà – progetti di solidarietà",
+    "funder": "Corpo europeo di solidarietà",
+    "official": "https://agenziagioventu.gov.it/new-presenta-un-progetto/",
+    "url": "https://youth.europa.eu/solidarity/organisations/calls-for-proposals_en/",
+    "funding": "Importo non documentato nella scheda disponibile",
+    "documents": [
+      "https://agenziagioventu.gov.it/new-presenta-un-progetto/",
+      "https://youth.europa.eu/solidarity/organisations/calls-for-proposals_en/",
+      "https://agenziagioventu.gov.it/wp-content/uploads/2022/02/Call-2022-Solidarity-projects-ESC30-SOL-applications-sample_watermark.pdf",
+      "https://agenziagioventu.gov.it/wp-content/uploads/2022/02/Call-2022-Volunteering-projects-ESC51-VTJ-applications-sample_watermark.pdf",
+      "https://agenziagioventu.gov.it/wp-content/uploads/2023/12/OJ_C_202301263_IT_TXT.pdf",
+      "https://agenziagioventu.gov.it/wp-content/uploads/2022/12/CELEX_C2022_446_06_IT_TXT.pdf"
+    ],
+    "fields": {},
+    "candidates": [
+      {
+        "field": "unclassified",
+        "value": "€ 145.000.000",
+        "quote": "ta dei progetti La dotazione di bilancio complessiva stanziata per il presente invito a presentare proposte è stimata a 145 000 000 EUR. La dotazione di bilancio complessiva stanziata per l'invito a presentare proposte nonché la sua ri",
+        "kind": "money",
+        "method": "importo prima del contesto",
+        "url": "https://agenziagioventu.gov.it/wp-content/uploads/2023/12/OJ_C_202301263_IT_TXT.pdf",
+        "page": 1,
+        "role": "allegato collegato",
+        "documentMethod": "testo",
+        "sha256": "e3f366fd387fe77973dd544803f3c9dfe96cb0308c00420ecab27a73cae6f9c1"
+      },
+      {
+        "field": "unclassified",
+        "value": "€ 142.200.000",
+        "quote": "ta dei progetti La dotazione di bilancio complessiva stanziata per il presente invito a presentare proposte è stimata a 142 200 000EUR. La dotazione di bilancio complessiva stanziata per l'invito a presentare proposte nonché la sua ri",
+        "kind": "money",
+        "method": "importo prima del contesto",
+        "url": "https://agenziagioventu.gov.it/wp-content/uploads/2022/12/CELEX_C2022_446_06_IT_TXT.pdf",
+        "page": 2,
+        "role": "allegato collegato",
+        "documentMethod": "testo",
+        "sha256": "ca30045f35f357a4235e93178a702285c32986e155d4195068a94e6b81944171"
+      }
+    ]
+  },
+  {
+    "id": 44,
+    "title": "Corpo europeo di solidarietà – progetti di volontariato",
+    "funder": "Corpo europeo di solidarietà",
+    "official": "https://agenziagioventu.gov.it/new-presenta-un-progetto/",
+    "url": "https://youth.europa.eu/solidarity/organisations/calls-for-proposals_en/",
+    "funding": "Importo non documentato nella scheda disponibile",
+    "documents": [
+      "https://agenziagioventu.gov.it/new-presenta-un-progetto/",
+      "https://youth.europa.eu/solidarity/organisations/calls-for-proposals_en/",
+      "https://agenziagioventu.gov.it/wp-content/uploads/2022/02/Call-2022-Solidarity-projects-ESC30-SOL-applications-sample_watermark.pdf",
+      "https://agenziagioventu.gov.it/wp-content/uploads/2022/02/Call-2022-Volunteering-projects-ESC51-VTJ-applications-sample_watermark.pdf",
+      "https://agenziagioventu.gov.it/wp-content/uploads/2023/12/OJ_C_202301263_IT_TXT.pdf",
+      "https://agenziagioventu.gov.it/wp-content/uploads/2022/12/CELEX_C2022_446_06_IT_TXT.pdf"
+    ],
+    "fields": {},
+    "candidates": [
+      {
+        "field": "unclassified",
+        "value": "€ 145.000.000",
+        "quote": "ta dei progetti La dotazione di bilancio complessiva stanziata per il presente invito a presentare proposte è stimata a 145 000 000 EUR. La dotazione di bilancio complessiva stanziata per l'invito a presentare proposte nonché la sua ri",
+        "kind": "money",
+        "method": "importo prima del contesto",
+        "url": "https://agenziagioventu.gov.it/wp-content/uploads/2023/12/OJ_C_202301263_IT_TXT.pdf",
+        "page": 1,
+        "role": "allegato collegato",
+        "documentMethod": "testo",
+        "sha256": "e3f366fd387fe77973dd544803f3c9dfe96cb0308c00420ecab27a73cae6f9c1"
+      },
+      {
+        "field": "unclassified",
+        "value": "€ 142.200.000",
+        "quote": "ta dei progetti La dotazione di bilancio complessiva stanziata per il presente invito a presentare proposte è stimata a 142 200 000EUR. La dotazione di bilancio complessiva stanziata per l'invito a presentare proposte nonché la sua ri",
+        "kind": "money",
+        "method": "importo prima del contesto",
+        "url": "https://agenziagioventu.gov.it/wp-content/uploads/2022/12/CELEX_C2022_446_06_IT_TXT.pdf",
+        "page": 2,
+        "role": "allegato collegato",
+        "documentMethod": "testo",
+        "sha256": "ca30045f35f357a4235e93178a702285c32986e155d4195068a94e6b81944171"
+      }
+    ]
+  },
+  {
+    "id": 45,
+    "title": "Corpo europeo di solidarietà – squadre in aree prioritarie",
+    "funder": "Corpo europeo di solidarietà",
+    "official": "https://youth.europa.eu/solidarity/organisations/calls-for-proposals_en/",
+    "url": "https://youth.europa.eu/solidarity/organisations/calls-for-proposals_en/",
+    "funding": "Importo non documentato nella scheda disponibile",
+    "documents": [
+      "https://youth.europa.eu/solidarity/organisations/calls-for-proposals_en/",
+      "https://youth.europa.eu/sites/default/files/inline-files/Call-2026-Quality-label-decentralised-ESC50-QLA_watermark.pdf",
+      "https://youth.europa.eu/sites/default/files/inline-files/ESC51-VTJ-5B8C2150_watermark.pdf",
+      "https://youth.europa.eu/sites/default/files/inline-files/ESC30-SOL-236FC38A_watermark.pdf"
+    ],
+    "fields": {},
+    "candidates": [
+      {
+        "field": "unclassified",
+        "value": "50%",
+        "quote": "partner are not established in Russia nor are any of our proprietary rights directly or indirectly owned for more than 50% by a legal person, entity or body established in Russia and therefore NOT subject to EU restrictive",
+        "kind": "percent",
+        "method": "importo prima del contesto",
+        "url": "https://youth.europa.eu/sites/default/files/inline-files/Call-2026-Quality-label-decentralised-ESC50-QLA_watermark.pdf",
+        "page": 7,
+        "role": "allegato collegato",
+        "documentMethod": "testo",
+        "sha256": "04ba4e97db23b470bea537bbe6df99163147cc16d3772eacd2d8ebb81a5a216f"
+      },
+      {
+        "field": "unclassified",
+        "value": "50%",
+        "quote": "or any of the proprietary rights of my organisation or project partners are directly or indirectly owned for more than 50 % by a legal person, entity or body established in Russia and therefore I/my organization/project par",
+        "kind": "percent",
+        "method": "importo prima del contesto",
+        "url": "https://youth.europa.eu/sites/default/files/inline-files/Call-2026-Quality-label-decentralised-ESC50-QLA_watermark.pdf",
+        "page": 7,
+        "role": "allegato collegato",
+        "documentMethod": "testo",
+        "sha256": "04ba4e97db23b470bea537bbe6df99163147cc16d3772eacd2d8ebb81a5a216f"
+      },
+      {
+        "field": "unclassified",
+        "value": "50%",
+        "quote": "artner are not established in Russia nor are any of our proprietary rights directly or indirectly o owned for more than 50% by a legal person, entity or body established in tRiussia and therefore NOT subject to EU a restric",
+        "kind": "percent",
+        "method": "importo prima del contesto",
+        "url": "https://youth.europa.eu/sites/default/files/inline-files/ESC51-VTJ-5B8C2150_watermark.pdf",
+        "page": 10,
+        "role": "allegato collegato",
+        "documentMethod": "testo",
+        "sha256": "649866ce1a1e5182c0c9341bac8deb865fb8c512de7e6c987b143e23baf8dd3e"
+      }
+    ]
+  },
+  {
+    "id": 46,
+    "title": "Cultura nei piccoli comuni – Edizione 2",
+    "funder": "Ministero della Cultura",
+    "official": "https://pianoolivetti.cultura.gov.it/news/apertura-band-cultura-nei-piccoli-comuni-seconda-edizione",
+    "url": "https://pianoolivetti.cultura.gov.it/news/apertura-band-cultura-nei-piccoli-comuni-seconda-edizione",
+    "funding": "Dotazione €1.445.162; contributo massimo €130.000 secondo il report. Cofinanziamento da verificare.",
+    "documents": [],
+    "fields": {
+      "co": "20%"
+    },
+    "candidates": []
+  },
+  {
+    "id": 47,
+    "title": "Erasmus+ 2027 – KA152 Scambi di giovani",
+    "funder": "Erasmus+",
+    "official": "https://erasmus-plus.ec.europa.eu/programme-guide/part-b/key-action-1/youth-exchanges",
+    "url": "https://erasmus-plus.ec.europa.eu/programme-guide/part-b/key-action-1/youth-exchanges",
+    "funding": "Importi da verificare nella guida ufficiale",
+    "documents": [
+      "https://erasmus-plus.ec.europa.eu/programme-guide/part-b/key-action-1/youth-exchanges"
+    ],
+    "fields": {},
+    "candidates": [
+      {
+        "field": "unclassified",
+        "value": "€ 125",
+        "quote": "participants. Group leaders, facilitators and accompanying persons are not eligible for organisational support. Amount 125 EUR per participant in a Youth Exchange Budget category - Travel Eligible costs and applicable rules Co",
+        "kind": "money",
+        "method": "importo prima del contesto",
+        "url": "https://erasmus-plus.ec.europa.eu/programme-guide/part-b/key-action-1/youth-exchanges",
+        "page": null,
+        "role": "riferimento ufficiale riportato",
+        "documentMethod": "HTML",
+        "sha256": "64b67f3356207eba27dcbcfb4a4a69433a359285ccf4273a89112614364ab436"
+      },
+      {
+        "field": "unclassified",
+        "value": "€ 56",
+        "quote": "hoose the distance band corresponding to the total 10 . Amount Travel distance Green travel Non-Green travel 10 – 99 km 56 EUR 28 EUR 100 – 499 km 285 EUR 211 EUR 500 – 1999 km 417 EUR 309 EUR 2000 – 2999 km 535 EUR 395 EUR 30",
+        "kind": "money",
+        "method": "importo prima del contesto",
+        "url": "https://erasmus-plus.ec.europa.eu/programme-guide/part-b/key-action-1/youth-exchanges",
+        "page": null,
+        "role": "riferimento ufficiale riportato",
+        "documentMethod": "HTML",
+        "sha256": "64b67f3356207eba27dcbcfb4a4a69433a359285ccf4273a89112614364ab436"
+      },
+      {
+        "field": "unclassified",
+        "value": "€ 28",
+        "quote": "he distance band corresponding to the total 10 . Amount Travel distance Green travel Non-Green travel 10 – 99 km 56 EUR 28 EUR 100 – 499 km 285 EUR 211 EUR 500 – 1999 km 417 EUR 309 EUR 2000 – 2999 km 535 EUR 395 EUR 3000 – 39",
+        "kind": "money",
+        "method": "importo prima del contesto",
+        "url": "https://erasmus-plus.ec.europa.eu/programme-guide/part-b/key-action-1/youth-exchanges",
+        "page": null,
+        "role": "riferimento ufficiale riportato",
+        "documentMethod": "HTML",
+        "sha256": "64b67f3356207eba27dcbcfb4a4a69433a359285ccf4273a89112614364ab436"
+      }
+    ]
+  },
+  {
+    "id": 48,
+    "title": "Erasmus+ 2027 – KA153 Mobilità animatori socioeducativi",
+    "funder": "Erasmus+",
+    "official": "https://erasmus-plus.ec.europa.eu/programme-guide/part-b/key-action-1/mobility-youth-workers",
+    "url": "https://erasmus-plus.ec.europa.eu/programme-guide/part-b/key-action-1/mobility-youth-workers",
+    "funding": "Importi da verificare nella guida ufficiale",
+    "documents": [
+      "https://erasmus-plus.ec.europa.eu/programme-guide/part-b/key-action-1/mobility-youth-workers"
+    ],
+    "fields": {},
+    "candidates": [
+      {
+        "field": "unclassified",
+        "value": "€ 125",
+        "quote": "er of participants. Accompanying persons, trainers and facilitators are not eligible for organisational support. Amount 125 EUR per participant in a Professional Development Activity. Budget category - Travel Eligible costs and",
+        "kind": "money",
+        "method": "importo prima del contesto",
+        "url": "https://erasmus-plus.ec.europa.eu/programme-guide/part-b/key-action-1/mobility-youth-workers",
+        "page": null,
+        "role": "riferimento ufficiale riportato",
+        "documentMethod": "HTML",
+        "sha256": "8710b214e226769df9a13e84ad730030f1d188f5f5e601652792665a16536f0c"
+      },
+      {
+        "field": "unclassified",
+        "value": "€ 56",
+        "quote": "choose the distance band corresponding to the total. 9 Amount Travel distance Green travel Non-Green travel 10 – 99 km 56 EUR 28 EUR 100 – 499 km 285 EUR 211 EUR 500 – 1999 km 417 EUR 309 EUR 2000 – 2999 km 535 EUR 395 EUR 30",
+        "kind": "money",
+        "method": "importo prima del contesto",
+        "url": "https://erasmus-plus.ec.europa.eu/programme-guide/part-b/key-action-1/mobility-youth-workers",
+        "page": null,
+        "role": "riferimento ufficiale riportato",
+        "documentMethod": "HTML",
+        "sha256": "8710b214e226769df9a13e84ad730030f1d188f5f5e601652792665a16536f0c"
+      },
+      {
+        "field": "unclassified",
+        "value": "€ 28",
+        "quote": "the distance band corresponding to the total. 9 Amount Travel distance Green travel Non-Green travel 10 – 99 km 56 EUR 28 EUR 100 – 499 km 285 EUR 211 EUR 500 – 1999 km 417 EUR 309 EUR 2000 – 2999 km 535 EUR 395 EUR 3000 – 39",
+        "kind": "money",
+        "method": "importo prima del contesto",
+        "url": "https://erasmus-plus.ec.europa.eu/programme-guide/part-b/key-action-1/mobility-youth-workers",
+        "page": null,
+        "role": "riferimento ufficiale riportato",
+        "documentMethod": "HTML",
+        "sha256": "8710b214e226769df9a13e84ad730030f1d188f5f5e601652792665a16536f0c"
+      }
+    ]
+  },
+  {
+    "id": 49,
+    "title": "Erasmus+ 2027 – KA154 Partecipazione dei giovani",
+    "funder": "Erasmus+",
+    "official": "https://erasmus-plus.ec.europa.eu/programme-guide/part-b/key-action-1/youth-participation",
+    "url": "https://erasmus-plus.ec.europa.eu/programme-guide/part-b/key-action-1/youth-participation",
+    "funding": "Importi da verificare nella guida ufficiale",
+    "documents": [
+      "https://erasmus-plus.ec.europa.eu/programme-guide/part-b/key-action-1/youth-participation"
+    ],
+    "fields": {
+      "max": "€ 60.000"
+    },
+    "candidates": [
+      {
+        "field": "max",
+        "value": "€ 60.000",
+        "quote": "cording to the following funding rules (in euro): Maximum grant awarded per project for Youth participation activities: 60.000 EUR 10 Budget category - Project management Eligible costs and applicable rules Costs linked to the man",
+        "kind": "money",
+        "method": "importo prima del contesto",
+        "url": "https://erasmus-plus.ec.europa.eu/programme-guide/part-b/key-action-1/youth-participation",
+        "page": null,
+        "role": "riferimento ufficiale riportato",
+        "documentMethod": "HTML",
+        "sha256": "35033c923b1e5458a913d005bc9d1f3afe27f652f9b7fa12a97a2d2453df6736"
+      },
+      {
+        "field": "unclassified",
+        "value": "€ 500",
+        "quote": "p). Financing mechanism : contribution to unit costs. Rule of allocation : based on the duration of the project. Amount EUR 500 per month Budget category - Coaching costs Eligible costs and applicable rules Costs linked to the",
+        "kind": "money",
+        "method": "importo prima del contesto",
+        "url": "https://erasmus-plus.ec.europa.eu/programme-guide/part-b/key-action-1/youth-participation",
+        "page": null,
+        "role": "riferimento ufficiale riportato",
+        "documentMethod": "HTML",
+        "sha256": "35033c923b1e5458a913d005bc9d1f3afe27f652f9b7fa12a97a2d2453df6736"
+      },
+      {
+        "field": "unclassified",
+        "value": "100%",
+        "quote": "costs. Rule of allocation : the request must be justified by the applicant and approved by the National Agency. Amount 100% of eligible costs Budget category - Exceptional costs Eligible costs and applicable rules Costs for",
+        "kind": "percent",
+        "method": "importo prima del contesto",
+        "url": "https://erasmus-plus.ec.europa.eu/programme-guide/part-b/key-action-1/youth-participation",
+        "page": null,
+        "role": "riferimento ufficiale riportato",
+        "documentMethod": "HTML",
+        "sha256": "35033c923b1e5458a913d005bc9d1f3afe27f652f9b7fa12a97a2d2453df6736"
+      }
+    ]
+  },
+  {
+    "id": 50,
+    "title": "Erasmus+ 2027 – DiscoverEU Inclusione",
+    "funder": "Erasmus+",
+    "official": "https://erasmus-plus.ec.europa.eu/programme-guide/part-b/key-action-1/discovereu",
+    "url": "https://erasmus-plus.ec.europa.eu/programme-guide/part-b/key-action-1/discovereu",
+    "funding": "Importi da verificare nella guida ufficiale",
+    "documents": [
+      "https://erasmus-plus.ec.europa.eu/programme-guide/part-b/key-action-1/discovereu"
+    ],
+    "fields": {},
+    "candidates": [
+      {
+        "field": "unclassified",
+        "value": "€ 56",
+        "quote": "tribution for use of other means of transport where applicable Travel distance Green travel Non-Green travel 10 – 99 km 56 EUR 28 EUR 100 – 499 km 285 EUR 211 EUR 500 – 1999 km 417 EUR 309 EUR 2000 – 2999 km 535 EUR 395 EUR 30",
+        "kind": "money",
+        "method": "importo prima del contesto",
+        "url": "https://erasmus-plus.ec.europa.eu/programme-guide/part-b/key-action-1/discovereu",
+        "page": null,
+        "role": "riferimento ufficiale riportato",
+        "documentMethod": "HTML",
+        "sha256": "674f2698de8344be38344da0dcdfa59e13f46a89fa8b110a60504cdc96046184"
+      },
+      {
+        "field": "unclassified",
+        "value": "€ 28",
+        "quote": "on for use of other means of transport where applicable Travel distance Green travel Non-Green travel 10 – 99 km 56 EUR 28 EUR 100 – 499 km 285 EUR 211 EUR 500 – 1999 km 417 EUR 309 EUR 2000 – 2999 km 535 EUR 395 EUR 3000 – 39",
+        "kind": "money",
+        "method": "importo prima del contesto",
+        "url": "https://erasmus-plus.ec.europa.eu/programme-guide/part-b/key-action-1/discovereu",
+        "page": null,
+        "role": "riferimento ufficiale riportato",
+        "documentMethod": "HTML",
+        "sha256": "674f2698de8344be38344da0dcdfa59e13f46a89fa8b110a60504cdc96046184"
+      },
+      {
+        "field": "unclassified",
+        "value": "€ 285",
+        "quote": "means of transport where applicable Travel distance Green travel Non-Green travel 10 – 99 km 56 EUR 28 EUR 100 – 499 km 285 EUR 211 EUR 500 – 1999 km 417 EUR 309 EUR 2000 – 2999 km 535 EUR 395 EUR 3000 – 3999 km 785 EUR 580 EUR",
+        "kind": "money",
+        "method": "importo prima del contesto",
+        "url": "https://erasmus-plus.ec.europa.eu/programme-guide/part-b/key-action-1/discovereu",
+        "page": null,
+        "role": "riferimento ufficiale riportato",
+        "documentMethod": "HTML",
+        "sha256": "674f2698de8344be38344da0dcdfa59e13f46a89fa8b110a60504cdc96046184"
+      }
+    ]
+  },
+  {
+    "id": 51,
+    "title": "Autismo – Progetti di presa in carico per giovani e adulti",
+    "funder": "Regione Campania",
+    "official": "",
+    "url": "https://monitoraggiocdv.progetti.campania.it/bandi",
+    "funding": "€16 milioni PR FSE+ e €2,8 milioni Fondo unico disabilità; contributo per progetto e cofinanziamento non accertati.",
+    "documents": [
+      "https://monitoraggiocdv.progetti.campania.it/atti-cdv/339076"
+    ],
+    "fields": {},
+    "candidates": [
+      {
+        "field": "unclassified",
+        "value": "€ 1.438.496.089",
+        "quote": "re della crescita e dell'occupazione\" per la Regione Campania in Italia CCI 2021IT05SFPR003, del valore complessivo di € 1.438.496.089,00 di cui € 1.006.947.262,00 in quota UE; e. con DGR n. 629 del 29 novembre 2022 è stato istituito i",
+        "kind": "money",
+        "method": "importo prima del contesto",
+        "url": "https://monitoraggiocdv.progetti.campania.it/atti-cdv/339076",
+        "page": null,
+        "role": "riferimento candidato da ricerca titolo",
+        "documentMethod": "HTML",
+        "sha256": "99a5f7e3436aad72c2c25d3ed40c6107db501b13fc8d08c067ee11ea8a47a7af"
+      },
+      {
+        "field": "unclassified",
+        "value": "€ 1.006.947.262",
+        "quote": "ccupazione\" per la Regione Campania in Italia CCI 2021IT05SFPR003, del valore complessivo di € 1.438.496.089,00 di cui € 1.006.947.262,00 in quota UE; e. con DGR n. 629 del 29 novembre 2022 è stato istituito il Comitato di Sorveglianza",
+        "kind": "money",
+        "method": "importo prima del contesto",
+        "url": "https://monitoraggiocdv.progetti.campania.it/atti-cdv/339076",
+        "page": null,
+        "role": "riferimento candidato da ricerca titolo",
+        "documentMethod": "HTML",
+        "sha256": "99a5f7e3436aad72c2c25d3ed40c6107db501b13fc8d08c067ee11ea8a47a7af"
+      },
+      {
+        "field": "unclassified",
+        "value": "€ 16",
+        "quote": "zione 3.k.1 del PR Campania FSE+; b. la DGR sopra citata, prevede, all’Allegato B, la programmazione di risorse pari a € 16 mln per la realizzazione di interventi finalizzati a sostenere l’inclusione sociale e l’autonomia",
+        "kind": "money",
+        "method": "importo prima del contesto",
+        "url": "https://monitoraggiocdv.progetti.campania.it/atti-cdv/339076",
+        "page": null,
+        "role": "riferimento candidato da ricerca titolo",
+        "documentMethod": "HTML",
+        "sha256": "99a5f7e3436aad72c2c25d3ed40c6107db501b13fc8d08c067ee11ea8a47a7af"
+      }
+    ]
+  },
+  {
+    "id": 52,
+    "title": "RiGenerazioni – Fase 3",
+    "funder": "Sport e Salute / Politiche Giovanili",
+    "official": "https://bandi.sportesalute.eu/bandi/6ac4fb40dc055c152ef00b7c",
+    "url": "https://bandi.sportesalute.eu/bandi/6ac4fb40dc055c152ef00b7c",
+    "funding": "Dotazione €25 milioni; importi per progetto e cofinanziamento da verificare.",
+    "documents": [
+      "https://bandi.sportesalute.eu/bandi/6ac4fb40dc055c152ef00b7c"
+    ],
+    "fields": {},
+    "candidates": [
+      {
+        "field": "unclassified",
+        "value": "5%",
+        "quote": "so, art. 5; Linee guida, par. 1) Quali limiti di spesa vanno rispettati? Gli arredi possono rappresentare al massimo il 5% della macrocategoria Beni e servizi; l’adeguamento dei locali al massimo il 10% della medesima macr",
+        "kind": "percent",
+        "method": "importo prima del contesto",
+        "url": "https://bandi.sportesalute.eu/bandi/6ac4fb40dc055c152ef00b7c",
+        "page": null,
+        "role": "riferimento ufficiale riportato",
+        "documentMethod": "HTML",
+        "sha256": "905510ba7503a336969aadea3d850ae516608692928e283f47e9a343c6f6bbd0"
+      },
+      {
+        "field": "unclassified",
+        "value": "10%",
+        "quote": "redi possono rappresentare al massimo il 5% della macrocategoria Beni e servizi; l’adeguamento dei locali al massimo il 10% della medesima macrocategoria; le Spese generali al massimo il 5% della somma delle spese dirette p",
+        "kind": "percent",
+        "method": "importo prima del contesto",
+        "url": "https://bandi.sportesalute.eu/bandi/6ac4fb40dc055c152ef00b7c",
+        "page": null,
+        "role": "riferimento ufficiale riportato",
+        "documentMethod": "HTML",
+        "sha256": "905510ba7503a336969aadea3d850ae516608692928e283f47e9a343c6f6bbd0"
+      },
+      {
+        "field": "unclassified",
+        "value": "5%",
+        "quote": "ni e servizi; l’adeguamento dei locali al massimo il 10% della medesima macrocategoria; le Spese generali al massimo il 5% della somma delle spese dirette per Risorse umane e Beni e servizi. (Avviso, art. 5; Linee guida, p",
+        "kind": "percent",
+        "method": "importo prima del contesto",
+        "url": "https://bandi.sportesalute.eu/bandi/6ac4fb40dc055c152ef00b7c",
+        "page": null,
+        "role": "riferimento ufficiale riportato",
+        "documentMethod": "HTML",
+        "sha256": "905510ba7503a336969aadea3d850ae516608692928e283f47e9a343c6f6bbd0"
+      }
+    ]
+  },
+  {
+    "id": 53,
+    "title": "Regione Campania – Iniziative di rilevanza locale del Terzo Settore (artt. 72 e 73)",
+    "funder": "Regione Campania",
+    "official": "https://www.regione.campania.it/regione-informa/notizie/terzo-settore-richiesta-contributi-iniziative-rilevanza-locale-al-servizio-digitale",
+    "url": "https://www.regione.campania.it/regione-informa/notizie/terzo-settore-richiesta-contributi-iniziative-rilevanza-locale-al-servizio-digitale",
+    "funding": "Oltre €4,7 milioni complessivi secondo il report.",
+    "documents": [
+      "https://www.regione.campania.it/regione-informa/notizie/terzo-settore-richiesta-contributi-iniziative-rilevanza-locale-al-servizio-digitale",
+      "https://servizi-digitali.regione.campania.it/doc/TerzoSettoreV2/Nuovo%20Avviso_TerzoSettore.pdf",
+      "https://www.regione.campania.it/sites/default/files/2026-07/DECRETO_DIRIGENZIALE_STR_205_00_00_N_266_DEL_21_07_2026.pdf"
+    ],
+    "fields": {
+      "co": "20%",
+      "budget": "€ 4.772.609",
+      "procedure": "A graduatoria"
+    },
+    "candidates": [
+      {
+        "field": "unclassified",
+        "value": "80%",
+        "quote": "artenariato ed essere regolarmente iscritte al RUNTS. I finanziamenti prevedono un contributo pubblico massimo pari all’80% del costo complessivo del progetto, a fronte di un cofinanziamento a carico dei soggetti proponenti",
+        "kind": "percent",
+        "method": "importo prima del contesto",
+        "url": "https://www.regione.campania.it/regione-informa/notizie/terzo-settore-richiesta-contributi-iniziative-rilevanza-locale-al-servizio-digitale",
+        "page": null,
+        "role": "riferimento ufficiale riportato",
+        "documentMethod": "HTML",
+        "sha256": "6a3ed3f353623a96c8eed6238e7ae3d02a9552b3b20d917420d449f78559fb67"
+      },
+      {
+        "field": "co",
+        "value": "20%",
+        "quote": "0% del costo complessivo del progetto, a fronte di un cofinanziamento a carico dei soggetti proponenti non inferiore al 20%. Le risorse sono destinate alla realizzazione di due tipologie di iniziative progettuali: Progetti",
+        "kind": "percent",
+        "method": "importo prima del contesto",
+        "url": "https://www.regione.campania.it/regione-informa/notizie/terzo-settore-richiesta-contributi-iniziative-rilevanza-locale-al-servizio-digitale",
+        "page": null,
+        "role": "riferimento ufficiale riportato",
+        "documentMethod": "HTML",
+        "sha256": "6a3ed3f353623a96c8eed6238e7ae3d02a9552b3b20d917420d449f78559fb67"
+      },
+      {
+        "field": "unclassified",
+        "value": "€ 49.999",
+        "quote": "ato costituito da un soggetto capofila e da almeno 1 partner. Il costo progettuale deve essere compreso tra 25.000,00 e 49.999,00 euro. Progetti a valenza interprovinciale e/o regionale : promossi da un partenariato costituito da un s",
+        "kind": "money",
+        "method": "importo prima del contesto",
+        "url": "https://www.regione.campania.it/regione-informa/notizie/terzo-settore-richiesta-contributi-iniziative-rilevanza-locale-al-servizio-digitale",
+        "page": null,
+        "role": "riferimento ufficiale riportato",
+        "documentMethod": "HTML",
+        "sha256": "6a3ed3f353623a96c8eed6238e7ae3d02a9552b3b20d917420d449f78559fb67"
+      }
+    ]
+  },
+  {
+    "id": "auto-64ea499646dc829b5967",
+    "title": "Bando Volontariato 2026",
+    "funder": "Fondazione CON IL SUD",
+    "official": "",
+    "url": "https://fondazioneconilsud.it/bandi/bando-volontariato-2026/",
+    "funding": "Non verificato",
+    "documents": [
+      "https://fondazioneconilsud.it/bandi/bando-volontariato-2026/"
+    ],
+    "fields": {},
+    "candidates": [
+      {
+        "field": "unclassified",
+        "value": "€ 3.000.000",
+        "quote": "one del Bando dedicato al volontariato, rivolto a organizzazioni del terzo settore - in particolare odv e aps… Risorse: 3.000.000 € Scadenza: 06/05/2024 Scopri di più Scaduto",
+        "kind": "money",
+        "method": "importo prima del contesto",
+        "url": "https://fondazioneconilsud.it/bandi/bando-volontariato-2026/",
+        "page": null,
+        "role": "segnalazione",
+        "documentMethod": "HTML",
+        "sha256": "0a942cf09cee74ebedcef237d330a89e1cafc4700fd78472872ff596bf585c2a"
+      }
+    ]
+  },
+  {
+    "id": "auto-b7c1303433601022c068",
+    "title": "Bando storico-artistico e culturale",
+    "funder": "Fondazione CON IL SUD",
+    "official": "",
+    "url": "https://fondazioneconilsud.it/bandi/bando-storico-artistico-e-culturale/",
+    "funding": "Non verificato",
+    "documents": [
+      "https://fondazioneconilsud.it/bandi/bando-storico-artistico-e-culturale/"
+    ],
+    "fields": {},
+    "candidates": [
+      {
+        "field": "unclassified",
+        "value": "€ 500.000",
+        "quote": "nali – con il Terzo settore – organizzazioni non profit meridionali - per raccontare il Sud Italia attraverso… Risorse: 500.000€ Scadenza: 03/11/2025 Scopri di più Scaduto",
+        "kind": "money",
+        "method": "importo prima del contesto",
+        "url": "https://fondazioneconilsud.it/bandi/bando-storico-artistico-e-culturale/",
+        "page": null,
+        "role": "segnalazione",
+        "documentMethod": "HTML",
+        "sha256": "85e9c9cb0576f88d6454827beb76b72e40014c685262210b05ff10bb97e44089"
+      }
+    ]
+  },
+  {
+    "id": "auto-3279be71c4bf0ce89c8d",
+    "title": "Avviso per la valorizzazione della “Biblioteca multimediale Peter Mozino” di Montebello Jonico (RC)",
+    "funder": "Fondazione CON IL SUD",
+    "official": "",
+    "url": "https://fondazioneconilsud.it/bandi/avviso-per-la-valorizzazione-della-biblioteca-multimediale-peter-mozino-di-montebello-jonico-rc/",
+    "funding": "Non verificato",
+    "documents": [
+      "https://fondazioneconilsud.it/bandi/avviso-per-la-valorizzazione-della-biblioteca-multimediale-peter-mozino-di-montebello-jonico-rc/"
+    ],
+    "fields": {},
+    "candidates": [
+      {
+        "field": "unclassified",
+        "value": "€ 4.000.000",
+        "quote": "uogo in cui la cultura diventa strumento di sviluppo, coesione e inclusione sociale. Con questi obiettivi, la… Risorse: 4.000.000 € Scadenza: 18/03/2026 Scopri di più Scaduto",
+        "kind": "money",
+        "method": "importo prima del contesto",
+        "url": "https://fondazioneconilsud.it/bandi/avviso-per-la-valorizzazione-della-biblioteca-multimediale-peter-mozino-di-montebello-jonico-rc/",
+        "page": null,
+        "role": "segnalazione",
+        "documentMethod": "HTML",
+        "sha256": "86bfa4f6bb9ec3a403c7f1916ada5948541bbc6b6d24b87b157ea8abd6ec692c"
+      }
+    ]
+  },
+  {
+    "id": "auto-67c3460a5f3145e6dfba",
+    "title": "Avviso pubblico per la valorizzazione del Complesso Monumentale del San Giovanni di Catanzaro",
+    "funder": "Fondazione CON IL SUD",
+    "official": "",
+    "url": "https://fondazioneconilsud.it/bandi/avviso-pubblico-per-la-valorizzazione-del-complesso-monumentale-del-san-giovanni-di-catanzaro/",
+    "funding": "Non verificato",
+    "documents": [
+      "https://fondazioneconilsud.it/bandi/avviso-pubblico-per-la-valorizzazione-del-complesso-monumentale-del-san-giovanni-di-catanzaro/"
+    ],
+    "fields": {},
+    "candidates": [
+      {
+        "field": "unclassified",
+        "value": "€ 4.000.000",
+        "quote": "uogo in cui la cultura diventa strumento di sviluppo, coesione e inclusione sociale. Con questi obiettivi, la… Risorse: 4.000.000 € Scadenza: 18/03/2026 Scopri di più Scaduto",
+        "kind": "money",
+        "method": "importo prima del contesto",
+        "url": "https://fondazioneconilsud.it/bandi/avviso-pubblico-per-la-valorizzazione-del-complesso-monumentale-del-san-giovanni-di-catanzaro/",
+        "page": null,
+        "role": "segnalazione",
+        "documentMethod": "HTML",
+        "sha256": "87b3d1a90d97117c3c831e17e2b7f73d19a6128510044569d9ff21e6901553f9"
+      }
+    ]
+  },
+  {
+    "id": "auto-aecd83976c7751153986",
+    "title": "Bando per l’economia circolare al Sud",
+    "funder": "Fondazione CON IL SUD",
+    "official": "",
+    "url": "https://fondazioneconilsud.it/bandi/bando-per-leconomia-circolare-al-sud/",
+    "funding": "Non verificato",
+    "documents": [
+      "https://fondazioneconilsud.it/bandi/bando-per-leconomia-circolare-al-sud/"
+    ],
+    "fields": {},
+    "candidates": []
+  },
+  {
+    "id": "auto-b11196df812f85a1a6e5",
+    "title": "leggi tutti gli avvisi e bandi di Politiche giovanili",
+    "funder": "Politiche Giovanili",
+    "official": "",
+    "url": "https://www.politichegiovanili.gov.it/politiche-giovanili/avvisi-pubblici-e-progetti-di-politiche-giovanili/",
+    "funding": "Non verificato",
+    "documents": [
+      "https://www.politichegiovanili.gov.it/politiche-giovanili/avvisi-pubblici-e-progetti-di-politiche-giovanili/"
+    ],
+    "fields": {},
+    "candidates": []
+  },
+  {
+    "id": "auto-0bf6ec0389c15eb0f305",
+    "title": "Call for ideas 2026 di Fondazione Allianz Umana Mente",
+    "funder": "CSVnet",
+    "official": "",
+    "url": "https://infobandi.csvnet.it/call-for-ideas-2026-di-fondazione-allianz-umanamente/",
+    "funding": "Non verificato",
+    "documents": [
+      "https://infobandi.csvnet.it/call-for-ideas-2026-di-fondazione-allianz-umanamente/",
+      "https://umanamente.allianz.it/content/dam/onemarketing/azit/faum-it/call-for-ideas-2026/Call-for-Ideas-2026_FINAL2.pdf"
+    ],
+    "fields": {
+      "max": "€ 150.000"
+    },
+    "candidates": [
+      {
+        "field": "max",
+        "value": "€ 150.000",
+        "quote": "er e le rispettive responsabilità operative ed economiche. ENTITÀ DEL CONTRIBUTO Il contributo massimo concedibile è di 150.000 euro per progetto . MODALITÀ E PROCEDURE PER LA PRESENTAZIONE Le candidature devono essere presentate on",
+        "kind": "money",
+        "method": "importo prima del contesto",
+        "url": "https://infobandi.csvnet.it/call-for-ideas-2026-di-fondazione-allianz-umanamente/",
+        "page": null,
+        "role": "segnalazione",
+        "documentMethod": "HTML",
+        "sha256": "2d32b555ecdb8db34103a65c36ed5df243cfd8a644a9a433bd5fdd9555486b31"
+      },
+      {
+        "field": "unclassified",
+        "value": "€ 150.000",
+        "quote": "11 novembre 2026 10 dicembre 2026 ore 12.00 ore 12.00 CONTRIBUTO MASSIMO CANDIDATURE PER ENTE TERRITORIO DI RIFERIMENTO 150.000 € 1 Italia per ciascun progetto Ogni ente potrà progetti da presentare una realizzare in Italia sola",
+        "kind": "money",
+        "method": "importo prima del contesto",
+        "url": "https://umanamente.allianz.it/content/dam/onemarketing/azit/faum-it/call-for-ideas-2026/Call-for-Ideas-2026_FINAL2.pdf",
+        "page": 2,
+        "role": "riferimento candidato da ricerca titolo",
+        "documentMethod": "testo",
+        "sha256": "03d04d1962fd5b3d4a264aff2d91922630d3f12b98f6c02977f1111859daae98"
+      },
+      {
+        "field": "unclassified",
+        "value": "€ 150.000",
+        "quote": "ntribuiranno direttamente alla realizzazione degli obiettivi progettuali. Il contributo massimo concedibile sarà pari a 150.000 € per ciascun progetto. La Fondazione si riserva di finanziare un numero variabile di progetti, in fu",
+        "kind": "money",
+        "method": "importo prima del contesto",
+        "url": "https://umanamente.allianz.it/content/dam/onemarketing/azit/faum-it/call-for-ideas-2026/Call-for-Ideas-2026_FINAL2.pdf",
+        "page": 9,
+        "role": "riferimento candidato da ricerca titolo",
+        "documentMethod": "testo",
+        "sha256": "03d04d1962fd5b3d4a264aff2d91922630d3f12b98f6c02977f1111859daae98"
+      }
+    ]
+  },
+  {
+    "id": "auto-7cd6bf9b22df0c2cfb83",
+    "title": "Bando “Fabbrica – Spazi Civici per la Gioventù”",
+    "funder": "CSVnet",
+    "official": "",
+    "url": "https://infobandi.csvnet.it/bando-fabbrica-spazi-civici-per-la-gioventu/",
+    "funding": "Non verificato",
+    "documents": [
+      "https://infobandi.csvnet.it/bando-fabbrica-spazi-civici-per-la-gioventu/",
+      "https://bandi.sportesalute.eu/bandi/6a99495d253e6e2d6f8c49ed",
+      "https://www.sportesalute.eu/images/fabbrica/Fabbrica_Avviso_Pubblico.pdf"
+    ],
+    "fields": {
+      "budget": "€ 27.000.000"
+    },
+    "candidates": [
+      {
+        "field": "unclassified",
+        "value": "€ 250.000",
+        "quote": "politiche giovanili. ENTITÀ DEL CONTRIBUTO Il finanziamento richiedibile per ciascun progetto è compreso tra 150.000 e 250.000 euro . Non viene richiesto cofinanziamento. MODALITÀ E PROCEDURE PER LA PRESENTAZIONE La presentazione d",
+        "kind": "money",
+        "method": "importo prima del contesto",
+        "url": "https://infobandi.csvnet.it/bando-fabbrica-spazi-civici-per-la-gioventu/",
+        "page": null,
+        "role": "segnalazione",
+        "documentMethod": "HTML",
+        "sha256": "86d5b9519f17b86a3ec6deba6fc171ceaac2c2e78812fe0f9534a1a429597a2b"
+      },
+      {
+        "field": "unclassified",
+        "value": "€ 150.000",
+        "quote": "to del finanziamento che si può richiedere? L'importo del finanziamento richiesto deve essere compreso tra un minimo di 150.000 euro e un massimo di 250.000 euro. L'importo deve essere coerente con la durata, le attività e le risors",
+        "kind": "money",
+        "method": "importo prima del contesto",
+        "url": "https://bandi.sportesalute.eu/bandi/6a99495d253e6e2d6f8c49ed",
+        "page": null,
+        "role": "riferimento candidato da ricerca titolo",
+        "documentMethod": "HTML",
+        "sha256": "3644cee1df57e027fc078b4e41e9bc36ded78f19532174789808bdbb5af04125"
+      },
+      {
+        "field": "unclassified",
+        "value": "€ 250.000",
+        "quote": "uò richiedere? L'importo del finanziamento richiesto deve essere compreso tra un minimo di 150.000 euro e un massimo di 250.000 euro. L'importo deve essere coerente con la durata, le attività e le risorse necessarie alla realizzazio",
+        "kind": "money",
+        "method": "importo prima del contesto",
+        "url": "https://bandi.sportesalute.eu/bandi/6a99495d253e6e2d6f8c49ed",
+        "page": null,
+        "role": "riferimento candidato da ricerca titolo",
+        "documentMethod": "HTML",
+        "sha256": "3644cee1df57e027fc078b4e41e9bc36ded78f19532174789808bdbb5af04125"
+      }
+    ]
+  },
+  {
+    "id": "auto-3be6d57883ae27007f8c",
+    "title": "Bando 2027 del “Fondo Nazionale per la rievocazione storica”",
+    "funder": "CSVnet",
+    "official": "",
+    "url": "https://infobandi.csvnet.it/bando-2027-del-fondo-nazionale-per-la-rievocazione-storica/",
+    "funding": "Non verificato",
+    "documents": [
+      "https://infobandi.csvnet.it/bando-2027-del-fondo-nazionale-per-la-rievocazione-storica/",
+      "https://spettacolo.cultura.gov.it/bando-fondo-nazionale-rievocazione-storica-2027-attivazione-della-modulistica-online-per-la-presentazione-delle-domande-di-contributo/",
+      "https://spettacolo.cultura.gov.it/wp-content/uploads/2026/11/BANDO-DM-20.03.2025-n.-75_Accesso-modalita-e-criteri-attribuzione-e-erogazione-risorse-a-valere-sul-Fondo-nazionale-rievocazione-storica-signed.pdf"
+    ],
+    "fields": {},
+    "candidates": [
+      {
+        "field": "unclassified",
+        "value": "20%",
+        "quote": "2. L'importo del contributo sarà proporzionalmente ridotto in caso di scostamento dei costi a consuntivo superiore del 20 per cento rispetto al progetto presentato a preventivo. 3. Il Direttore generale Spettacolo, in presenza di u",
+        "kind": "percent",
+        "method": "importo prima del contesto",
+        "url": "https://spettacolo.cultura.gov.it/wp-content/uploads/2026/11/BANDO-DM-20.03.2025-n.-75_Accesso-modalita-e-criteri-attribuzione-e-erogazione-risorse-a-valere-sul-Fondo-nazionale-rievocazione-storica-signed.pdf",
+        "page": 5,
+        "role": "allegato collegato",
+        "documentMethod": "testo",
+        "sha256": "e1bd3209330a6c3e928e3bf9c8bf7377fd5eefba13d580e5987c3c34a187749d"
+      }
+    ]
+  },
+  {
+    "id": "auto-6c1771774cd066dcc381",
+    "title": "Bando Una mano a chi sostiene – nuova edizione 2026/27",
+    "funder": "CSVnet",
+    "official": "",
+    "url": "https://infobandi.csvnet.it/bando-una-mano-a-chi-sostiene-nuova-edizione-2026-27/",
+    "funding": "Non verificato",
+    "documents": [
+      "https://infobandi.csvnet.it/bando-una-mano-a-chi-sostiene-nuova-edizione-2026-27/",
+      "https://www.unamanoachisostiene.it/wp-content/uploads/2026/10/Bando-Una-mano-a-chi-sostiene-2026-1.pdf"
+    ],
+    "fields": {
+      "max": "€ 20.000",
+      "budget": "€ 500.000"
+    },
+    "candidates": [
+      {
+        "field": "budget",
+        "value": "€ 500.000",
+        "quote": "esentando un solo progetto. DOTAZIONE FINANZIARIA DISPONIBILE Il bando mette a disposizione un ammontare complessivo di 500 mila euro . ENTITÀ DEL CONTRIBUTO Il contributo massimo per progetto sarà di 20.000 euro e non potrà superare",
+        "kind": "money",
+        "method": "importo prima del contesto",
+        "url": "https://infobandi.csvnet.it/bando-una-mano-a-chi-sostiene-nuova-edizione-2026-27/",
+        "page": null,
+        "role": "segnalazione",
+        "documentMethod": "HTML",
+        "sha256": "bfe41b89e090594ebfcc50634d1b3e9c3539e30d64b3bc17dd2cdf86ec4ea55d"
+      },
+      {
+        "field": "max",
+        "value": "€ 20.000",
+        "quote": "sposizione un ammontare complessivo di 500 mila euro . ENTITÀ DEL CONTRIBUTO Il contributo massimo per progetto sarà di 20.000 euro e non potrà superare l ’80% dei costi complessivi. MODALITÀ E PROCEDURE PER LA PRESENTAZIONE Il ban",
+        "kind": "money",
+        "method": "importo prima del contesto",
+        "url": "https://infobandi.csvnet.it/bando-una-mano-a-chi-sostiene-nuova-edizione-2026-27/",
+        "page": null,
+        "role": "segnalazione",
+        "documentMethod": "HTML",
+        "sha256": "bfe41b89e090594ebfcc50634d1b3e9c3539e30d64b3bc17dd2cdf86ec4ea55d"
+      },
+      {
+        "field": "unclassified",
+        "value": "80%",
+        "quote": "di 500 mila euro . ENTITÀ DEL CONTRIBUTO Il contributo massimo per progetto sarà di 20.000 euro e non potrà superare l ’80% dei costi complessivi. MODALITÀ E PROCEDURE PER LA PRESENTAZIONE Il bando si suddivide in quattro f",
+        "kind": "percent",
+        "method": "importo prima del contesto",
+        "url": "https://infobandi.csvnet.it/bando-una-mano-a-chi-sostiene-nuova-edizione-2026-27/",
+        "page": null,
+        "role": "segnalazione",
+        "documentMethod": "HTML",
+        "sha256": "bfe41b89e090594ebfcc50634d1b3e9c3539e30d64b3bc17dd2cdf86ec4ea55d"
+      }
+    ]
+  },
+  {
+    "id": "auto-d7ab9541f0514f9e508b",
+    "title": "Bando 2026 sulla Memoria europea",
+    "funder": "CSVnet",
+    "official": "",
+    "url": "https://infobandi.csvnet.it/bando-2026-sulla-memoria-europea/",
+    "funding": "Non verificato",
+    "documents": [
+      "https://infobandi.csvnet.it/bando-2026-sulla-memoria-europea/"
+    ],
+    "fields": {
+      "budget": "€ 0"
+    },
+    "candidates": [
+      {
+        "field": "unclassified",
+        "value": "€ 4.000.000",
+        "quote": "democratiche e rafforzamento della società fondata sullo Stato di diritto, sulla democrazia e sui diritti fondamentali (4.000.000 Euro); Ambito 2 : Rafforzare la memoria dell’Olocausto perpetrato contro il popolo ebraico (14.000.000 E",
+        "kind": "money",
+        "method": "importo prima del contesto",
+        "url": "https://infobandi.csvnet.it/bando-2026-sulla-memoria-europea/",
+        "page": null,
+        "role": "segnalazione",
+        "documentMethod": "HTML",
+        "sha256": "02b29ccae8bd63f819f0dfc52b6fe970617ab99856536c4fc995436e5f5b4abb"
+      },
+      {
+        "field": "unclassified",
+        "value": "€ 14.000.000",
+        "quote": "tti fondamentali (4.000.000 Euro); Ambito 2 : Rafforzare la memoria dell’Olocausto perpetrato contro il popolo ebraico (14.000.000 Euro); Ambito 3 : Rafforzare la memoria dell’Olocausto, degli atti di genocidio, dei crimini di guerra e",
+        "kind": "money",
+        "method": "importo prima del contesto",
+        "url": "https://infobandi.csvnet.it/bando-2026-sulla-memoria-europea/",
+        "page": null,
+        "role": "segnalazione",
+        "documentMethod": "HTML",
+        "sha256": "02b29ccae8bd63f819f0dfc52b6fe970617ab99856536c4fc995436e5f5b4abb"
+      },
+      {
+        "field": "unclassified",
+        "value": "€ 5.000.000",
+        "quote": "o, degli atti di genocidio, dei crimini di guerra e dei crimini contro l’umanità per consolidare la democrazia nell’UE (5 000 000 Euro): Priorità 3.1 – Rafforzare la memoria delle vittime rom (2 500 000 Euro); Priorità 3.2 – Rafforzar",
+        "kind": "money",
+        "method": "importo prima del contesto",
+        "url": "https://infobandi.csvnet.it/bando-2026-sulla-memoria-europea/",
+        "page": null,
+        "role": "segnalazione",
+        "documentMethod": "HTML",
+        "sha256": "02b29ccae8bd63f819f0dfc52b6fe970617ab99856536c4fc995436e5f5b4abb"
+      }
+    ]
+  },
+  {
+    "id": "auto-3b2c666d7d33ec702b14",
+    "title": "Bando per attività formative rivolte ai professionisti della giustizia",
+    "funder": "CSVnet",
+    "official": "",
+    "url": "https://infobandi.csvnet.it/bando-per-attivita-formative-rivolte-ai-professionisti-della-giustizia/",
+    "funding": "Non verificato",
+    "documents": [
+      "https://infobandi.csvnet.it/bando-per-attivita-formative-rivolte-ai-professionisti-della-giustizia/"
+    ],
+    "fields": {
+      "grant": "90%"
+    },
+    "candidates": [
+      {
+        "field": "grant",
+        "value": "90%",
+        "quote": "sono ammissibili. DOTAZIONE FINANZIARIA DISPONIBILE 4,075 milioni di euro. ENTITÀ DEL CONTRIBUTO Il contributo copre il 90% dei costi ammissibili. La sovvenzione dell’UE non può essere inferiore a 100.000 euro . MODALITÀ E",
+        "kind": "percent",
+        "method": "importo prima del contesto",
+        "url": "https://infobandi.csvnet.it/bando-per-attivita-formative-rivolte-ai-professionisti-della-giustizia/",
+        "page": null,
+        "role": "segnalazione",
+        "documentMethod": "HTML",
+        "sha256": "2911f7cacd168ae0f402b802820865b5d8e0e6d1bfb75d7e5ae5f0f40330357d"
+      },
+      {
+        "field": "unclassified",
+        "value": "€ 100.000",
+        "quote": "TITÀ DEL CONTRIBUTO Il contributo copre il 90% dei costi ammissibili. La sovvenzione dell’UE non può essere inferiore a 100.000 euro . MODALITÀ E PROCEDURE PER LA PRESENTAZIONE I progetti devono essere realizzati da una partnership",
+        "kind": "money",
+        "method": "importo prima del contesto",
+        "url": "https://infobandi.csvnet.it/bando-per-attivita-formative-rivolte-ai-professionisti-della-giustizia/",
+        "page": null,
+        "role": "segnalazione",
+        "documentMethod": "HTML",
+        "sha256": "2911f7cacd168ae0f402b802820865b5d8e0e6d1bfb75d7e5ae5f0f40330357d"
+      }
+    ]
+  },
+  {
+    "id": "auto-432c68a9288a0fd30ac9",
+    "title": "Culture Moves Europe: bando per la mobilità individuale di artisti e professionisti della cultura",
+    "funder": "CSVnet",
+    "official": "",
+    "url": "https://infobandi.csvnet.it/culture-moves-europe-bando-per-la-mobilita-individuale-di-artisti-e-professionisti-della-cultura-2/",
+    "funding": "Non verificato",
+    "documents": [
+      "https://infobandi.csvnet.it/culture-moves-europe-bando-per-la-mobilita-individuale-di-artisti-e-professionisti-della-cultura-2/"
+    ],
+    "fields": {},
+    "candidates": [
+      {
+        "field": "costLimit",
+        "value": "€ 400",
+        "quote": "IBUTO La sovvenzione consentirà di coprire parzialmente le spese per la mobilità e comprende spese di viaggio standard (400€ per i viaggi a/r per distanze inferiori a 5.000 km e 800€ per distanze superiori) e un’indennità gi",
+        "kind": "money",
+        "method": "importo prima del contesto",
+        "url": "https://infobandi.csvnet.it/culture-moves-europe-bando-per-la-mobilita-individuale-di-artisti-e-professionisti-della-cultura-2/",
+        "page": null,
+        "role": "segnalazione",
+        "documentMethod": "HTML",
+        "sha256": "7725173bebcb0718ca8b6e985d545f83257bf7694ce8629cbd85292e47d18bb7"
+      },
+      {
+        "field": "unclassified",
+        "value": "€ 800",
+        "quote": "spese per la mobilità e comprende spese di viaggio standard (400€ per i viaggi a/r per distanze inferiori a 5.000 km e 800€ per distanze superiori) e un’indennità giornaliera di 85 € per spese di soggiorno e alloggio. Inolt",
+        "kind": "money",
+        "method": "importo prima del contesto",
+        "url": "https://infobandi.csvnet.it/culture-moves-europe-bando-per-la-mobilita-individuale-di-artisti-e-professionisti-della-cultura-2/",
+        "page": null,
+        "role": "segnalazione",
+        "documentMethod": "HTML",
+        "sha256": "7725173bebcb0718ca8b6e985d545f83257bf7694ce8629cbd85292e47d18bb7"
+      },
+      {
+        "field": "unclassified",
+        "value": "€ 85",
+        "quote": "d (400€ per i viaggi a/r per distanze inferiori a 5.000 km e 800€ per distanze superiori) e un’indennità giornaliera di 85 € per spese di soggiorno e alloggio. Inoltre, in linea con le priorità orizzontali del programma qual",
+        "kind": "money",
+        "method": "importo prima del contesto",
+        "url": "https://infobandi.csvnet.it/culture-moves-europe-bando-per-la-mobilita-individuale-di-artisti-e-professionisti-della-cultura-2/",
+        "page": null,
+        "role": "segnalazione",
+        "documentMethod": "HTML",
+        "sha256": "7725173bebcb0718ca8b6e985d545f83257bf7694ce8629cbd85292e47d18bb7"
+      }
+    ]
+  },
+  {
+    "id": "auto-ca8221e212f5d6c7de01",
+    "title": "Bando per la valorizzazione di Palazzo Amati",
+    "funder": "Fondazione CON IL SUD",
+    "official": "",
+    "url": "https://fondazioneconilsud.it/bandi/bando-per-la-valorizzazione-di-palazzo-amati/",
+    "funding": "Non verificato",
+    "documents": [
+      "https://fondazioneconilsud.it/bandi/bando-per-la-valorizzazione-di-palazzo-amati/"
+    ],
+    "fields": {},
+    "candidates": [
+      {
+        "field": "unclassified",
+        "value": "€ 4.000.000",
+        "quote": "uogo in cui la cultura diventa strumento di sviluppo, coesione e inclusione sociale. Con questi obiettivi, la… Risorse: 4.000.000 € Scadenza: 18/03/2026 Scopri di più Scaduto",
+        "kind": "money",
+        "method": "importo prima del contesto",
+        "url": "https://fondazioneconilsud.it/bandi/bando-per-la-valorizzazione-di-palazzo-amati/",
+        "page": null,
+        "role": "segnalazione",
+        "documentMethod": "HTML",
+        "sha256": "af39d91e10a626e854d1b26a930d388d48d8cf31be7841ba853e91832f00f7ab"
+      }
+    ]
+  },
+  {
+    "id": "auto-98e12e2ccad3ecd0768f",
+    "title": "Bando Volontariato 2024",
+    "funder": "Fondazione CON IL SUD",
+    "official": "",
+    "url": "https://fondazioneconilsud.it/bandi/bando-volontariato-2024/",
+    "funding": "Non verificato",
+    "documents": [
+      "https://fondazioneconilsud.it/bandi/bando-volontariato-2024/"
+    ],
+    "fields": {},
+    "candidates": []
+  },
+  {
+    "id": "auto-2b0b23332c9b7f67094c",
+    "title": "Bando Biblioteche e Comunità – Terza edizione",
+    "funder": "Fondazione CON IL SUD",
+    "official": "",
+    "url": "https://fondazioneconilsud.it/bandi/bando-biblioteche-e-comunita-terza-edizione/",
+    "funding": "Non verificato",
+    "documents": [
+      "https://fondazioneconilsud.it/bandi/bando-biblioteche-e-comunita-terza-edizione/"
+    ],
+    "fields": {},
+    "candidates": [
+      {
+        "field": "unclassified",
+        "value": "€ 4.000.000",
+        "quote": "uogo in cui la cultura diventa strumento di sviluppo, coesione e inclusione sociale. Con questi obiettivi, la… Risorse: 4.000.000 € Scadenza: 18/03/2026 Scopri di più Scaduto",
+        "kind": "money",
+        "method": "importo prima del contesto",
+        "url": "https://fondazioneconilsud.it/bandi/bando-biblioteche-e-comunita-terza-edizione/",
+        "page": null,
+        "role": "segnalazione",
+        "documentMethod": "HTML",
+        "sha256": "10aa4d98d1772dff9e8ffc2943371d8cf21dfa4f7b7fe9b8a1382da3e8363e46"
+      }
+    ]
+  },
+  {
+    "id": "auto-ab38ed9d59c730b313bd",
+    "title": "Bando per la valorizzazione dei Beni confiscati alle mafie 2023",
+    "funder": "Fondazione CON IL SUD",
+    "official": "",
+    "url": "https://fondazioneconilsud.it/bandi/bando-per-la-valorizzazione-dei-beni-confiscati-alle-mafie/",
+    "funding": "Non verificato",
+    "documents": [
+      "https://fondazioneconilsud.it/bandi/bando-per-la-valorizzazione-dei-beni-confiscati-alle-mafie/"
+    ],
+    "fields": {},
+    "candidates": [
+      {
+        "field": "unclassified",
+        "value": "€ 2.000.000",
+        "quote": "alorizzazione di beni confiscati alle mafie in Basilicata, Calabria, Campania, Puglia, Sardegna e Sicilia. Si… Risorse: 2.000.000 € Scadenza: 10/12/2026 Scopri di più In scadenza",
+        "kind": "money",
+        "method": "importo prima del contesto",
+        "url": "https://fondazioneconilsud.it/bandi/bando-per-la-valorizzazione-dei-beni-confiscati-alle-mafie/",
+        "page": null,
+        "role": "segnalazione",
+        "documentMethod": "HTML",
+        "sha256": "2f0b097b015297e25b8657aa55b567dbd9bbc89a9180e6a3000b45f5cf0636f5"
+      }
+    ]
+  },
+  {
+    "id": "auto-776b98d94480dcde156a",
+    "title": "Visita la pagina del bando",
+    "funder": "Fondazione Cattolica",
+    "official": "",
+    "url": "https://www.fondazionecattolica.it/grest-2026/",
+    "funding": "Non verificato",
+    "documents": [
+      "https://www.fondazionecattolica.it/grest-2026/",
+      "https://www.fondazionecattolica.it/wp-content/uploads/2026/05/Bando%20Grest%20Verona%202026.pdf"
+    ],
+    "fields": {},
+    "candidates": [
+      {
+        "field": "unclassified",
+        "value": "€ 150.000",
+        "quote": "Di che si tratta? Fondazione Cattolica anche quest’anno stanzia 150.000€ per il Bando GREST 2026, un’esperienza formativa, ricreativa, inclusiva e valoriale che ogni anno c",
+        "kind": "money",
+        "method": "importo prima del contesto",
+        "url": "https://www.fondazionecattolica.it/grest-2026/",
+        "page": null,
+        "role": "segnalazione",
+        "documentMethod": "HTML",
+        "sha256": "69caa80fec8aac7c36979c3ed31237e13d5b1f18a69944633a46f02354badad4"
+      },
+      {
+        "field": "unclassified",
+        "value": "€ 2.000",
+        "quote": "tte le Parrocchie e i circoli NOI della Diocesi e/o della Provincia di Verona , richiedendo un contributo tra i 500 e i 2.000 euro che sarà assegnato in base al punteggio attribuito in seguito all’analisi degli elementi quantitati",
+        "kind": "money",
+        "method": "importo prima del contesto",
+        "url": "https://www.fondazionecattolica.it/grest-2026/",
+        "page": null,
+        "role": "segnalazione",
+        "documentMethod": "HTML",
+        "sha256": "69caa80fec8aac7c36979c3ed31237e13d5b1f18a69944633a46f02354badad4"
+      },
+      {
+        "field": "unclassified",
+        "value": "€ 4.500",
+        "quote": "se stessi e le proprie potenzialità nello stare insieme. In palio il sostegno a progettualità educative per complessivi 4.500€! Se vuoi saperne di più leggi il regolamento e scarica i documenti per partecipare. Visita la pagin",
+        "kind": "money",
+        "method": "importo prima del contesto",
+        "url": "https://www.fondazionecattolica.it/grest-2026/",
+        "page": null,
+        "role": "segnalazione",
+        "documentMethod": "HTML",
+        "sha256": "69caa80fec8aac7c36979c3ed31237e13d5b1f18a69944633a46f02354badad4"
+      }
+    ]
+  },
+  {
+    "id": "auto-738afe0790597de297e2",
+    "title": "Pubblicato l'Avviso per la partecipazione a Cibo&Dintorni in programma a Salerno dall'11 al 13 settembre 2026",
+    "funder": "Camera di Commercio Irpinia Sannio",
+    "official": "",
+    "url": "https://www.irpiniasannio.camcom.it/notizie/pubblicato-lavviso-partecipazione-cibodintorni-programma-salerno-dall11-al-13-settembre-2026",
+    "funding": "Non verificato",
+    "documents": [
+      "https://www.irpiniasannio.camcom.it/notizie/pubblicato-lavviso-partecipazione-cibodintorni-programma-salerno-dall11-al-13-settembre-2026",
+      "https://www.irpiniasannio.camcom.it/sites/default/files/contenuto_redazione/notizie/file/Avviso%20partecipazione%20Cibo%20%26%20Dintorni%202026.pdf"
+    ],
+    "fields": {
+      "procedure": "A sportello"
+    },
+    "candidates": [
+      {
+        "field": "unclassified",
+        "value": "€ 250",
+        "quote": "ll'ente promotore con buyer italiani e internazionali. La quota di partecipazione a carico di ciascuna impresa è pari a € 250,00, da versare tramite PagoPA alla Camera di Commercio , richiedendo prima dell'invio della domanda l'",
+        "kind": "money",
+        "method": "importo prima del contesto",
+        "url": "https://www.irpiniasannio.camcom.it/notizie/pubblicato-lavviso-partecipazione-cibodintorni-programma-salerno-dall11-al-13-settembre-2026",
+        "page": null,
+        "role": "segnalazione",
+        "documentMethod": "HTML",
+        "sha256": "882bb89189e7dc6de131818ec5a8ab1d36b9d3aede9f5853779d0dce56ef58d6"
+      },
+      {
+        "field": "unclassified",
+        "value": "€ 250",
+        "quote": "ce Fiscale ed effettuare la ricerca). Alla domanda di partecipazione dovrà essere allegato: - ricevuta del pagamento di euro 250,00 mediante piattaforma PagoPa (www.pagopa-gov.it). Per poter effettuare tale pagamento l’impresa inte",
+        "kind": "money",
+        "method": "importo prima del contesto",
+        "url": "https://www.irpiniasannio.camcom.it/sites/default/files/contenuto_redazione/notizie/file/Avviso%20partecipazione%20Cibo%20%26%20Dintorni%202026.pdf",
+        "page": 3,
+        "role": "allegato già censito",
+        "documentMethod": "testo",
+        "sha256": "843f7b6830a8e2c298bb88b4873d9c1b3695b601c67ca678176f90753fcef226"
+      }
+    ]
+  },
+  {
+    "id": "auto-2db981012d461ced0d02",
+    "title": "Bando voucher fieristico II semestre 2026",
+    "funder": "Camera di Commercio Irpinia Sannio",
+    "official": "",
+    "url": "https://www.irpiniasannio.camcom.it/notizie/bando-voucher-fieristico-ii-semestre-2026",
+    "funding": "Non verificato",
+    "documents": [
+      "https://www.irpiniasannio.camcom.it/notizie/bando-voucher-fieristico-ii-semestre-2026"
+    ],
+    "fields": {
+      "grant": "50%",
+      "procedure": "A sportello valutativo"
+    },
+    "candidates": [
+      {
+        "field": "grant",
+        "value": "50%",
+        "quote": "odo dal 1° luglio 2026 ed entro il 31 dicembre 2026. Il bando prevede la concessione di voucher a fondo perduto fino al 50% delle spese ammissibili , secondo i massimali stabiliti, con procedura valutativa a sportello fino",
+        "kind": "percent",
+        "method": "importo prima del contesto",
+        "url": "https://www.irpiniasannio.camcom.it/notizie/bando-voucher-fieristico-ii-semestre-2026",
+        "page": null,
+        "role": "segnalazione",
+        "documentMethod": "HTML",
+        "sha256": "12f7f36db9b7e538da1c08567f1b7b868dbee98f1a90e35440c91b8d1f2dd966"
+      }
+    ]
+  },
+  {
+    "id": "auto-44f8bfca89d19307c0d8",
+    "title": "Avviso pubblico per l’assegnazione del Marchio Ospitalità Italiana - Anno 2026",
+    "funder": "Camera di Commercio Irpinia Sannio",
+    "official": "",
+    "url": "https://www.irpiniasannio.camcom.it/notizie/avviso-pubblico-lassegnazione-del-marchio-ospitalita-italiana-anno-2026",
+    "funding": "Non verificato",
+    "documents": [
+      "https://www.irpiniasannio.camcom.it/notizie/avviso-pubblico-lassegnazione-del-marchio-ospitalita-italiana-anno-2026",
+      "https://www.irpiniasannio.camcom.it/sites/default/files/contenuto_redazione/notizie/file/Avviso%20Ospitalit%C3%A0%20Italiana%20CCIAA%20IS%20-%202026.pdf"
+    ],
+    "fields": {
+      "procedure": "A sportello"
+    },
+    "candidates": [
+      {
+        "field": "unclassified",
+        "value": "50%",
+        "quote": "io Ospitalità Italiana\", entro il 13 febbraio 2026. Verrà ammesso un numero massimo di n. 10 domande , di cui almeno il 50% riservate ad imprese ricettive e/o ristorative. I VANTAGGI DEL MARCHIO L'ottenimento del marchio e",
+        "kind": "percent",
+        "method": "importo prima del contesto",
+        "url": "https://www.irpiniasannio.camcom.it/notizie/avviso-pubblico-lassegnazione-del-marchio-ospitalita-italiana-anno-2026",
+        "page": null,
+        "role": "segnalazione",
+        "documentMethod": "HTML",
+        "sha256": "4c8dada60321c6ef9ceed013a025a3b4f7758b76fb215b0a271be5aab2977413"
+      },
+      {
+        "field": "unclassified",
+        "value": "50%",
+        "quote": "Verrà ammesso un numero massimo di n. 10 domande, di cui almeno il 50% riservate ad imprese ricettive e/o ristorative. In caso di domande irregolari, Valirsannio/Camera d",
+        "kind": "percent",
+        "method": "importo prima del contesto",
+        "url": "https://www.irpiniasannio.camcom.it/sites/default/files/contenuto_redazione/notizie/file/Avviso%20Ospitalit%C3%A0%20Italiana%20CCIAA%20IS%20-%202026.pdf",
+        "page": 3,
+        "role": "allegato già censito",
+        "documentMethod": "testo",
+        "sha256": "cbd3aa459ed63dbe3f51c65c2b550c3f7ba47dee9015971a9f22bfb553215a35"
+      },
+      {
+        "field": "unclassified",
+        "value": "100%",
+        "quote": "superano positivamente anche una verifica aggiuntiva di tipo mystery audit, secondo il disciplinare Isnart):  3 plus + 100% - 90% mistery audit  3 100% - 90%  2 89% - 75%  1 74% - 60% L’attestazione Ospitalità Italiana e",
+        "kind": "percent",
+        "method": "importo prima del contesto",
+        "url": "https://www.irpiniasannio.camcom.it/sites/default/files/contenuto_redazione/notizie/file/Avviso%20Ospitalit%C3%A0%20Italiana%20CCIAA%20IS%20-%202026.pdf",
+        "page": 3,
+        "role": "allegato già censito",
+        "documentMethod": "testo",
+        "sha256": "cbd3aa459ed63dbe3f51c65c2b550c3f7ba47dee9015971a9f22bfb553215a35"
+      }
+    ]
+  },
+  {
+    "id": "auto-5ba8bae8df914946da74",
+    "title": "Bando per l’anticipazione degli effetti sui territori delle trasformazioni geopolitiche, demografiche e tecnologiche",
+    "funder": "Compagnia di San Paolo",
+    "official": "",
+    "url": "https://www.compagniadisanpaolo.it/it/contributi/bando-per-lanticipazione-degli-effetti-sui-territori-delle-trasformazioni-geopolitiche-demografiche-e-tecnologiche/",
+    "funding": "Non verificato",
+    "documents": [
+      "https://www.compagniadisanpaolo.it/it/contributi/bando-per-lanticipazione-degli-effetti-sui-territori-delle-trasformazioni-geopolitiche-demografiche-e-tecnologiche/",
+      "https://www.compagniadisanpaolo.it/wp-content/uploads/Linee-applicative-Regolamento-Attivita-Istituzionali_ottobre-2021.pdf",
+      "https://www.compagniadisanpaolo.it/wp-content/uploads/Bando-per-lanticipazione-degli-effetti-sui-territori-delle-trasformazioni-geopolitiche-demografiche-e-tecnologiche.pdf",
+      "https://www.compagniadisanpaolo.it/wp-content/uploads/Call-for-proposals-to-anticipate-the-local-impact-of-geopolitical-demographic-and-technological-changes-1.pdf"
+    ],
+    "fields": {
+      "max": "€ 110.000"
+    },
+    "candidates": [
+      {
+        "field": "unclassified",
+        "value": "€ 110.000",
+        "quote": "nanziamento del budget totale. Disposizioni finanziarie Sarà possibile richiedere alla Compagnia fino ad un massimo di € 110.000, pari al 75% del budget complessivo, con necessità di coprire il rimanente 25% con risorse proprie",
+        "kind": "money",
+        "method": "importo prima del contesto",
+        "url": "https://www.compagniadisanpaolo.it/it/contributi/bando-per-lanticipazione-degli-effetti-sui-territori-delle-trasformazioni-geopolitiche-demografiche-e-tecnologiche/",
+        "page": null,
+        "role": "segnalazione",
+        "documentMethod": "HTML",
+        "sha256": "6036dea9875de11ae2ebe546990f9b533814d168d5b993b240d5198cd62f3d9c"
+      },
+      {
+        "field": "unclassified",
+        "value": "75%",
+        "quote": "get totale. Disposizioni finanziarie Sarà possibile richiedere alla Compagnia fino ad un massimo di € 110.000, pari al 75% del budget complessivo, con necessità di coprire il rimanente 25% con risorse proprie, dei partner",
+        "kind": "percent",
+        "method": "importo prima del contesto",
+        "url": "https://www.compagniadisanpaolo.it/it/contributi/bando-per-lanticipazione-degli-effetti-sui-territori-delle-trasformazioni-geopolitiche-demografiche-e-tecnologiche/",
+        "page": null,
+        "role": "segnalazione",
+        "documentMethod": "HTML",
+        "sha256": "6036dea9875de11ae2ebe546990f9b533814d168d5b993b240d5198cd62f3d9c"
+      },
+      {
+        "field": "unclassified",
+        "value": "25%",
+        "quote": "a Compagnia fino ad un massimo di € 110.000, pari al 75% del budget complessivo, con necessità di coprire il rimanente 25% con risorse proprie, dei partner o con ulteriori risorse di natura pubblica o privata, a livello lo",
+        "kind": "percent",
+        "method": "importo prima del contesto",
+        "url": "https://www.compagniadisanpaolo.it/it/contributi/bando-per-lanticipazione-degli-effetti-sui-territori-delle-trasformazioni-geopolitiche-demografiche-e-tecnologiche/",
+        "page": null,
+        "role": "segnalazione",
+        "documentMethod": "HTML",
+        "sha256": "6036dea9875de11ae2ebe546990f9b533814d168d5b993b240d5198cd62f3d9c"
+      }
+    ]
+  },
+  {
+    "id": "auto-8474e4943e6db404068a",
+    "title": "Bando per lo sviluppo di strategie e percorsi di uso responsabile e sicuro dell’intelligenza artificiale nell’economia sociale.",
+    "funder": "Compagnia di San Paolo",
+    "official": "",
+    "url": "https://www.compagniadisanpaolo.it/it/contributi/bando-per-lo-sviluppo-di-strategie-e-percorsi-di-uso-responsabile-e-sicuro-dellintelligenza-artificiale-nelleconomia-sociale/",
+    "funding": "Non verificato",
+    "documents": [
+      "https://www.compagniadisanpaolo.it/it/contributi/bando-per-lo-sviluppo-di-strategie-e-percorsi-di-uso-responsabile-e-sicuro-dellintelligenza-artificiale-nelleconomia-sociale/",
+      "https://www.compagniadisanpaolo.it/wp-content/uploads/Bando-MISSIONE-Accelerare-linnovazione-Bando-per-lo-sviluppo-di-strategie-e-percorsi-di-uso-responsabile-e-sicuro-dellintelligenza-artificiale-nelleconomia-sociale-formazione.pdf",
+      "https://www.compagniadisanpaolo.it/wp-content/uploads/CSP-Bando-uso-responsabile-e-sicuro-dellAI-nelleconomia-sociale.pdf",
+      "https://www.compagniadisanpaolo.it/wp-content/uploads/CSP_SLIDE_Webinar-bando-AI-economia-sociale-30.10.2026-def.pdf",
+      "https://www.compagniadisanpaolo.it/wp-content/uploads/Bando-per-lo-sviluppo-di-strategie-e-percorsi-di-uso-responsabile-e-sicuro-dellintelligenza-artificiale-nelleconomia-sociale_FAQ_vF.pdf"
+    ],
+    "fields": {},
+    "candidates": [
+      {
+        "field": "unclassified",
+        "value": "50%",
+        "quote": "scita: nel 2025 il mercato dell’Intelligenza Artificiale ha superato 1,8 miliardi di euro, registrando una crescita del 50% rispetto all’anno precedente. Tuttavia, l’adozione rimane fortemente disomogenea. Se oltre il 70% d",
+        "kind": "percent",
+        "method": "importo prima del contesto",
+        "url": "https://www.compagniadisanpaolo.it/it/contributi/bando-per-lo-sviluppo-di-strategie-e-percorsi-di-uso-responsabile-e-sicuro-dellintelligenza-artificiale-nelleconomia-sociale/",
+        "page": null,
+        "role": "segnalazione",
+        "documentMethod": "HTML",
+        "sha256": "4c5f16a8f341bc590c1084ce070691990598d70db10f3c21aab0a4d6a8bb1cf8"
+      },
+      {
+        "field": "unclassified",
+        "value": "70%",
+        "quote": "ando una crescita del 50% rispetto all’anno precedente. Tuttavia, l’adozione rimane fortemente disomogenea. Se oltre il 70% delle grandi imprese ha avviato almeno un progetto di IA, la percentuale scende sotto il 10% tra le",
+        "kind": "percent",
+        "method": "importo prima del contesto",
+        "url": "https://www.compagniadisanpaolo.it/it/contributi/bando-per-lo-sviluppo-di-strategie-e-percorsi-di-uso-responsabile-e-sicuro-dellintelligenza-artificiale-nelleconomia-sociale/",
+        "page": null,
+        "role": "segnalazione",
+        "documentMethod": "HTML",
+        "sha256": "4c5f16a8f341bc590c1084ce070691990598d70db10f3c21aab0a4d6a8bb1cf8"
+      },
+      {
+        "field": "unclassified",
+        "value": "10%",
+        "quote": "e disomogenea. Se oltre il 70% delle grandi imprese ha avviato almeno un progetto di IA, la percentuale scende sotto il 10% tra le organizzazioni di minori dimensioni, evidenziando un divario che riguarda non tanto la dispo",
+        "kind": "percent",
+        "method": "importo prima del contesto",
+        "url": "https://www.compagniadisanpaolo.it/it/contributi/bando-per-lo-sviluppo-di-strategie-e-percorsi-di-uso-responsabile-e-sicuro-dellintelligenza-artificiale-nelleconomia-sociale/",
+        "page": null,
+        "role": "segnalazione",
+        "documentMethod": "HTML",
+        "sha256": "4c5f16a8f341bc590c1084ce070691990598d70db10f3c21aab0a4d6a8bb1cf8"
+      }
+    ]
+  }
+]
