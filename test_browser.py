@@ -14,6 +14,10 @@ with sync_playwright() as p:
         page.goto(f"http://127.0.0.1:{server.server_port}/index.html")
         page.wait_for_selector("#results .grant-kpis",timeout=30000)
         assert page.locator("#results .grant-kpi").count()>=6
+        page.select_option("#procedure","Da verificare")
+        assert page.locator("#procedure").input_value()=="Da verificare"
+        page.click("#reset")
+        assert page.locator("#procedure").input_value()==""
         page.locator("#template-demo summary").click()
         assert page.locator("#template-demo").evaluate("(e)=>e.open")
         assert page.locator("#template-demo .grant-kpi").count()>=4
