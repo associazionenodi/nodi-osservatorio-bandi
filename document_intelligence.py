@@ -9,6 +9,7 @@ import update_bandi as core
 import semantic_intelligence as sem
 import smart_funding as smart
 import financial_deep as deep
+import hybrid_funding as hybrid
 from difflib import SequenceMatcher
 from docx import Document
 ROOT=Path(__file__).resolve().parent
@@ -185,7 +186,7 @@ def review(item,cache,deadline,discovered=()):
             for p in pages:
                 for article,part in sem.chunks(p["text"]):
                     passages.append((article,part,final,p["page"],role))
-                for e in deep.scan(p["text"]):
+                for e in deep.scan(p["text"])+hybrid.extract(p["text"],final):
                     monetary.append(dict(e,url=final,page=p["page"],role=role,documentMethod=p["method"],sha256=digest))
                 for e in extract(p):
                     evidence.append(dict(e,url=final,page=p["page"],method=p["method"],role=role))
@@ -221,12 +222,15 @@ def review(item,cache,deadline,discovered=()):
 def run():
     data=json.loads((ROOT/"bandi.json").read_text())
     ledger=json.loads((ROOT/"verified-fields.json").read_text())
+    source_map=json.loads((ROOT/"official-sources.json").read_text())
+    experiment_done=False
     cache={}; discovery_cache={}; end=time.monotonic()+1800
     # Oldest unreviewed first, then least recently reviewed; no record silently omitted.
     order=sorted(data,key=lambda x:(x.get("documentReview",{}).get("checked",""), not bool(x.get("date"))))
     reviewed=0
     for x in order:
         if time.monotonic()>=end: break
+        if str(x["id"]) in source_map and not x.get("official"):x["official"]=source_map[str(x["id"])]
         fresh=review(x,cache,end,discover(x,data,discovery_cache) if not x.get("official") else [])
         old=x.get("documentReview",{})
         if old.get("fields") and not any(d.get("status")=="letto" for d in fresh["documents"]):
@@ -238,6 +242,11 @@ def run():
         x["documentReview"]=smart.preserve(old,fresh)
         x["profileAssessment"]=smart.assess(x)
         smart.apply_verified(x,ledger)
+        x["documentReview"]["financialQuestionnaire"]=hybrid.questionnaire(x["documentReview"])
+        if not experiment_done and x["documentReview"].get("financialCandidates"):
+            experiment_done=True
+            try:x["documentReview"]["generativeExperiment"]=hybrid.experiment(x["documentReview"]["financialCandidates"])
+            except Exception as e:x["documentReview"]["generativeExperiment"]=[{"error":type(e).__name__}]
         reviewed+=1
         print("Review",x["id"],x["documentReview"]["status"],flush=True)
     stats=dict(checked=datetime.datetime.now(datetime.timezone.utc).isoformat(timespec="seconds"),total=len(data),reviewedThisRun=reviewed,everReviewed=sum("documentReview" in x for x in data),fields={k:sum(bool(x.get("documentReview",{}).get("fields",{}).get(k,{}).get("value")) for x in data) for k in ("max","grant","co","min","budget","procedure")},readable=sum(any(d.get("status")=="letto" for d in x.get("documentReview",{}).get("documents",[])) for x in data))
@@ -247,6 +256,8 @@ def run():
     stats["moneyCandidateCoverage"]=sum(any(e.get("kind")=="money" for e in x.get("documentReview",{}).get("financialCandidates",[])) for x in data)
     stats["percentageCandidateCoverage"]=sum(any(e.get("kind")=="percent" for e in x.get("documentReview",{}).get("financialCandidates",[])) for x in data)
     stats["financialAnyClassified"]=sum(any(x.get("documentReview",{}).get("fields",{}).get(k,{}).get("value") for k in ("max","budget","min","grant","co")) for x in data)
+    stats["questionnaireCoverage"]=sum(bool(x.get("documentReview",{}).get("financialQuestionnaire")) for x in data)
+    stats["generativeExperiments"]=sum(any("suggestion" in e for e in x.get("documentReview",{}).get("generativeExperiment",[])) for x in data)
     stats["profileAssessed"]=sum("profileAssessment" in x for x in data)
     stats["verifiedFields"]=sum(len(x.get("verifiedFields",{})) for x in data)
     stats["possibleBlocks"]=sum(any(a.get("status")=="possibile vincolo ostativo" for a in x.get("profileAssessment",{}).get("alerts",[])) for x in data)
