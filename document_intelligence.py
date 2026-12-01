@@ -108,9 +108,10 @@ def review(item,cache,deadline):
                 if raw.startswith(b"%PDF") or "pdf" in kind.lower():
                     pages,total=pdf_pages(raw)
                     cache[url]=(final,digest,pages,total,[])
-                else:
+                elif "html" in kind.lower():
                     text,docs=links(raw,final)
                     cache[url]=(final,digest,[dict(page=None,text=text,method="HTML",tables=0)],1,docs)
+                else: raise ValueError("formato non supportato")
             final,digest,pages,total,docs=cache[url]
             queue.extend((u,"allegato collegato") for u in docs)
             records.append(dict(url=final,role=role,sha256=digest,pagesRead=len(pages),pagesTotal=total,ocrPages=sum(p["method"]=="OCR" for p in pages),tableRows=sum(p["tables"] for p in pages),status="letto" if any(p["text"].strip() for p in pages) else "testo assente"))
@@ -137,7 +138,12 @@ def run():
     reviewed=0
     for x in order:
         if time.monotonic()>=end: break
-        x["documentReview"]=review(x,cache,end)
+        fresh=review(x,cache,end)
+        old=x.get("documentReview",{})
+        if old.get("fields") and not any(d.get("status")=="letto" for d in fresh["documents"]):
+            fresh["fields"]=old["fields"]
+            fresh["status"]+="; riscontri precedenti conservati"
+        x["documentReview"]=fresh
         reviewed+=1
         print("Review",x["id"],x["documentReview"]["status"],flush=True)
     stats=dict(checked=datetime.datetime.now(datetime.timezone.utc).isoformat(timespec="seconds"),total=len(data),reviewedThisRun=reviewed,everReviewed=sum("documentReview" in x for x in data),fields={k:sum(bool(x.get("documentReview",{}).get("fields",{}).get(k,{}).get("value")) for x in data) for k in ("max","grant","co","min","budget")},readable=sum(any(d.get("status")=="letto" for d in x.get("documentReview",{}).get("documents",[])) for x in data))
