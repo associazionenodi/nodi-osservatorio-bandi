@@ -1,0 +1,143 @@
+{
+  "checked": "2026-12-01T15:21:21+00:00",
+  "sources": [
+    {
+      "name": "CSVnet",
+      "status": "nessun candidato nel campione",
+      "found": 0,
+      "errors": 0
+    },
+    {
+      "name": "Regione Campania",
+      "status": "nessun candidato nel campione",
+      "found": 0,
+      "errors": 0
+    },
+    {
+      "name": "BURC",
+      "status": "nessun candidato nel campione",
+      "found": 0,
+      "errors": 0
+    },
+    {
+      "name": "Monitoraggio Campania",
+      "status": "campione esaminato",
+      "found": 0,
+      "errors": 0
+    },
+    {
+      "name": "Fondazione CON IL SUD",
+      "status": "campione esaminato",
+      "found": 5,
+      "errors": 0
+    },
+    {
+      "name": "Politiche Giovanili",
+      "status": "campione esaminato",
+      "found": 1,
+      "errors": 0
+    },
+    {
+      "name": "Sport e Salute",
+      "status": "nessun candidato nel campione",
+      "found": 0,
+      "errors": 0
+    },
+    {
+      "name": "Ministero Cultura",
+      "status": "campione esaminato",
+      "found": 0,
+      "errors": 0
+    },
+    {
+      "name": "Ministero Lavoro",
+      "status": "nessun candidato nel campione",
+      "found": 0,
+      "errors": 0
+    },
+    {
+      "name": "Con i Bambini",
+      "status": "nessun candidato nel campione",
+      "found": 0,
+      "errors": 0
+    },
+    {
+      "name": "Fondo Repubblica Digitale",
+      "status": "nessun candidato nel campione",
+      "found": 0,
+      "errors": 0
+    },
+    {
+      "name": "Agenzia Italiana Gioventù",
+      "status": "nessun candidato nel campione",
+      "found": 0,
+      "errors": 0
+    },
+    {
+      "name": "Erasmus+",
+      "status": "nessun candidato nel campione",
+      "found": 0,
+      "errors": 0
+    },
+    {
+      "name": "Funding & Tenders",
+      "status": "nessun candidato nel campione",
+      "found": 0,
+      "errors": 0
+    },
+    {
+      "name": "Europa Creativa",
+      "status": "nessun candidato nel campione",
+      "found": 0,
+      "errors": 0
+    },
+    {
+      "name": "Corpo europeo solidarietà",
+      "status": "accesso non riuscito: HTTPError",
+      "found": 0,
+      "errors": 0
+    },
+    {
+      "name": "Otto per Mille Valdese",
+      "status": "nessun candidato nel campione",
+      "found": 0,
+      "errors": 0
+    },
+    {
+      "name": "Intesa Sanpaolo",
+      "status": "accesso non riuscito: ValueError",
+      "found": 0,
+      "errors": 0
+    },
+    {
+      "name": "Allianz UMANA MENTE",
+      "status": "accesso non riuscito: HTTPError",
+      "found": 0,
+      "errors": 0
+    },
+    {
+      "name": "Enel Cuore",
+      "status": "nessun candidato nel campione",
+      "found": 0,
+      "errors": 0
+    },
+    {
+      "name": "Invitalia",
+      "status": "nessun candidato nel campione",
+      "found": 0,
+      "errors": 0
+    },
+    {
+      "name": "Comune Avellino",
+      "status": "nessun candidato nel campione",
+      "found": 0,
+      "errors": 0
+    },
+    {
+      "name": "Centro per il libro",
+      "status": "accesso non riuscito: ConnectTimeout",
+      "found": 0,
+      "errors": 0
+    }
+  ]
+}
