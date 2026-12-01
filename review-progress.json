@@ -1,0 +1,458 @@
+[
+  {
+    "id": 1,
+    "title": "Premio Giancarlo Pignone 2026",
+    "source": null,
+    "status": "indice consultato; verifica originale da completare"
+  },
+  {
+    "id": 2,
+    "title": "Tackling Violence Against Children",
+    "source": "https://axafoundation.org/en/calls-for-projects",
+    "status": "indice consultato; verifica originale da completare"
+  },
+  {
+    "id": 3,
+    "title": "Otto per mille statale straordinario cultura e scienza",
+    "source": null,
+    "status": "indice consultato; verifica originale da completare"
+  },
+  {
+    "id": 4,
+    "title": "Otto per mille Unione Induista Italiana 2026",
+    "source": null,
+    "status": "indice consultato; verifica originale da completare"
+  },
+  {
+    "id": 5,
+    "title": "International Trans Fund 2026",
+    "source": "https://www.transfund.org/news/11th-cycle-deadline-extended-to-7th-december",
+    "status": "indice consultato; verifica originale da completare"
+  },
+  {
+    "id": 6,
+    "title": "Erase Indifference Challenge 2026",
+    "source": "https://www.eraseindifference.org/challenge/",
+    "status": "indice consultato; verifica originale da completare"
+  },
+  {
+    "id": 7,
+    "title": "Nave Italia progetti 2027",
+    "source": "https://www.naveitalia.org/progetti/presenta-il-tuo-progetto/",
+    "status": "indice consultato; verifica originale da completare"
+  },
+  {
+    "id": 8,
+    "title": "Iniziativa Beni confiscati 2026",
+    "source": "https://fondazioneconilsud.it/bandi/iniziativa-2026-per-la-valorizzazione-dei-beni-confiscati-alle-mafie/",
+    "status": "indice consultato; verifica originale da completare"
+  },
+  {
+    "id": 9,
+    "title": "Call for ideas Allianz Umana Mente 2026",
+    "source": "https://umanamente.allianz.it/content/dam/onemarketing/azit/faum-it/call-for-ideas-2026/Call-for-Ideas-2026_FINAL2.pdf",
+    "status": "indice consultato; verifica originale da completare"
+  },
+  {
+    "id": 10,
+    "title": "Fabbrica Spazi Civici per la Gioventù",
+    "source": "https://www.politichegiovanili.pcm.gov.it/comunicazione/avvisi-e-bandi/politiche-giovanili/fabbrica/",
+    "status": "alcuni campi revisionati su fonte ufficiale"
+  },
+  {
+    "id": 11,
+    "title": "Premio Edufin Index Donne che contano",
+    "source": "https://www.rameplatform.com/articoli/premio-edufin-index-2026-2027-donne-che-contano/",
+    "status": "indice consultato; verifica originale da completare"
+  },
+  {
+    "id": 12,
+    "title": "Natura di prossimità",
+    "source": "https://noplanetb.puntosud.org/calls-for-ideas/natura-di-prossimita-spazi-verdi-come-porta-di-ingresso-per-chi-non-partecipa/",
+    "status": "indice consultato; verifica originale da completare"
+  },
+  {
+    "id": 13,
+    "title": "Contributi di utilità sociale 2026",
+    "source": null,
+    "status": "indice consultato; verifica originale da completare"
+  },
+  {
+    "id": 14,
+    "title": "Iniziative in cofinanziamento inclusione digitale",
+    "source": "https://www.fondorepubblicadigitale.it/iniziative-cofinanziamento/",
+    "status": "indice consultato; verifica originale da completare"
+  },
+  {
+    "id": 15,
+    "title": "Incentivi ETS assunzioni persone con disabilità under 35",
+    "source": "https://disabilita.governo.it/it/avvisi-e-bandi/pubblicato-il-decreto-per-gli-incentivi-al-lavoro-delle-persone-con-disabilita-negli-enti-del-terzo-settore/",
+    "status": "indice consultato; verifica originale da completare"
+  },
+  {
+    "id": 16,
+    "title": "Fondo di beneficenza Intesa Sanpaolo 2025-2026",
+    "source": "https://group.intesasanpaolo.com/it/sociale/fondo-di-beneficenza/linee-guida",
+    "status": "indice consultato; verifica originale da completare"
+  },
+  {
+    "id": 17,
+    "title": "Progetti transfrontalieri di alfabetizzazione mediatica",
+    "source": null,
+    "status": "indice consultato; verifica originale da completare"
+  },
+  {
+    "id": 18,
+    "title": "Polaris+ formazione e orientamento STEM",
+    "source": "https://www.fondorepubblicadigitale.it/bandi/bando-polaris-2/",
+    "status": "indice consultato; verifica originale da completare"
+  },
+  {
+    "id": 19,
+    "title": "Risposta rapida per la libertà dei media",
+    "source": null,
+    "status": "indice consultato; verifica originale da completare"
+  },
+  {
+    "id": 20,
+    "title": "Otto per Mille Valdese 2027",
+    "source": "https://www.ottopermillevaldese.org/bando-ordinario/",
+    "status": "indice consultato; verifica originale da completare"
+  },
+  {
+    "id": 21,
+    "title": "Fondo nazionale rievocazione storica 2027",
+    "source": "https://spettacolo.cultura.gov.it/bando-fondo-nazionale-rievocazione-storica-2027-attivazione-della-modulistica-online-per-la-presentazione-delle-domande-di-contributo/",
+    "status": "indice consultato; verifica originale da completare"
+  },
+  {
+    "id": 22,
+    "title": "Partenariati per il giornalismo",
+    "source": null,
+    "status": "indice consultato; verifica originale da completare"
+  },
+  {
+    "id": 23,
+    "title": "KA1 mobilità personale nello sport",
+    "source": null,
+    "status": "indice consultato; verifica originale da completare"
+  },
+  {
+    "id": 24,
+    "title": "Una mano a chi sostiene 2026-27",
+    "source": null,
+    "status": "indice consultato; verifica originale da completare"
+  },
+  {
+    "id": 25,
+    "title": "KA1 mobilità istruzione e formazione professionale",
+    "source": null,
+    "status": "indice consultato; verifica originale da completare"
+  },
+  {
+    "id": 26,
+    "title": "KA1 mobilità educazione adulti",
+    "source": null,
+    "status": "indice consultato; verifica originale da completare"
+  },
+  {
+    "id": 27,
+    "title": "KA1 mobilità nel settore scuola",
+    "source": null,
+    "status": "indice consultato; verifica originale da completare"
+  },
+  {
+    "id": 28,
+    "title": "Bando 2026 Memoria europea",
+    "source": null,
+    "status": "indice consultato; verifica originale da completare"
+  },
+  {
+    "id": 29,
+    "title": "Supporto OSC per promuovere valori UE",
+    "source": null,
+    "status": "indice consultato; verifica originale da completare"
+  },
+  {
+    "id": 30,
+    "title": "Formazione per professionisti della giustizia",
+    "source": null,
+    "status": "indice consultato; verifica originale da completare"
+  },
+  {
+    "id": 31,
+    "title": "Corpo europeo di solidarietà – Marchio di qualità",
+    "source": "https://agenziagioventu.gov.it/new-presenta-un-progetto/",
+    "status": "indice consultato; verifica originale da completare"
+  },
+  {
+    "id": 32,
+    "title": "Presentazione progetti a Enel Cuore",
+    "source": null,
+    "status": "indice consultato; verifica originale da completare"
+  },
+  {
+    "id": 33,
+    "title": "Cofinanziamento infrastrutturazione sociale Mezzogiorno",
+    "source": "https://www.fondazioneconilsud.it/bandi/iniziative-in-cofinanziamento/",
+    "status": "indice consultato; verifica originale da completare"
+  },
+  {
+    "id": 34,
+    "title": "Contributi educazione e lavoro",
+    "source": null,
+    "status": "indice consultato; verifica originale da completare"
+  },
+  {
+    "id": 35,
+    "title": "MicroProgetti di sviluppo",
+    "source": "https://www.caritas.it/microprogetti-di-sviluppo/",
+    "status": "indice consultato; verifica originale da completare"
+  },
+  {
+    "id": 36,
+    "title": "Sportello della solidarietà",
+    "source": null,
+    "status": "indice consultato; verifica originale da completare"
+  },
+  {
+    "id": 37,
+    "title": "Contributi Reale Foundation",
+    "source": null,
+    "status": "indice consultato; verifica originale da completare"
+  },
+  {
+    "id": 38,
+    "title": "Internet Freedom Fund",
+    "source": "https://www.opentech.fund/funds/internet-freedom-fund/",
+    "status": "indice consultato; verifica originale da completare"
+  },
+  {
+    "id": 39,
+    "title": "Peace First Challenge",
+    "source": null,
+    "status": "indice consultato; verifica originale da completare"
+  },
+  {
+    "id": 40,
+    "title": "A Grant Everyday",
+    "source": null,
+    "status": "indice consultato; verifica originale da completare"
+  },
+  {
+    "id": 41,
+    "title": "Erasmus+ 2027 – partenariati su piccola scala",
+    "source": "https://erasmus-plus.ec.europa.eu/programme-guide/part-b/key-action-2/small-scale-partnerships",
+    "status": "guida UE consultata; annualità 2027 da confermare"
+  },
+  {
+    "id": 42,
+    "title": "Erasmus+ 2027 – partenariati di cooperazione",
+    "source": "https://erasmus-plus.ec.europa.eu/programme-guide/part-b/key-action-2/cooperation-partnerships",
+    "status": "guida UE consultata; annualità 2027 da confermare"
+  },
+  {
+    "id": 43,
+    "title": "Corpo europeo di solidarietà – progetti di solidarietà",
+    "source": "https://agenziagioventu.gov.it/new-presenta-un-progetto/",
+    "status": "indice consultato; verifica originale da completare"
+  },
+  {
+    "id": 44,
+    "title": "Corpo europeo di solidarietà – progetti di volontariato",
+    "source": "https://agenziagioventu.gov.it/new-presenta-un-progetto/",
+    "status": "indice consultato; verifica originale da completare"
+  },
+  {
+    "id": 45,
+    "title": "Corpo europeo di solidarietà – squadre in aree prioritarie",
+    "source": "https://youth.europa.eu/solidarity/organisations/calls-for-proposals_en/",
+    "status": "indice consultato; verifica originale da completare"
+  },
+  {
+    "id": 46,
+    "title": "Cultura nei piccoli comuni – Edizione 2",
+    "source": "https://pianoolivetti.cultura.gov.it/news/apertura-band-cultura-nei-piccoli-comuni-seconda-edizione",
+    "status": "indice consultato; verifica originale da completare"
+  },
+  {
+    "id": 47,
+    "title": "Erasmus+ 2027 – KA152 Scambi di giovani",
+    "source": "https://erasmus-plus.ec.europa.eu/programme-guide/part-b/key-action-1/youth-exchanges",
+    "status": "indice consultato; verifica originale da completare"
+  },
+  {
+    "id": 48,
+    "title": "Erasmus+ 2027 – KA153 Mobilità animatori socioeducativi",
+    "source": "https://erasmus-plus.ec.europa.eu/programme-guide/part-b/key-action-1/mobility-youth-workers",
+    "status": "indice consultato; verifica originale da completare"
+  },
+  {
+    "id": 49,
+    "title": "Erasmus+ 2027 – KA154 Partecipazione dei giovani",
+    "source": "https://erasmus-plus.ec.europa.eu/programme-guide/part-b/key-action-1/youth-participation",
+    "status": "guida UE consultata; annualità 2027 da confermare"
+  },
+  {
+    "id": 50,
+    "title": "Erasmus+ 2027 – DiscoverEU Inclusione",
+    "source": "https://erasmus-plus.ec.europa.eu/programme-guide/part-b/key-action-1/discovereu",
+    "status": "indice consultato; verifica originale da completare"
+  },
+  {
+    "id": 51,
+    "title": "Autismo – Progetti di presa in carico per giovani e adulti",
+    "source": null,
+    "status": "indice consultato; verifica originale da completare"
+  },
+  {
+    "id": 52,
+    "title": "RiGenerazioni – Fase 3",
+    "source": "https://bandi.sportesalute.eu/bandi/6ac4fb40dc055c152ef00b7c",
+    "status": "indice consultato; verifica originale da completare"
+  },
+  {
+    "id": 53,
+    "title": "Regione Campania – Iniziative di rilevanza locale del Terzo Settore (artt. 72 e 73)",
+    "source": "https://www.regione.campania.it/regione-informa/notizie/terzo-settore-richiesta-contributi-iniziative-rilevanza-locale-al-servizio-digitale",
+    "status": "alcuni campi revisionati su fonte ufficiale"
+  },
+  {
+    "id": "auto-64ea499646dc829b5967",
+    "title": "Bando Volontariato 2026",
+    "source": null,
+    "status": "indice consultato; verifica originale da completare"
+  },
+  {
+    "id": "auto-b7c1303433601022c068",
+    "title": "Bando storico-artistico e culturale",
+    "source": null,
+    "status": "indice consultato; verifica originale da completare"
+  },
+  {
+    "id": "auto-3279be71c4bf0ce89c8d",
+    "title": "Avviso per la valorizzazione della “Biblioteca multimediale Peter Mozino” di Montebello Jonico (RC)",
+    "source": null,
+    "status": "indice consultato; verifica originale da completare"
+  },
+  {
+    "id": "auto-67c3460a5f3145e6dfba",
+    "title": "Avviso pubblico per la valorizzazione del Complesso Monumentale del San Giovanni di Catanzaro",
+    "source": null,
+    "status": "indice consultato; verifica originale da completare"
+  },
+  {
+    "id": "auto-aecd83976c7751153986",
+    "title": "Bando per l’economia circolare al Sud",
+    "source": null,
+    "status": "indice consultato; verifica originale da completare"
+  },
+  {
+    "id": "auto-b11196df812f85a1a6e5",
+    "title": "leggi tutti gli avvisi e bandi di Politiche giovanili",
+    "source": null,
+    "status": "indice consultato; verifica originale da completare"
+  },
+  {
+    "id": "auto-0bf6ec0389c15eb0f305",
+    "title": "Call for ideas 2026 di Fondazione Allianz Umana Mente",
+    "source": null,
+    "status": "indice consultato; verifica originale da completare"
+  },
+  {
+    "id": "auto-7cd6bf9b22df0c2cfb83",
+    "title": "Bando “Fabbrica – Spazi Civici per la Gioventù”",
+    "source": null,
+    "status": "alcuni campi revisionati su fonte ufficiale"
+  },
+  {
+    "id": "auto-3be6d57883ae27007f8c",
+    "title": "Bando 2027 del “Fondo Nazionale per la rievocazione storica”",
+    "source": null,
+    "status": "indice consultato; verifica originale da completare"
+  },
+  {
+    "id": "auto-6c1771774cd066dcc381",
+    "title": "Bando Una mano a chi sostiene – nuova edizione 2026/27",
+    "source": null,
+    "status": "indice consultato; verifica originale da completare"
+  },
+  {
+    "id": "auto-d7ab9541f0514f9e508b",
+    "title": "Bando 2026 sulla Memoria europea",
+    "source": null,
+    "status": "indice consultato; verifica originale da completare"
+  },
+  {
+    "id": "auto-3b2c666d7d33ec702b14",
+    "title": "Bando per attività formative rivolte ai professionisti della giustizia",
+    "source": null,
+    "status": "indice consultato; verifica originale da completare"
+  },
+  {
+    "id": "auto-432c68a9288a0fd30ac9",
+    "title": "Culture Moves Europe: bando per la mobilità individuale di artisti e professionisti della cultura",
+    "source": null,
+    "status": "indice consultato; verifica originale da completare"
+  },
+  {
+    "id": "auto-ca8221e212f5d6c7de01",
+    "title": "Bando per la valorizzazione di Palazzo Amati",
+    "source": null,
+    "status": "indice consultato; verifica originale da completare"
+  },
+  {
+    "id": "auto-98e12e2ccad3ecd0768f",
+    "title": "Bando Volontariato 2024",
+    "source": null,
+    "status": "indice consultato; verifica originale da completare"
+  },
+  {
+    "id": "auto-2b0b23332c9b7f67094c",
+    "title": "Bando Biblioteche e Comunità – Terza edizione",
+    "source": null,
+    "status": "indice consultato; verifica originale da completare"
+  },
+  {
+    "id": "auto-ab38ed9d59c730b313bd",
+    "title": "Bando per la valorizzazione dei Beni confiscati alle mafie 2023",
+    "source": null,
+    "status": "indice consultato; verifica originale da completare"
+  },
+  {
+    "id": "auto-776b98d94480dcde156a",
+    "title": "Visita la pagina del bando",
+    "source": null,
+    "status": "indice consultato; verifica originale da completare"
+  },
+  {
+    "id": "auto-738afe0790597de297e2",
+    "title": "Pubblicato l'Avviso per la partecipazione a Cibo&Dintorni in programma a Salerno dall'11 al 13 settembre 2026",
+    "source": null,
+    "status": "indice consultato; verifica originale da completare"
+  },
+  {
+    "id": "auto-2db981012d461ced0d02",
+    "title": "Bando voucher fieristico II semestre 2026",
+    "source": null,
+    "status": "indice consultato; verifica originale da completare"
+  },
+  {
+    "id": "auto-44f8bfca89d19307c0d8",
+    "title": "Avviso pubblico per l’assegnazione del Marchio Ospitalità Italiana - Anno 2026",
+    "source": null,
+    "status": "indice consultato; verifica originale da completare"
+  },
+  {
+    "id": "auto-5ba8bae8df914946da74",
+    "title": "Bando per l’anticipazione degli effetti sui territori delle trasformazioni geopolitiche, demografiche e tecnologiche",
+    "source": null,
+    "status": "indice consultato; verifica originale da completare"
+  },
+  {
+    "id": "auto-8474e4943e6db404068a",
+    "title": "Bando per lo sviluppo di strategie e percorsi di uso responsabile e sicuro dell’intelligenza artificiale nell’economia sociale.",
+    "source": null,
+    "status": "indice consultato; verifica originale da completare"
+  }
+]
