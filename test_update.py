@@ -1,6 +1,6 @@
 import unittest
 from bs4 import BeautifulSoup
-from update_bandi import deadline,candidates,canonical,assess,age_review
+from update_bandi import deadline,candidates,canonical,assess,age_review,finance_evidence
 class Tests(unittest.TestCase):
     def test_dates(self):
         self.assertEqual(deadline("Scadenza: 21 gennaio 2027"),"2027-01-21")
@@ -22,4 +22,11 @@ class Tests(unittest.TestCase):
     def test_age(self):
         self.assertIn("non è raggiunta",age_review("costituiti da almeno 2 anni","2027-03-09"))
         self.assertIn("è raggiunta",age_review("iscritti al RUNTS da almeno 1 anni","2027-03-09"))
+    def test_finance_evidence(self):
+        r=finance_evidence("Dotazione complessiva 25 milioni di euro. Il contributo massimo concedibile è di 150.000 euro per progetto. Il contributo copre il 90% dei costi ammissibili. Cofinanziamento minimo del 10%.")
+        self.assertEqual(r["max"]["value"],"€ 150.000")
+        self.assertEqual(r["grant"]["value"],"90%")
+        self.assertEqual(r["co"]["value"],"10%")
+        self.assertEqual(finance_evidence("Dotazione complessiva 25 milioni di euro"),{})
+        self.assertTrue(finance_evidence("Contributo massimo € 100.000. Contributo massimo € 150.000.")["max"]["conflict"])
 if __name__=="__main__": unittest.main()
