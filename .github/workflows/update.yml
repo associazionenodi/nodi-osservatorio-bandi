@@ -15,6 +15,8 @@ on:
       - 'index.html'
       - 'test_template.cjs'
       - 'document_intelligence.py'
+      - 'semantic_intelligence.py'
+      - 'test_semantic.py'
       - 'test_documents.py'
       - 'test_browser.py'
 permissions:
@@ -27,12 +29,13 @@ concurrency:
 jobs:
   update:
     runs-on: ubuntu-latest
-    timeout-minutes: 75
+    timeout-minutes: 90
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
+      - run: pip install torch --index-url https://download.pytorch.org/whl/cpu
       - run: pip install -r requirements.txt
       - run: sudo apt-get update && sudo apt-get install -y tesseract-ocr tesseract-ocr-ita tesseract-ocr-eng
       - run: python -m playwright install --with-deps chromium
@@ -40,6 +43,10 @@ jobs:
       - run: node test_template.cjs
       - run: python update_bandi.py
       - run: python document_intelligence.py
+        env:
+          NODI_SEMANTIC: '1'
+          OMP_NUM_THREADS: '2'
+          MKL_NUM_THREADS: '2'
       - run: python test_browser.py
       - uses: actions/upload-artifact@v4
         with:
