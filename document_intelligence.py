@@ -8,6 +8,7 @@ from bs4 import BeautifulSoup
 import update_bandi as core
 import semantic_intelligence as sem
 import smart_funding as smart
+import financial_deep as deep
 from difflib import SequenceMatcher
 from docx import Document
 ROOT=Path(__file__).resolve().parent
@@ -148,7 +149,7 @@ def discover(item,data,cache):
         except Exception:pass
     return list(dict.fromkeys(found))[:3]
 def review(item,cache,deadline,discovered=()):
-    evidence=[]; records=[]; attempted=set(); passages=[]
+    evidence=[]; records=[]; attempted=set(); passages=[]; monetary=[]
     # Do not treat portal indexes as the actual call.
     queue=[(u,"riferimento ufficiale riportato" if k=="official" else "segnalazione") for k in ("official","url") if (u:=item.get(k)) and specific(u)]
     queue += [(u,"riferimento candidato da ricerca titolo") for u in discovered]
@@ -184,10 +185,16 @@ def review(item,cache,deadline,discovered=()):
             for p in pages:
                 for article,part in sem.chunks(p["text"]):
                     passages.append((article,part,final,p["page"],role))
+                for e in deep.scan(p["text"]):
+                    monetary.append(dict(e,url=final,page=p["page"],role=role,documentMethod=p["method"],sha256=digest))
                 for e in extract(p):
                     evidence.append(dict(e,url=final,page=p["page"],method=p["method"],role=role))
         except Exception as e:
             records.append(dict(url=url,role=role,status="errore: "+type(e).__name__))
+    # Promote only unambiguous contextual matches; keep all other numbers as candidates.
+    for e in monetary:
+        if e["field"] in ("max","min","budget","grant","co") and not e["role"].startswith("riferimento candidato"):
+            evidence.append(e)
     fields={}
     for key in ("max","grant","co","min","budget","costs","excludedCosts","requirements","territory","duration","objective","deadline","payment","procedure","opening","advance","guarantee","partnership","exhaustion"):
         matches=[e for e in evidence if e["field"]==key]
@@ -206,7 +213,11 @@ def review(item,cache,deadline,discovered=()):
             if match: semantic.append(dict(hit,url=match[2],page=match[3],role=match[4]))
     except Exception as e:
         semantic=[dict(error=type(e).__name__)]
-    return dict(semanticCandidates=semantic,checked=datetime.datetime.now(datetime.timezone.utc).isoformat(timespec="seconds"),status="riesame tentato" if attempted else "nessun riferimento specifico",documents=records,fields=fields,partial=bool(queue),validation="estrazione automatica da verificare")
+    unique={}
+    for e in monetary:
+        unique.setdefault((e["field"],e["value"],e["url"],e["page"],e["quote"]),e)
+    candidates=list(unique.values())
+    return dict(financialCandidates=candidates[:160],financialCandidateCount=len(candidates),financialCandidatesTruncated=len(candidates)>160,semanticCandidates=semantic,checked=datetime.datetime.now(datetime.timezone.utc).isoformat(timespec="seconds"),status="riesame tentato" if attempted else "nessun riferimento specifico",documents=records,fields=fields,partial=bool(queue),validation="estrazione automatica da verificare")
 def run():
     data=json.loads((ROOT/"bandi.json").read_text())
     ledger=json.loads((ROOT/"verified-fields.json").read_text())
@@ -221,6 +232,9 @@ def run():
         if old.get("fields") and not any(d.get("status")=="letto" for d in fresh["documents"]):
             fresh["fields"]=old["fields"]
             fresh["status"]+="; riscontri precedenti conservati"
+        if not fresh.get("financialCandidates") and old.get("financialCandidates"):
+            fresh["financialCandidates"]=[dict(e,carriedForward=True) for e in old["financialCandidates"]]
+            fresh["financialCandidateCount"]=old.get("financialCandidateCount",len(fresh["financialCandidates"]))
         x["documentReview"]=smart.preserve(old,fresh)
         x["profileAssessment"]=smart.assess(x)
         smart.apply_verified(x,ledger)
@@ -230,10 +244,16 @@ def run():
     stats["semanticReviewed"]=sum(any("similarity" in v for v in x.get("documentReview",{}).get("semanticCandidates",[])) for x in data)
     stats["coveragePercent"]={k:round(v*100/max(1,len(data)),2) for k,v in stats["fields"].items()}
     stats["operationalCoverage"]={k:sum(bool(x.get("documentReview",{}).get("fields",{}).get(k,{}).get("references")) for x in data) for k in ("requirements","costs","opening","duration","advance","guarantee","partnership")}
+    stats["moneyCandidateCoverage"]=sum(any(e.get("kind")=="money" for e in x.get("documentReview",{}).get("financialCandidates",[])) for x in data)
+    stats["percentageCandidateCoverage"]=sum(any(e.get("kind")=="percent" for e in x.get("documentReview",{}).get("financialCandidates",[])) for x in data)
+    stats["financialAnyClassified"]=sum(any(x.get("documentReview",{}).get("fields",{}).get(k,{}).get("value") for k in ("max","budget","min","grant","co")) for x in data)
     stats["profileAssessed"]=sum("profileAssessment" in x for x in data)
     stats["verifiedFields"]=sum(len(x.get("verifiedFields",{})) for x in data)
     stats["possibleBlocks"]=sum(any(a.get("status")=="possibile vincolo ostativo" for a in x.get("profileAssessment",{}).get("alerts",[])) for x in data)
     (ROOT/"bandi.json").write_text(json.dumps(data,ensure_ascii=False,indent=2)+"\n")
     (ROOT/"document-status.json").write_text(json.dumps(stats,ensure_ascii=False,indent=2)+"\n")
+    # Small public review index, avoids oversized full archive in manual review tools.
+    compact=[dict(id=x["id"],title=x["title"],funder=x.get("funder"),official=x.get("official"),url=x.get("url"),funding=x.get("funding"),documents=[d.get("url") for d in x.get("documentReview",{}).get("documents",[]) if d.get("status")=="letto"],fields={k:v.get("value") for k,v in x.get("documentReview",{}).get("fields",{}).items() if v.get("value")},candidates=x.get("documentReview",{}).get("financialCandidates",[])[:3]) for x in data]
+    (ROOT/"review-index.json").write_text(json.dumps(compact,ensure_ascii=False,indent=2)+"\n")
     print(json.dumps(stats,ensure_ascii=False))
 if __name__=="__main__": run()
