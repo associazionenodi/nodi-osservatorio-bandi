@@ -93,7 +93,7 @@ def finance_evidence(t):
         values={}
         for m in matches:
             if key=="max":
-                value="€ "+(m.group(1) or m.group(2))
+                value="€ "+(m.group(1) or m.group(2)).strip().rstrip(".,")
             else:
                 if float(m.group(1).replace(",","."))>100: continue
                 value=m.group(1)+"%"
