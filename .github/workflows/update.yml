@@ -28,6 +28,9 @@ on:
       - 'hybrid_funding.py'
       - 'official-sources.json'
       - 'test_hybrid.py'
+      - 'strategic_funding.py'
+      - 'eligibility-ledger.json'
+      - 'test_strategic.py'
 permissions:
   contents: write
   pages: write
