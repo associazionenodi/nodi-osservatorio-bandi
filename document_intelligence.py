@@ -6,6 +6,9 @@ import pdfplumber
 import pytesseract
 from bs4 import BeautifulSoup
 import update_bandi as core
+import semantic_intelligence as sem
+from difflib import SequenceMatcher
+from docx import Document
 ROOT=Path(__file__).resolve().parent
 LIMIT=60
 def pdf_pages(raw, budget=8):
@@ -51,9 +54,13 @@ def extract(page):
     t=" ".join(page["text"].split())
     # Tables may separate labels and values by vertical bars.
     t=t.replace(" | "," ")
-    out=procedure_evidence(t)
+    out=[]
+    for article,part in sem.chunks(page["text"]):
+        out.extend(sem.extract_rules(part,article))
     for field,v in core.finance_evidence(t).items():
-        if v.get("value"): out.append(dict(field=field,value=v["value"],quote=v["evidence"]))
+        if v.get("value"):
+            val=sem.normal_money(v["value"]) if field=="max" else v["value"]
+            if val: out.append(dict(field=field,value=val,quote=v["evidence"]))
         elif v.get("conflict"): out.append(dict(field=field,conflict=True))
     for field,pattern in {
       "min":r"(?:contributo minimo|minimo per progetto)\s*(?:di|pari a|:)?\s*(?:€\s*[\d.,]+|[\d.,]+\s*euro)",
@@ -75,7 +82,8 @@ def extract(page):
         m=re.search(pattern,t,re.I)
         if not m: continue
         quote=m.group(0) if field in ("min","budget") else t[m.start():m.end()+260]
-        out.append(dict(field=field,value=quote[:300],quote=quote[:300]))
+        val=sem.normal_money(quote) if field in ("min","budget") else quote[:300]
+        if val: out.append(dict(field=field,value=val,quote=quote[:300]))
     return out
 def fetch_bytes(url):
     # Reuse the crawler's robots policy, but retrieve PDF bytes instead of flattened text.
@@ -115,10 +123,34 @@ def links(raw,url):
             docs.append(u)
     docs.sort(key=lambda u:0 if re.search(r"bando|avviso|call",u,re.I) else 1)
     return " ".join(body.stripped_strings),docs[:4]
-def review(item,cache,deadline):
-    evidence=[]; records=[]; attempted=set()
+def title_tokens(t):
+    return set(re.findall(r"\w{4,}",t.lower()))-{"bando","avviso","progetto","progetti","della","delle","anno"}
+def title_score(a,b):
+    x,y=title_tokens(a),title_tokens(b)
+    return len(x&y)/max(1,len(x|y))
+def discover(item,data,cache):
+    # Reuse specific links from near-identical records; never silently promote them to official.
+    found=[]
+    for other in data:
+        if other is item:continue
+        if title_score(item["title"],other["title"])>=.70:
+            found.extend(u for u in (other.get("official"),other.get("url")) if u and specific(u))
+    seed=item.get("url","")
+    if seed and not specific(seed):
+        try:
+            if seed not in cache:
+                raw,final,kind=fetch_bytes(seed)
+                soup=BeautifulSoup(raw,"html.parser")
+                cache[seed]=[(a.get_text(" ",strip=True),urllib.parse.urljoin(final,a["href"])) for a in soup.select("a[href]")]
+            ranked=sorted(((title_score(item["title"],t),u) for t,u in cache[seed] if specific(u)),reverse=True)
+            found.extend(u for score,u in ranked[:3] if score>=.55)
+        except Exception:pass
+    return list(dict.fromkeys(found))[:3]
+def review(item,cache,deadline,discovered=()):
+    evidence=[]; records=[]; attempted=set(); passages=[]
     # Do not treat portal indexes as the actual call.
     queue=[(u,"riferimento ufficiale riportato" if k=="official" else "segnalazione") for k in ("official","url") if (u:=item.get(k)) and specific(u)]
+    queue += [(u,"riferimento candidato da ricerca titolo") for u in discovered]
     queue += [(u,"allegato già censito") for u in item.get("documents",[]) if specific(u)]
     while queue and len(attempted)<6 and time.monotonic()<deadline:
         url,role=queue.pop(0)
@@ -131,14 +163,26 @@ def review(item,cache,deadline):
                 if raw.startswith(b"%PDF") or "pdf" in kind.lower():
                     pages,total=pdf_pages(raw)
                     cache[url]=(final,digest,pages,total,[])
+                elif "wordprocessingml" in kind.lower() or final.lower().endswith(".docx"):
+                    doc=Document(BytesIO(raw))
+                    t="\n".join(p.text for p in doc.paragraphs)+"\n"+"\n".join(" | ".join(c.text for c in row.cells) for tb in doc.tables for row in tb.rows)
+                    cache[url]=(final,digest,[dict(page=None,text=t,method="DOCX",tables=0)],1,[])
                 elif "html" in kind.lower():
                     text,docs=links(raw,final)
+                    soup=BeautifulSoup(raw,"html.parser")
+                    for a in soup.select("article a[href], main a[href]"):
+                        u=urllib.parse.urljoin(final,a["href"]); label=a.get_text(" ",strip=True)
+                        if specific(u) and re.search(r"bando|avviso|official|regolamento|call|sito (?:ufficiale|web)|ente erogatore",label,re.I) and urllib.parse.urlsplit(u).hostname!=urllib.parse.urlsplit(final).hostname:
+                            docs.append(u)
+                    docs=list(dict.fromkeys(docs))[:6]
                     cache[url]=(final,digest,[dict(page=None,text=text,method="HTML",tables=0)],1,docs)
                 else: raise ValueError("formato non supportato")
             final,digest,pages,total,docs=cache[url]
             queue.extend((u,"allegato collegato") for u in docs)
             records.append(dict(url=final,role=role,sha256=digest,pagesRead=len(pages),pagesTotal=total,ocrPages=sum(p["method"]=="OCR" for p in pages),tableRows=sum(p["tables"] for p in pages),status="letto" if any(p["text"].strip() for p in pages) else "testo assente"))
             for p in pages:
+                for article,part in sem.chunks(p["text"]):
+                    passages.append((article,part,final,p["page"],role))
                 for e in extract(p):
                     evidence.append(dict(e,url=final,page=p["page"],method=p["method"],role=role))
         except Exception as e:
@@ -152,16 +196,25 @@ def review(item,cache,deadline):
             conflict=any(e.get("conflict") for e in matches) or len(vals)>1
             fields[key]={"conflict":True,"references":matches[:6]} if conflict else {"value":next(iter(vals)),"references":matches[:6]} if vals else {}
         elif matches: fields[key]={"references":matches[:4]}
-    return dict(checked=datetime.datetime.now(datetime.timezone.utc).isoformat(timespec="seconds"),status="riesame tentato" if attempted else "nessun riferimento specifico",documents=records,fields=fields,partial=bool(queue),validation="estrazione automatica da verificare")
+    semantic=[]
+    try:
+        # Bounded retrieval; never promotes a similarity hit into a verified value.
+        selected=passages[:80]
+        for hit in sem.semantic_passages([(a,t) for a,t,_,_,_ in selected]):
+            match=next((p for p in selected if p[1].startswith(hit["quote"])),None)
+            if match: semantic.append(dict(hit,url=match[2],page=match[3],role=match[4]))
+    except Exception as e:
+        semantic=[dict(error=type(e).__name__)]
+    return dict(semanticCandidates=semantic,checked=datetime.datetime.now(datetime.timezone.utc).isoformat(timespec="seconds"),status="riesame tentato" if attempted else "nessun riferimento specifico",documents=records,fields=fields,partial=bool(queue),validation="estrazione automatica da verificare")
 def run():
     data=json.loads((ROOT/"bandi.json").read_text())
-    cache={}; end=time.monotonic()+1200
+    cache={}; discovery_cache={}; end=time.monotonic()+1800
     # Oldest unreviewed first, then least recently reviewed; no record silently omitted.
     order=sorted(data,key=lambda x:(x.get("documentReview",{}).get("checked",""), not bool(x.get("date"))))
     reviewed=0
     for x in order:
         if time.monotonic()>=end: break
-        fresh=review(x,cache,end)
+        fresh=review(x,cache,end,discover(x,data,discovery_cache) if not x.get("official") else [])
         old=x.get("documentReview",{})
         if old.get("fields") and not any(d.get("status")=="letto" for d in fresh["documents"]):
             fresh["fields"]=old["fields"]
@@ -169,7 +222,10 @@ def run():
         x["documentReview"]=fresh
         reviewed+=1
         print("Review",x["id"],x["documentReview"]["status"],flush=True)
-    stats=dict(checked=datetime.datetime.now(datetime.timezone.utc).isoformat(timespec="seconds"),total=len(data),reviewedThisRun=reviewed,everReviewed=sum("documentReview" in x for x in data),fields={k:sum(bool(x.get("documentReview",{}).get("fields",{}).get(k,{}).get("value")) for x in data) for k in ("max","grant","co","min","budget")},readable=sum(any(d.get("status")=="letto" for d in x.get("documentReview",{}).get("documents",[])) for x in data))
+    stats=dict(checked=datetime.datetime.now(datetime.timezone.utc).isoformat(timespec="seconds"),total=len(data),reviewedThisRun=reviewed,everReviewed=sum("documentReview" in x for x in data),fields={k:sum(bool(x.get("documentReview",{}).get("fields",{}).get(k,{}).get("value")) for x in data) for k in ("max","grant","co","min","budget","procedure")},readable=sum(any(d.get("status")=="letto" for d in x.get("documentReview",{}).get("documents",[])) for x in data))
+    stats["semanticReviewed"]=sum(any("similarity" in v for v in x.get("documentReview",{}).get("semanticCandidates",[])) for x in data)
+    stats["coveragePercent"]={k:round(v*100/max(1,len(data)),2) for k,v in stats["fields"].items()}
+    stats["operationalCoverage"]={k:sum(bool(x.get("documentReview",{}).get("fields",{}).get(k,{}).get("references")) for x in data) for k in ("requirements","costs","opening","duration","advance","guarantee","partnership")}
     (ROOT/"bandi.json").write_text(json.dumps(data,ensure_ascii=False,indent=2)+"\n")
     (ROOT/"document-status.json").write_text(json.dumps(stats,ensure_ascii=False,indent=2)+"\n")
     print(json.dumps(stats,ensure_ascii=False))
