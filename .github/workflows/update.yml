@@ -12,6 +12,8 @@ on:
       - 'test_update.py'
       - 'requirements.txt'
       - 'sources.json'
+      - 'index.html'
+      - 'test_template.cjs'
 permissions:
   contents: write
   pages: write
@@ -30,6 +32,7 @@ jobs:
           python-version: '3.12'
       - run: pip install -r requirements.txt
       - run: python -m unittest -v
+      - run: node test_template.cjs
       - run: python update_bandi.py
       - name: Save archive
         run: |

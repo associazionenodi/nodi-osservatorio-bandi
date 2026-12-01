@@ -98,7 +98,8 @@ def assess(t):
                 eligibilityEvidence=evidence(t,r"\b(RUNTS|APS|enti del terzo settore|beneficiari|soggetti ammissibili)\b"),
                 ageEvidence=evidence(t,r"(?:costituit[ioe]|iscritt[ioe])[^.;]{0,80}(?:ann[io]|mes[ei])"),
                 fundingEvidence=evidence(t,r"(?:dotazione|contributo massimo|cofinanziamento|massimale)"),
-                objectiveEvidence=evidence(t,r"(?:finalità|obiettiv[oi]|attività ammissibili)"))
+                objectiveEvidence=evidence(t,r"(?:finalità|obiettiv[oi]|attività ammissibili)"),
+                costEvidence=evidence(t,r"(?:spese ammissibili|costi ammissibili|spese eleggibili|eligible costs)"))
 def inspect(url):
     page=fetch(url,pdf=urllib.parse.urlsplit(url).path.lower().endswith(".pdf"))
     if isinstance(page,str): return page, [url]
