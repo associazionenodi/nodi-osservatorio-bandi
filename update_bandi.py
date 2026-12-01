@@ -65,6 +65,19 @@ def evidence(t, pattern):
     m=re.search(pattern,t,re.I)
     if not m: return ""
     return " ".join(t[max(0,m.start()-35):m.end()+130].split())[:220]
+def anniversary(date, years):
+    try: return date.replace(year=date.year+years)
+    except ValueError: return date.replace(year=date.year+years,day=28)
+def age_review(t, reference):
+    # The reference date is a candidate, not necessarily the legally required date.
+    if not reference: return ""
+    m=re.search(r"(?:iscritt[ioe]\s+(?:al|nel)\s+RUNTS|costituit[ioe])\s+da\s+almeno\s+([1-9])\s+ann[io]",t,re.I)
+    if not m: return ""
+    base=datetime.date(2025,9,8) if "RUNTS" in m.group(0).upper() else datetime.date(2025,5,2)
+    eligible=anniversary(base,int(m.group(1)))
+    return ("Soglia di anzianità rilevata: "+eligible.isoformat()+". Alla data candidata "+reference+
+            (" la soglia non è raggiunta." if datetime.date.fromisoformat(reference)<eligible else " la soglia è raggiunta.")+
+            " Verificare data di riferimento e ruolo nell'avviso; non è un esito di ammissibilità.")
 def assess(t):
     rules=[("Cultura",r"\b(cultura|culturali|cinema|arte|patrimonio)\b","d, g"),
            ("Giovani",r"\b(giovani|giovanili|adolescenti)\b","g, i"),
@@ -113,7 +126,11 @@ def run():
     known={canonical(x[k]):x for x in data for k in ("official","url") if x.get(k)}
     titles={re.sub(r"\W+"," ",x["title"].lower()).strip() for x in data}
     logs=[]
+    cutoff=time.monotonic()+1800
     for src in sources:
+        if time.monotonic()>cutoff:
+            logs.append(dict(name=src["name"],status="rinviata: limite temporale",found=0,errors=0))
+            continue
         log={"name":src["name"],"status":"non verificata","found":0,"errors":0}
         try:
             soup=fetch(src["url"])
@@ -125,7 +142,11 @@ def run():
                 except Exception: log["errors"]+=1
             links=list(dict((canonical(u),(t,u)) for t,u in links).values())[:16]
             log["status"]="nessun candidato nel campione" if not links else "campione esaminato"
+            log["candidates"]=len(links)
             for title,url in links:
+                if time.monotonic()>cutoff:
+                    log["status"]="campione parziale: limite temporale"
+                    break
                 try:
                     existing=known.get(canonical(url))
                     norm=re.sub(r"\W+"," ",title.lower()).strip()
@@ -139,13 +160,14 @@ def run():
                         existing["lastScan"]=checked
                         existing["documents"]=docs
                         existing["documentEvidence"]=assess(txt)
+                        existing["ageReview"]=age_review(txt,d)
                         log["rechecked"]=log.get("rechecked",0)+1
                         continue
                     if not d: continue
                     # These are leads, not verified open grants. Do not copy article text.
                     item=dict(id="auto-"+hashlib.sha256(canonical(url).encode()).hexdigest()[:20],title=title,source=src["name"],funder=src["name"],date="",candidateDate=d,category="Da classificare",priority="Media",description="Segnalazione automatica di un possibile avviso. Data rilevata: "+d+". Finalità, attività e destinatari richiedono lettura dell'avviso originale.",note="Non classificato come aperto: data, eventuali proroghe, requisiti RUNTS e anzianità da verificare manualmente.",funding="Non verificato",idea="Da valutare dopo verifica dell'avviso",statuto="Da verificare",amm="Da verificare",official="",url=url,sourceStatus="Pagina individuata; natura dell'avviso da verificare",acquisition=src["name"]+" (scansione)",verified=checked+" · pagina consultata, contenuto non validato",report="Segnalazione automatica",page=0)
                     info=assess(txt)
-                    item.update(category=info["category"],statuto=info["statuto"],priority=info["priority"],documentEvidence=info,documents=docs,lastScan=checked)
+                    item.update(category=info["category"],statuto=info["statuto"],priority=info["priority"],documentEvidence=info,documents=docs,lastScan=checked,ageReview=age_review(txt,d))
                     data.append(item);known[canonical(url)]=item;titles.add(norm);log["found"]+=1
                 except Exception: log["errors"]+=1
         except Exception as e: log["status"]="accesso non riuscito: "+type(e).__name__
