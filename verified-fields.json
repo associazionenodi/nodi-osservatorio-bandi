@@ -1,1 +1,50 @@
-{}
+{
+  "10": {
+    "max": {
+      "value": "€ 250.000",
+      "source": "https://bandi.sportesalute.eu/bandi/6a99495d253e6e2d6f8c49ed",
+      "quote": "L'importo del finanziamento richiesto deve essere compreso tra un minimo di 150.000 euro e un massimo di 250.000 euro.",
+      "reviewed": "2026-12-01",
+      "scope": "Avviso specifico 2026"
+    },
+    "min": {
+      "value": "€ 150.000",
+      "source": "https://bandi.sportesalute.eu/bandi/6a99495d253e6e2d6f8c49ed",
+      "quote": "L'importo del finanziamento richiesto deve essere compreso tra un minimo di 150.000 euro e un massimo di 250.000 euro.",
+      "reviewed": "2026-12-01",
+      "scope": "Avviso specifico 2026"
+    }
+  },
+  "53": {
+    "grant": {
+      "value": "80%",
+      "source": "https://www.regione.campania.it/regione-informa/notizie/terzo-settore-richiesta-contributi-iniziative-rilevanza-locale-al-servizio-digitale",
+      "quote": "contributo pubblico massimo pari all’80% del costo complessivo del progetto",
+      "reviewed": "2026-12-01",
+      "scope": "Avviso specifico 2026"
+    },
+    "co": {
+      "value": "20%",
+      "source": "https://www.regione.campania.it/regione-informa/notizie/terzo-settore-richiesta-contributi-iniziative-rilevanza-locale-al-servizio-digitale",
+      "quote": "cofinanziamento a carico dei soggetti proponenti non inferiore al 20%",
+      "reviewed": "2026-12-01",
+      "scope": "Avviso specifico 2026"
+    }
+  },
+  "auto-7cd6bf9b22df0c2cfb83": {
+    "max": {
+      "value": "€ 250.000",
+      "source": "https://bandi.sportesalute.eu/bandi/6a99495d253e6e2d6f8c49ed",
+      "quote": "L'importo del finanziamento richiesto deve essere compreso tra un minimo di 150.000 euro e un massimo di 250.000 euro.",
+      "reviewed": "2026-12-01",
+      "scope": "Avviso specifico 2026"
+    },
+    "min": {
+      "value": "€ 150.000",
+      "source": "https://bandi.sportesalute.eu/bandi/6a99495d253e6e2d6f8c49ed",
+      "quote": "L'importo del finanziamento richiesto deve essere compreso tra un minimo di 150.000 euro e un massimo di 250.000 euro.",
+      "reviewed": "2026-12-01",
+      "scope": "Avviso specifico 2026"
+    }
+  }
+}
