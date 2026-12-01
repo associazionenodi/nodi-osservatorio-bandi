@@ -1,12 +1,12 @@
 {
-  "checked": "2026-12-01T17:17:33+00:00",
+  "checked": "2026-12-01T18:02:44+00:00",
   "sources": [
     {
       "name": "CSVnet",
       "status": "campione esaminato",
       "found": 0,
       "errors": 0,
-      "candidates": 14,
+      "candidates": 16,
       "rechecked": 12
     },
     {
@@ -111,9 +111,10 @@
     },
     {
       "name": "Corpo europeo solidarietà",
-      "status": "accesso non riuscito: HTTPError",
+      "status": "nessun candidato nel campione",
       "found": 0,
-      "errors": 0
+      "errors": 0,
+      "candidates": 0
     },
     {
       "name": "Otto per Mille Valdese",
