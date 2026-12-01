@@ -83,7 +83,7 @@
         "page": null,
         "role": "riferimento ufficiale riportato",
         "documentMethod": "HTML",
-        "sha256": "654b7eacc462fa6e11589aa9f5ff38af315fdd06166d5201d99cc5081a9aeaf3"
+        "sha256": "9576bf1d9ea8ae63ed91bccf050d259f9718a5b28ee271321fcf06e6063018e3"
       },
       {
         "field": "unclassified",
@@ -95,7 +95,7 @@
         "page": null,
         "role": "riferimento ufficiale riportato",
         "documentMethod": "HTML",
-        "sha256": "654b7eacc462fa6e11589aa9f5ff38af315fdd06166d5201d99cc5081a9aeaf3"
+        "sha256": "9576bf1d9ea8ae63ed91bccf050d259f9718a5b28ee271321fcf06e6063018e3"
       },
       {
         "field": "unclassified",
@@ -107,7 +107,7 @@
         "page": null,
         "role": "riferimento ufficiale riportato",
         "documentMethod": "HTML",
-        "sha256": "654b7eacc462fa6e11589aa9f5ff38af315fdd06166d5201d99cc5081a9aeaf3"
+        "sha256": "9576bf1d9ea8ae63ed91bccf050d259f9718a5b28ee271321fcf06e6063018e3"
       }
     ]
   },
@@ -184,7 +184,7 @@
         "page": null,
         "role": "riferimento ufficiale riportato",
         "documentMethod": "HTML",
-        "sha256": "4eab6ef7f7c7685fe9a98528cf4bab5508d2ae626c62be4fd19c565495181bb1"
+        "sha256": "ea4ce957eb84623a41254157dcafbe26c0747ce4f9c2977ee21761051733a14a"
       }
     ]
   },
@@ -248,7 +248,10 @@
     "documents": [
       "https://bandi.sportesalute.eu/bandi/6a99495d253e6e2d6f8c49ed"
     ],
-    "fields": {},
+    "fields": {
+      "max": "€ 250.000",
+      "min": "€ 150.000"
+    },
     "candidates": [
       {
         "field": "unclassified",
@@ -260,7 +263,7 @@
         "page": null,
         "role": "segnalazione",
         "documentMethod": "HTML",
-        "sha256": "3644cee1df57e027fc078b4e41e9bc36ded78f19532174789808bdbb5af04125"
+        "sha256": "7bb4821cefec7b7172355259295185cec3a605cb5c143eed330f709eb697655d"
       },
       {
         "field": "unclassified",
@@ -272,7 +275,20 @@
         "page": null,
         "role": "segnalazione",
         "documentMethod": "HTML",
-        "sha256": "3644cee1df57e027fc078b4e41e9bc36ded78f19532174789808bdbb5af04125"
+        "sha256": "7bb4821cefec7b7172355259295185cec3a605cb5c143eed330f709eb697655d"
+      },
+      {
+        "field": "min",
+        "value": "€ 150.000",
+        "quote": "finanziamento che si può richiedere? L'importo del finanziamento richiesto deve essere compreso tra un minimo di 150.000 euro e un massimo di 250.000 euro",
+        "kind": "money",
+        "method": "importo prima del contesto",
+        "adapter": "Sport e Salute",
+        "url": "https://bandi.sportesalute.eu/bandi/6a99495d253e6e2d6f8c49ed",
+        "page": null,
+        "role": "segnalazione",
+        "documentMethod": "HTML",
+        "sha256": "7bb4821cefec7b7172355259295185cec3a605cb5c143eed330f709eb697655d"
       }
     ]
   },
@@ -303,7 +319,7 @@
         "page": null,
         "role": "riferimento ufficiale riportato",
         "documentMethod": "HTML",
-        "sha256": "805c6b265c0d2378918dca09a327fe06edd6e50bf5db58b74d0217e773d7490b"
+        "sha256": "e364620ec0cc19fc30deb08c3cd2c06d23e0aa7b12630ce2eee8fe8249f0a384"
       },
       {
         "field": "unclassified",
@@ -315,7 +331,7 @@
         "page": null,
         "role": "riferimento ufficiale riportato",
         "documentMethod": "HTML",
-        "sha256": "805c6b265c0d2378918dca09a327fe06edd6e50bf5db58b74d0217e773d7490b"
+        "sha256": "e364620ec0cc19fc30deb08c3cd2c06d23e0aa7b12630ce2eee8fe8249f0a384"
       },
       {
         "field": "unclassified",
@@ -327,7 +343,7 @@
         "page": null,
         "role": "riferimento ufficiale riportato",
         "documentMethod": "HTML",
-        "sha256": "805c6b265c0d2378918dca09a327fe06edd6e50bf5db58b74d0217e773d7490b"
+        "sha256": "e364620ec0cc19fc30deb08c3cd2c06d23e0aa7b12630ce2eee8fe8249f0a384"
       }
     ]
   },
@@ -344,6 +360,7 @@
       "https://noplanetb.puntosud.org/wp-content/uploads/Linee-guida_Bando-Natura-di-prossimita.pdf"
     ],
     "fields": {
+      "grant": "100%",
       "co": "100%",
       "budget": "€ 70.000"
     },
@@ -449,7 +466,7 @@
         "page": null,
         "role": "segnalazione",
         "documentMethod": "HTML",
-        "sha256": "a008b0597c79a59ed8e4a8b5112b3292ab103cf67f3124bc3959a16f5a37777c"
+        "sha256": "5c139ab9d140cc5655011be86eac0f6526eb4f87a562b4609ca2d1ea2587438b"
       }
     ]
   },
@@ -477,7 +494,7 @@
         "page": null,
         "role": "segnalazione",
         "documentMethod": "HTML",
-        "sha256": "71a803ccc98c3f64ada5cc72de42f558322d5e036a24f5af97616a0aff5c6178"
+        "sha256": "f725900ac89b904cabeb95a9d45c2063b5ab849aea9381fb5e62531aa580ac96"
       },
       {
         "field": "unclassified",
@@ -489,7 +506,7 @@
         "page": null,
         "role": "segnalazione",
         "documentMethod": "HTML",
-        "sha256": "71a803ccc98c3f64ada5cc72de42f558322d5e036a24f5af97616a0aff5c6178"
+        "sha256": "f725900ac89b904cabeb95a9d45c2063b5ab849aea9381fb5e62531aa580ac96"
       }
     ]
   },
@@ -516,7 +533,7 @@
         "page": null,
         "role": "riferimento ufficiale riportato",
         "documentMethod": "HTML",
-        "sha256": "6606fad30169214874085c317f394735d01acf156222f056c366941b22fbf33b"
+        "sha256": "a885af078438b2eaef88536b6b5003b471a14eb0677bd6118e5f7c4b2f757479"
       },
       {
         "field": "unclassified",
@@ -528,7 +545,7 @@
         "page": null,
         "role": "riferimento ufficiale riportato",
         "documentMethod": "HTML",
-        "sha256": "6606fad30169214874085c317f394735d01acf156222f056c366941b22fbf33b"
+        "sha256": "a885af078438b2eaef88536b6b5003b471a14eb0677bd6118e5f7c4b2f757479"
       },
       {
         "field": "unclassified",
@@ -540,7 +557,7 @@
         "page": null,
         "role": "riferimento ufficiale riportato",
         "documentMethod": "HTML",
-        "sha256": "6606fad30169214874085c317f394735d01acf156222f056c366941b22fbf33b"
+        "sha256": "a885af078438b2eaef88536b6b5003b471a14eb0677bd6118e5f7c4b2f757479"
       }
     ]
   },
@@ -716,7 +733,7 @@
         "page": null,
         "role": "segnalazione",
         "documentMethod": "HTML",
-        "sha256": "e66636f1bce66fbb55ce74e23bdec5a0bd70f59bbe7463969f08791f833524ac"
+        "sha256": "5a6eb72abfa4a07e42d8815744c466f997690f4fe1697b5e6f980b5a90cec8da"
       },
       {
         "field": "max",
@@ -728,7 +745,7 @@
         "page": null,
         "role": "segnalazione",
         "documentMethod": "HTML",
-        "sha256": "e66636f1bce66fbb55ce74e23bdec5a0bd70f59bbe7463969f08791f833524ac"
+        "sha256": "5a6eb72abfa4a07e42d8815744c466f997690f4fe1697b5e6f980b5a90cec8da"
       },
       {
         "field": "max",
@@ -740,7 +757,7 @@
         "page": null,
         "role": "segnalazione",
         "documentMethod": "HTML",
-        "sha256": "e66636f1bce66fbb55ce74e23bdec5a0bd70f59bbe7463969f08791f833524ac"
+        "sha256": "5a6eb72abfa4a07e42d8815744c466f997690f4fe1697b5e6f980b5a90cec8da"
       }
     ]
   },
@@ -797,11 +814,10 @@
     "id": 24,
     "title": "Una mano a chi sostiene 2026-27",
     "funder": "Fondazione Cattolica",
-    "official": "",
+    "official": "https://www.unamanoachisostiene.it/wp-content/uploads/2026/10/Bando-Una-mano-a-chi-sostiene-2026-1.pdf",
     "url": "https://infobandi.csvnet.it/home/bandi-attivi/?sf_paged=3",
     "funding": "Importo non documentato nella scheda disponibile",
     "documents": [
-      "https://infobandi.csvnet.it/bando-una-mano-a-chi-sostiene-nuova-edizione-2026-27/",
       "https://www.unamanoachisostiene.it/wp-content/uploads/2026/10/Bando-Una-mano-a-chi-sostiene-2026-1.pdf"
     ],
     "fields": {
@@ -812,38 +828,38 @@
       {
         "field": "budget",
         "value": "€ 500.000",
-        "quote": "esentando un solo progetto. DOTAZIONE FINANZIARIA DISPONIBILE Il bando mette a disposizione un ammontare complessivo di 500 mila euro . ENTITÀ DEL CONTRIBUTO Il contributo massimo per progetto sarà di 20.000 euro e non potrà superare",
+        "quote": "inclusione lavorativa e sociale di persone in condizioni di fragilità e vulnerabilità. Le risorse stanziate ammontano a 500.000 euro. Il contributo massimo per progetto sarà di 20.000 euro e non potrà superare l’80% dei costi comple",
         "kind": "money",
         "method": "importo prima del contesto",
-        "url": "https://infobandi.csvnet.it/bando-una-mano-a-chi-sostiene-nuova-edizione-2026-27/",
-        "page": null,
-        "role": "riferimento candidato da ricerca titolo",
-        "documentMethod": "HTML",
-        "sha256": "bfe41b89e090594ebfcc50634d1b3e9c3539e30d64b3bc17dd2cdf86ec4ea55d"
+        "url": "https://www.unamanoachisostiene.it/wp-content/uploads/2026/10/Bando-Una-mano-a-chi-sostiene-2026-1.pdf",
+        "page": 1,
+        "role": "riferimento ufficiale riportato",
+        "documentMethod": "testo",
+        "sha256": "bedb9c11028919c7fef586b24c6d8ad23224d82b3a3fd0021d6a4bc262e78daf"
       },
       {
         "field": "max",
         "value": "€ 20.000",
-        "quote": "sposizione un ammontare complessivo di 500 mila euro . ENTITÀ DEL CONTRIBUTO Il contributo massimo per progetto sarà di 20.000 euro e non potrà superare l ’80% dei costi complessivi. MODALITÀ E PROCEDURE PER LA PRESENTAZIONE Il ban",
+        "quote": "di fragilità e vulnerabilità. Le risorse stanziate ammontano a 500.000 euro. Il contributo massimo per progetto sarà di 20.000 euro e non potrà superare l’80% dei costi complessivi, fino ad esaurimento delle risorse deliberate dall",
         "kind": "money",
         "method": "importo prima del contesto",
-        "url": "https://infobandi.csvnet.it/bando-una-mano-a-chi-sostiene-nuova-edizione-2026-27/",
-        "page": null,
-        "role": "riferimento candidato da ricerca titolo",
-        "documentMethod": "HTML",
-        "sha256": "bfe41b89e090594ebfcc50634d1b3e9c3539e30d64b3bc17dd2cdf86ec4ea55d"
+        "url": "https://www.unamanoachisostiene.it/wp-content/uploads/2026/10/Bando-Una-mano-a-chi-sostiene-2026-1.pdf",
+        "page": 1,
+        "role": "riferimento ufficiale riportato",
+        "documentMethod": "testo",
+        "sha256": "bedb9c11028919c7fef586b24c6d8ad23224d82b3a3fd0021d6a4bc262e78daf"
       },
       {
         "field": "unclassified",
         "value": "80%",
-        "quote": "di 500 mila euro . ENTITÀ DEL CONTRIBUTO Il contributo massimo per progetto sarà di 20.000 euro e non potrà superare l ’80% dei costi complessivi. MODALITÀ E PROCEDURE PER LA PRESENTAZIONE Il bando si suddivide in quattro f",
+        "quote": "sorse stanziate ammontano a 500.000 euro. Il contributo massimo per progetto sarà di 20.000 euro e non potrà superare l’80% dei costi complessivi, fino ad esaurimento delle risorse deliberate dall’Organo Competente della Fo",
         "kind": "percent",
         "method": "importo prima del contesto",
-        "url": "https://infobandi.csvnet.it/bando-una-mano-a-chi-sostiene-nuova-edizione-2026-27/",
-        "page": null,
-        "role": "riferimento candidato da ricerca titolo",
-        "documentMethod": "HTML",
-        "sha256": "bfe41b89e090594ebfcc50634d1b3e9c3539e30d64b3bc17dd2cdf86ec4ea55d"
+        "url": "https://www.unamanoachisostiene.it/wp-content/uploads/2026/10/Bando-Una-mano-a-chi-sostiene-2026-1.pdf",
+        "page": 1,
+        "role": "riferimento ufficiale riportato",
+        "documentMethod": "testo",
+        "sha256": "bedb9c11028919c7fef586b24c6d8ad23224d82b3a3fd0021d6a4bc262e78daf"
       }
     ]
   },
@@ -1095,9 +1111,48 @@
     "official": "",
     "url": "https://infobandi.csvnet.it/home/bandi-attivi/?sf_paged=4",
     "funding": "Importo non documentato nella scheda disponibile",
-    "documents": [],
+    "documents": [
+      "https://infobandi.csvnet.it/bando-aperto-sportello-della-solidarieta/"
+    ],
     "fields": {},
-    "candidates": []
+    "candidates": [
+      {
+        "field": "unclassified",
+        "value": "€ 50.000",
+        "quote": "el Mediterraneo e che non hanno fini di lucro . ENTIITÀ DEL CONTRIBUTO I contributi sono per un importo da un minimo di 50.000 euro ad un massimo di 100.000 euro . Verranno prese in considerazione solo le iniziative che prevedono u",
+        "kind": "money",
+        "method": "importo prima del contesto",
+        "url": "https://infobandi.csvnet.it/bando-aperto-sportello-della-solidarieta/",
+        "page": null,
+        "role": "riferimento candidato da ricerca titolo",
+        "documentMethod": "HTML",
+        "sha256": "199826b7b429abcb7dd7c2aacb89bf15966fd38a521a2c5f9817477caae05e5c"
+      },
+      {
+        "field": "unclassified",
+        "value": "€ 100.000",
+        "quote": "no fini di lucro . ENTIITÀ DEL CONTRIBUTO I contributi sono per un importo da un minimo di 50.000 euro ad un massimo di 100.000 euro . Verranno prese in considerazione solo le iniziative che prevedono una compartecipazione – con fon",
+        "kind": "money",
+        "method": "importo prima del contesto",
+        "url": "https://infobandi.csvnet.it/bando-aperto-sportello-della-solidarieta/",
+        "page": null,
+        "role": "riferimento candidato da ricerca titolo",
+        "documentMethod": "HTML",
+        "sha256": "199826b7b429abcb7dd7c2aacb89bf15966fd38a521a2c5f9817477caae05e5c"
+      },
+      {
+        "field": "unclassified",
+        "value": "10%",
+        "quote": "le iniziative che prevedono una compartecipazione – con fondi propri o con contributo di terzi – pari ad un minimo del 10% del costo totale previsto. MODALITÀ E PROCEDURE PER LA PRESENTAZIONE Per presentare un progetto occ",
+        "kind": "percent",
+        "method": "importo prima del contesto",
+        "url": "https://infobandi.csvnet.it/bando-aperto-sportello-della-solidarieta/",
+        "page": null,
+        "role": "riferimento candidato da ricerca titolo",
+        "documentMethod": "HTML",
+        "sha256": "199826b7b429abcb7dd7c2aacb89bf15966fd38a521a2c5f9817477caae05e5c"
+      }
+    ]
   },
   {
     "id": 37,
@@ -1106,9 +1161,25 @@
     "official": "",
     "url": "https://infobandi.csvnet.it/home/bandi-attivi/?sf_paged=4",
     "funding": "Importo non documentato nella scheda disponibile",
-    "documents": [],
+    "documents": [
+      "https://infobandi.csvnet.it/contributi-di-reale-foundation-2/",
+      "https://infobandi.csvnet.it/tag/reale-foundation/"
+    ],
     "fields": {},
-    "candidates": []
+    "candidates": [
+      {
+        "field": "unclassified",
+        "value": "€ 50.000",
+        "quote": "ITÀ DEL CONTRIBUTO Non sono definiti importi minimi o massimi finanziabili, ma l’importo medio finanziato è inferiore a 50.000 euro . MODALITÀ E PROCEDURE PER LA PRESENTAZIONE Le richieste di contributo per progetti e iniziative ch",
+        "kind": "money",
+        "method": "importo prima del contesto",
+        "url": "https://infobandi.csvnet.it/contributi-di-reale-foundation-2/",
+        "page": null,
+        "role": "riferimento candidato da ricerca titolo",
+        "documentMethod": "HTML",
+        "sha256": "3c0f711642c1cd6cc96249df8db6b525afcbefa4cba877c852b786296873df9f"
+      }
+    ]
   },
   {
     "id": 38,
@@ -1167,7 +1238,7 @@
         "page": null,
         "role": "riferimento ufficiale riportato",
         "documentMethod": "HTML",
-        "sha256": "a7e8cda2351fa3b1eff1b08988a17fb47e94ca38fdc43b15b58f85527a16e6a3"
+        "sha256": "1d8b9f01137d6ca909ca156a4641d31493323497bfb325ae6374e7a1039b90ed"
       },
       {
         "field": "unclassified",
@@ -1179,7 +1250,7 @@
         "page": null,
         "role": "riferimento ufficiale riportato",
         "documentMethod": "HTML",
-        "sha256": "a7e8cda2351fa3b1eff1b08988a17fb47e94ca38fdc43b15b58f85527a16e6a3"
+        "sha256": "1d8b9f01137d6ca909ca156a4641d31493323497bfb325ae6374e7a1039b90ed"
       },
       {
         "field": "unclassified",
@@ -1191,7 +1262,7 @@
         "page": null,
         "role": "riferimento ufficiale riportato",
         "documentMethod": "HTML",
-        "sha256": "a7e8cda2351fa3b1eff1b08988a17fb47e94ca38fdc43b15b58f85527a16e6a3"
+        "sha256": "1d8b9f01137d6ca909ca156a4641d31493323497bfb325ae6374e7a1039b90ed"
       }
     ]
   },
@@ -1254,7 +1325,6 @@
     "funding": "Importo non documentato nella scheda disponibile",
     "documents": [
       "https://agenziagioventu.gov.it/new-presenta-un-progetto/",
-      "https://youth.europa.eu/solidarity/organisations/calls-for-proposals_en/",
       "https://agenziagioventu.gov.it/wp-content/uploads/2022/02/Call-2022-Solidarity-projects-ESC30-SOL-applications-sample_watermark.pdf",
       "https://agenziagioventu.gov.it/wp-content/uploads/2022/02/Call-2022-Volunteering-projects-ESC51-VTJ-applications-sample_watermark.pdf",
       "https://agenziagioventu.gov.it/wp-content/uploads/2023/12/OJ_C_202301263_IT_TXT.pdf",
@@ -1297,7 +1367,6 @@
     "funding": "Importo non documentato nella scheda disponibile",
     "documents": [
       "https://agenziagioventu.gov.it/new-presenta-un-progetto/",
-      "https://youth.europa.eu/solidarity/organisations/calls-for-proposals_en/",
       "https://agenziagioventu.gov.it/wp-content/uploads/2022/02/Call-2022-Solidarity-projects-ESC30-SOL-applications-sample_watermark.pdf",
       "https://agenziagioventu.gov.it/wp-content/uploads/2022/02/Call-2022-Volunteering-projects-ESC51-VTJ-applications-sample_watermark.pdf",
       "https://agenziagioventu.gov.it/wp-content/uploads/2023/12/OJ_C_202301263_IT_TXT.pdf",
@@ -1469,7 +1538,7 @@
         "page": null,
         "role": "riferimento ufficiale riportato",
         "documentMethod": "HTML",
-        "sha256": "8710b214e226769df9a13e84ad730030f1d188f5f5e601652792665a16536f0c"
+        "sha256": "5dca1e1f7c43beb284f1343ab50a04149af5871a2b87993f98de09adeead4f2e"
       },
       {
         "field": "unclassified",
@@ -1481,7 +1550,7 @@
         "page": null,
         "role": "riferimento ufficiale riportato",
         "documentMethod": "HTML",
-        "sha256": "8710b214e226769df9a13e84ad730030f1d188f5f5e601652792665a16536f0c"
+        "sha256": "5dca1e1f7c43beb284f1343ab50a04149af5871a2b87993f98de09adeead4f2e"
       },
       {
         "field": "unclassified",
@@ -1493,7 +1562,7 @@
         "page": null,
         "role": "riferimento ufficiale riportato",
         "documentMethod": "HTML",
-        "sha256": "8710b214e226769df9a13e84ad730030f1d188f5f5e601652792665a16536f0c"
+        "sha256": "5dca1e1f7c43beb284f1343ab50a04149af5871a2b87993f98de09adeead4f2e"
       }
     ]
   },
@@ -1571,7 +1640,7 @@
         "page": null,
         "role": "riferimento ufficiale riportato",
         "documentMethod": "HTML",
-        "sha256": "674f2698de8344be38344da0dcdfa59e13f46a89fa8b110a60504cdc96046184"
+        "sha256": "337be0f17de327b18cde515d94617afd44d4109a762e186817c948cbe8ffb21b"
       },
       {
         "field": "unclassified",
@@ -1583,7 +1652,7 @@
         "page": null,
         "role": "riferimento ufficiale riportato",
         "documentMethod": "HTML",
-        "sha256": "674f2698de8344be38344da0dcdfa59e13f46a89fa8b110a60504cdc96046184"
+        "sha256": "337be0f17de327b18cde515d94617afd44d4109a762e186817c948cbe8ffb21b"
       },
       {
         "field": "unclassified",
@@ -1595,7 +1664,7 @@
         "page": null,
         "role": "riferimento ufficiale riportato",
         "documentMethod": "HTML",
-        "sha256": "674f2698de8344be38344da0dcdfa59e13f46a89fa8b110a60504cdc96046184"
+        "sha256": "337be0f17de327b18cde515d94617afd44d4109a762e186817c948cbe8ffb21b"
       }
     ]
   },
@@ -1671,7 +1740,7 @@
         "page": null,
         "role": "riferimento ufficiale riportato",
         "documentMethod": "HTML",
-        "sha256": "905510ba7503a336969aadea3d850ae516608692928e283f47e9a343c6f6bbd0"
+        "sha256": "df3e3d443b4625f3d34f50a5fd3c1b282b14e85256029e4cf64712cd4912cc1b"
       },
       {
         "field": "unclassified",
@@ -1683,7 +1752,7 @@
         "page": null,
         "role": "riferimento ufficiale riportato",
         "documentMethod": "HTML",
-        "sha256": "905510ba7503a336969aadea3d850ae516608692928e283f47e9a343c6f6bbd0"
+        "sha256": "df3e3d443b4625f3d34f50a5fd3c1b282b14e85256029e4cf64712cd4912cc1b"
       },
       {
         "field": "unclassified",
@@ -1695,7 +1764,7 @@
         "page": null,
         "role": "riferimento ufficiale riportato",
         "documentMethod": "HTML",
-        "sha256": "905510ba7503a336969aadea3d850ae516608692928e283f47e9a343c6f6bbd0"
+        "sha256": "df3e3d443b4625f3d34f50a5fd3c1b282b14e85256029e4cf64712cd4912cc1b"
       }
     ]
   },
@@ -1712,6 +1781,7 @@
       "https://www.regione.campania.it/sites/default/files/2026-07/DECRETO_DIRIGENZIALE_STR_205_00_00_N_266_DEL_21_07_2026.pdf"
     ],
     "fields": {
+      "grant": "80%",
       "co": "20%",
       "budget": "€ 4.772.609",
       "procedure": "A graduatoria"
@@ -1777,7 +1847,7 @@
         "page": null,
         "role": "segnalazione",
         "documentMethod": "HTML",
-        "sha256": "0a942cf09cee74ebedcef237d330a89e1cafc4700fd78472872ff596bf585c2a"
+        "sha256": "b35db617fc1dd318f6508edcd212aa6a222686b355d02d4a11f01a30dca38d80"
       }
     ]
   },
@@ -1803,7 +1873,7 @@
         "page": null,
         "role": "segnalazione",
         "documentMethod": "HTML",
-        "sha256": "85e9c9cb0576f88d6454827beb76b72e40014c685262210b05ff10bb97e44089"
+        "sha256": "d308a58e7ee5edc010faf2bcc691f170d80f38466bfaa6ea84601365dd7dbe50"
       }
     ]
   },
@@ -1829,7 +1899,7 @@
         "page": null,
         "role": "segnalazione",
         "documentMethod": "HTML",
-        "sha256": "86bfa4f6bb9ec3a403c7f1916ada5948541bbc6b6d24b87b157ea8abd6ec692c"
+        "sha256": "31b896a29bf40ccfe186f8838e0f5f42ef509e39b78d41f7fd214d04a8af10d6"
       }
     ]
   },
@@ -1855,7 +1925,7 @@
         "page": null,
         "role": "segnalazione",
         "documentMethod": "HTML",
-        "sha256": "87b3d1a90d97117c3c831e17e2b7f73d19a6128510044569d9ff21e6901553f9"
+        "sha256": "15b895cf75c4c449bd3eed8c64d1cd18808796fdf69b6be28ae455fdcbfa00ca"
       }
     ]
   },
@@ -1889,29 +1959,17 @@
     "id": "auto-0bf6ec0389c15eb0f305",
     "title": "Call for ideas 2026 di Fondazione Allianz Umana Mente",
     "funder": "CSVnet",
-    "official": "",
+    "official": "https://umanamente.allianz.it/content/dam/onemarketing/azit/faum-it/call-for-ideas-2026/Call-for-Ideas-2026_FINAL2.pdf",
     "url": "https://infobandi.csvnet.it/call-for-ideas-2026-di-fondazione-allianz-umanamente/",
     "funding": "Non verificato",
     "documents": [
-      "https://infobandi.csvnet.it/call-for-ideas-2026-di-fondazione-allianz-umanamente/",
-      "https://umanamente.allianz.it/content/dam/onemarketing/azit/faum-it/call-for-ideas-2026/Call-for-Ideas-2026_FINAL2.pdf"
+      "https://umanamente.allianz.it/content/dam/onemarketing/azit/faum-it/call-for-ideas-2026/Call-for-Ideas-2026_FINAL2.pdf",
+      "https://infobandi.csvnet.it/call-for-ideas-2026-di-fondazione-allianz-umanamente/"
     ],
     "fields": {
       "max": "€ 150.000"
     },
     "candidates": [
-      {
-        "field": "max",
-        "value": "€ 150.000",
-        "quote": "er e le rispettive responsabilità operative ed economiche. ENTITÀ DEL CONTRIBUTO Il contributo massimo concedibile è di 150.000 euro per progetto . MODALITÀ E PROCEDURE PER LA PRESENTAZIONE Le candidature devono essere presentate on",
-        "kind": "money",
-        "method": "importo prima del contesto",
-        "url": "https://infobandi.csvnet.it/call-for-ideas-2026-di-fondazione-allianz-umanamente/",
-        "page": null,
-        "role": "segnalazione",
-        "documentMethod": "HTML",
-        "sha256": "2d32b555ecdb8db34103a65c36ed5df243cfd8a644a9a433bd5fdd9555486b31"
-      },
       {
         "field": "unclassified",
         "value": "€ 150.000",
@@ -1920,7 +1978,7 @@
         "method": "importo prima del contesto",
         "url": "https://umanamente.allianz.it/content/dam/onemarketing/azit/faum-it/call-for-ideas-2026/Call-for-Ideas-2026_FINAL2.pdf",
         "page": 2,
-        "role": "riferimento candidato da ricerca titolo",
+        "role": "riferimento ufficiale riportato",
         "documentMethod": "testo",
         "sha256": "03d04d1962fd5b3d4a264aff2d91922630d3f12b98f6c02977f1111859daae98"
       },
@@ -1932,7 +1990,19 @@
         "method": "importo prima del contesto",
         "url": "https://umanamente.allianz.it/content/dam/onemarketing/azit/faum-it/call-for-ideas-2026/Call-for-Ideas-2026_FINAL2.pdf",
         "page": 9,
-        "role": "riferimento candidato da ricerca titolo",
+        "role": "riferimento ufficiale riportato",
+        "documentMethod": "testo",
+        "sha256": "03d04d1962fd5b3d4a264aff2d91922630d3f12b98f6c02977f1111859daae98"
+      },
+      {
+        "field": "unclassified",
+        "value": "100%",
+        "quote": "caldamento Acqua Luce b. Utenze telefoniche I costi relativi al telefono fisso vengono finanziati per un ammontare: del 100% se il telefono è utilizzato esclusivamente per attività inerenti al Progetto massimo del 50% se si",
+        "kind": "percent",
+        "method": "importo prima del contesto",
+        "url": "https://umanamente.allianz.it/content/dam/onemarketing/azit/faum-it/call-for-ideas-2026/Call-for-Ideas-2026_FINAL2.pdf",
+        "page": 15,
+        "role": "riferimento ufficiale riportato",
         "documentMethod": "testo",
         "sha256": "03d04d1962fd5b3d4a264aff2d91922630d3f12b98f6c02977f1111859daae98"
       }
@@ -1942,30 +2012,20 @@
     "id": "auto-7cd6bf9b22df0c2cfb83",
     "title": "Bando “Fabbrica – Spazi Civici per la Gioventù”",
     "funder": "CSVnet",
-    "official": "",
+    "official": "https://bandi.sportesalute.eu/bandi/6a99495d253e6e2d6f8c49ed",
     "url": "https://infobandi.csvnet.it/bando-fabbrica-spazi-civici-per-la-gioventu/",
     "funding": "Non verificato",
     "documents": [
-      "https://infobandi.csvnet.it/bando-fabbrica-spazi-civici-per-la-gioventu/",
       "https://bandi.sportesalute.eu/bandi/6a99495d253e6e2d6f8c49ed",
+      "https://infobandi.csvnet.it/bando-fabbrica-spazi-civici-per-la-gioventu/",
       "https://www.sportesalute.eu/images/fabbrica/Fabbrica_Avviso_Pubblico.pdf"
     ],
     "fields": {
+      "max": "€ 250.000",
+      "min": "€ 150.000",
       "budget": "€ 27.000.000"
     },
     "candidates": [
-      {
-        "field": "unclassified",
-        "value": "€ 250.000",
-        "quote": "politiche giovanili. ENTITÀ DEL CONTRIBUTO Il finanziamento richiedibile per ciascun progetto è compreso tra 150.000 e 250.000 euro . Non viene richiesto cofinanziamento. MODALITÀ E PROCEDURE PER LA PRESENTAZIONE La presentazione d",
-        "kind": "money",
-        "method": "importo prima del contesto",
-        "url": "https://infobandi.csvnet.it/bando-fabbrica-spazi-civici-per-la-gioventu/",
-        "page": null,
-        "role": "segnalazione",
-        "documentMethod": "HTML",
-        "sha256": "86d5b9519f17b86a3ec6deba6fc171ceaac2c2e78812fe0f9534a1a429597a2b"
-      },
       {
         "field": "unclassified",
         "value": "€ 150.000",
@@ -1974,9 +2034,9 @@
         "method": "importo prima del contesto",
         "url": "https://bandi.sportesalute.eu/bandi/6a99495d253e6e2d6f8c49ed",
         "page": null,
-        "role": "riferimento candidato da ricerca titolo",
+        "role": "riferimento ufficiale riportato",
         "documentMethod": "HTML",
-        "sha256": "3644cee1df57e027fc078b4e41e9bc36ded78f19532174789808bdbb5af04125"
+        "sha256": "7bb4821cefec7b7172355259295185cec3a605cb5c143eed330f709eb697655d"
       },
       {
         "field": "unclassified",
@@ -1986,9 +2046,22 @@
         "method": "importo prima del contesto",
         "url": "https://bandi.sportesalute.eu/bandi/6a99495d253e6e2d6f8c49ed",
         "page": null,
-        "role": "riferimento candidato da ricerca titolo",
+        "role": "riferimento ufficiale riportato",
         "documentMethod": "HTML",
-        "sha256": "3644cee1df57e027fc078b4e41e9bc36ded78f19532174789808bdbb5af04125"
+        "sha256": "7bb4821cefec7b7172355259295185cec3a605cb5c143eed330f709eb697655d"
+      },
+      {
+        "field": "min",
+        "value": "€ 150.000",
+        "quote": "finanziamento che si può richiedere? L'importo del finanziamento richiesto deve essere compreso tra un minimo di 150.000 euro e un massimo di 250.000 euro",
+        "kind": "money",
+        "method": "importo prima del contesto",
+        "adapter": "Sport e Salute",
+        "url": "https://bandi.sportesalute.eu/bandi/6a99495d253e6e2d6f8c49ed",
+        "page": null,
+        "role": "riferimento ufficiale riportato",
+        "documentMethod": "HTML",
+        "sha256": "7bb4821cefec7b7172355259295185cec3a605cb5c143eed330f709eb697655d"
       }
     ]
   },
@@ -2024,12 +2097,12 @@
     "id": "auto-6c1771774cd066dcc381",
     "title": "Bando Una mano a chi sostiene – nuova edizione 2026/27",
     "funder": "CSVnet",
-    "official": "",
+    "official": "https://www.unamanoachisostiene.it/wp-content/uploads/2026/10/Bando-Una-mano-a-chi-sostiene-2026-1.pdf",
     "url": "https://infobandi.csvnet.it/bando-una-mano-a-chi-sostiene-nuova-edizione-2026-27/",
     "funding": "Non verificato",
     "documents": [
-      "https://infobandi.csvnet.it/bando-una-mano-a-chi-sostiene-nuova-edizione-2026-27/",
-      "https://www.unamanoachisostiene.it/wp-content/uploads/2026/10/Bando-Una-mano-a-chi-sostiene-2026-1.pdf"
+      "https://www.unamanoachisostiene.it/wp-content/uploads/2026/10/Bando-Una-mano-a-chi-sostiene-2026-1.pdf",
+      "https://infobandi.csvnet.it/bando-una-mano-a-chi-sostiene-nuova-edizione-2026-27/"
     ],
     "fields": {
       "max": "€ 20.000",
@@ -2039,38 +2112,38 @@
       {
         "field": "budget",
         "value": "€ 500.000",
-        "quote": "esentando un solo progetto. DOTAZIONE FINANZIARIA DISPONIBILE Il bando mette a disposizione un ammontare complessivo di 500 mila euro . ENTITÀ DEL CONTRIBUTO Il contributo massimo per progetto sarà di 20.000 euro e non potrà superare",
+        "quote": "inclusione lavorativa e sociale di persone in condizioni di fragilità e vulnerabilità. Le risorse stanziate ammontano a 500.000 euro. Il contributo massimo per progetto sarà di 20.000 euro e non potrà superare l’80% dei costi comple",
         "kind": "money",
         "method": "importo prima del contesto",
-        "url": "https://infobandi.csvnet.it/bando-una-mano-a-chi-sostiene-nuova-edizione-2026-27/",
-        "page": null,
-        "role": "segnalazione",
-        "documentMethod": "HTML",
-        "sha256": "bfe41b89e090594ebfcc50634d1b3e9c3539e30d64b3bc17dd2cdf86ec4ea55d"
+        "url": "https://www.unamanoachisostiene.it/wp-content/uploads/2026/10/Bando-Una-mano-a-chi-sostiene-2026-1.pdf",
+        "page": 1,
+        "role": "riferimento ufficiale riportato",
+        "documentMethod": "testo",
+        "sha256": "bedb9c11028919c7fef586b24c6d8ad23224d82b3a3fd0021d6a4bc262e78daf"
       },
       {
         "field": "max",
         "value": "€ 20.000",
-        "quote": "sposizione un ammontare complessivo di 500 mila euro . ENTITÀ DEL CONTRIBUTO Il contributo massimo per progetto sarà di 20.000 euro e non potrà superare l ’80% dei costi complessivi. MODALITÀ E PROCEDURE PER LA PRESENTAZIONE Il ban",
+        "quote": "di fragilità e vulnerabilità. Le risorse stanziate ammontano a 500.000 euro. Il contributo massimo per progetto sarà di 20.000 euro e non potrà superare l’80% dei costi complessivi, fino ad esaurimento delle risorse deliberate dall",
         "kind": "money",
         "method": "importo prima del contesto",
-        "url": "https://infobandi.csvnet.it/bando-una-mano-a-chi-sostiene-nuova-edizione-2026-27/",
-        "page": null,
-        "role": "segnalazione",
-        "documentMethod": "HTML",
-        "sha256": "bfe41b89e090594ebfcc50634d1b3e9c3539e30d64b3bc17dd2cdf86ec4ea55d"
+        "url": "https://www.unamanoachisostiene.it/wp-content/uploads/2026/10/Bando-Una-mano-a-chi-sostiene-2026-1.pdf",
+        "page": 1,
+        "role": "riferimento ufficiale riportato",
+        "documentMethod": "testo",
+        "sha256": "bedb9c11028919c7fef586b24c6d8ad23224d82b3a3fd0021d6a4bc262e78daf"
       },
       {
         "field": "unclassified",
         "value": "80%",
-        "quote": "di 500 mila euro . ENTITÀ DEL CONTRIBUTO Il contributo massimo per progetto sarà di 20.000 euro e non potrà superare l ’80% dei costi complessivi. MODALITÀ E PROCEDURE PER LA PRESENTAZIONE Il bando si suddivide in quattro f",
+        "quote": "sorse stanziate ammontano a 500.000 euro. Il contributo massimo per progetto sarà di 20.000 euro e non potrà superare l’80% dei costi complessivi, fino ad esaurimento delle risorse deliberate dall’Organo Competente della Fo",
         "kind": "percent",
         "method": "importo prima del contesto",
-        "url": "https://infobandi.csvnet.it/bando-una-mano-a-chi-sostiene-nuova-edizione-2026-27/",
-        "page": null,
-        "role": "segnalazione",
-        "documentMethod": "HTML",
-        "sha256": "bfe41b89e090594ebfcc50634d1b3e9c3539e30d64b3bc17dd2cdf86ec4ea55d"
+        "url": "https://www.unamanoachisostiene.it/wp-content/uploads/2026/10/Bando-Una-mano-a-chi-sostiene-2026-1.pdf",
+        "page": 1,
+        "role": "riferimento ufficiale riportato",
+        "documentMethod": "testo",
+        "sha256": "bedb9c11028919c7fef586b24c6d8ad23224d82b3a3fd0021d6a4bc262e78daf"
       }
     ]
   },
@@ -2238,7 +2311,7 @@
         "page": null,
         "role": "segnalazione",
         "documentMethod": "HTML",
-        "sha256": "af39d91e10a626e854d1b26a930d388d48d8cf31be7841ba853e91832f00f7ab"
+        "sha256": "70b998d67f972044fec6335bbc389356877639b93eec01ed7caa57d59e5c2593"
       }
     ]
   },
@@ -2277,7 +2350,7 @@
         "page": null,
         "role": "segnalazione",
         "documentMethod": "HTML",
-        "sha256": "10aa4d98d1772dff9e8ffc2943371d8cf21dfa4f7b7fe9b8a1382da3e8363e46"
+        "sha256": "c3cddbefdf96b4abf5fe4d2331b9a1d364c3f3f34cb6a55727965086c93972c7"
       }
     ]
   },
@@ -2303,7 +2376,7 @@
         "page": null,
         "role": "segnalazione",
         "documentMethod": "HTML",
-        "sha256": "2f0b097b015297e25b8657aa55b567dbd9bbc89a9180e6a3000b45f5cf0636f5"
+        "sha256": "9551e6e70f916c5da32a4e902d4005ed08da2455ff95ba4a42c81586780f1486"
       }
     ]
   },
@@ -2330,7 +2403,7 @@
         "page": null,
         "role": "segnalazione",
         "documentMethod": "HTML",
-        "sha256": "69caa80fec8aac7c36979c3ed31237e13d5b1f18a69944633a46f02354badad4"
+        "sha256": "4ac6696de9a8b4f07dc7f09bdded033cc3ffccdc77090651541ea31349a63dc9"
       },
       {
         "field": "unclassified",
@@ -2342,7 +2415,7 @@
         "page": null,
         "role": "segnalazione",
         "documentMethod": "HTML",
-        "sha256": "69caa80fec8aac7c36979c3ed31237e13d5b1f18a69944633a46f02354badad4"
+        "sha256": "4ac6696de9a8b4f07dc7f09bdded033cc3ffccdc77090651541ea31349a63dc9"
       },
       {
         "field": "unclassified",
@@ -2354,7 +2427,7 @@
         "page": null,
         "role": "segnalazione",
         "documentMethod": "HTML",
-        "sha256": "69caa80fec8aac7c36979c3ed31237e13d5b1f18a69944633a46f02354badad4"
+        "sha256": "4ac6696de9a8b4f07dc7f09bdded033cc3ffccdc77090651541ea31349a63dc9"
       }
     ]
   },
@@ -2383,7 +2456,7 @@
         "page": null,
         "role": "segnalazione",
         "documentMethod": "HTML",
-        "sha256": "882bb89189e7dc6de131818ec5a8ab1d36b9d3aede9f5853779d0dce56ef58d6"
+        "sha256": "3fb54da1b2555ade885012eb97c16e996ef5f1511b7578e3d4fed140d534163f"
       },
       {
         "field": "unclassified",
@@ -2424,7 +2497,7 @@
         "page": null,
         "role": "segnalazione",
         "documentMethod": "HTML",
-        "sha256": "12f7f36db9b7e538da1c08567f1b7b868dbee98f1a90e35440c91b8d1f2dd966"
+        "sha256": "3a9aa73ef332c3dd1feb77a46b73b72fe6fad0e6303116a5c9fe9b20aad1c71d"
       }
     ]
   },
@@ -2453,7 +2526,7 @@
         "page": null,
         "role": "segnalazione",
         "documentMethod": "HTML",
-        "sha256": "4c8dada60321c6ef9ceed013a025a3b4f7758b76fb215b0a271be5aab2977413"
+        "sha256": "c80fbedfb186909a1976afc293520380ca2a75dcb93f1299f5679cd883f24806"
       },
       {
         "field": "unclassified",
@@ -2508,7 +2581,7 @@
         "page": null,
         "role": "segnalazione",
         "documentMethod": "HTML",
-        "sha256": "6036dea9875de11ae2ebe546990f9b533814d168d5b993b240d5198cd62f3d9c"
+        "sha256": "1054d4cb92b008f0cddb86bfeacb277ce2a030eaaf7cff2def1f480dfc9dbd1c"
       },
       {
         "field": "unclassified",
@@ -2520,7 +2593,7 @@
         "page": null,
         "role": "segnalazione",
         "documentMethod": "HTML",
-        "sha256": "6036dea9875de11ae2ebe546990f9b533814d168d5b993b240d5198cd62f3d9c"
+        "sha256": "1054d4cb92b008f0cddb86bfeacb277ce2a030eaaf7cff2def1f480dfc9dbd1c"
       },
       {
         "field": "unclassified",
@@ -2532,7 +2605,7 @@
         "page": null,
         "role": "segnalazione",
         "documentMethod": "HTML",
-        "sha256": "6036dea9875de11ae2ebe546990f9b533814d168d5b993b240d5198cd62f3d9c"
+        "sha256": "1054d4cb92b008f0cddb86bfeacb277ce2a030eaaf7cff2def1f480dfc9dbd1c"
       }
     ]
   },
@@ -2562,7 +2635,7 @@
         "page": null,
         "role": "segnalazione",
         "documentMethod": "HTML",
-        "sha256": "4c5f16a8f341bc590c1084ce070691990598d70db10f3c21aab0a4d6a8bb1cf8"
+        "sha256": "61132f59fb0af9ed65176639b73b8b2feefe70b504034cb918c28ef85ff264ec"
       },
       {
         "field": "unclassified",
@@ -2574,7 +2647,7 @@
         "page": null,
         "role": "segnalazione",
         "documentMethod": "HTML",
-        "sha256": "4c5f16a8f341bc590c1084ce070691990598d70db10f3c21aab0a4d6a8bb1cf8"
+        "sha256": "61132f59fb0af9ed65176639b73b8b2feefe70b504034cb918c28ef85ff264ec"
       },
       {
         "field": "unclassified",
@@ -2586,7 +2659,7 @@
         "page": null,
         "role": "segnalazione",
         "documentMethod": "HTML",
-        "sha256": "4c5f16a8f341bc590c1084ce070691990598d70db10f3c21aab0a4d6a8bb1cf8"
+        "sha256": "61132f59fb0af9ed65176639b73b8b2feefe70b504034cb918c28ef85ff264ec"
       }
     ]
   }
