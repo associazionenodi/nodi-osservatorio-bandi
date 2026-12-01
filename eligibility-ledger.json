@@ -1,0 +1,47 @@
+{
+  "9": {
+    "complete": false,
+    "conditions": [
+      {
+        "source": "https://umanamente.allianz.it/content/dam/onemarketing/azit/faum-it/call-for-ideas-2026/Call-for-Ideas-2026_FINAL2.pdf#page=4",
+        "quote": "Enti Non Profit/Enti del Terzo Settore con sede legale in Italia",
+        "status": "met",
+        "note": "Profilo NODI già comunicato, visura aggiornata da acquisire",
+        "reviewed": "2026-12-01"
+      },
+      {
+        "source": "https://umanamente.allianz.it/content/dam/onemarketing/azit/faum-it/call-for-ideas-2026/Call-for-Ideas-2026_FINAL2.pdf#page=5",
+        "quote": "esperienza, diretta o adeguatamente documentata, nell’ambito di intervento proposto",
+        "status": "conditional",
+        "note": "Documentare esperienza e capacità organizzativa",
+        "reviewed": "2026-12-01"
+      }
+    ]
+  },
+  "24": {
+    "complete": false,
+    "conditions": [
+      {
+        "source": "https://www.unamanoachisostiene.it/wp-content/uploads/2026/10/Bando-Una-mano-a-chi-sostiene-2026-1.pdf#page=1",
+        "quote": "regolarmente iscritti in una qualsiasi sezione del RUNTS",
+        "status": "met",
+        "note": "Profilo NODI già comunicato, visura aggiornata da acquisire",
+        "reviewed": "2026-12-01"
+      },
+      {
+        "source": "https://www.unamanoachisostiene.it/wp-content/uploads/2026/10/Bando-Una-mano-a-chi-sostiene-2026-1.pdf#page=1",
+        "quote": "Le attività progettuali presentate dovranno essere realizzate direttamente dall’ente partecipante",
+        "status": "conditional",
+        "note": "Verificare attività dirette e incarichi esterni",
+        "reviewed": "2026-12-01"
+      },
+      {
+        "source": "https://www.unamanoachisostiene.it/wp-content/uploads/2026/10/Bando-Una-mano-a-chi-sostiene-2026-1.pdf#page=1",
+        "quote": "investimenti in strutture (immobili, impianti, attrezzature ecc.) per un valore superiore al 20%",
+        "status": "conditional",
+        "note": "Non superare il limite del 20% per investimenti in strutture",
+        "reviewed": "2026-12-01"
+      }
+    ]
+  }
+}
