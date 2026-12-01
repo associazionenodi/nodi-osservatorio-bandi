@@ -84,7 +84,7 @@ def finance_evidence(t):
     money=r"(?:€\s*([\d][\d.,]*(?:\s*(?:milioni|mila))?)|([\d][\d.,]*(?:\s*(?:milioni|mila))?)\s*(?:euro|€))"
     patterns={
         "max":r"(?:contributo massimo(?: concedibile| erogabile| richiedibile)?|massimale per progetto|massimo per progetto|contributo fino a|contributo[^.;]{0,40}fino ad? un massimo)\s*(?:è|di|pari a|:|\s)*"+money,
-        "grant":r"(?:fondo perduto|intensità di aiuto|(?:contributo|sovvenzione)\s+(?:copre|pari al|è pari al|fino al))\s*(?:pari al|del|fino al|:)?\s*(\d{1,3}(?:[.,]\d+)?)\s*%",
+        "grant":r"(?:fondo perduto|intensità di aiuto|(?:contributo|sovvenzione)\s+(?:copre(?: il)?|pari al|è pari al|fino al))\s*(?:pari al|del|fino al|:)?\s*(\d{1,3}(?:[.,]\d+)?)\s*%",
         "co":r"cofinanziamento\s*(?:minimo|obbligatorio|richiesto)?\s*(?:pari al|del|di almeno|:)?\s*(\d{1,3}(?:[.,]\d+)?)\s*%"
     }
     out={}
