@@ -29,17 +29,35 @@ def pdf_pages(raw, budget=8):
                 except Exception: pass
             result.append(dict(page=i,text=text+"\n"+"\n".join(tables),method=method,tables=len(tables)))
     return result,total
+def procedure_evidence(t):
+    patterns=[
+        ("A sportello valutativo",r"(?:procedura|modalità|valutazione)\s+(?:valutativa\s+a sportello|a sportello valutativ[ao])"),
+        ("Click day",r"\bclick[\s-]*day\b"),
+        ("A sportello",r"(?:procedura|modalità|istruttoria|valutazione)\s+(?:a sportello|in ordine cronologico)|\b(?:bando|avviso) a sportello\b"),
+        ("A graduatoria",r"(?:procedura|modalità|selezione|valutazione)\s+(?:comparativa|a graduatoria)|(?:formazione|redazione|approvazione)\s+(?:di |della |di una )?graduatoria"),
+        ("A invito",r"(?:procedura|modalità|selezione|bando)\s+(?:su invito|a invito|ad invito)")
+    ]
+    found=[]
+    for label,pat in patterns:
+        for m in re.finditer(pat,t,re.I):
+            prefix=t[max(0,m.start()-45):m.start()]
+            if re.search(r"(?:non|esclus[ao]|anziché)\s+(?:una?\s+)?$",prefix,re.I): continue
+            found.append(dict(field="procedure",value=label,quote=t[max(0,m.start()-25):m.end()+65]))
+    if any(v["value"]=="A sportello valutativo" for v in found):
+        found=[v for v in found if v["value"]!="A sportello"]
+    return found
+
 def extract(page):
     t=" ".join(page["text"].split())
     # Tables may separate labels and values by vertical bars.
     t=t.replace(" | "," ")
-    out=[]
+    out=procedure_evidence(t)
     for field,v in core.finance_evidence(t).items():
         if v.get("value"): out.append(dict(field=field,value=v["value"],quote=v["evidence"]))
         elif v.get("conflict"): out.append(dict(field=field,conflict=True))
     for field,pattern in {
       "min":r"(?:contributo minimo|minimo per progetto)\s*(?:di|pari a|:)?\s*(?:€\s*[\d.,]+|[\d.,]+\s*euro)",
-      "budget":r"(?:dotazione finanziaria(?: complessiva)?|dotazione complessiva|risorse complessive)\s*(?:di|pari a|:|è di)?\s*(?:€\s*[\d.,]+(?:\s*(?:milioni|mila))?|[\d.,]+(?:\s*(?:milioni|mila))?\s*euro)",
+      "budget":r"(?:dotazione finanziaria(?: complessiva| disponibile)?|dotazione complessiva|risorse complessive|ammontare complessivo|stanziamento complessivo)\s*(?:di|pari a|:|è di|ammonta a|ammontano a)?\s*(?:€\s*[\d.,]+(?:\s*(?:milioni|mila))?|[\d.,]+(?:\s*(?:milioni|mila))?\s*euro)",
       "costs":r"\b(?:spese ammissibili|costi ammissibili|spese eleggibili|eligible costs)\b",
       "excludedCosts":r"\b(?:spese non ammissibili|costi non ammissibili|ineligible costs)\b",
       "requirements":r"\b(?:soggetti ammissibili|beneficiari|requisiti di partecipazione|RUNTS|eligibility criteria)\b",
@@ -47,7 +65,12 @@ def extract(page):
       "duration":r"\b(?:durata del progetto|durata delle attività)\b",
       "objective":r"\b(?:finalità del bando|obiettivi del bando|finalità dell.avviso)\b",
       "deadline":r"\b(?:scadenza|termine per la presentazione)\b",
-      "payment":r"\b(?:modalità di erogazione|rendicontazione|anticipo|saldo)\b"
+      "payment":r"\b(?:modalità di erogazione|rendicontazione|anticipo|saldo)\b",
+      "opening":r"\b(?:apertura (?:delle )?domande|apertura (?:dello )?sportello|a partire dal|domande (?:possono essere|potranno essere) presentate dal)\b",
+      "advance":r"\b(?:anticipazione|anticipo|acconto)\b",
+      "guarantee":r"\b(?:fideiussione|fidejussione|garanzia fideiussoria|polizza fideiussoria)\b",
+      "partnership":r"\b(?:partenariato|partner obbligatori|soggetto capofila|rete di partner)\b",
+      "exhaustion":r"\b(?:esaurimento (?:delle )?risorse|esaurimento (?:dei )?fondi)\b"
     }.items():
         m=re.search(pattern,t,re.I)
         if not m: continue
@@ -121,10 +144,10 @@ def review(item,cache,deadline):
         except Exception as e:
             records.append(dict(url=url,role=role,status="errore: "+type(e).__name__))
     fields={}
-    for key in ("max","grant","co","min","budget","costs","excludedCosts","requirements","territory","duration","objective","deadline","payment"):
+    for key in ("max","grant","co","min","budget","costs","excludedCosts","requirements","territory","duration","objective","deadline","payment","procedure","opening","advance","guarantee","partnership","exhaustion"):
         matches=[e for e in evidence if e["field"]==key]
         # Multiple values are not silently resolved; prefer no numeric value to a wrong one.
-        if key in ("max","grant","co","min","budget"):
+        if key in ("max","grant","co","min","budget","procedure"):
             vals={e.get("value") for e in matches if e.get("value")}
             conflict=any(e.get("conflict") for e in matches) or len(vals)>1
             fields[key]={"conflict":True,"references":matches[:6]} if conflict else {"value":next(iter(vals)),"references":matches[:6]} if vals else {}
