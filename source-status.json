@@ -1,95 +1,113 @@
 {
-  "checked": "2026-12-01T15:21:21+00:00",
+  "checked": "2026-12-01T15:45:54+00:00",
   "sources": [
     {
       "name": "CSVnet",
-      "status": "nessun candidato nel campione",
-      "found": 0,
-      "errors": 0
+      "status": "campione esaminato",
+      "found": 7,
+      "errors": 0,
+      "candidates": 16,
+      "rechecked": 4
     },
     {
       "name": "Regione Campania",
       "status": "nessun candidato nel campione",
       "found": 0,
-      "errors": 0
+      "errors": 0,
+      "candidates": 0
     },
     {
       "name": "BURC",
       "status": "nessun candidato nel campione",
       "found": 0,
-      "errors": 0
+      "errors": 0,
+      "candidates": 0
     },
     {
       "name": "Monitoraggio Campania",
       "status": "campione esaminato",
       "found": 0,
-      "errors": 0
+      "errors": 0,
+      "candidates": 10
     },
     {
       "name": "Fondazione CON IL SUD",
       "status": "campione esaminato",
-      "found": 5,
-      "errors": 0
+      "found": 4,
+      "errors": 0,
+      "candidates": 16,
+      "rechecked": 5
     },
     {
       "name": "Politiche Giovanili",
       "status": "campione esaminato",
-      "found": 1,
-      "errors": 0
+      "found": 0,
+      "errors": 0,
+      "candidates": 7,
+      "rechecked": 1
     },
     {
       "name": "Sport e Salute",
       "status": "nessun candidato nel campione",
       "found": 0,
-      "errors": 0
+      "errors": 0,
+      "candidates": 0
     },
     {
       "name": "Ministero Cultura",
       "status": "campione esaminato",
       "found": 0,
-      "errors": 0
+      "errors": 0,
+      "candidates": 9
     },
     {
       "name": "Ministero Lavoro",
       "status": "nessun candidato nel campione",
       "found": 0,
-      "errors": 0
+      "errors": 0,
+      "candidates": 0
     },
     {
       "name": "Con i Bambini",
       "status": "nessun candidato nel campione",
       "found": 0,
-      "errors": 0
+      "errors": 0,
+      "candidates": 0
     },
     {
       "name": "Fondo Repubblica Digitale",
       "status": "nessun candidato nel campione",
       "found": 0,
-      "errors": 0
+      "errors": 0,
+      "candidates": 0
     },
     {
       "name": "Agenzia Italiana Gioventù",
-      "status": "nessun candidato nel campione",
+      "status": "campione esaminato",
       "found": 0,
-      "errors": 0
+      "errors": 0,
+      "candidates": 3
     },
     {
       "name": "Erasmus+",
       "status": "nessun candidato nel campione",
       "found": 0,
-      "errors": 0
+      "errors": 0,
+      "candidates": 0
     },
     {
       "name": "Funding & Tenders",
       "status": "nessun candidato nel campione",
       "found": 0,
-      "errors": 0
+      "errors": 0,
+      "candidates": 0
     },
     {
       "name": "Europa Creativa",
       "status": "nessun candidato nel campione",
       "found": 0,
-      "errors": 0
+      "errors": 0,
+      "candidates": 0
     },
     {
       "name": "Corpo europeo solidarietà",
@@ -101,7 +119,8 @@
       "name": "Otto per Mille Valdese",
       "status": "nessun candidato nel campione",
       "found": 0,
-      "errors": 0
+      "errors": 0,
+      "candidates": 0
     },
     {
       "name": "Intesa Sanpaolo",
@@ -119,25 +138,97 @@
       "name": "Enel Cuore",
       "status": "nessun candidato nel campione",
       "found": 0,
-      "errors": 0
+      "errors": 0,
+      "candidates": 0
     },
     {
       "name": "Invitalia",
       "status": "nessun candidato nel campione",
       "found": 0,
-      "errors": 0
+      "errors": 0,
+      "candidates": 0
     },
     {
       "name": "Comune Avellino",
       "status": "nessun candidato nel campione",
       "found": 0,
-      "errors": 0
+      "errors": 0,
+      "candidates": 0
     },
     {
       "name": "Centro per il libro",
       "status": "accesso non riuscito: ConnectTimeout",
       "found": 0,
       "errors": 0
+    },
+    {
+      "name": "Sviluppo Campania",
+      "status": "campione esaminato",
+      "found": 0,
+      "errors": 0,
+      "candidates": 2
+    },
+    {
+      "name": "Fondazione Cattolica",
+      "status": "campione esaminato",
+      "found": 1,
+      "errors": 0,
+      "candidates": 3
+    },
+    {
+      "name": "ACLI",
+      "status": "campione esaminato",
+      "found": 0,
+      "errors": 0,
+      "candidates": 1
+    },
+    {
+      "name": "ANCI",
+      "status": "accesso non riuscito: ConnectTimeout",
+      "found": 0,
+      "errors": 0
+    },
+    {
+      "name": "Pari Opportunità",
+      "status": "nessun candidato nel campione",
+      "found": 0,
+      "errors": 0,
+      "candidates": 0
+    },
+    {
+      "name": "Politiche della Famiglia",
+      "status": "campione esaminato",
+      "found": 0,
+      "errors": 0,
+      "candidates": 2
+    },
+    {
+      "name": "AICS",
+      "status": "nessun candidato nel campione",
+      "found": 0,
+      "errors": 0,
+      "candidates": 0
+    },
+    {
+      "name": "Camera di Commercio Irpinia Sannio",
+      "status": "campione esaminato",
+      "found": 3,
+      "errors": 0,
+      "candidates": 16
+    },
+    {
+      "name": "Fondazione Cariplo",
+      "status": "campione esaminato",
+      "found": 0,
+      "errors": 0,
+      "candidates": 1
+    },
+    {
+      "name": "Compagnia di San Paolo",
+      "status": "campione esaminato",
+      "found": 2,
+      "errors": 0,
+      "candidates": 5
     }
   ]
 }
