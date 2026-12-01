@@ -78,6 +78,33 @@ def age_review(t, reference):
     return ("Soglia di anzianità rilevata: "+eligible.isoformat()+". Alla data candidata "+reference+
             (" la soglia non è raggiunta." if datetime.date.fromisoformat(reference)<eligible else " la soglia è raggiunta.")+
             " Verificare data di riferimento e ruolo nell'avviso; non è un esito di ammissibilità.")
+def finance_evidence(t):
+    # Extract only explicit labelled values; keep excerpts, not certified amounts.
+    t=" ".join(t.split())
+    money=r"(?:€\s*([\d][\d.,]*(?:\s*(?:milioni|mila))?)|([\d][\d.,]*(?:\s*(?:milioni|mila))?)\s*(?:euro|€))"
+    patterns={
+        "max":r"(?:contributo massimo(?: concedibile| erogabile| richiedibile)?|massimale per progetto|massimo per progetto|contributo fino a|contributo[^.;]{0,40}fino ad? un massimo)\s*(?:è|di|pari a|:|\s)*"+money,
+        "grant":r"(?:fondo perduto|intensità di aiuto|(?:contributo|sovvenzione)\s+(?:copre|pari al|è pari al|fino al))\s*(?:pari al|del|fino al|:)?\s*(\d{1,3}(?:[.,]\d+)?)\s*%",
+        "co":r"cofinanziamento\s*(?:minimo|obbligatorio|richiesto)?\s*(?:pari al|del|di almeno|:)?\s*(\d{1,3}(?:[.,]\d+)?)\s*%"
+    }
+    out={}
+    for key,pattern in patterns.items():
+        matches=list(re.finditer(pattern,t,re.I))
+        values={}
+        for m in matches:
+            if key=="max":
+                value="€ "+(m.group(1) or m.group(2))
+            else:
+                if float(m.group(1).replace(",","."))>100: continue
+                value=m.group(1)+"%"
+            values[value]=m.group(0)
+        if len(values)==1:
+            val,quote=next(iter(values.items()))
+            out[key]={"value":val,"evidence":quote[:180]}
+        elif len(values)>1:
+            out[key]={"conflict":True}
+    return out
+
 def assess(t):
     rules=[("Cultura",r"\b(cultura|culturali|cinema|arte|patrimonio)\b","d, g"),
            ("Giovani",r"\b(giovani|giovanili|adolescenti)\b","g, i"),
@@ -99,7 +126,8 @@ def assess(t):
                 ageEvidence=evidence(t,r"(?:costituit[ioe]|iscritt[ioe])[^.;]{0,80}(?:ann[io]|mes[ei])"),
                 fundingEvidence=evidence(t,r"(?:dotazione|contributo massimo|cofinanziamento|massimale)"),
                 objectiveEvidence=evidence(t,r"(?:finalità|obiettiv[oi]|attività ammissibili)"),
-                costEvidence=evidence(t,r"(?:spese ammissibili|costi ammissibili|spese eleggibili|eligible costs)"))
+                costEvidence=evidence(t,r"(?:spese ammissibili|costi ammissibili|spese eleggibili|eligible costs)"),
+                financeEvidence=finance_evidence(t))
 def inspect(url):
     page=fetch(url,pdf=urllib.parse.urlsplit(url).path.lower().endswith(".pdf"))
     if isinstance(page,str): return page, [url]

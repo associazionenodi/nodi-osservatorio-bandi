@@ -19,4 +19,8 @@ assert.equal(c.countdown({date:'2027-01-01'}),'42 giorni');
 assert.equal(c.docLinks({url:'javascript:alert(1)',documents:['https://example.org/faq.pdf']}).length,1);
 assert.equal(c.docType('https://example.org/faq.pdf'),'FAQ / chiarimenti');
 for(let i=1;i<=7;i++)assert(html.includes('0'+i+' | '));
+assert(html.includes('id="template-demo"'));
+assert.equal(c.finance({documentEvidence:{fundingEvidence:'Il contributo massimo concedibile è di 150.000 euro per progetto'}}).max,'€ 150.000');
+assert.equal(c.finance({documentEvidence:{financeEvidence:{grant:{value:'75%'}}}}).grant,'75%');
+assert.equal(c.finance({documentEvidence:{financeEvidence:{max:{conflict:true}}}}).max,'Valori discordanti');
 console.log('Template 9.1: syntax, finance, score, deadline, links and seven sections OK');
