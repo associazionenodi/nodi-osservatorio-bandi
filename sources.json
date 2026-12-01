@@ -1,94 +1,241 @@
 [
   {
     "name": "CSVnet",
-    "url": "https://infobandi.csvnet.it/home/bandi-attivi/"
+    "url": "https://infobandi.csvnet.it/home/bandi-attivi/",
+    "pages": [
+      "https://infobandi.csvnet.it/home/bandi-attivi/",
+      "https://infobandi.csvnet.it/home/bandi-attivi/?sf_paged=2",
+      "https://infobandi.csvnet.it/home/bandi-attivi/?sf_paged=3",
+      "https://infobandi.csvnet.it/home/bandi-attivi/?sf_paged=4",
+      "https://infobandi.csvnet.it/home/bandi-attivi/?sf_paged=5",
+      "https://infobandi.csvnet.it/home/bandi-attivi/?sf_paged=6"
+    ]
   },
   {
     "name": "Regione Campania",
-    "url": "https://www.regione.campania.it/"
+    "url": "https://www.regione.campania.it/",
+    "pages": [
+      "https://www.regione.campania.it/"
+    ]
   },
   {
     "name": "BURC",
-    "url": "https://burc.regione.campania.it/"
+    "url": "https://burc.regione.campania.it/",
+    "pages": [
+      "https://burc.regione.campania.it/"
+    ]
   },
   {
     "name": "Monitoraggio Campania",
-    "url": "https://monitoraggiocdv.progetti.campania.it/bandi"
+    "url": "https://monitoraggiocdv.progetti.campania.it/bandi",
+    "pages": [
+      "https://monitoraggiocdv.progetti.campania.it/bandi"
+    ]
   },
   {
     "name": "Fondazione CON IL SUD",
-    "url": "https://fondazioneconilsud.it/bandi/"
+    "url": "https://fondazioneconilsud.it/bandi/",
+    "pages": [
+      "https://fondazioneconilsud.it/bandi/"
+    ]
   },
   {
     "name": "Politiche Giovanili",
-    "url": "https://www.politichegiovanili.gov.it/"
+    "url": "https://www.politichegiovanili.gov.it/",
+    "pages": [
+      "https://www.politichegiovanili.gov.it/"
+    ]
   },
   {
     "name": "Sport e Salute",
-    "url": "https://bandi.sportesalute.eu/"
+    "url": "https://bandi.sportesalute.eu/",
+    "pages": [
+      "https://bandi.sportesalute.eu/"
+    ]
   },
   {
     "name": "Ministero Cultura",
-    "url": "https://spettacolo.cultura.gov.it/"
+    "url": "https://spettacolo.cultura.gov.it/",
+    "pages": [
+      "https://spettacolo.cultura.gov.it/"
+    ]
   },
   {
     "name": "Ministero Lavoro",
-    "url": "https://www.lavoro.gov.it/"
+    "url": "https://www.lavoro.gov.it/",
+    "pages": [
+      "https://www.lavoro.gov.it/"
+    ]
   },
   {
     "name": "Con i Bambini",
-    "url": "https://www.conibambini.org/"
+    "url": "https://www.conibambini.org/",
+    "pages": [
+      "https://www.conibambini.org/"
+    ]
   },
   {
     "name": "Fondo Repubblica Digitale",
-    "url": "https://www.fondorepubblicadigitale.it/pagina-bandi/"
+    "url": "https://www.fondorepubblicadigitale.it/pagina-bandi/",
+    "pages": [
+      "https://www.fondorepubblicadigitale.it/pagina-bandi/"
+    ]
   },
   {
     "name": "Agenzia Italiana Gioventù",
-    "url": "https://agenziagioventu.gov.it/"
+    "url": "https://agenziagioventu.gov.it/",
+    "pages": [
+      "https://agenziagioventu.gov.it/",
+      "https://agenziagioventu.gov.it/new-presenta-un-progetto/"
+    ]
   },
   {
     "name": "Erasmus+",
-    "url": "https://erasmus-plus.ec.europa.eu/"
+    "url": "https://erasmus-plus.ec.europa.eu/",
+    "pages": [
+      "https://erasmus-plus.ec.europa.eu/"
+    ]
   },
   {
     "name": "Funding & Tenders",
-    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/home"
+    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/home",
+    "pages": [
+      "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/home"
+    ]
   },
   {
     "name": "Europa Creativa",
-    "url": "https://culture.ec.europa.eu/creative-europe"
+    "url": "https://culture.ec.europa.eu/creative-europe",
+    "pages": [
+      "https://culture.ec.europa.eu/creative-europe"
+    ]
   },
   {
     "name": "Corpo europeo solidarietà",
-    "url": "https://youth.europa.eu/solidarity/organisations/calls-for-proposals_en/"
+    "url": "https://youth.europa.eu/solidarity/organisations/calls-for-proposals_en/",
+    "pages": [
+      "https://youth.europa.eu/solidarity/organisations/calls-for-proposals_en/"
+    ]
   },
   {
     "name": "Otto per Mille Valdese",
-    "url": "https://www.ottopermillevaldese.org/"
+    "url": "https://www.ottopermillevaldese.org/",
+    "pages": [
+      "https://www.ottopermillevaldese.org/",
+      "https://www.ottopermillevaldese.org/bando-ordinario/"
+    ]
   },
   {
     "name": "Intesa Sanpaolo",
-    "url": "https://group.intesasanpaolo.com/"
+    "url": "https://group.intesasanpaolo.com/",
+    "pages": [
+      "https://group.intesasanpaolo.com/",
+      "https://group.intesasanpaolo.com/it/sociale/fondo-di-beneficenza/linee-guida"
+    ]
   },
   {
     "name": "Allianz UMANA MENTE",
-    "url": "https://umanamente.allianz.it/"
+    "url": "https://umanamente.allianz.it/",
+    "pages": [
+      "https://umanamente.allianz.it/"
+    ]
   },
   {
     "name": "Enel Cuore",
-    "url": "https://www.enelcuore.it/"
+    "url": "https://www.enelcuore.it/",
+    "pages": [
+      "https://www.enelcuore.it/"
+    ]
   },
   {
     "name": "Invitalia",
-    "url": "https://www.invitalia.it/"
+    "url": "https://www.invitalia.it/",
+    "pages": [
+      "https://www.invitalia.it/"
+    ]
   },
   {
     "name": "Comune Avellino",
-    "url": "https://www.comune.avellino.it/"
+    "url": "https://www.comune.avellino.it/",
+    "pages": [
+      "https://www.comune.avellino.it/"
+    ]
   },
   {
     "name": "Centro per il libro",
-    "url": "https://cepell.it/"
+    "url": "https://cepell.it/",
+    "pages": [
+      "https://cepell.it/"
+    ]
+  },
+  {
+    "name": "Sviluppo Campania",
+    "url": "https://www.sviluppocampania.it/",
+    "pages": [
+      "https://www.sviluppocampania.it/"
+    ]
+  },
+  {
+    "name": "Fondazione Cattolica",
+    "url": "https://www.fondazionecattolica.it/",
+    "pages": [
+      "https://www.fondazionecattolica.it/"
+    ]
+  },
+  {
+    "name": "ACLI",
+    "url": "https://www.acli.it/",
+    "pages": [
+      "https://www.acli.it/"
+    ]
+  },
+  {
+    "name": "ANCI",
+    "url": "https://www.anci.it/",
+    "pages": [
+      "https://www.anci.it/"
+    ]
+  },
+  {
+    "name": "Pari Opportunità",
+    "url": "https://www.pariopportunita.gov.it/",
+    "pages": [
+      "https://www.pariopportunita.gov.it/"
+    ]
+  },
+  {
+    "name": "Politiche della Famiglia",
+    "url": "https://famiglia.governo.it/",
+    "pages": [
+      "https://famiglia.governo.it/"
+    ]
+  },
+  {
+    "name": "AICS",
+    "url": "https://www.aics.gov.it/",
+    "pages": [
+      "https://www.aics.gov.it/"
+    ]
+  },
+  {
+    "name": "Camera di Commercio Irpinia Sannio",
+    "url": "https://www.irpiniasannio.camcom.it/",
+    "pages": [
+      "https://www.irpiniasannio.camcom.it/"
+    ]
+  },
+  {
+    "name": "Fondazione Cariplo",
+    "url": "https://www.fondazionecariplo.it/",
+    "pages": [
+      "https://www.fondazionecariplo.it/"
+    ]
+  },
+  {
+    "name": "Compagnia di San Paolo",
+    "url": "https://www.compagniadisanpaolo.it/",
+    "pages": [
+      "https://www.compagniadisanpaolo.it/"
+    ]
   }
 ]
