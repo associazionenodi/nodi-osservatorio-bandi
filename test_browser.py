@@ -24,6 +24,14 @@ with sync_playwright() as p:
             before=page.locator("#results article.item").count()
             page.locator(".load-more").click()
             assert page.locator("#results article.item").count()>before
+        sim=page.locator("#results .sim").first
+        sim.evaluate("(e)=>{e.closest('details').open=true;e.closest('.grant-section').open=true}")
+        sim.locator('[data-sim="cost"]').fill("10000")
+        sim.locator('[data-sim="rate"]').fill("80")
+        sim.locator('[data-sim="cap"]').fill("5000")
+        sim.locator('[data-sim="advance"]').fill("40")
+        assert "5.000" in sim.locator("[data-sim-result]").inner_text()
+        assert "8.000" in sim.locator("[data-sim-result]").inner_text()
         page.select_option("#procedure","Da verificare")
         assert page.locator("#procedure").input_value()=="Da verificare"
         page.click("#reset")
