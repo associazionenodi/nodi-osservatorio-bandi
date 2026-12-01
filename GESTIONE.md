@@ -1,0 +1,3 @@
+# NODI Live
+
+Archivio bandi.json; interfaccia index.html con fallback. Scansione sperimentale di 23 fonti, massimo 8 link per fonte, rispetto robots.txt. Le segnalazioni richiedono validazione umana; non verifica automaticamente proroghe o PDF. Registro source-status.json. Settings > Pages > Source > GitHub Actions. Actions > Aggiornamento NODI > Run workflow per collaudo; pianificazione 09:00 Europe/Rome. Test automatici prima della scansione. Non richiede chiavi API. Le candidature rimangono locali al browser. Non pubblicare documenti personali. Controllare periodicamente Actions e fonti non raggiungibili. GitHub può ritardare la pianificazione o sospenderla per inattività.
