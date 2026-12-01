@@ -1,0 +1,94 @@
+[
+  {
+    "name": "CSVnet",
+    "url": "https://infobandi.csvnet.it/home/bandi-attivi/"
+  },
+  {
+    "name": "Regione Campania",
+    "url": "https://www.regione.campania.it/"
+  },
+  {
+    "name": "BURC",
+    "url": "https://burc.regione.campania.it/"
+  },
+  {
+    "name": "Monitoraggio Campania",
+    "url": "https://monitoraggiocdv.progetti.campania.it/bandi"
+  },
+  {
+    "name": "Fondazione CON IL SUD",
+    "url": "https://fondazioneconilsud.it/bandi/"
+  },
+  {
+    "name": "Politiche Giovanili",
+    "url": "https://www.politichegiovanili.gov.it/"
+  },
+  {
+    "name": "Sport e Salute",
+    "url": "https://bandi.sportesalute.eu/"
+  },
+  {
+    "name": "Ministero Cultura",
+    "url": "https://spettacolo.cultura.gov.it/"
+  },
+  {
+    "name": "Ministero Lavoro",
+    "url": "https://www.lavoro.gov.it/"
+  },
+  {
+    "name": "Con i Bambini",
+    "url": "https://www.conibambini.org/"
+  },
+  {
+    "name": "Fondo Repubblica Digitale",
+    "url": "https://www.fondorepubblicadigitale.it/pagina-bandi/"
+  },
+  {
+    "name": "Agenzia Italiana Gioventù",
+    "url": "https://agenziagioventu.gov.it/"
+  },
+  {
+    "name": "Erasmus+",
+    "url": "https://erasmus-plus.ec.europa.eu/"
+  },
+  {
+    "name": "Funding & Tenders",
+    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/home"
+  },
+  {
+    "name": "Europa Creativa",
+    "url": "https://culture.ec.europa.eu/creative-europe"
+  },
+  {
+    "name": "Corpo europeo solidarietà",
+    "url": "https://youth.europa.eu/solidarity/organisations/calls-for-proposals_en/"
+  },
+  {
+    "name": "Otto per Mille Valdese",
+    "url": "https://www.ottopermillevaldese.org/"
+  },
+  {
+    "name": "Intesa Sanpaolo",
+    "url": "https://group.intesasanpaolo.com/"
+  },
+  {
+    "name": "Allianz UMANA MENTE",
+    "url": "https://umanamente.allianz.it/"
+  },
+  {
+    "name": "Enel Cuore",
+    "url": "https://www.enelcuore.it/"
+  },
+  {
+    "name": "Invitalia",
+    "url": "https://www.invitalia.it/"
+  },
+  {
+    "name": "Comune Avellino",
+    "url": "https://www.comune.avellino.it/"
+  },
+  {
+    "name": "Centro per il libro",
+    "url": "https://cepell.it/"
+  }
+]
