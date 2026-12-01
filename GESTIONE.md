@@ -7,3 +7,6 @@ Il template usa i campi esistenti e mostra Non rilevato per quelli mancanti. Cam
 
 ## 9.3 Document Intelligence
 Riesame a rotazione delle schede, prima quelle mai analizzate. Massimo 6 URL specifici per scheda, 60 pagine e 20 MB per PDF, OCR fino a 8 pagine per PDF, 20 minuti per il riesame oltre alla scansione ordinaria. Tabelle testuali estratte con pdfplumber; OCR non garantisce ricostruzione delle tabelle scansionate. I riferimenti ufficiali riportati e le segnalazioni sono distinti; nessun valore è certificato, conflitti segnalati. Il registro document-status.json misura tentativi, documenti leggibili e campi. Test Chromium desktop e mobile con screenshot come artifact GitHub. Nessun servizio a pagamento. Non tutti i documenti sono accessibili; riesame a rotazione nelle esecuzioni successive.
+
+## 9.4 FREE
+La dotazione complessiva viene evidenziata quando manca il massimale, senza sostituirlo numericamente. Classificazione della procedura da riscontri testuali, conflitti da verificare; click day può coesistere con altre procedure. Apertura, durata, anticipi, fideiussioni, partenariato ed esaurimento sono estratti documentali, non condizioni certificate. Il filtro e il CSV includono la procedura. Le indicazioni operative sono suggerimenti, non disposizioni del bando.
