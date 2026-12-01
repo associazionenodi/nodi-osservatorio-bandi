@@ -1,13 +1,13 @@
 {
-  "checked": "2026-12-01T15:45:54+00:00",
+  "checked": "2026-12-01T15:59:22+00:00",
   "sources": [
     {
       "name": "CSVnet",
       "status": "campione esaminato",
-      "found": 7,
+      "found": 0,
       "errors": 0,
       "candidates": 16,
-      "rechecked": 4
+      "rechecked": 11
     },
     {
       "name": "Regione Campania",
@@ -33,10 +33,10 @@
     {
       "name": "Fondazione CON IL SUD",
       "status": "campione esaminato",
-      "found": 4,
+      "found": 0,
       "errors": 0,
       "candidates": 16,
-      "rechecked": 5
+      "rechecked": 9
     },
     {
       "name": "Politiche Giovanili",
@@ -111,9 +111,10 @@
     },
     {
       "name": "Corpo europeo solidarietà",
-      "status": "accesso non riuscito: HTTPError",
+      "status": "nessun candidato nel campione",
       "found": 0,
-      "errors": 0
+      "errors": 0,
+      "candidates": 0
     },
     {
       "name": "Otto per Mille Valdese",
@@ -171,9 +172,10 @@
     {
       "name": "Fondazione Cattolica",
       "status": "campione esaminato",
-      "found": 1,
+      "found": 0,
       "errors": 0,
-      "candidates": 3
+      "candidates": 3,
+      "rechecked": 1
     },
     {
       "name": "ACLI",
@@ -212,9 +214,10 @@
     {
       "name": "Camera di Commercio Irpinia Sannio",
       "status": "campione esaminato",
-      "found": 3,
+      "found": 0,
       "errors": 0,
-      "candidates": 16
+      "candidates": 16,
+      "rechecked": 3
     },
     {
       "name": "Fondazione Cariplo",
@@ -226,9 +229,10 @@
     {
       "name": "Compagnia di San Paolo",
       "status": "campione esaminato",
-      "found": 2,
+      "found": 0,
       "errors": 0,
-      "candidates": 5
+      "candidates": 5,
+      "rechecked": 2
     }
   ]
 }
