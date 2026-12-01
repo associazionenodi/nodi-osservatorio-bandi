@@ -25,6 +25,9 @@ on:
       - 'test_smart.py'
       - 'financial_deep.py'
       - 'test_financial_deep.py'
+      - 'hybrid_funding.py'
+      - 'official-sources.json'
+      - 'test_hybrid.py'
 permissions:
   contents: write
   pages: write
@@ -51,6 +54,7 @@ jobs:
       - run: python document_intelligence.py
         env:
           NODI_SEMANTIC: '1'
+          NODI_GENERATIVE: '1'
           OMP_NUM_THREADS: '2'
           MKL_NUM_THREADS: '2'
       - run: python test_browser.py
