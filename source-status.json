@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-02T10:05:45+00:00",
+  "checked": "2026-12-02T12:17:45+00:00",
   "sources": [
     {
       "name": "CSVnet",
@@ -8,8 +8,8 @@
       "errors": 0,
       "seedsReached": 6,
       "seedsTotal": 6,
-      "candidates": 15,
-      "rechecked": 12
+      "candidates": 13,
+      "rechecked": 11
     },
     {
       "name": "Regione Campania",
@@ -51,12 +51,12 @@
     {
       "name": "Politiche Giovanili",
       "status": "campione esaminato",
-      "found": 1,
+      "found": 0,
       "errors": 0,
       "seedsReached": 2,
       "seedsTotal": 2,
       "candidates": 11,
-      "rechecked": 1
+      "rechecked": 2
     },
     {
       "name": "Sport e Salute",
