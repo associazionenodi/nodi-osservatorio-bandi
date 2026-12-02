@@ -163,6 +163,7 @@ def review(item,cache,deadline,discovered=(),persistent=None):
     queue += [(u,"allegato già censito") for u in item.get("documents",[]) if specific(u)]
     # Resume previously queued URLs before repeated links; never interpret a failed fetch as completion.
     queue=[(v["url"],v["role"]) for v in old.get("pendingDocuments",[]) if v.get("url") and specific(v["url"])]+queue
+    queue=list(dict.fromkeys(queue))
     while queue and len(attempted)<16 and time.monotonic()<deadline:
         url,role=queue.pop(0)
         if url in attempted: continue
@@ -252,7 +253,7 @@ def review(item,cache,deadline,discovered=(),persistent=None):
     for e in monetary:
         unique.setdefault((e["field"],e["value"],e["url"],e["page"],e["quote"]),e)
     candidates=list(unique.values())
-    pending.extend(dict(url=u,role=r) for u,r in queue if u not in attempted)
+    pending=[dict(url=u,role=r) for u,r in queue if u not in attempted]+pending
     pending=list({v["url"]:v for v in pending}.values())
     return dict(protocolHits=protocol,pendingDocuments=pending,financialCandidates=candidates[:160],financialCandidateCount=len(candidates),financialCandidatesTruncated=len(candidates)>160,semanticCandidates=semantic,checked=datetime.datetime.now(datetime.timezone.utc).isoformat(timespec="seconds"),status="riesame tentato" if attempted else "nessun riferimento specifico",documents=records,fields=fields,partial=bool(pending) or any(d.get("partial") for d in records),validation="estrazione automatica da verificare")
 def run():
@@ -267,7 +268,8 @@ def run():
     # Bound persistent cache size; old entries may be reacquired.
     if len(persistent)>1200:persistent=dict(list(persistent.items())[-1200:])
     # Oldest unreviewed first, then least recently reviewed; no record silently omitted.
-    order=sorted(data,key=lambda x:(x.get("documentReview",{}).get("checked",""), not bool(x.get("date"))))
+    today=datetime.date.today().isoformat()
+    order=sorted(data,key=lambda x:(x.get("documentReview",{}).get("checked","")[:10], not bool(x.get("date") and x["date"]>=today), x.get("priority")!="Alta", x.get("documentReview",{}).get("checked","")))
     reviewed=0
     for x in order:
         if time.monotonic()>=end: break
@@ -285,6 +287,10 @@ def run():
             target=fresh["protocolHits"].setdefault(k,[])
             for ref in refs:
                 if len(target)<12 and not any(v["quote"]==ref["quote"] and v["url"]==ref["url"] for v in target):target.append(dict(ref,carriedForward=True))
+        # Retain previously inventoried documents separately from the current scan.
+        previous_docs={d.get("url"):dict(d,carriedForward=True) for d in old.get("documents",[]) if d.get("url")}
+        previous_docs.update({d.get("url"):d for d in fresh["documents"] if d.get("url")})
+        fresh["documents"]=list(previous_docs.values())
         x["documentReview"]=smart.preserve(old,fresh)
         x["profileAssessment"]=smart.assess(x)
         smart.apply_verified(x,ledger)
