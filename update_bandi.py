@@ -162,13 +162,18 @@ def run():
             continue
         log={"name":src["name"],"status":"non verificata","found":0,"errors":0}
         try:
-            soup=fetch(src["url"])
+            soup=None
             links=[]
+            successful=0
             for seed in src.get("pages",[src["url"]]):
                 try:
-                    page=soup if seed==src["url"] else fetch(seed)
-                    links.extend(candidates(page,seed))
+                    page=fetch(seed)
+                    successful+=1
+                    if not isinstance(page,str):links.extend(candidates(page,seed))
                 except Exception: log["errors"]+=1
+            if not successful:raise ValueError("nessun seed accessibile")
+            log["seedsReached"]=successful
+            log["seedsTotal"]=len(src.get("pages",[src["url"]]))
             links=list(dict((canonical(u),(t,u)) for t,u in links).values())[:16]
             log["status"]="nessun candidato nel campione" if not links else "campione esaminato"
             log["candidates"]=len(links)
