@@ -1,26 +1,32 @@
 {
-  "checked": "2026-12-01T20:30:01+00:00",
+  "checked": "2026-12-02T10:05:45+00:00",
   "sources": [
     {
       "name": "CSVnet",
       "status": "campione esaminato",
       "found": 0,
       "errors": 0,
-      "candidates": 16,
+      "seedsReached": 6,
+      "seedsTotal": 6,
+      "candidates": 15,
       "rechecked": 12
     },
     {
       "name": "Regione Campania",
-      "status": "nessun candidato nel campione",
+      "status": "campione esaminato",
       "found": 0,
       "errors": 0,
-      "candidates": 0
+      "seedsReached": 2,
+      "seedsTotal": 2,
+      "candidates": 10
     },
     {
       "name": "BURC",
       "status": "nessun candidato nel campione",
       "found": 0,
       "errors": 0,
+      "seedsReached": 1,
+      "seedsTotal": 1,
       "candidates": 0
     },
     {
@@ -28,6 +34,8 @@
       "status": "campione esaminato",
       "found": 0,
       "errors": 0,
+      "seedsReached": 1,
+      "seedsTotal": 1,
       "candidates": 10
     },
     {
@@ -35,15 +43,19 @@
       "status": "campione esaminato",
       "found": 0,
       "errors": 0,
+      "seedsReached": 1,
+      "seedsTotal": 1,
       "candidates": 16,
       "rechecked": 9
     },
     {
       "name": "Politiche Giovanili",
       "status": "campione esaminato",
-      "found": 0,
+      "found": 1,
       "errors": 0,
-      "candidates": 7,
+      "seedsReached": 2,
+      "seedsTotal": 2,
+      "candidates": 11,
       "rechecked": 1
     },
     {
@@ -51,6 +63,8 @@
       "status": "nessun candidato nel campione",
       "found": 0,
       "errors": 0,
+      "seedsReached": 1,
+      "seedsTotal": 1,
       "candidates": 0
     },
     {
@@ -58,20 +72,26 @@
       "status": "campione esaminato",
       "found": 0,
       "errors": 0,
+      "seedsReached": 1,
+      "seedsTotal": 1,
       "candidates": 9
     },
     {
       "name": "Ministero Lavoro",
-      "status": "nessun candidato nel campione",
+      "status": "campione esaminato",
       "found": 0,
       "errors": 0,
-      "candidates": 0
+      "seedsReached": 1,
+      "seedsTotal": 1,
+      "candidates": 1
     },
     {
       "name": "Con i Bambini",
       "status": "nessun candidato nel campione",
       "found": 0,
       "errors": 0,
+      "seedsReached": 1,
+      "seedsTotal": 1,
       "candidates": 0
     },
     {
@@ -79,6 +99,8 @@
       "status": "nessun candidato nel campione",
       "found": 0,
       "errors": 0,
+      "seedsReached": 1,
+      "seedsTotal": 1,
       "candidates": 0
     },
     {
@@ -86,6 +108,8 @@
       "status": "campione esaminato",
       "found": 0,
       "errors": 0,
+      "seedsReached": 2,
+      "seedsTotal": 2,
       "candidates": 3
     },
     {
@@ -93,6 +117,8 @@
       "status": "nessun candidato nel campione",
       "found": 0,
       "errors": 0,
+      "seedsReached": 1,
+      "seedsTotal": 1,
       "candidates": 0
     },
     {
@@ -100,6 +126,8 @@
       "status": "nessun candidato nel campione",
       "found": 0,
       "errors": 0,
+      "seedsReached": 1,
+      "seedsTotal": 1,
       "candidates": 0
     },
     {
@@ -107,6 +135,8 @@
       "status": "nessun candidato nel campione",
       "found": 0,
       "errors": 0,
+      "seedsReached": 1,
+      "seedsTotal": 1,
       "candidates": 0
     },
     {
@@ -114,6 +144,8 @@
       "status": "nessun candidato nel campione",
       "found": 0,
       "errors": 0,
+      "seedsReached": 1,
+      "seedsTotal": 1,
       "candidates": 0
     },
     {
@@ -121,25 +153,35 @@
       "status": "nessun candidato nel campione",
       "found": 0,
       "errors": 0,
+      "seedsReached": 2,
+      "seedsTotal": 2,
       "candidates": 0
     },
     {
       "name": "Intesa Sanpaolo",
-      "status": "accesso non riuscito: ValueError",
+      "status": "campione esaminato",
       "found": 0,
-      "errors": 0
+      "errors": 1,
+      "seedsReached": 1,
+      "seedsTotal": 2,
+      "candidates": 1
     },
     {
       "name": "Allianz UMANA MENTE",
-      "status": "accesso non riuscito: HTTPError",
+      "status": "nessun candidato nel campione",
       "found": 0,
-      "errors": 0
+      "errors": 1,
+      "seedsReached": 1,
+      "seedsTotal": 2,
+      "candidates": 0
     },
     {
       "name": "Enel Cuore",
       "status": "nessun candidato nel campione",
       "found": 0,
       "errors": 0,
+      "seedsReached": 1,
+      "seedsTotal": 1,
       "candidates": 0
     },
     {
@@ -147,6 +189,8 @@
       "status": "nessun candidato nel campione",
       "found": 0,
       "errors": 0,
+      "seedsReached": 1,
+      "seedsTotal": 1,
       "candidates": 0
     },
     {
@@ -154,19 +198,23 @@
       "status": "nessun candidato nel campione",
       "found": 0,
       "errors": 0,
+      "seedsReached": 1,
+      "seedsTotal": 1,
       "candidates": 0
     },
     {
       "name": "Centro per il libro",
-      "status": "accesso non riuscito: ConnectTimeout",
+      "status": "accesso non riuscito: ValueError",
       "found": 0,
-      "errors": 0
+      "errors": 1
     },
     {
       "name": "Sviluppo Campania",
       "status": "campione esaminato",
       "found": 0,
       "errors": 0,
+      "seedsReached": 1,
+      "seedsTotal": 1,
       "candidates": 2
     },
     {
@@ -174,6 +222,8 @@
       "status": "campione esaminato",
       "found": 0,
       "errors": 0,
+      "seedsReached": 2,
+      "seedsTotal": 2,
       "candidates": 3,
       "rechecked": 1
     },
@@ -182,19 +232,23 @@
       "status": "campione esaminato",
       "found": 0,
       "errors": 0,
+      "seedsReached": 1,
+      "seedsTotal": 1,
       "candidates": 1
     },
     {
       "name": "ANCI",
-      "status": "accesso non riuscito: ConnectTimeout",
+      "status": "accesso non riuscito: ValueError",
       "found": 0,
-      "errors": 0
+      "errors": 1
     },
     {
       "name": "Pari Opportunità",
       "status": "nessun candidato nel campione",
       "found": 0,
       "errors": 0,
+      "seedsReached": 1,
+      "seedsTotal": 1,
       "candidates": 0
     },
     {
@@ -202,6 +256,8 @@
       "status": "campione esaminato",
       "found": 0,
       "errors": 0,
+      "seedsReached": 1,
+      "seedsTotal": 1,
       "candidates": 2
     },
     {
@@ -209,6 +265,8 @@
       "status": "nessun candidato nel campione",
       "found": 0,
       "errors": 0,
+      "seedsReached": 1,
+      "seedsTotal": 1,
       "candidates": 0
     },
     {
@@ -216,6 +274,8 @@
       "status": "campione esaminato",
       "found": 0,
       "errors": 0,
+      "seedsReached": 1,
+      "seedsTotal": 1,
       "candidates": 16,
       "rechecked": 3
     },
@@ -224,6 +284,8 @@
       "status": "campione esaminato",
       "found": 0,
       "errors": 0,
+      "seedsReached": 1,
+      "seedsTotal": 1,
       "candidates": 1
     },
     {
@@ -231,6 +293,8 @@
       "status": "campione esaminato",
       "found": 0,
       "errors": 0,
+      "seedsReached": 1,
+      "seedsTotal": 1,
       "candidates": 5,
       "rechecked": 2
     }

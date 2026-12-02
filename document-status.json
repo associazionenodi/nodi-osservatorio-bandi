@@ -1,41 +1,52 @@
 {
-  "checked": "2026-12-01T20:41:56+00:00",
-  "total": 76,
-  "reviewedThisRun": 76,
-  "everReviewed": 76,
+  "checked": "2026-12-02T10:18:15+00:00",
+  "total": 77,
+  "reviewedThisRun": 77,
+  "everReviewed": 77,
   "fields": {
-    "max": 9,
+    "max": 11,
     "grant": 6,
     "co": 3,
     "min": 2,
-    "budget": 11,
+    "budget": 12,
     "procedure": 4
   },
-  "readable": 64,
-  "semanticReviewed": 64,
+  "readable": 65,
+  "semanticReviewed": 65,
   "coveragePercent": {
-    "max": 11.84,
-    "grant": 7.89,
-    "co": 3.95,
-    "min": 2.63,
-    "budget": 14.47,
-    "procedure": 5.26
+    "max": 14.29,
+    "grant": 7.79,
+    "co": 3.9,
+    "min": 2.6,
+    "budget": 15.58,
+    "procedure": 5.19
   },
   "operationalCoverage": {
-    "requirements": 37,
-    "costs": 15,
+    "requirements": 38,
+    "costs": 16,
     "opening": 5,
-    "duration": 4,
+    "duration": 5,
     "advance": 7,
     "guarantee": 4,
-    "partnership": 15
+    "partnership": 16
   },
-  "moneyCandidateCoverage": 47,
-  "percentageCandidateCoverage": 31,
-  "financialAnyClassified": 19,
-  "questionnaireCoverage": 76,
+  "moneyCandidateCoverage": 49,
+  "percentageCandidateCoverage": 33,
+  "financialAnyClassified": 20,
+  "questionnaireCoverage": 77,
   "generativeExperiments": 1,
-  "profileAssessed": 76,
-  "verifiedFields": 6,
+  "decisions": {
+    "DA VERIFICARE": 77
+  },
+  "duplicates": 6,
+  "generic": 1,
+  "eligibilityComplete": 0,
+  "availability": {
+    "Da verificare": 77
+  },
+  "missingOfficial": 42,
+  "classificationIncomplete": 77,
+  "profileAssessed": 77,
+  "verifiedFields": 18,
   "possibleBlocks": 0
 }
