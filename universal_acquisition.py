@@ -172,3 +172,33 @@ def metrics(data):
     docs=[d for x in data for d in x.get("documentReview",{}).get("documents",[])]
     members=[m for d in docs for m in d.get("inventory",[])]
     return dict(acquisitionFormats=dict(Counter(d.get("format","non classificato") for d in docs)),acquisitionReadableFormats=dict(Counter(d.get("format","non classificato") for d in docs if d.get("status")=="letto")),archiveMembers=len([m for m in members if m.get("member")]),archiveMembersRead=len([m for m in members if m.get("member") and m.get("status")=="letto"]),documentVersionChanges=sum(len(x.get("documentReview",{}).get("versionChanges",[])) for x in data),dynamicPages=sum(bool(d.get("dynamic")) for d in docs))
+
+def render_public(url,ua,robots,deadline):
+    """Bounded same-origin browser fallback. No login, clicks, form submissions or anti-bot bypass."""
+    if os.getenv("NODI_DYNAMIC","0")!="1" or time.monotonic()+15>=deadline:return None
+    origin=urllib.parse.urlsplit(url)
+    base=origin.scheme+"://"+origin.netloc
+    rp=robots.get(base)
+    if origin.scheme!="https" or not rp or not rp.can_fetch(ua,url):return None
+    if not getattr(render_public,"remaining",20):return None
+    render_public.remaining=getattr(render_public,"remaining",20)-1
+    try:
+        from playwright.sync_api import sync_playwright
+        with sync_playwright() as p:
+            browser=p.chromium.launch()
+            try:
+                context=browser.new_context(user_agent=ua,accept_downloads=False,service_workers="block")
+                def route(r):
+                    target=urllib.parse.urlsplit(r.request.url)
+                    allowed=(target.scheme,target.netloc)==(origin.scheme,origin.netloc) and rp.can_fetch(ua,r.request.url)
+                    if allowed and r.request.method=="GET" and r.request.resource_type not in ("image","media","font"):r.continue_()
+                    else:r.abort()
+                context.route("**/*",route)
+                page=context.new_page()
+                response=page.goto(url,wait_until="domcontentloaded",timeout=10000)
+                if response is None or response.status>=400:return None
+                page.wait_for_timeout(1500)
+                data=page.content().encode()
+                return data if len(data)<=4_000_000 else None
+            finally:browser.close()
+    except Exception:return None
