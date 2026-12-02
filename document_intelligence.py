@@ -11,6 +11,7 @@ import smart_funding as smart
 import financial_deep as deep
 import hybrid_funding as hybrid
 import strategic_funding as strategic
+import data_quality as quality
 from difflib import SequenceMatcher
 from docx import Document
 ROOT=Path(__file__).resolve().parent
@@ -260,6 +261,7 @@ def run():
     stats["questionnaireCoverage"]=sum(bool(x.get("documentReview",{}).get("financialQuestionnaire")) for x in data)
     stats["generativeExperiments"]=sum(any("suggestion" in e for e in x.get("documentReview",{}).get("generativeExperiment",[])) for x in data)
     stats.update(strategic.apply(data,json.loads((ROOT/"eligibility-ledger.json").read_text())))
+    stats.update(quality.apply(data))
     stats["profileAssessed"]=sum("profileAssessment" in x for x in data)
     stats["verifiedFields"]=sum(len(x.get("verifiedFields",{})) for x in data)
     stats["possibleBlocks"]=sum(any(a.get("status")=="possibile vincolo ostativo" for a in x.get("profileAssessment",{}).get("alerts",[])) for x in data)
