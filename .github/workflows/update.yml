@@ -31,6 +31,9 @@ on:
       - 'strategic_funding.py'
       - 'eligibility-ledger.json'
       - 'test_strategic.py'
+      - 'quality_check.py'
+      - 'data_quality.py'
+      - 'test_quality.py'
 permissions:
   contents: write
   pages: write
@@ -50,9 +53,7 @@ jobs:
       - run: pip install torch --index-url https://download.pytorch.org/whl/cpu
       - run: pip install -r requirements.txt
       - run: sudo apt-get update && sudo apt-get install -y tesseract-ocr tesseract-ocr-ita tesseract-ocr-eng
-      - run: python -m playwright install --with-deps chromium
       - run: python -m unittest -v
-      - run: node test_template.cjs
       - run: python update_bandi.py
       - run: python document_intelligence.py
         env:
@@ -60,11 +61,6 @@ jobs:
           NODI_GENERATIVE: '1'
           OMP_NUM_THREADS: '2'
           MKL_NUM_THREADS: '2'
-      - run: python test_browser.py
-      - uses: actions/upload-artifact@v4
-        with:
-          name: collaudo-grafico
-          path: qa/
       - name: Save archive
         run: |
           git config user.name "github-actions[bot]"
@@ -74,6 +70,46 @@ jobs:
             git commit -m "Aggiornamento automatico NODI"
             git push
           fi
+      - name: Archive acquisition result
+        uses: actions/upload-artifact@v4
+        with:
+          name: nodi-data
+          path: |
+            bandi.json
+            source-status.json
+            document-status.json
+            review-index.json
+  quality:
+    needs: update
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          name: nodi-data
+      - run: python quality_check.py
+  interface:
+    needs: update
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          name: nodi-data
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install playwright
+      - run: python -m playwright install --with-deps chromium
+      - run: node test_template.cjs
+      - run: python test_browser.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: collaudo-grafico
+          path: qa/
       - name: Prepare site
         run: |
           mkdir -p public
@@ -82,7 +118,7 @@ jobs:
         with:
           path: public
   deploy:
-    needs: update
+    needs: [quality, interface]
     runs-on: ubuntu-latest
     environment:
       name: github-pages
