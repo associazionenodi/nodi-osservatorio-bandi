@@ -34,14 +34,26 @@ def build(item,review,ledger):
         legacy=review.get("fields",{}).get(k,{})
         for e in legacy.get("references",[]):
             if e.get("quote") and e.get("url"):
-                refs.append(dict(e,checked=checked,status="Riscontro automatico precedente o corrente"))
+                refs.append(dict(e,checked=e.get("checked"),status="Riscontro automatico; data puntuale non disponibile"))
         v=ledger.get(k,{})
         verified=all(v.get(a) for a in ("value","source","quote","reviewed")) and str(v.get("source","")).startswith("https://")
         if verified:
             refs.insert(0,dict(value=v["value"],quote=v["quote"],url=v["source"],checked=v["reviewed"],page=v.get("page"),article=v.get("article"),status="Revisione registrata"))
         state="Discordante" if legacy.get("conflict") else "Revisione registrata" if verified else "Estratto automaticamente" if refs else "Da analizzare" if review.get("partial") or not checked else "Fonte non accessibile" if docs and not any(d.get("status")=="letto" for d in docs) else "Non individuato" if docs else "Da analizzare"
         fields[k]=dict(group=g,label=label,status=state,value=v["value"] if verified and state!="Discordante" else legacy.get("value") if refs and state!="Discordante" else None,references=refs[:5])
-    return dict(version="15.0",checked=checked,fields=fields,documents=docs,pending=review.get("pendingDocuments",[]),statusCounts=dict(Counter(v["status"] for v in fields.values())),complete=False,identityStatus="Corrispondenza documentale da verificare",officialPage=item.get("official") or None)
+    primary=item.get("official") or None
+    years=set(re.findall(r"\b20\d{2}\b",item.get("title","")))
+    warnings=[]
+    for d in docs:
+        found=set(re.findall(r"(?<!\d)20\d{2}(?!\d)",d.get("url","")))
+        if years and found and not years.intersection(found):warnings.append(dict(url=d.get("url"),warning="Possibile annualità diversa nel percorso URL; verificare"))
+    if fields["max"]["value"] and fields["min"]["value"]:
+        def amount(v):
+            try:return float(str(v).replace("€","").replace(".","").replace(",",".").strip())
+            except ValueError:return None
+        a,b=amount(fields["max"]["value"]),amount(fields["min"]["value"])
+        if a is not None and b is not None and a<b:warnings.append(dict(warning="Massimo inferiore al minimo: verificare classificazione"))
+    return dict(version="15.0",checked=checked,fields=fields,documents=docs,pending=review.get("pendingDocuments",[]),statusCounts=dict(Counter(v["status"] for v in fields.values())),complete=False,identityStatus="Corrispondenza documentale da verificare",officialPage=primary,identityWarnings=warnings)
 def stats(data):
     allfields=[v for x in data for v in x.get("fascicolo",{}).get("fields",{}).values()]
     return dict(protocolFields=len(FIELDS),protocolRecords=sum("fascicolo" in x for x in data),protocolStatuses=dict(Counter(v["status"] for v in allfields)),protocolPending=sum(len(x.get("fascicolo",{}).get("pending",[])) for x in data),protocolComplete=0)
