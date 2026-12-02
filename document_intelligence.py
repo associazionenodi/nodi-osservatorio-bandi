@@ -12,15 +12,17 @@ import financial_deep as deep
 import hybrid_funding as hybrid
 import strategic_funding as strategic
 import data_quality as quality
+import traceability as trace
 from difflib import SequenceMatcher
 from docx import Document
 ROOT=Path(__file__).resolve().parent
-LIMIT=60
-def pdf_pages(raw, budget=8):
+LIMIT=120
+def pdf_pages(raw, budget=16, offset=0, deadline=float('inf')):
     result=[]
     with pdfplumber.open(BytesIO(raw)) as pdf:
         total=len(pdf.pages)
-        for i,p in enumerate(pdf.pages[:LIMIT],1):
+        for i,p in enumerate(pdf.pages[offset:offset+LIMIT],offset+1):
+            if time.monotonic()>=deadline:break
             text=p.extract_text() or ""
             method="testo"
             if len(text.strip())<70 and budget>0:
@@ -124,10 +126,10 @@ def links(raw,url):
         u=urllib.parse.urljoin(url,a["href"])
         if not specific(u) or u in docs: continue
         label=u+" "+a.get_text(" ",strip=True)
-        if urllib.parse.urlsplit(u).path.lower().endswith(".pdf") and re.search(r"bando|avviso|regolamento|proroga|decreto|call|guideline|allegato|notice",label,re.I):
+        if re.search(r"\.(pdf|docx|xlsx|zip)$",urllib.parse.urlsplit(u).path,re.I) or re.search(r"bando|avviso|regolamento|proroga|rettifica|decreto|call|guideline|allegato|notice|faq|formulario|piano economico",a.get_text(" ",strip=True),re.I):
             docs.append(u)
     docs.sort(key=lambda u:0 if re.search(r"bando|avviso|call",u,re.I) else 1)
-    return " ".join(body.stripped_strings),docs[:4]
+    return " ".join(body.stripped_strings),docs[:40]
 def title_tokens(t):
     return set(re.findall(r"\w{4,}",t.lower()))-{"bando","avviso","progetto","progetti","della","delle","anno"}
 def title_score(a,b):
@@ -152,12 +154,14 @@ def discover(item,data,cache):
         except Exception:pass
     return list(dict.fromkeys(found))[:3]
 def review(item,cache,deadline,discovered=()):
-    evidence=[]; records=[]; attempted=set(); passages=[]; monetary=[]
+    evidence=[]; records=[]; attempted=set(); passages=[]; monetary=[]; protocol={}; checked=trace.now(); old=item.get('documentReview',{}); pending=[]
     # Do not treat portal indexes as the actual call.
     queue=[(u,"riferimento ufficiale riportato" if k=="official" else "segnalazione") for k in ("official","url") if (u:=item.get(k)) and specific(u)]
     queue += [(u,"riferimento candidato da ricerca titolo") for u in discovered]
     queue += [(u,"allegato già censito") for u in item.get("documents",[]) if specific(u)]
-    while queue and len(attempted)<6 and time.monotonic()<deadline:
+    # Resume previously queued URLs before repeated links; never interpret a failed fetch as completion.
+    queue=[(v["url"],v["role"]) for v in old.get("pendingDocuments",[]) if v.get("url") and specific(v["url"])]+queue
+    while queue and len(attempted)<16 and time.monotonic()<deadline:
         url,role=queue.pop(0)
         if url in attempted: continue
         attempted.add(url)
@@ -166,7 +170,7 @@ def review(item,cache,deadline,discovered=()):
                 raw,final,kind=fetch_bytes(url)
                 digest=hashlib.sha256(raw).hexdigest()
                 if raw.startswith(b"%PDF") or "pdf" in kind.lower():
-                    pages,total=pdf_pages(raw)
+                    pages,total=pdf_pages(raw,deadline=deadline)
                     cache[url]=(final,digest,pages,total,[])
                 elif "wordprocessingml" in kind.lower() or final.lower().endswith(".docx"):
                     doc=Document(BytesIO(raw))
@@ -179,21 +183,27 @@ def review(item,cache,deadline,discovered=()):
                         u=urllib.parse.urljoin(final,a["href"]); label=a.get_text(" ",strip=True)
                         if specific(u) and re.search(r"bando|avviso|official|regolamento|call|sito (?:ufficiale|web)|ente erogatore",label,re.I) and urllib.parse.urlsplit(u).hostname!=urllib.parse.urlsplit(final).hostname:
                             docs.append(u)
-                    docs=list(dict.fromkeys(docs))[:6]
+                    docs=list(dict.fromkeys(docs))[:50]
                     cache[url]=(final,digest,[dict(page=None,text=text,method="HTML",tables=0)],1,docs)
                 else: raise ValueError("formato non supportato")
             final,digest,pages,total,docs=cache[url]
             queue.extend((u,"allegato collegato") for u in docs)
-            records.append(dict(url=final,role=role,sha256=digest,pagesRead=len(pages),pagesTotal=total,ocrPages=sum(p["method"]=="OCR" for p in pages),tableRows=sum(p["tables"] for p in pages),status="letto" if any(p["text"].strip() for p in pages) else "testo assente"))
+            method=pages[0]["method"] if pages else ""
+            records.append(dict(url=final,role=role,kind=trace.doc_kind(final,role,method),sha256=digest,checked=checked,pagesRead=len(pages),pagesTotal=total,ocrPages=sum(p["method"]=="OCR" for p in pages),tableRows=sum(p["tables"] for p in pages),unreadPages=[p["page"] for p in pages if len(p["text"].strip())<70],status="letto" if any(p["text"].strip() for p in pages) else "testo assente",partial=len(pages)<total or any(len(p["text"].strip())<70 for p in pages)))
             for p in pages:
                 for article,part in sem.chunks(p["text"]):
                     passages.append((article,part,final,p["page"],role))
+                    for key,refs in trace.scan(part,article,final,p["page"],role,digest,checked).items():
+                        target=protocol.setdefault(key,[])
+                        for ref in refs:
+                            if len(target)<12 and not any(v["quote"]==ref["quote"] and v["url"]==ref["url"] for v in target):target.append(ref)
                 for e in deep.scan(p["text"])+hybrid.extract(p["text"],final):
                     monetary.append(dict(e,url=final,page=p["page"],role=role,documentMethod=p["method"],sha256=digest))
                 for e in extract(p):
                     evidence.append(dict(e,url=final,page=p["page"],method=p["method"],role=role))
         except Exception as e:
-            records.append(dict(url=url,role=role,status="errore: "+type(e).__name__))
+            records.append(dict(url=url,role=role,checked=checked,status="errore: "+type(e).__name__))
+            pending.append(dict(url=url,role=role))
     # Promote only unambiguous contextual matches; keep all other numbers as candidates.
     for e in monetary:
         if e["field"] in ("max","min","budget","grant","co") and not e["role"].startswith("riferimento candidato"):
@@ -210,7 +220,7 @@ def review(item,cache,deadline,discovered=()):
     semantic=[]
     try:
         # Bounded retrieval; never promotes a similarity hit into a verified value.
-        selected=passages[:80]
+        selected=passages if len(passages)<=160 else [passages[i*len(passages)//160] for i in range(160)]
         for hit in sem.semantic_passages([(a,t) for a,t,_,_,_ in selected]):
             match=next((p for p in selected if p[1].startswith(hit["quote"])),None)
             if match: semantic.append(dict(hit,url=match[2],page=match[3],role=match[4]))
@@ -220,7 +230,9 @@ def review(item,cache,deadline,discovered=()):
     for e in monetary:
         unique.setdefault((e["field"],e["value"],e["url"],e["page"],e["quote"]),e)
     candidates=list(unique.values())
-    return dict(financialCandidates=candidates[:160],financialCandidateCount=len(candidates),financialCandidatesTruncated=len(candidates)>160,semanticCandidates=semantic,checked=datetime.datetime.now(datetime.timezone.utc).isoformat(timespec="seconds"),status="riesame tentato" if attempted else "nessun riferimento specifico",documents=records,fields=fields,partial=bool(queue),validation="estrazione automatica da verificare")
+    pending.extend(dict(url=u,role=r) for u,r in queue if u not in attempted)
+    pending=list({v["url"]:v for v in pending}.values())
+    return dict(protocolHits=protocol,pendingDocuments=pending,financialCandidates=candidates[:160],financialCandidateCount=len(candidates),financialCandidatesTruncated=len(candidates)>160,semanticCandidates=semantic,checked=datetime.datetime.now(datetime.timezone.utc).isoformat(timespec="seconds"),status="riesame tentato" if attempted else "nessun riferimento specifico",documents=records,fields=fields,partial=bool(pending) or any(d.get("partial") for d in records),validation="estrazione automatica da verificare")
 def run():
     data=json.loads((ROOT/"bandi.json").read_text())
     ledger=json.loads((ROOT/"verified-fields.json").read_text())
@@ -262,6 +274,8 @@ def run():
     stats["generativeExperiments"]=sum(any("suggestion" in e for e in x.get("documentReview",{}).get("generativeExperiment",[])) for x in data)
     stats.update(strategic.apply(data,json.loads((ROOT/"eligibility-ledger.json").read_text())))
     stats.update(quality.apply(data))
+    for x in data:x["fascicolo"]=trace.build(x,x.get("documentReview",{}),ledger.get(str(x["id"]),{}))
+    stats.update(trace.stats(data))
     stats["profileAssessed"]=sum("profileAssessment" in x for x in data)
     stats["verifiedFields"]=sum(len(x.get("verifiedFields",{})) for x in data)
     stats["possibleBlocks"]=sum(any(a.get("status")=="possibile vincolo ostativo" for a in x.get("profileAssessment",{}).get("alerts",[])) for x in data)
