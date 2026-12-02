@@ -53,10 +53,24 @@
     "url": "https://infobandi.csvnet.it/home/bandi-attivi/",
     "funding": "Importo non documentato nella scheda disponibile",
     "documents": [
-      "https://www.transfund.org/news/11th-cycle-deadline-extended-to-7th-december"
+      "https://www.transfund.org/news/11th-cycle-deadline-extended-to-7th-december",
+      "https://www.transfund.org/news/call-for-applications-grant-making-panel-gmp"
     ],
     "fields": {},
-    "candidates": []
+    "candidates": [
+      {
+        "field": "unclassified",
+        "value": "75%",
+        "quote": "annual 6-day in-person meeting (location varies) or a virtual equivalent. Take part in online discussions and at least 75 % of scheduled online meetings. Lead grantmaking tasks: Encourage trans communities to apply. Review,",
+        "kind": "percent",
+        "method": "importo prima del contesto",
+        "url": "https://www.transfund.org/news/call-for-applications-grant-making-panel-gmp",
+        "page": null,
+        "role": "allegato collegato",
+        "documentMethod": "HTML",
+        "sha256": "0189c90cd981e4ba79dc5dc290ce7d68eed31c46197f054ad84260a30e9e4663"
+      }
+    ]
   },
   {
     "id": 6,
@@ -67,7 +81,8 @@
     "funding": "Importo non documentato nella scheda disponibile",
     "documents": [
       "https://www.eraseindifference.org/challenge/",
-      "https://infobandi.csvnet.it/erase-indifference-challenge-2026/"
+      "https://infobandi.csvnet.it/erase-indifference-challenge-2026/",
+      "https://www.eraseindifference.org/challenge/#faq"
     ],
     "fields": {
       "budget": "€ 90.000"
@@ -83,7 +98,7 @@
         "page": null,
         "role": "riferimento ufficiale riportato",
         "documentMethod": "HTML",
-        "sha256": "809169ea02b9a716e07cc3a940da93ab3fe438b9ab4c107a4dd006639def8197"
+        "sha256": "08bb551fd4b5b0e735a4ef3aa10d27c4159b16ae57eb1c9e3e816adc67ffa779"
       },
       {
         "field": "unclassified",
@@ -95,7 +110,7 @@
         "page": null,
         "role": "riferimento ufficiale riportato",
         "documentMethod": "HTML",
-        "sha256": "809169ea02b9a716e07cc3a940da93ab3fe438b9ab4c107a4dd006639def8197"
+        "sha256": "08bb551fd4b5b0e735a4ef3aa10d27c4159b16ae57eb1c9e3e816adc67ffa779"
       },
       {
         "field": "unclassified",
@@ -107,7 +122,7 @@
         "page": null,
         "role": "riferimento ufficiale riportato",
         "documentMethod": "HTML",
-        "sha256": "809169ea02b9a716e07cc3a940da93ab3fe438b9ab4c107a4dd006639def8197"
+        "sha256": "08bb551fd4b5b0e735a4ef3aa10d27c4159b16ae57eb1c9e3e816adc67ffa779"
       }
     ]
   },
@@ -120,7 +135,8 @@
     "funding": "Importo non documentato nella scheda disponibile",
     "documents": [
       "https://www.naveitalia.org/progetti/presenta-il-tuo-progetto/",
-      "https://infobandi.csvnet.it/nave-italia-preselezione-dei-progetti-da-realizzarsi-nel-2027/"
+      "https://infobandi.csvnet.it/nave-italia-preselezione-dei-progetti-da-realizzarsi-nel-2027/",
+      "https://www.naveitalia.org/faq-bando/"
     ],
     "fields": {},
     "candidates": [
@@ -184,7 +200,7 @@
         "page": null,
         "role": "riferimento ufficiale riportato",
         "documentMethod": "HTML",
-        "sha256": "055052eb06ecdb4637fef30a56e7966c1b2ac70551718d596517d54f1cc782f8"
+        "sha256": "a2bd862f283e5e1af069be0a82ed5a1de9859c24face424cfd3a6250c45a7eae"
       }
     ]
   },
@@ -263,7 +279,7 @@
         "page": null,
         "role": "segnalazione",
         "documentMethod": "HTML",
-        "sha256": "f809ab0fd3e6638f916970917c83fa4888f21b1c1b0dc742a3370eb600d48061"
+        "sha256": "87e20dfb3c7f0daa008f09f58aad94391f34c9f6d639e63ec69442585db419fb"
       },
       {
         "field": "unclassified",
@@ -275,7 +291,7 @@
         "page": null,
         "role": "segnalazione",
         "documentMethod": "HTML",
-        "sha256": "f809ab0fd3e6638f916970917c83fa4888f21b1c1b0dc742a3370eb600d48061"
+        "sha256": "87e20dfb3c7f0daa008f09f58aad94391f34c9f6d639e63ec69442585db419fb"
       },
       {
         "field": "min",
@@ -288,7 +304,7 @@
         "page": null,
         "role": "segnalazione",
         "documentMethod": "HTML",
-        "sha256": "f809ab0fd3e6638f916970917c83fa4888f21b1c1b0dc742a3370eb600d48061"
+        "sha256": "87e20dfb3c7f0daa008f09f58aad94391f34c9f6d639e63ec69442585db419fb"
       }
     ]
   },
@@ -319,7 +335,7 @@
         "page": null,
         "role": "riferimento ufficiale riportato",
         "documentMethod": "HTML",
-        "sha256": "8f584afb8c9b0abdb95b16f1dfcb4e9cd2f620f2399cfaf18fb39f1289f68b0b"
+        "sha256": "39d1caf0b7cfab4e5634eb4a54ad79239f17df19d2057ef8a7c54a736dd70fe1"
       },
       {
         "field": "unclassified",
@@ -331,7 +347,7 @@
         "page": null,
         "role": "riferimento ufficiale riportato",
         "documentMethod": "HTML",
-        "sha256": "8f584afb8c9b0abdb95b16f1dfcb4e9cd2f620f2399cfaf18fb39f1289f68b0b"
+        "sha256": "39d1caf0b7cfab4e5634eb4a54ad79239f17df19d2057ef8a7c54a736dd70fe1"
       },
       {
         "field": "unclassified",
@@ -343,7 +359,7 @@
         "page": null,
         "role": "riferimento ufficiale riportato",
         "documentMethod": "HTML",
-        "sha256": "8f584afb8c9b0abdb95b16f1dfcb4e9cd2f620f2399cfaf18fb39f1289f68b0b"
+        "sha256": "39d1caf0b7cfab4e5634eb4a54ad79239f17df19d2057ef8a7c54a736dd70fe1"
       }
     ]
   },
@@ -357,7 +373,10 @@
     "documents": [
       "https://noplanetb.puntosud.org/calls-for-ideas/natura-di-prossimita-spazi-verdi-come-porta-di-ingresso-per-chi-non-partecipa/",
       "https://infobandi.csvnet.it/bando-natura-di-prossimita/",
-      "https://noplanetb.puntosud.org/wp-content/uploads/Linee-guida_Bando-Natura-di-prossimita.pdf"
+      "https://noplanetb.puntosud.org/wp-content/uploads/Linee-guida_Bando-Natura-di-prossimita.pdf",
+      "https://noplanetb.puntosud.org/call-for-ideas/",
+      "https://noplanetb.puntosud.org/wp-content/uploads/261130_Info_session_Natura_di_prossimita_slides-2.pdf",
+      "https://noplanetb.puntosud.org/wp-content/uploads/261117_Guida-NOPLANETB.pdf"
     ],
     "fields": {
       "grant": "100%",
@@ -411,9 +430,12 @@
     "url": "https://infobandi.csvnet.it/contributi-per-progetti-di-utilita-sociale-direttrici-di-intervento-2026/",
     "funding": "Importo non documentato nella scheda disponibile",
     "documents": [
-      "https://infobandi.csvnet.it/contributi-per-progetti-di-utilita-sociale-direttrici-di-intervento-2026/"
+      "https://infobandi.csvnet.it/contributi-per-progetti-di-utilita-sociale-direttrici-di-intervento-2026/",
+      "https://www.fondazioneintesasanpaoloentefilantropico.org/wp-content/uploads/2024/02/LINEE-GUIDA-ALINEA-3-ENTE-FILANTROPICO.pdf"
     ],
-    "fields": {},
+    "fields": {
+      "procedure": "A graduatoria"
+    },
     "candidates": []
   },
   {
@@ -426,7 +448,8 @@
     "documents": [
       "https://www.fondorepubblicadigitale.it/iniziative-cofinanziamento/",
       "https://infobandi.csvnet.it/iniziative-in-cofinanziamento-per-linclusione-digitale-regolamento-2026/",
-      "https://www.fondorepubblicadigitale.it/wp-content/uploads/2026/03/Regolamento-iniziative-in-cofinanziamento_Seconda-edizione.pdf"
+      "https://www.fondorepubblicadigitale.it/wp-content/uploads/2026/03/Regolamento-iniziative-in-cofinanziamento_Seconda-edizione.pdf",
+      "https://www.fondorepubblicadigitale.it/wp-content/uploads/2026/03/2026_Form-di-primo-contatto-1.docx"
     ],
     "fields": {
       "budget": "€ 9.480.452"
@@ -480,7 +503,12 @@
     "documents": [
       "https://disabilita.governo.it/it/avvisi-e-bandi/pubblicato-il-decreto-per-gli-incentivi-al-lavoro-delle-persone-con-disabilita-negli-enti-del-terzo-settore/",
       "https://infobandi.csvnet.it/incentivi-agli-ets-per-assunzione-persone-con-disabilita-under-35/",
-      "https://disabilita.governo.it/media/433hhqat/dm-inclusione-lavorativa-finale-dopo-cu_signed.pdf"
+      "https://disabilita.governo.it/media/433hhqat/dm-inclusione-lavorativa-finale-dopo-cu_signed.pdf",
+      "https://disabilita.governo.it/media/q2mhj5ys/istanza-di-concessione-contributo-dl-48_23.docx",
+      "https://disabilita.governo.it/media/5l0a5exk/dichiarazione-sostitutiva.docx",
+      "https://disabilita.governo.it/media/astiilbt/istanza-di-concessione-contributo-dl-48_23.pdf",
+      "https://disabilita.governo.it/media/x1ncx2ex/dichiarazione-sostitutiva.pdf",
+      "https://disabilita.governo.it/media/nr3hitv1/faq-su-inclusione-lavorativa-definitiva-agg-27-11-2026.pdf"
     ],
     "fields": {},
     "candidates": [
@@ -507,6 +535,18 @@
         "role": "segnalazione",
         "documentMethod": "HTML",
         "sha256": "381103c94004ec40897fbf2f29cd8c05ddd4a80b0ab630db02850eafbd064bef"
+      },
+      {
+        "field": "unclassified",
+        "value": "€ 12.000",
+        "quote": "FAQ 5 (articolo 2, commi 1 e 3) 7. A quanto ammonta il contributo? Il contributo è erogato nella misura massima di: (a) 12.000 euro una tantum per ciascuna assunzione effettuata e da (b) 1.000 euro per ogni mese dalla data di ciasc",
+        "kind": "money",
+        "method": "importo prima del contesto",
+        "url": "https://disabilita.governo.it/media/nr3hitv1/faq-su-inclusione-lavorativa-definitiva-agg-27-11-2026.pdf",
+        "page": 2,
+        "role": "allegato collegato",
+        "documentMethod": "testo",
+        "sha256": "76bd265c53c3374551505a9cf1a67abcf8bb1e12533faeb295daf3e990ba6ff4"
       }
     ]
   },
@@ -519,7 +559,13 @@
     "funding": "Importo non documentato nella scheda disponibile",
     "documents": [
       "https://group.intesasanpaolo.com/it/sociale/fondo-di-beneficenza/linee-guida",
-      "https://infobandi.csvnet.it/linee-guida-2025-2026-per-le-richieste-di-contributo-al-fondo-di-beneficenza-di-intesa-sanpaolo/"
+      "https://infobandi.csvnet.it/linee-guida-2025-2026-per-le-richieste-di-contributo-al-fondo-di-beneficenza-di-intesa-sanpaolo/",
+      "https://group.intesasanpaolo.com/it/sociale/fondo-di-beneficenza/regolamento",
+      "https://group.intesasanpaolo.com/it/sociale/fondo-di-beneficenza/formulario-suggerimenti",
+      "https://group.intesasanpaolo.com/it/sociale/fondo-di-beneficenza/domande-frequenti",
+      "https://group.intesasanpaolo.com/content/dam/portalgroup/repository-documenti/sociale/fondo-di-beneficenza/Linee%20Guida_2025-2026.pdf",
+      "https://group.intesasanpaolo.com/content/dam/portalgroup/repository-documenti/sociale/fondo-di-beneficenza/Presentazione_Linee_Guida_2025_2026.pdf",
+      "https://group.intesasanpaolo.com/content/dam/portalgroup/repository-documenti/sociale/fondo-di-beneficenza/Linee%20Guida%202025-2026.pdf"
     ],
     "fields": {},
     "candidates": [
@@ -533,7 +579,7 @@
         "page": null,
         "role": "riferimento ufficiale riportato",
         "documentMethod": "HTML",
-        "sha256": "44a61d61d3f03aa7d8e4f01b3ccdbf6e0149de3655d1af44dc617d95907dbdc3"
+        "sha256": "594ef17e6ca45b82e451b4f2387fe9ddb1ae1e6dc50c92c75181c64edc8e5f0f"
       },
       {
         "field": "unclassified",
@@ -545,7 +591,7 @@
         "page": null,
         "role": "riferimento ufficiale riportato",
         "documentMethod": "HTML",
-        "sha256": "44a61d61d3f03aa7d8e4f01b3ccdbf6e0149de3655d1af44dc617d95907dbdc3"
+        "sha256": "594ef17e6ca45b82e451b4f2387fe9ddb1ae1e6dc50c92c75181c64edc8e5f0f"
       },
       {
         "field": "unclassified",
@@ -557,7 +603,7 @@
         "page": null,
         "role": "riferimento ufficiale riportato",
         "documentMethod": "HTML",
-        "sha256": "44a61d61d3f03aa7d8e4f01b3ccdbf6e0149de3655d1af44dc617d95907dbdc3"
+        "sha256": "594ef17e6ca45b82e451b4f2387fe9ddb1ae1e6dc50c92c75181c64edc8e5f0f"
       }
     ]
   },
@@ -569,11 +615,15 @@
     "url": "https://infobandi.csvnet.it/progetti-transfrontalieri-di-alfabetizzazione-mediatica/",
     "funding": "Importo non documentato nella scheda disponibile",
     "documents": [
-      "https://infobandi.csvnet.it/progetti-transfrontalieri-di-alfabetizzazione-mediatica/"
+      "https://infobandi.csvnet.it/progetti-transfrontalieri-di-alfabetizzazione-mediatica/",
+      "https://digital-strategy.ec.europa.eu/en/funding/call-proposals-cross-border-media-literacy-2027",
+      "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/CREA-CROSS-2027-MEDIALITERACY",
+      "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/support/faq;categories=;programme=null;actions=;keyword=?isExactMatch=true&status=0&frameworkProgramme=43251814&type=0,1&order=DESC&pageNumber=1&pageSize=50&sortBy=publicationDate"
     ],
     "fields": {
       "max": "€ 500.000",
       "grant": "70%",
+      "co": "70%",
       "budget": "€ 3.500.000"
     },
     "candidates": [
@@ -627,7 +677,13 @@
       "https://infobandi.csvnet.it/bando-polaris-iniziative-per-lorientamento-e-la-formazione-di-studenti-e-studentesse-in-ambito-stem-2/",
       "https://www.fondorepubblicadigitale.it/wp-content/uploads/2026/11/Polaris_Bando_rettifica-del-19-11-2026.pdf",
       "https://www.fondorepubblicadigitale.it/wp-content/uploads/2026/09/Presentazione-Bando-Polaris.pdf",
-      "https://www.fondorepubblicadigitale.it/wp-content/uploads/2026/09/Polaris_Bando.pdf"
+      "https://www.fondorepubblicadigitale.it/wp-content/uploads/2026/09/Polaris_Bando.pdf",
+      "https://www.fondorepubblicadigitale.it/wp-content/uploads/2026/11/Polaris_Formulario_rev.docx",
+      "https://www.fondorepubblicadigitale.it/wp-content/uploads/2026/09/Polaris_Indicatori.pdf",
+      "https://www.fondorepubblicadigitale.it/wp-content/uploads/2026/09/FAQ-Polaris.pdf",
+      "https://www.fondorepubblicadigitale.it/wp-content/uploads/2026/11/FAQ-Polaris_27-11-26.pdf",
+      "https://www.fondorepubblicadigitale.it/wp-content/uploads/2026/09/Guida-presentazione-progetti-Polaris.pdf",
+      "https://www.fondorepubblicadigitale.it/wp-content/uploads/2026/09/Manuale-di-registrazione_Re@dy.pdf"
     ],
     "fields": {},
     "candidates": [
@@ -677,10 +733,14 @@
     "url": "https://infobandi.csvnet.it/meccanismo-di-risposta-rapida-per-la-liberta-dei-media/",
     "funding": "Importo non documentato nella scheda disponibile",
     "documents": [
-      "https://infobandi.csvnet.it/meccanismo-di-risposta-rapida-per-la-liberta-dei-media/"
+      "https://infobandi.csvnet.it/meccanismo-di-risposta-rapida-per-la-liberta-dei-media/",
+      "https://digital-strategy.ec.europa.eu/en/funding/call-proposals-media-freedom-rapid-response-mechanism-2027",
+      "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/CREA-CROSS-2027-MFP",
+      "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/support/faq;categories=;programme=null;actions=;keyword=?isExactMatch=true&status=0&frameworkProgramme=43251814&type=0,1&order=DESC&pageNumber=1&pageSize=50&sortBy=publicationDate"
     ],
     "fields": {
       "grant": "90%",
+      "co": "90%",
       "budget": "€ 3.000.000"
     },
     "candidates": [
@@ -707,6 +767,18 @@
         "role": "segnalazione",
         "documentMethod": "HTML",
         "sha256": "a5cdab51715f3d4055e169b943e404c687a78ad69980a35dedf1af32a178a802"
+      },
+      {
+        "field": "unclassified",
+        "value": "€ 3.000.000",
+        "quote": "proposals has been launched under the cross-sectoral strand of the Creative Europe Programme . The available budget is EUR 3 000 000 for a two-year project. The maximum co-financing rate is 90% of the total eligible costs. This mean",
+        "kind": "money",
+        "method": "importo prima del contesto",
+        "url": "https://digital-strategy.ec.europa.eu/en/funding/call-proposals-media-freedom-rapid-response-mechanism-2027",
+        "page": null,
+        "role": "allegato collegato",
+        "documentMethod": "HTML",
+        "sha256": "5689d34f2b79eb849992de188a8c8270216abc35935bab979a55da969b413144"
       }
     ]
   },
@@ -719,7 +791,8 @@
     "funding": "Importo non documentato nella scheda disponibile",
     "documents": [
       "https://www.ottopermillevaldese.org/bando-ordinario/",
-      "https://infobandi.csvnet.it/bando-2027-otto-per-mille-valdese/"
+      "https://infobandi.csvnet.it/bando-2027-otto-per-mille-valdese/",
+      "https://www.ottopermillevaldese.org/wp-content/uploads/2026/11/LG-01-Linee-guida-per-la-richiesta-di-finanziamento-2027-REV.09-1.pdf"
     ],
     "fields": {},
     "candidates": [
@@ -733,7 +806,7 @@
         "page": null,
         "role": "segnalazione",
         "documentMethod": "HTML",
-        "sha256": "e7d0701179e4225fbcfbcf92d468360a1f690567ced75da1fae4b9b93c17d123"
+        "sha256": "e2b846eefa589a2fa502e1533ad3af4ea9af3f80cbbb3b3accdfd4511f634a45"
       },
       {
         "field": "max",
@@ -745,7 +818,7 @@
         "page": null,
         "role": "segnalazione",
         "documentMethod": "HTML",
-        "sha256": "e7d0701179e4225fbcfbcf92d468360a1f690567ced75da1fae4b9b93c17d123"
+        "sha256": "e2b846eefa589a2fa502e1533ad3af4ea9af3f80cbbb3b3accdfd4511f634a45"
       },
       {
         "field": "max",
@@ -757,7 +830,7 @@
         "page": null,
         "role": "segnalazione",
         "documentMethod": "HTML",
-        "sha256": "e7d0701179e4225fbcfbcf92d468360a1f690567ced75da1fae4b9b93c17d123"
+        "sha256": "e2b846eefa589a2fa502e1533ad3af4ea9af3f80cbbb3b3accdfd4511f634a45"
       }
     ]
   },
@@ -770,7 +843,22 @@
     "funding": "Importi da verificare nel D.M. 75/2025",
     "documents": [
       "https://spettacolo.cultura.gov.it/bando-fondo-nazionale-rievocazione-storica-2027-attivazione-della-modulistica-online-per-la-presentazione-delle-domande-di-contributo/",
-      "https://spettacolo.cultura.gov.it/wp-content/uploads/2026/11/BANDO-DM-20.03.2025-n.-75_Accesso-modalita-e-criteri-attribuzione-e-erogazione-risorse-a-valere-sul-Fondo-nazionale-rievocazione-storica-signed.pdf"
+      "https://spettacolo.cultura.gov.it/wp-content/uploads/2026/11/BANDO-DM-20.03.2025-n.-75_Accesso-modalita-e-criteri-attribuzione-e-erogazione-risorse-a-valere-sul-Fondo-nazionale-rievocazione-storica-signed.pdf",
+      "https://spettacolo.cultura.gov.it/tag/bando-accessibilita/",
+      "https://spettacolo.cultura.gov.it/tag/bando-dm-107-2021/",
+      "https://spettacolo.cultura.gov.it/tag/bando-dm-236-2022/",
+      "https://spettacolo.cultura.gov.it/tag/bando-dm-354-2021/",
+      "https://spettacolo.cultura.gov.it/tag/bando-dm-363-2021/",
+      "https://spettacolo.cultura.gov.it/tag/bando-dm-369-2021/",
+      "https://spettacolo.cultura.gov.it/tag/bando-dm-381-2021/",
+      "https://spettacolo.cultura.gov.it/tag/bando-dm-388-2021/",
+      "https://spettacolo.cultura.gov.it/tag/bando-dm-397-2020/",
+      "https://spettacolo.cultura.gov.it/tag/bando-dm-457-2022/",
+      "https://spettacolo.cultura.gov.it/tag/bando-dm-486-2020/",
+      "https://spettacolo.cultura.gov.it/tag/bando-dm-515-2020/",
+      "https://spettacolo.cultura.gov.it/tag/bando-festival-cori-e-bande-2022/",
+      "https://spettacolo.cultura.gov.it/tag/bando-jazz-2/",
+      "https://spettacolo.cultura.gov.it/tag/bando-jazz-2015/"
     ],
     "fields": {},
     "candidates": [
@@ -784,7 +872,8 @@
         "page": 5,
         "role": "allegato collegato",
         "documentMethod": "testo",
-        "sha256": "e1bd3209330a6c3e928e3bf9c8bf7377fd5eefba13d580e5987c3c34a187749d"
+        "sha256": "e1bd3209330a6c3e928e3bf9c8bf7377fd5eefba13d580e5987c3c34a187749d",
+        "carriedForward": true
       }
     ]
   },
@@ -871,10 +960,24 @@
     "url": "https://infobandi.csvnet.it/home/bandi-attivi/?sf_paged=3",
     "funding": "Importo non documentato nella scheda disponibile",
     "documents": [
-      "https://infobandi.csvnet.it/ka1-mobilita-nel-settore-dellistruzione-e-formazione-professionale-5-2/"
+      "https://infobandi.csvnet.it/ka1-mobilita-nel-settore-dellistruzione-e-formazione-professionale-5-2/",
+      "https://www.erasmusplus.it/news/programma/call-2027/"
     ],
     "fields": {},
-    "candidates": []
+    "candidates": [
+      {
+        "field": "unclassified",
+        "value": "€ 13",
+        "quote": "iattaforma “Find your Plus” 26/10/2026 Erasmus+ 2028-2034: il Parlamento europeo propone un budget da 47,39 miliardi di euro 13/10/2026 Insieme per Erasmus+. Lo Staff meeting delle Agenzie nazionali di tutta Europa, un’occasion",
+        "kind": "money",
+        "method": "importo prima del contesto",
+        "url": "https://www.erasmusplus.it/news/programma/call-2027/",
+        "page": null,
+        "role": "allegato collegato",
+        "documentMethod": "HTML",
+        "sha256": "0289086877b0978beb9ca6a572425f1c4ad55d1862a429fce32f5acc54ebd02e"
+      }
+    ]
   },
   {
     "id": 26,
@@ -895,10 +998,24 @@
     "url": "https://infobandi.csvnet.it/home/bandi-attivi/?sf_paged=3",
     "funding": "Importo non documentato nella scheda disponibile",
     "documents": [
-      "https://infobandi.csvnet.it/ka1-mobilita-nel-settore-della-scuola-2/"
+      "https://infobandi.csvnet.it/ka1-mobilita-nel-settore-della-scuola-2/",
+      "https://www.erasmusplus.it/news/programma/call-2027/"
     ],
     "fields": {},
-    "candidates": []
+    "candidates": [
+      {
+        "field": "unclassified",
+        "value": "€ 13",
+        "quote": "iattaforma “Find your Plus” 26/10/2026 Erasmus+ 2028-2034: il Parlamento europeo propone un budget da 47,39 miliardi di euro 13/10/2026 Insieme per Erasmus+. Lo Staff meeting delle Agenzie nazionali di tutta Europa, un’occasion",
+        "kind": "money",
+        "method": "importo prima del contesto",
+        "url": "https://www.erasmusplus.it/news/programma/call-2027/",
+        "page": null,
+        "role": "allegato collegato",
+        "documentMethod": "HTML",
+        "sha256": "0289086877b0978beb9ca6a572425f1c4ad55d1862a429fce32f5acc54ebd02e"
+      }
+    ]
   },
   {
     "id": 28,
@@ -908,7 +1025,8 @@
     "url": "https://infobandi.csvnet.it/home/bandi-attivi/?sf_paged=3",
     "funding": "Importo non documentato nella scheda disponibile",
     "documents": [
-      "https://infobandi.csvnet.it/bando-2026-sulla-memoria-europea/"
+      "https://infobandi.csvnet.it/bando-2026-sulla-memoria-europea/",
+      "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/calls-for-proposals?order=DESC&pageNumber=1&pageSize=50&sortBy=startDate&isExactMatch=true&type=1&status=31094501,31094502&programmePeriod=2021%20-%202027&frameworkProgramme=43251589&callIdentifier=CERV-2026-CITIZENS-REM"
     ],
     "fields": {},
     "candidates": [
@@ -984,33 +1102,58 @@
       "https://agenziagioventu.gov.it/wp-content/uploads/2022/02/Call-2022-Solidarity-projects-ESC30-SOL-applications-sample_watermark.pdf",
       "https://agenziagioventu.gov.it/wp-content/uploads/2022/02/Call-2022-Volunteering-projects-ESC51-VTJ-applications-sample_watermark.pdf",
       "https://agenziagioventu.gov.it/wp-content/uploads/2023/12/OJ_C_202301263_IT_TXT.pdf",
-      "https://agenziagioventu.gov.it/wp-content/uploads/2022/12/CELEX_C2022_446_06_IT_TXT.pdf"
+      "https://agenziagioventu.gov.it/wp-content/uploads/2022/12/CELEX_C2022_446_06_IT_TXT.pdf",
+      "https://agenziagioventu.gov.it/wp-content/uploads/2026/11/OJ_C_202606150_IT_TXT.pdf",
+      "https://agenziagioventu.gov.it/wp-content/uploads/2026/11/european_solidarity_corps_guide_2027_EN.pdf",
+      "https://agenziagioventu.gov.it/wp-content/uploads/2026/11/european_solidarity_corps_guide_2027_IT_0.pdf",
+      "https://agenziagioventu.gov.it/wp-content/uploads/2026/03/Invito-a-presentare-proposte-Corpo-Europeo-di-Solidarieta-2026.pdf",
+      "https://agenziagioventu.gov.it/wp-content/uploads/2026/03/Guida-al-Programma-Corpo-Europeo-di-Solidarieta-2026-EN.pdf",
+      "https://agenziagioventu.gov.it/wp-content/uploads/2026/03/Guida-al-Programma-Corpo-Europeo-di-Solidarieta-2026-IT.pdf",
+      "https://youth.europa.eu/sites/default/files/inline-files/European_solidarity_corps_guide_2025.pdf",
+      "https://agenziagioventu.gov.it/wp-content/uploads/2023/12/european_solidarity_corps_guide_2024_en.pdf",
+      "https://agenziagioventu.gov.it/wp-content/uploads/2024/07/European_Solidarity_Corps_guide_2024_en.pdf",
+      "https://agenziagioventu.gov.it/wp-content/uploads/2024/07/European_Solidarity_Corps_guide_2024_it.pdf",
+      "https://agenziagioventu.gov.it/wp-content/uploads/2024/07/European-Solidarity-Corps-Guide-2024-Corrigendum-V1.0.pdf"
     ],
-    "fields": {},
+    "fields": {
+      "procedure": "A graduatoria"
+    },
     "candidates": [
       {
         "field": "unclassified",
-        "value": "€ 145.000.000",
-        "quote": "ta dei progetti La dotazione di bilancio complessiva stanziata per il presente invito a presentare proposte è stimata a 145 000 000 EUR. La dotazione di bilancio complessiva stanziata per l'invito a presentare proposte nonché la sua ri",
+        "value": "€ 145.400.000",
+        "quote": "ta dei progetti La dotazione di bilancio complessiva stanziata per il presente invito a presentare proposte è stimata a 145 400 000 EUR. Il bilancio totale destinato all’invito a presentare proposte e la sua ripartizione sono precisati",
         "kind": "money",
         "method": "importo prima del contesto",
-        "url": "https://agenziagioventu.gov.it/wp-content/uploads/2023/12/OJ_C_202301263_IT_TXT.pdf",
-        "page": 1,
-        "role": "allegato collegato",
-        "documentMethod": "testo",
-        "sha256": "e3f366fd387fe77973dd544803f3c9dfe96cb0308c00420ecab27a73cae6f9c1"
-      },
-      {
-        "field": "unclassified",
-        "value": "€ 142.200.000",
-        "quote": "ta dei progetti La dotazione di bilancio complessiva stanziata per il presente invito a presentare proposte è stimata a 142 200 000EUR. La dotazione di bilancio complessiva stanziata per l'invito a presentare proposte nonché la sua ri",
-        "kind": "money",
-        "method": "importo prima del contesto",
-        "url": "https://agenziagioventu.gov.it/wp-content/uploads/2022/12/CELEX_C2022_446_06_IT_TXT.pdf",
+        "url": "https://agenziagioventu.gov.it/wp-content/uploads/2026/11/OJ_C_202606150_IT_TXT.pdf",
         "page": 2,
         "role": "allegato collegato",
         "documentMethod": "testo",
-        "sha256": "ca30045f35f357a4235e93178a702285c32986e155d4195068a94e6b81944171"
+        "sha256": "5c5e786547f06168f102ff78470aa843a56b0977b5a387e973a1b0cb63c8921e"
+      },
+      {
+        "field": "unclassified",
+        "value": "25%",
+        "quote": "ipants from third countries not associated to the Programme28 may be limited, as grant beneficiaries may use only up to 25% of the project grant to involve participants from such countries.29 Activities in third countries n",
+        "kind": "percent",
+        "method": "importo prima del contesto",
+        "url": "https://agenziagioventu.gov.it/wp-content/uploads/2026/11/european_solidarity_corps_guide_2027_EN.pdf",
+        "page": 15,
+        "role": "allegato collegato",
+        "documentMethod": "testo",
+        "sha256": "6b0e9ec3b6a079679c7cc899f3e66b2d56a7b1a712bee4a533bb3ff379baf2f2"
+      },
+      {
+        "field": "unclassified",
+        "value": "25%",
+        "quote": ", volunteers who are Ukrainian nationals (whether legally residing in the EU or in Ukraine) shall be exempted from this 25% limitation. For the purposes of applying the limitation, they shall be counted as participants comi",
+        "kind": "percent",
+        "method": "importo prima del contesto",
+        "url": "https://agenziagioventu.gov.it/wp-content/uploads/2026/11/european_solidarity_corps_guide_2027_EN.pdf",
+        "page": 15,
+        "role": "allegato collegato",
+        "documentMethod": "testo",
+        "sha256": "6b0e9ec3b6a079679c7cc899f3e66b2d56a7b1a712bee4a533bb3ff379baf2f2"
       }
     ]
   },
@@ -1033,10 +1176,25 @@
     "url": "https://infobandi.csvnet.it/home/bandi-attivi/?sf_paged=4",
     "funding": "Importo non documentato nella scheda disponibile",
     "documents": [
-      "https://www.fondazioneconilsud.it/bandi/iniziative-in-cofinanziamento/"
+      "https://www.fondazioneconilsud.it/bandi/iniziative-in-cofinanziamento/",
+      "https://www.fondazioneconilsud.it/bandi/bando-volontariato-2026/",
+      "https://www.fondazioneconilsud.it/bandi/bando-volontariato-2024/"
     ],
     "fields": {},
-    "candidates": []
+    "candidates": [
+      {
+        "field": "unclassified",
+        "value": "€ 3.000.000",
+        "quote": "one del Bando dedicato al volontariato, rivolto a organizzazioni del terzo settore - in particolare odv e aps… Risorse: 3.000.000 € Scadenza: 06/05/2024 Scopri di più Scaduto",
+        "kind": "money",
+        "method": "importo prima del contesto",
+        "url": "https://www.fondazioneconilsud.it/bandi/bando-volontariato-2026/",
+        "page": null,
+        "role": "allegato collegato",
+        "documentMethod": "HTML",
+        "sha256": "79eaccf301e696a1caf5e178a5b0b533daf15e8b47fca2b7c6e774781540e9cc"
+      }
+    ]
   },
   {
     "id": 34,
@@ -1058,7 +1216,20 @@
     "funding": "Fino a €5.000 (dato di archivio)",
     "documents": [
       "https://www.caritas.it/microprogetti-di-sviluppo/",
-      "https://www.caritas.it/wp-content/uploads/sites/2/2025/12/ENG_Guidelines.pdf"
+      "https://www.caritas.it/wp-content/uploads/sites/2/2025/12/ENG_Guidelines.pdf",
+      "https://www.caritas.it/wp-content/uploads/sites/2/2026/10/Lista-Micro_ottobre_Caritas_Italiana.pdf",
+      "https://www.caritas.it/wp-content/uploads/sites/2/2025/12/ITA_Linee_Guida.pdf",
+      "https://www.caritas.it/wp-content/uploads/sites/2/2025/12/FRA_Lignes_Directrices.pdf",
+      "https://www.caritas.it/wp-content/uploads/sites/2/2025/12/ESP_Directrices.pdf",
+      "https://www.caritas.it/wp-content/uploads/sites/2/2024/10/ESP_Directrices.pdf",
+      "https://www.caritas.it/wp-content/uploads/sites/2/2025/12/ITA_Modello_presentazione_MicroProgetto.docx",
+      "https://www.caritas.it/wp-content/uploads/sites/2/2025/12/ENG_Format_to_submit_a_MicroProject_def.docx",
+      "https://www.caritas.it/wp-content/uploads/sites/2/2025/12/FRA_Modele_presentation_MP.docx",
+      "https://www.caritas.it/wp-content/uploads/sites/2/2025/12/ESP_Formulario_presentacion_MP.docx",
+      "https://www.caritas.it/wp-content/uploads/sites/2/2025/12/ITA_Modello_Rapporto_Finale.docx",
+      "https://www.caritas.it/wp-content/uploads/sites/2/2025/12/ENG_Format_for_MicroProject_Final_Report.docx",
+      "https://www.caritas.it/wp-content/uploads/sites/2/2025/12/FRA_Modele_Rapport_Final_MP.docx",
+      "https://www.caritas.it/wp-content/uploads/sites/2/2025/12/ESP_Formulario_Informe_Final.docx"
     ],
     "fields": {
       "max": "€ 5.000"
@@ -1074,31 +1245,31 @@
         "page": null,
         "role": "riferimento ufficiale riportato",
         "documentMethod": "HTML",
-        "sha256": "7d4abd4bfb2a5f34eea76297a0fa26676f524239916033a15430d2f7b4243a1b"
+        "sha256": "cfd722da41ec891096fe44fd1fc34b1094414fca11764e42cb9a21f8dc0e3d27"
       },
       {
         "field": "unclassified",
-        "value": "€ 5.000",
-        "quote": "to be community based; ➢ to be sustainable; ➢ to valorize local human and material resources. Requested funding Maximum € 5.000,00= for each MP Eligible Organizations The local Churches through their charitable bodies: parishes, a",
+        "value": "€ 4.945",
+        "quote": "o di favorire la coesione sociale, l'inclusione e il benessere dei bambini ■ Causale: “MP 126/26 REP. CENTRAFRICANA ” | 4.945 euro TANZANIA | DIOCESI DI DAR ES SALAAM Formazione e supporto per l’autonomia delle donne rurali IIl mi",
         "kind": "money",
         "method": "importo prima del contesto",
-        "url": "https://www.caritas.it/wp-content/uploads/sites/2/2025/12/ENG_Guidelines.pdf",
+        "url": "https://www.caritas.it/wp-content/uploads/sites/2/2026/10/Lista-Micro_ottobre_Caritas_Italiana.pdf",
         "page": 1,
         "role": "allegato collegato",
         "documentMethod": "testo",
-        "sha256": "c6e09713ec9b191c366c155a399dbe34ab0d5b1ff3fd03f64c515374f503f25c"
+        "sha256": "ce5e9d7b8cf85ecd6cf6085ecab94a02299673c9d5e55a9eaddb898659021bca"
       },
       {
         "field": "unclassified",
-        "value": "40%",
-        "quote": "re incurred prior to approval of the MP. The items detailed below can be funded in limited percentage and not more than 40% compared to the cost of the project: ➢ Purchase of small means of transport (except cars). ➢ Requal",
-        "kind": "percent",
+        "value": "€ 3.700",
+        "quote": "elle perdite post-raccolta e l'avvio di processi di trasformazione a valore aggiunto. ■ Causale: “MP 122/26 TANZANIA” | 3.700 euro | | | | | COMUNICAZIONI MMMIIICCCRRROOOPPPRRROOOGGGEEETTTTTTIII DDDIII SSSVVVIIILLLUUUPPPPPPO",
+        "kind": "money",
         "method": "importo prima del contesto",
-        "url": "https://www.caritas.it/wp-content/uploads/sites/2/2025/12/ENG_Guidelines.pdf",
-        "page": 2,
+        "url": "https://www.caritas.it/wp-content/uploads/sites/2/2026/10/Lista-Micro_ottobre_Caritas_Italiana.pdf",
+        "page": 1,
         "role": "allegato collegato",
         "documentMethod": "testo",
-        "sha256": "c6e09713ec9b191c366c155a399dbe34ab0d5b1ff3fd03f64c515374f503f25c"
+        "sha256": "ce5e9d7b8cf85ecd6cf6085ecab94a02299673c9d5e55a9eaddb898659021bca"
       }
     ]
   },
@@ -1124,7 +1295,8 @@
         "page": null,
         "role": "riferimento candidato da ricerca titolo",
         "documentMethod": "HTML",
-        "sha256": "0554993bd057b35b49011d6f8767fd67516a0f953279acfc7cf389ef2eb0f7d2"
+        "sha256": "0554993bd057b35b49011d6f8767fd67516a0f953279acfc7cf389ef2eb0f7d2",
+        "carriedForward": true
       },
       {
         "field": "unclassified",
@@ -1136,7 +1308,8 @@
         "page": null,
         "role": "riferimento candidato da ricerca titolo",
         "documentMethod": "HTML",
-        "sha256": "0554993bd057b35b49011d6f8767fd67516a0f953279acfc7cf389ef2eb0f7d2"
+        "sha256": "0554993bd057b35b49011d6f8767fd67516a0f953279acfc7cf389ef2eb0f7d2",
+        "carriedForward": true
       },
       {
         "field": "unclassified",
@@ -1148,7 +1321,8 @@
         "page": null,
         "role": "riferimento candidato da ricerca titolo",
         "documentMethod": "HTML",
-        "sha256": "0554993bd057b35b49011d6f8767fd67516a0f953279acfc7cf389ef2eb0f7d2"
+        "sha256": "0554993bd057b35b49011d6f8767fd67516a0f953279acfc7cf389ef2eb0f7d2",
+        "carriedForward": true
       }
     ]
   },
@@ -1175,7 +1349,8 @@
         "page": null,
         "role": "riferimento candidato da ricerca titolo",
         "documentMethod": "HTML",
-        "sha256": "9c4045b3ea93d8505c03e7d92bcaacf717eb6abc123ba2ae6b3b52b82f7634e5"
+        "sha256": "9c4045b3ea93d8505c03e7d92bcaacf717eb6abc123ba2ae6b3b52b82f7634e5",
+        "carriedForward": true
       }
     ]
   },
@@ -1199,7 +1374,9 @@
     "official": "",
     "url": "https://infobandi.csvnet.it/home/bandi-attivi/?sf_paged=4",
     "funding": "Importo non documentato nella scheda disponibile",
-    "documents": [],
+    "documents": [
+      "https://infobandi.csvnet.it/tag/peace-first/"
+    ],
     "fields": {},
     "candidates": []
   },
@@ -1210,9 +1387,24 @@
     "official": "",
     "url": "https://infobandi.csvnet.it/home/bandi-attivi/?sf_paged=4",
     "funding": "Importo non documentato nella scheda disponibile",
-    "documents": [],
+    "documents": [
+      "https://infobandi.csvnet.it/a-grant-everyday/"
+    ],
     "fields": {},
-    "candidates": []
+    "candidates": [
+      {
+        "field": "unclassified",
+        "value": "USD 500",
+        "quote": "e registrata. ENTITÀ DEL CONTRIBUTO L’importo dei contributi che Pollination Project eroga ogni giorno normalmente è di 500 dollari US. Si può richiedere di coprire costi per materiali, costi di trasporto per la realizzazione delle",
+        "kind": "money",
+        "method": "importo prima del contesto",
+        "url": "https://infobandi.csvnet.it/a-grant-everyday/",
+        "page": null,
+        "role": "riferimento candidato da ricerca titolo",
+        "documentMethod": "HTML",
+        "sha256": "912b99a5805794749683a1fd4839b66e21c4de6225226ae1b749f51599a6e937"
+      }
+    ]
   },
   {
     "id": 41,
@@ -1236,7 +1428,7 @@
         "page": null,
         "role": "riferimento ufficiale riportato",
         "documentMethod": "HTML",
-        "sha256": "6f38d6a83c6589975f41ac8aa73d73c48041372de25825a526a34b1ee65ac750"
+        "sha256": "7312dcce312513b3613be12d84d1539771f29fee56153cd0287eebc234bae905"
       },
       {
         "field": "unclassified",
@@ -1248,7 +1440,7 @@
         "page": null,
         "role": "riferimento ufficiale riportato",
         "documentMethod": "HTML",
-        "sha256": "6f38d6a83c6589975f41ac8aa73d73c48041372de25825a526a34b1ee65ac750"
+        "sha256": "7312dcce312513b3613be12d84d1539771f29fee56153cd0287eebc234bae905"
       },
       {
         "field": "unclassified",
@@ -1260,7 +1452,7 @@
         "page": null,
         "role": "riferimento ufficiale riportato",
         "documentMethod": "HTML",
-        "sha256": "6f38d6a83c6589975f41ac8aa73d73c48041372de25825a526a34b1ee65ac750"
+        "sha256": "7312dcce312513b3613be12d84d1539771f29fee56153cd0287eebc234bae905"
       }
     ]
   },
@@ -1286,7 +1478,7 @@
         "page": null,
         "role": "riferimento ufficiale riportato",
         "documentMethod": "HTML",
-        "sha256": "ff22167affb1fb5f341a91d932415758d6c3603d191bf94da6c9292ef51c4538"
+        "sha256": "d0a1b1e974dd66751a0ad03d9d1eb12357552df091e9778346c95a5afa999572"
       },
       {
         "field": "unclassified",
@@ -1298,7 +1490,7 @@
         "page": null,
         "role": "riferimento ufficiale riportato",
         "documentMethod": "HTML",
-        "sha256": "ff22167affb1fb5f341a91d932415758d6c3603d191bf94da6c9292ef51c4538"
+        "sha256": "d0a1b1e974dd66751a0ad03d9d1eb12357552df091e9778346c95a5afa999572"
       },
       {
         "field": "unclassified",
@@ -1310,7 +1502,7 @@
         "page": null,
         "role": "riferimento ufficiale riportato",
         "documentMethod": "HTML",
-        "sha256": "ff22167affb1fb5f341a91d932415758d6c3603d191bf94da6c9292ef51c4538"
+        "sha256": "d0a1b1e974dd66751a0ad03d9d1eb12357552df091e9778346c95a5afa999572"
       }
     ]
   },
@@ -1323,37 +1515,60 @@
     "funding": "Importo non documentato nella scheda disponibile",
     "documents": [
       "https://agenziagioventu.gov.it/new-presenta-un-progetto/",
-      "https://youth.europa.eu/solidarity/organisations/calls-for-proposals_en/",
       "https://agenziagioventu.gov.it/wp-content/uploads/2022/02/Call-2022-Solidarity-projects-ESC30-SOL-applications-sample_watermark.pdf",
       "https://agenziagioventu.gov.it/wp-content/uploads/2022/02/Call-2022-Volunteering-projects-ESC51-VTJ-applications-sample_watermark.pdf",
       "https://agenziagioventu.gov.it/wp-content/uploads/2023/12/OJ_C_202301263_IT_TXT.pdf",
-      "https://agenziagioventu.gov.it/wp-content/uploads/2022/12/CELEX_C2022_446_06_IT_TXT.pdf"
+      "https://agenziagioventu.gov.it/wp-content/uploads/2022/12/CELEX_C2022_446_06_IT_TXT.pdf",
+      "https://agenziagioventu.gov.it/wp-content/uploads/2026/11/OJ_C_202606150_IT_TXT.pdf",
+      "https://agenziagioventu.gov.it/wp-content/uploads/2026/11/european_solidarity_corps_guide_2027_EN.pdf",
+      "https://agenziagioventu.gov.it/wp-content/uploads/2026/11/european_solidarity_corps_guide_2027_IT_0.pdf",
+      "https://agenziagioventu.gov.it/wp-content/uploads/2026/03/Invito-a-presentare-proposte-Corpo-Europeo-di-Solidarieta-2026.pdf",
+      "https://agenziagioventu.gov.it/wp-content/uploads/2026/03/Guida-al-Programma-Corpo-Europeo-di-Solidarieta-2026-EN.pdf",
+      "https://agenziagioventu.gov.it/wp-content/uploads/2026/03/Guida-al-Programma-Corpo-Europeo-di-Solidarieta-2026-IT.pdf",
+      "https://agenziagioventu.gov.it/wp-content/uploads/2023/12/european_solidarity_corps_guide_2024_en.pdf",
+      "https://agenziagioventu.gov.it/wp-content/uploads/2024/07/European_Solidarity_Corps_guide_2024_en.pdf",
+      "https://agenziagioventu.gov.it/wp-content/uploads/2024/07/European_Solidarity_Corps_guide_2024_it.pdf",
+      "https://agenziagioventu.gov.it/wp-content/uploads/2024/07/European-Solidarity-Corps-Guide-2024-Corrigendum-V1.0.pdf"
     ],
-    "fields": {},
+    "fields": {
+      "procedure": "A graduatoria"
+    },
     "candidates": [
       {
         "field": "unclassified",
-        "value": "€ 145.000.000",
-        "quote": "ta dei progetti La dotazione di bilancio complessiva stanziata per il presente invito a presentare proposte è stimata a 145 000 000 EUR. La dotazione di bilancio complessiva stanziata per l'invito a presentare proposte nonché la sua ri",
+        "value": "€ 145.400.000",
+        "quote": "ta dei progetti La dotazione di bilancio complessiva stanziata per il presente invito a presentare proposte è stimata a 145 400 000 EUR. Il bilancio totale destinato all’invito a presentare proposte e la sua ripartizione sono precisati",
         "kind": "money",
         "method": "importo prima del contesto",
-        "url": "https://agenziagioventu.gov.it/wp-content/uploads/2023/12/OJ_C_202301263_IT_TXT.pdf",
-        "page": 1,
-        "role": "allegato collegato",
-        "documentMethod": "testo",
-        "sha256": "e3f366fd387fe77973dd544803f3c9dfe96cb0308c00420ecab27a73cae6f9c1"
-      },
-      {
-        "field": "unclassified",
-        "value": "€ 142.200.000",
-        "quote": "ta dei progetti La dotazione di bilancio complessiva stanziata per il presente invito a presentare proposte è stimata a 142 200 000EUR. La dotazione di bilancio complessiva stanziata per l'invito a presentare proposte nonché la sua ri",
-        "kind": "money",
-        "method": "importo prima del contesto",
-        "url": "https://agenziagioventu.gov.it/wp-content/uploads/2022/12/CELEX_C2022_446_06_IT_TXT.pdf",
+        "url": "https://agenziagioventu.gov.it/wp-content/uploads/2026/11/OJ_C_202606150_IT_TXT.pdf",
         "page": 2,
         "role": "allegato collegato",
         "documentMethod": "testo",
-        "sha256": "ca30045f35f357a4235e93178a702285c32986e155d4195068a94e6b81944171"
+        "sha256": "5c5e786547f06168f102ff78470aa843a56b0977b5a387e973a1b0cb63c8921e"
+      },
+      {
+        "field": "unclassified",
+        "value": "25%",
+        "quote": "ipants from third countries not associated to the Programme28 may be limited, as grant beneficiaries may use only up to 25% of the project grant to involve participants from such countries.29 Activities in third countries n",
+        "kind": "percent",
+        "method": "importo prima del contesto",
+        "url": "https://agenziagioventu.gov.it/wp-content/uploads/2026/11/european_solidarity_corps_guide_2027_EN.pdf",
+        "page": 15,
+        "role": "allegato collegato",
+        "documentMethod": "testo",
+        "sha256": "6b0e9ec3b6a079679c7cc899f3e66b2d56a7b1a712bee4a533bb3ff379baf2f2"
+      },
+      {
+        "field": "unclassified",
+        "value": "25%",
+        "quote": ", volunteers who are Ukrainian nationals (whether legally residing in the EU or in Ukraine) shall be exempted from this 25% limitation. For the purposes of applying the limitation, they shall be counted as participants comi",
+        "kind": "percent",
+        "method": "importo prima del contesto",
+        "url": "https://agenziagioventu.gov.it/wp-content/uploads/2026/11/european_solidarity_corps_guide_2027_EN.pdf",
+        "page": 15,
+        "role": "allegato collegato",
+        "documentMethod": "testo",
+        "sha256": "6b0e9ec3b6a079679c7cc899f3e66b2d56a7b1a712bee4a533bb3ff379baf2f2"
       }
     ]
   },
@@ -1370,33 +1585,58 @@
       "https://agenziagioventu.gov.it/wp-content/uploads/2022/02/Call-2022-Solidarity-projects-ESC30-SOL-applications-sample_watermark.pdf",
       "https://agenziagioventu.gov.it/wp-content/uploads/2022/02/Call-2022-Volunteering-projects-ESC51-VTJ-applications-sample_watermark.pdf",
       "https://agenziagioventu.gov.it/wp-content/uploads/2023/12/OJ_C_202301263_IT_TXT.pdf",
-      "https://agenziagioventu.gov.it/wp-content/uploads/2022/12/CELEX_C2022_446_06_IT_TXT.pdf"
+      "https://agenziagioventu.gov.it/wp-content/uploads/2022/12/CELEX_C2022_446_06_IT_TXT.pdf",
+      "https://agenziagioventu.gov.it/wp-content/uploads/2026/11/OJ_C_202606150_IT_TXT.pdf",
+      "https://agenziagioventu.gov.it/wp-content/uploads/2026/11/european_solidarity_corps_guide_2027_EN.pdf",
+      "https://agenziagioventu.gov.it/wp-content/uploads/2026/11/european_solidarity_corps_guide_2027_IT_0.pdf",
+      "https://agenziagioventu.gov.it/wp-content/uploads/2026/03/Invito-a-presentare-proposte-Corpo-Europeo-di-Solidarieta-2026.pdf",
+      "https://agenziagioventu.gov.it/wp-content/uploads/2026/03/Guida-al-Programma-Corpo-Europeo-di-Solidarieta-2026-EN.pdf",
+      "https://agenziagioventu.gov.it/wp-content/uploads/2026/03/Guida-al-Programma-Corpo-Europeo-di-Solidarieta-2026-IT.pdf",
+      "https://youth.europa.eu/sites/default/files/inline-files/European_solidarity_corps_guide_2025.pdf",
+      "https://agenziagioventu.gov.it/wp-content/uploads/2023/12/european_solidarity_corps_guide_2024_en.pdf",
+      "https://agenziagioventu.gov.it/wp-content/uploads/2024/07/European_Solidarity_Corps_guide_2024_en.pdf",
+      "https://agenziagioventu.gov.it/wp-content/uploads/2024/07/European_Solidarity_Corps_guide_2024_it.pdf",
+      "https://agenziagioventu.gov.it/wp-content/uploads/2024/07/European-Solidarity-Corps-Guide-2024-Corrigendum-V1.0.pdf"
     ],
-    "fields": {},
+    "fields": {
+      "procedure": "A graduatoria"
+    },
     "candidates": [
       {
         "field": "unclassified",
-        "value": "€ 145.000.000",
-        "quote": "ta dei progetti La dotazione di bilancio complessiva stanziata per il presente invito a presentare proposte è stimata a 145 000 000 EUR. La dotazione di bilancio complessiva stanziata per l'invito a presentare proposte nonché la sua ri",
+        "value": "€ 145.400.000",
+        "quote": "ta dei progetti La dotazione di bilancio complessiva stanziata per il presente invito a presentare proposte è stimata a 145 400 000 EUR. Il bilancio totale destinato all’invito a presentare proposte e la sua ripartizione sono precisati",
         "kind": "money",
         "method": "importo prima del contesto",
-        "url": "https://agenziagioventu.gov.it/wp-content/uploads/2023/12/OJ_C_202301263_IT_TXT.pdf",
-        "page": 1,
-        "role": "allegato collegato",
-        "documentMethod": "testo",
-        "sha256": "e3f366fd387fe77973dd544803f3c9dfe96cb0308c00420ecab27a73cae6f9c1"
-      },
-      {
-        "field": "unclassified",
-        "value": "€ 142.200.000",
-        "quote": "ta dei progetti La dotazione di bilancio complessiva stanziata per il presente invito a presentare proposte è stimata a 142 200 000EUR. La dotazione di bilancio complessiva stanziata per l'invito a presentare proposte nonché la sua ri",
-        "kind": "money",
-        "method": "importo prima del contesto",
-        "url": "https://agenziagioventu.gov.it/wp-content/uploads/2022/12/CELEX_C2022_446_06_IT_TXT.pdf",
+        "url": "https://agenziagioventu.gov.it/wp-content/uploads/2026/11/OJ_C_202606150_IT_TXT.pdf",
         "page": 2,
         "role": "allegato collegato",
         "documentMethod": "testo",
-        "sha256": "ca30045f35f357a4235e93178a702285c32986e155d4195068a94e6b81944171"
+        "sha256": "5c5e786547f06168f102ff78470aa843a56b0977b5a387e973a1b0cb63c8921e"
+      },
+      {
+        "field": "unclassified",
+        "value": "25%",
+        "quote": "ipants from third countries not associated to the Programme28 may be limited, as grant beneficiaries may use only up to 25% of the project grant to involve participants from such countries.29 Activities in third countries n",
+        "kind": "percent",
+        "method": "importo prima del contesto",
+        "url": "https://agenziagioventu.gov.it/wp-content/uploads/2026/11/european_solidarity_corps_guide_2027_EN.pdf",
+        "page": 15,
+        "role": "allegato collegato",
+        "documentMethod": "testo",
+        "sha256": "6b0e9ec3b6a079679c7cc899f3e66b2d56a7b1a712bee4a533bb3ff379baf2f2"
+      },
+      {
+        "field": "unclassified",
+        "value": "25%",
+        "quote": ", volunteers who are Ukrainian nationals (whether legally residing in the EU or in Ukraine) shall be exempted from this 25% limitation. For the purposes of applying the limitation, they shall be counted as participants comi",
+        "kind": "percent",
+        "method": "importo prima del contesto",
+        "url": "https://agenziagioventu.gov.it/wp-content/uploads/2026/11/european_solidarity_corps_guide_2027_EN.pdf",
+        "page": 15,
+        "role": "allegato collegato",
+        "documentMethod": "testo",
+        "sha256": "6b0e9ec3b6a079679c7cc899f3e66b2d56a7b1a712bee4a533bb3ff379baf2f2"
       }
     ]
   },
@@ -1409,33 +1649,47 @@
     "funding": "Importo non documentato nella scheda disponibile",
     "documents": [
       "https://youth.europa.eu/solidarity/organisations/calls-for-proposals_en/",
-      "https://youth.europa.eu/sites/default/files/inline-files/Call-2026-Quality-label-decentralised-ESC50-QLA_watermark.pdf"
+      "https://youth.europa.eu/sites/default/files/inline-files/european_solidarity_corps_guide_2027_EN.pdf",
+      "https://youth.europa.eu/sites/default/files/inline-files/european_solidarity_corps_guide_2026_EN.pdf",
+      "https://youth.europa.eu/sites/default/files/inline-files/European_solidarity_corps_guide_2025.pdf"
     ],
     "fields": {},
     "candidates": [
       {
         "field": "unclassified",
-        "value": "50%",
-        "quote": "partner are not established in Russia nor are any of our proprietary rights directly or indirectly owned for more than 50% by a legal person, entity or body established in Russia and therefore NOT subject to EU restrictive",
+        "value": "25%",
+        "quote": "ipants from third countries not associated to the Programme28 may be limited, as grant beneficiaries may use only up to 25% of the project grant to involve participants from such countries.29 Activities in third countries n",
         "kind": "percent",
         "method": "importo prima del contesto",
-        "url": "https://youth.europa.eu/sites/default/files/inline-files/Call-2026-Quality-label-decentralised-ESC50-QLA_watermark.pdf",
-        "page": 7,
+        "url": "https://youth.europa.eu/sites/default/files/inline-files/european_solidarity_corps_guide_2027_EN.pdf",
+        "page": 15,
         "role": "allegato collegato",
         "documentMethod": "testo",
-        "sha256": "04ba4e97db23b470bea537bbe6df99163147cc16d3772eacd2d8ebb81a5a216f"
+        "sha256": "e4d0c2e0e40b25ab55f9e7f84d56c5434b01a1fb45df8d20e40b9156dede8a33"
       },
       {
         "field": "unclassified",
-        "value": "50%",
-        "quote": "or any of the proprietary rights of my organisation or project partners are directly or indirectly owned for more than 50 % by a legal person, entity or body established in Russia and therefore I/my organization/project par",
+        "value": "25%",
+        "quote": ", volunteers who are Ukrainian nationals (whether legally residing in the EU or in Ukraine) shall be exempted from this 25% limitation. For the purposes of applying the limitation, they shall be counted as participants comi",
         "kind": "percent",
         "method": "importo prima del contesto",
-        "url": "https://youth.europa.eu/sites/default/files/inline-files/Call-2026-Quality-label-decentralised-ESC50-QLA_watermark.pdf",
-        "page": 7,
+        "url": "https://youth.europa.eu/sites/default/files/inline-files/european_solidarity_corps_guide_2027_EN.pdf",
+        "page": 15,
         "role": "allegato collegato",
         "documentMethod": "testo",
-        "sha256": "04ba4e97db23b470bea537bbe6df99163147cc16d3772eacd2d8ebb81a5a216f"
+        "sha256": "e4d0c2e0e40b25ab55f9e7f84d56c5434b01a1fb45df8d20e40b9156dede8a33"
+      },
+      {
+        "field": "unclassified",
+        "value": "25%",
+        "quote": "nger, if the temporary protection is extended beyond this date). 29 In case of projects of four volunteers or less, the 25% limitation may be exceeded in order to allow participation of one volunteer from a third country no",
+        "kind": "percent",
+        "method": "importo prima del contesto",
+        "url": "https://youth.europa.eu/sites/default/files/inline-files/european_solidarity_corps_guide_2027_EN.pdf",
+        "page": 15,
+        "role": "allegato collegato",
+        "documentMethod": "testo",
+        "sha256": "e4d0c2e0e40b25ab55f9e7f84d56c5434b01a1fb45df8d20e40b9156dede8a33"
       }
     ]
   },
@@ -1516,7 +1770,7 @@
         "page": null,
         "role": "riferimento ufficiale riportato",
         "documentMethod": "HTML",
-        "sha256": "13a290653ab483123b24b767a819f902b3d6a6abbf58e324f9349d4b903a4c9c"
+        "sha256": "207b5f1869acc001ca422ec9d81e82583753e02b6a8420e4b6d4627215e7978a"
       },
       {
         "field": "unclassified",
@@ -1528,7 +1782,7 @@
         "page": null,
         "role": "riferimento ufficiale riportato",
         "documentMethod": "HTML",
-        "sha256": "13a290653ab483123b24b767a819f902b3d6a6abbf58e324f9349d4b903a4c9c"
+        "sha256": "207b5f1869acc001ca422ec9d81e82583753e02b6a8420e4b6d4627215e7978a"
       },
       {
         "field": "unclassified",
@@ -1540,7 +1794,7 @@
         "page": null,
         "role": "riferimento ufficiale riportato",
         "documentMethod": "HTML",
-        "sha256": "13a290653ab483123b24b767a819f902b3d6a6abbf58e324f9349d4b903a4c9c"
+        "sha256": "207b5f1869acc001ca422ec9d81e82583753e02b6a8420e4b6d4627215e7978a"
       }
     ]
   },
@@ -1618,7 +1872,7 @@
         "page": null,
         "role": "riferimento ufficiale riportato",
         "documentMethod": "HTML",
-        "sha256": "9b420dad24e3f0571042a87f2149a9596ea021d678b32adf4ff52ecfb93a0252"
+        "sha256": "e94fee75837f795c1b436c255a28cc19b7b752274d47b3673e15da2deb1f5b12"
       },
       {
         "field": "unclassified",
@@ -1630,7 +1884,7 @@
         "page": null,
         "role": "riferimento ufficiale riportato",
         "documentMethod": "HTML",
-        "sha256": "9b420dad24e3f0571042a87f2149a9596ea021d678b32adf4ff52ecfb93a0252"
+        "sha256": "e94fee75837f795c1b436c255a28cc19b7b752274d47b3673e15da2deb1f5b12"
       },
       {
         "field": "unclassified",
@@ -1642,7 +1896,7 @@
         "page": null,
         "role": "riferimento ufficiale riportato",
         "documentMethod": "HTML",
-        "sha256": "9b420dad24e3f0571042a87f2149a9596ea021d678b32adf4ff52ecfb93a0252"
+        "sha256": "e94fee75837f795c1b436c255a28cc19b7b752274d47b3673e15da2deb1f5b12"
       }
     ]
   },
@@ -1654,7 +1908,8 @@
     "url": "https://erasmus-plus.ec.europa.eu/programme-guide/part-b/key-action-1/discovereu",
     "funding": "Importi da verificare nella guida ufficiale",
     "documents": [
-      "https://erasmus-plus.ec.europa.eu/programme-guide/part-b/key-action-1/discovereu"
+      "https://erasmus-plus.ec.europa.eu/programme-guide/part-b/key-action-1/discovereu",
+      "https://participationpool.eu/wp-content/uploads/2021/05/Discover-EU-1.pdf"
     ],
     "fields": {},
     "candidates": [
@@ -1668,7 +1923,7 @@
         "page": null,
         "role": "riferimento ufficiale riportato",
         "documentMethod": "HTML",
-        "sha256": "4967c3157b819e96b2fcf6f9218a30066d04d30753bfe941d13659165860cedc"
+        "sha256": "028d97e3259736ba464ddb9dc341220a781bcb2edcb85a74e4a3b0ebf95dcc8a"
       },
       {
         "field": "unclassified",
@@ -1680,7 +1935,7 @@
         "page": null,
         "role": "riferimento ufficiale riportato",
         "documentMethod": "HTML",
-        "sha256": "4967c3157b819e96b2fcf6f9218a30066d04d30753bfe941d13659165860cedc"
+        "sha256": "028d97e3259736ba464ddb9dc341220a781bcb2edcb85a74e4a3b0ebf95dcc8a"
       },
       {
         "field": "unclassified",
@@ -1692,7 +1947,7 @@
         "page": null,
         "role": "riferimento ufficiale riportato",
         "documentMethod": "HTML",
-        "sha256": "4967c3157b819e96b2fcf6f9218a30066d04d30753bfe941d13659165860cedc"
+        "sha256": "028d97e3259736ba464ddb9dc341220a781bcb2edcb85a74e4a3b0ebf95dcc8a"
       }
     ]
   },
@@ -1704,9 +1959,15 @@
     "url": "https://monitoraggiocdv.progetti.campania.it/bandi",
     "funding": "€16 milioni PR FSE+ e €2,8 milioni Fondo unico disabilità; contributo per progetto e cofinanziamento non accertati.",
     "documents": [
-      "https://monitoraggiocdv.progetti.campania.it/atti-cdv/339076"
+      "https://monitoraggiocdv.progetti.campania.it/atti-cdv/339076",
+      "https://monitoraggiocdv.progetti.campania.it/api/allegati/756625/pdf",
+      "https://monitoraggiocdv.progetti.campania.it/api/allegati/756626/pdf",
+      "https://monitoraggiocdv.progetti.campania.it/api/allegati/756627/pdf",
+      "https://monitoraggiocdv.progetti.campania.it/api/allegati/756628/pdf"
     ],
-    "fields": {},
+    "fields": {
+      "budget": "€ 18.808.097"
+    },
     "candidates": [
       {
         "field": "unclassified",
@@ -1768,7 +2029,7 @@
         "page": null,
         "role": "riferimento ufficiale riportato",
         "documentMethod": "HTML",
-        "sha256": "4dd95bb4b8a1ad214a127ae91c16f66bb7cd9b4d0d95b57a75a1e1c8f90de7a7"
+        "sha256": "bd0f063f23e6e8ebe4ad56b46a86196eb928efe84ea708e7daed4b09fb22ed43"
       },
       {
         "field": "unclassified",
@@ -1780,7 +2041,7 @@
         "page": null,
         "role": "riferimento ufficiale riportato",
         "documentMethod": "HTML",
-        "sha256": "4dd95bb4b8a1ad214a127ae91c16f66bb7cd9b4d0d95b57a75a1e1c8f90de7a7"
+        "sha256": "bd0f063f23e6e8ebe4ad56b46a86196eb928efe84ea708e7daed4b09fb22ed43"
       },
       {
         "field": "unclassified",
@@ -1792,7 +2053,7 @@
         "page": null,
         "role": "riferimento ufficiale riportato",
         "documentMethod": "HTML",
-        "sha256": "4dd95bb4b8a1ad214a127ae91c16f66bb7cd9b4d0d95b57a75a1e1c8f90de7a7"
+        "sha256": "bd0f063f23e6e8ebe4ad56b46a86196eb928efe84ea708e7daed4b09fb22ed43"
       }
     ]
   },
@@ -1806,7 +2067,11 @@
     "documents": [
       "https://www.regione.campania.it/regione-informa/notizie/terzo-settore-richiesta-contributi-iniziative-rilevanza-locale-al-servizio-digitale",
       "https://servizi-digitali.regione.campania.it/doc/TerzoSettoreV2/Nuovo%20Avviso_TerzoSettore.pdf",
-      "https://www.regione.campania.it/sites/default/files/2026-07/DECRETO_DIRIGENZIALE_STR_205_00_00_N_266_DEL_21_07_2026.pdf"
+      "https://www.regione.campania.it/sites/default/files/2026-07/DECRETO_DIRIGENZIALE_STR_205_00_00_N_266_DEL_21_07_2026.pdf",
+      "https://servizi-digitali.regione.campania.it/doc/TerzoSettoreV2/AllegatoF_Modello4_Scheda_progetto%20Avviso_2025_Rev.07.07.docx",
+      "https://servizi-digitali.regione.campania.it/doc/TerzoSettoreV2/AllegatoC_Modello1_Attestazioni.docx",
+      "https://servizi-digitali.regione.campania.it/doc/TerzoSettoreV2/AllegatoD_Modello2_DichiarazionediPartenariato.docx",
+      "https://servizi-digitali.regione.campania.it/doc/TerzoSettoreV2/AllegatoE_Modello3_Soggetti_Collaboratori.docx"
     ],
     "fields": {
       "grant": "80%",
@@ -1825,7 +2090,7 @@
         "page": null,
         "role": "riferimento ufficiale riportato",
         "documentMethod": "HTML",
-        "sha256": "7d9be06dda662f5aedabc94e016688d5406ad4d05f163df6c8bf9cf53f43f7eb"
+        "sha256": "b8dcd2ca5a0ad1a9913c92b626aae3a61d7349b008fbf49b0d89d4c1e550f2ea"
       },
       {
         "field": "co",
@@ -1837,7 +2102,7 @@
         "page": null,
         "role": "riferimento ufficiale riportato",
         "documentMethod": "HTML",
-        "sha256": "7d9be06dda662f5aedabc94e016688d5406ad4d05f163df6c8bf9cf53f43f7eb"
+        "sha256": "b8dcd2ca5a0ad1a9913c92b626aae3a61d7349b008fbf49b0d89d4c1e550f2ea"
       },
       {
         "field": "unclassified",
@@ -1849,7 +2114,7 @@
         "page": null,
         "role": "riferimento ufficiale riportato",
         "documentMethod": "HTML",
-        "sha256": "7d9be06dda662f5aedabc94e016688d5406ad4d05f163df6c8bf9cf53f43f7eb"
+        "sha256": "b8dcd2ca5a0ad1a9913c92b626aae3a61d7349b008fbf49b0d89d4c1e550f2ea"
       }
     ]
   },
@@ -1861,7 +2126,8 @@
     "url": "https://fondazioneconilsud.it/bandi/bando-volontariato-2026/",
     "funding": "Non verificato",
     "documents": [
-      "https://fondazioneconilsud.it/bandi/bando-volontariato-2026/"
+      "https://fondazioneconilsud.it/bandi/bando-volontariato-2026/",
+      "https://fondazioneconilsud.it/bandi/bando-volontariato-2024/"
     ],
     "fields": {},
     "candidates": [
@@ -1875,7 +2141,7 @@
         "page": null,
         "role": "segnalazione",
         "documentMethod": "HTML",
-        "sha256": "882edf66a980ff5cd58e6dd5a37a4b228363fd9fc2b06b1f71fdcd5870bb8115"
+        "sha256": "96cbcc180b277c76c25cb8f79bace66630d5ddadfea6ff979c71c52c1f6564a8"
       }
     ]
   },
@@ -1901,7 +2167,7 @@
         "page": null,
         "role": "segnalazione",
         "documentMethod": "HTML",
-        "sha256": "c93b876ffb284f025d9917ff22451133c5b49ef3ecd7d2ee3494abc770408689"
+        "sha256": "324b3082faa30ce9cfcce7102c7e890bc6fd888f0112a499d5b7f6116ac320d9"
       }
     ]
   },
@@ -1913,7 +2179,8 @@
     "url": "https://fondazioneconilsud.it/bandi/avviso-per-la-valorizzazione-della-biblioteca-multimediale-peter-mozino-di-montebello-jonico-rc/",
     "funding": "Non verificato",
     "documents": [
-      "https://fondazioneconilsud.it/bandi/avviso-per-la-valorizzazione-della-biblioteca-multimediale-peter-mozino-di-montebello-jonico-rc/"
+      "https://fondazioneconilsud.it/bandi/avviso-per-la-valorizzazione-della-biblioteca-multimediale-peter-mozino-di-montebello-jonico-rc/",
+      "https://fondazioneconilsud.it/bandi/bando-storico-artistico-e-culturale/"
     ],
     "fields": {},
     "candidates": [
@@ -1927,7 +2194,19 @@
         "page": null,
         "role": "segnalazione",
         "documentMethod": "HTML",
-        "sha256": "fd8379bf23adf47cc66c992299f5d7a88382c8bbcf5c586d9c4a5d2b8497ef43"
+        "sha256": "7941414e0706654804fa13e503c2c90e25669335ffeb4e48a85ca53c3afd8b8b"
+      },
+      {
+        "field": "unclassified",
+        "value": "€ 500.000",
+        "quote": "nali – con il Terzo settore – organizzazioni non profit meridionali - per raccontare il Sud Italia attraverso… Risorse: 500.000€ Scadenza: 03/11/2025 Scopri di più Scaduto",
+        "kind": "money",
+        "method": "importo prima del contesto",
+        "url": "https://fondazioneconilsud.it/bandi/bando-storico-artistico-e-culturale/",
+        "page": null,
+        "role": "allegato collegato",
+        "documentMethod": "HTML",
+        "sha256": "324b3082faa30ce9cfcce7102c7e890bc6fd888f0112a499d5b7f6116ac320d9"
       }
     ]
   },
@@ -1939,7 +2218,8 @@
     "url": "https://fondazioneconilsud.it/bandi/avviso-pubblico-per-la-valorizzazione-del-complesso-monumentale-del-san-giovanni-di-catanzaro/",
     "funding": "Non verificato",
     "documents": [
-      "https://fondazioneconilsud.it/bandi/avviso-pubblico-per-la-valorizzazione-del-complesso-monumentale-del-san-giovanni-di-catanzaro/"
+      "https://fondazioneconilsud.it/bandi/avviso-pubblico-per-la-valorizzazione-del-complesso-monumentale-del-san-giovanni-di-catanzaro/",
+      "https://fondazioneconilsud.it/bandi/bando-storico-artistico-e-culturale/"
     ],
     "fields": {},
     "candidates": [
@@ -1953,7 +2233,19 @@
         "page": null,
         "role": "segnalazione",
         "documentMethod": "HTML",
-        "sha256": "5b912a2bdbdf4fa47b154d8fd47eca6e939e66fa085143589f079a2f9e3378a6"
+        "sha256": "f6d015f2b54e3c896b54a81c219bdda30dc03a2f2fe0c0bec56fccde0c5fc4d9"
+      },
+      {
+        "field": "unclassified",
+        "value": "€ 500.000",
+        "quote": "nali – con il Terzo settore – organizzazioni non profit meridionali - per raccontare il Sud Italia attraverso… Risorse: 500.000€ Scadenza: 03/11/2025 Scopri di più Scaduto",
+        "kind": "money",
+        "method": "importo prima del contesto",
+        "url": "https://fondazioneconilsud.it/bandi/bando-storico-artistico-e-culturale/",
+        "page": null,
+        "role": "allegato collegato",
+        "documentMethod": "HTML",
+        "sha256": "324b3082faa30ce9cfcce7102c7e890bc6fd888f0112a499d5b7f6116ac320d9"
       }
     ]
   },
@@ -1965,10 +2257,24 @@
     "url": "https://fondazioneconilsud.it/bandi/bando-per-leconomia-circolare-al-sud/",
     "funding": "Non verificato",
     "documents": [
-      "https://fondazioneconilsud.it/bandi/bando-per-leconomia-circolare-al-sud/"
+      "https://fondazioneconilsud.it/bandi/bando-per-leconomia-circolare-al-sud/",
+      "https://fondazioneconilsud.it/bandi/bando-sofigreen/"
     ],
     "fields": {},
-    "candidates": []
+    "candidates": [
+      {
+        "field": "unclassified",
+        "value": "€ 4.000.000",
+        "quote": "erino una o più fasi del ciclo di vita del prodotto: prima dell’uso (rifiuta, ripensa, riduci), durante l’uso… Risorse: 4.000.000 € Scadenza: 29/11/2024 Scopri di più Scaduto",
+        "kind": "money",
+        "method": "importo prima del contesto",
+        "url": "https://fondazioneconilsud.it/bandi/bando-sofigreen/",
+        "page": null,
+        "role": "allegato collegato",
+        "documentMethod": "HTML",
+        "sha256": "ba35720e1d2ffc48698edba7d93789ea1d6bf879fe7aa05c6b3621b45e02d09d"
+      }
+    ]
   },
   {
     "id": "auto-b11196df812f85a1a6e5",
@@ -1978,10 +2284,65 @@
     "url": "https://www.politichegiovanili.gov.it/politiche-giovanili/avvisi-pubblici-e-progetti-di-politiche-giovanili/",
     "funding": "Non verificato",
     "documents": [
-      "https://www.politichegiovanili.gov.it/politiche-giovanili/avvisi-pubblici-e-progetti-di-politiche-giovanili/"
+      "https://www.politichegiovanili.gov.it/politiche-giovanili/avvisi-pubblici-e-progetti-di-politiche-giovanili/",
+      "https://www.politichegiovanili.gov.it/politiche-giovanili/avvisi-pubblici-e-progetti-di-politiche-giovanili/bando-play-district/",
+      "https://www.politichegiovanili.gov.it/politiche-giovanili/avvisi-pubblici-e-progetti-di-politiche-giovanili/bando-fermenti/",
+      "https://www.politichegiovanili.gov.it/politiche-giovanili/avvisi-pubblici-e-progetti-di-politiche-giovanili/fabbrica/",
+      "https://www.politichegiovanili.gov.it/politiche-giovanili/avvisi-pubblici-e-progetti-di-politiche-giovanili/cgn/",
+      "https://www.politichegiovanili.gov.it/media/ctaorjl0/avviso_pubblico_spazi_civici_di_comunita.pdf",
+      "https://www.politichegiovanili.gov.it/media/tdkjh1r2/ses_spazicivici_brochure.pdf",
+      "https://www.politichegiovanili.gov.it/media/bctgfyqp/graduatoria_playdistrict_2023.pdf",
+      "https://www.politichegiovanili.gov.it/politiche-giovanili/avvisi-pubblici-e-progetti-di-politiche-giovanili/bando-fermenti/bando-fermenti/",
+      "https://www.politichegiovanili.gov.it/politiche-giovanili/avvisi-pubblici-e-progetti-di-politiche-giovanili/bando-fermenti/spot-istituzionale/",
+      "https://www.politichegiovanili.gov.it/politiche-giovanili/avvisi-pubblici-e-progetti-di-politiche-giovanili/bando-fermenti/faq/",
+      "https://www.politichegiovanili.gov.it/media/e1epw1mw/fabbrica_avviso-pubblico.pdf",
+      "https://www.politichegiovanili.gov.it/media/wcadctjw/fabbrica_linee-guida-rendicontazione.pdf",
+      "https://www.politichegiovanili.gov.it/media/vnimxzce/avviso-pubblico-cgn.pdf",
+      "https://www.politichegiovanili.gov.it/media/lcjjhaad/allegato1_manifestazione-di-interesse.docx",
+      "https://www.politichegiovanili.gov.it/media/chue2sjf/allegato-2_informativaprivacy.pdf"
     ],
-    "fields": {},
-    "candidates": []
+    "fields": {
+      "max": "€ 14.000",
+      "budget": "€ 27.000.000"
+    },
+    "candidates": [
+      {
+        "field": "unclassified",
+        "value": "€ 150.000",
+        "quote": "oggetti pubblici, comprese università ed enti di ricerca . Ogni progetto potrà richiedere un finanziamento compreso tra € 150.000,00 e € 250.000,00 e dovrà avere una durata tra i 18 e i 24 mesi . Le candidature potranno essere prese",
+        "kind": "money",
+        "method": "importo prima del contesto",
+        "url": "https://www.politichegiovanili.gov.it/politiche-giovanili/avvisi-pubblici-e-progetti-di-politiche-giovanili/fabbrica/",
+        "page": null,
+        "role": "allegato collegato",
+        "documentMethod": "HTML",
+        "sha256": "c3493979c15027f3ca8376f4496959f14041d46aaba91b48a4606c1e9cda576b"
+      },
+      {
+        "field": "unclassified",
+        "value": "€ 250.000",
+        "quote": "i, comprese università ed enti di ricerca . Ogni progetto potrà richiedere un finanziamento compreso tra € 150.000,00 e € 250.000,00 e dovrà avere una durata tra i 18 e i 24 mesi . Le candidature potranno essere presentate dalle ore",
+        "kind": "money",
+        "method": "importo prima del contesto",
+        "url": "https://www.politichegiovanili.gov.it/politiche-giovanili/avvisi-pubblici-e-progetti-di-politiche-giovanili/fabbrica/",
+        "page": null,
+        "role": "allegato collegato",
+        "documentMethod": "HTML",
+        "sha256": "c3493979c15027f3ca8376f4496959f14041d46aaba91b48a4606c1e9cda576b"
+      },
+      {
+        "field": "unclassified",
+        "value": "€ 10.000.000",
+        "quote": "e Avviso, messe a disposizione dal Dipartimento per le politiche giovanili e il Servizio civile universale, sono pari a € 10.000.000,00. Sport e Salute realizza una piattaforma dedicata attraverso la quale sarà possibile inviare la can",
+        "kind": "money",
+        "method": "importo prima del contesto",
+        "url": "https://www.politichegiovanili.gov.it/media/ctaorjl0/avviso_pubblico_spazi_civici_di_comunita.pdf",
+        "page": 3,
+        "role": "allegato collegato",
+        "documentMethod": "testo",
+        "sha256": "cad85f581d72f20c9ce88b31b5e8c68eb20cfc388df495b1d52fdbae4ed3fd48"
+      }
+    ]
   },
   {
     "id": "auto-0bf6ec0389c15eb0f305",
@@ -2046,7 +2407,10 @@
     "documents": [
       "https://bandi.sportesalute.eu/bandi/6a99495d253e6e2d6f8c49ed",
       "https://infobandi.csvnet.it/bando-fabbrica-spazi-civici-per-la-gioventu/",
-      "https://www.sportesalute.eu/images/fabbrica/Fabbrica_Avviso_Pubblico.pdf"
+      "https://www.sportesalute.eu/images/fabbrica/Fabbrica_Avviso_Pubblico.pdf",
+      "https://www.sportesalute.eu/fabbrica.html",
+      "https://www.sportesalute.eu/images/fabbrica/Fabbrica_Linee_Guida_alla_Rendicontazione.pdf",
+      "https://www.sportesalute.eu/fabbrica/faq.html"
     ],
     "fields": {
       "max": "€ 250.000",
@@ -2064,7 +2428,7 @@
         "page": null,
         "role": "riferimento ufficiale riportato",
         "documentMethod": "HTML",
-        "sha256": "f809ab0fd3e6638f916970917c83fa4888f21b1c1b0dc742a3370eb600d48061"
+        "sha256": "87e20dfb3c7f0daa008f09f58aad94391f34c9f6d639e63ec69442585db419fb"
       },
       {
         "field": "unclassified",
@@ -2076,7 +2440,7 @@
         "page": null,
         "role": "riferimento ufficiale riportato",
         "documentMethod": "HTML",
-        "sha256": "f809ab0fd3e6638f916970917c83fa4888f21b1c1b0dc742a3370eb600d48061"
+        "sha256": "87e20dfb3c7f0daa008f09f58aad94391f34c9f6d639e63ec69442585db419fb"
       },
       {
         "field": "min",
@@ -2089,7 +2453,7 @@
         "page": null,
         "role": "riferimento ufficiale riportato",
         "documentMethod": "HTML",
-        "sha256": "f809ab0fd3e6638f916970917c83fa4888f21b1c1b0dc742a3370eb600d48061"
+        "sha256": "87e20dfb3c7f0daa008f09f58aad94391f34c9f6d639e63ec69442585db419fb"
       }
     ]
   },
@@ -2103,7 +2467,21 @@
     "documents": [
       "https://infobandi.csvnet.it/bando-2027-del-fondo-nazionale-per-la-rievocazione-storica/",
       "https://spettacolo.cultura.gov.it/bando-fondo-nazionale-rievocazione-storica-2027-attivazione-della-modulistica-online-per-la-presentazione-delle-domande-di-contributo/",
-      "https://spettacolo.cultura.gov.it/wp-content/uploads/2026/11/BANDO-DM-20.03.2025-n.-75_Accesso-modalita-e-criteri-attribuzione-e-erogazione-risorse-a-valere-sul-Fondo-nazionale-rievocazione-storica-signed.pdf"
+      "https://spettacolo.cultura.gov.it/wp-content/uploads/2026/11/BANDO-DM-20.03.2025-n.-75_Accesso-modalita-e-criteri-attribuzione-e-erogazione-risorse-a-valere-sul-Fondo-nazionale-rievocazione-storica-signed.pdf",
+      "https://spettacolo.cultura.gov.it/tag/bando-accessibilita/",
+      "https://spettacolo.cultura.gov.it/tag/bando-dm-107-2021/",
+      "https://spettacolo.cultura.gov.it/tag/bando-dm-236-2022/",
+      "https://spettacolo.cultura.gov.it/tag/bando-dm-354-2021/",
+      "https://spettacolo.cultura.gov.it/tag/bando-dm-363-2021/",
+      "https://spettacolo.cultura.gov.it/tag/bando-dm-369-2021/",
+      "https://spettacolo.cultura.gov.it/tag/bando-dm-381-2021/",
+      "https://spettacolo.cultura.gov.it/tag/bando-dm-388-2021/",
+      "https://spettacolo.cultura.gov.it/tag/bando-dm-397-2020/",
+      "https://spettacolo.cultura.gov.it/tag/bando-dm-457-2022/",
+      "https://spettacolo.cultura.gov.it/tag/bando-dm-486-2020/",
+      "https://spettacolo.cultura.gov.it/tag/bando-dm-515-2020/",
+      "https://spettacolo.cultura.gov.it/tag/bando-festival-cori-e-bande-2022/",
+      "https://spettacolo.cultura.gov.it/tag/bando-jazz-2/"
     ],
     "fields": {},
     "candidates": [
@@ -2117,7 +2495,8 @@
         "page": 5,
         "role": "allegato collegato",
         "documentMethod": "testo",
-        "sha256": "e1bd3209330a6c3e928e3bf9c8bf7377fd5eefba13d580e5987c3c34a187749d"
+        "sha256": "e1bd3209330a6c3e928e3bf9c8bf7377fd5eefba13d580e5987c3c34a187749d",
+        "carriedForward": true
       }
     ]
   },
@@ -2183,7 +2562,8 @@
     "url": "https://infobandi.csvnet.it/bando-2026-sulla-memoria-europea/",
     "funding": "Non verificato",
     "documents": [
-      "https://infobandi.csvnet.it/bando-2026-sulla-memoria-europea/"
+      "https://infobandi.csvnet.it/bando-2026-sulla-memoria-europea/",
+      "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/calls-for-proposals?order=DESC&pageNumber=1&pageSize=50&sortBy=startDate&isExactMatch=true&type=1&status=31094501,31094502&programmePeriod=2021%20-%202027&frameworkProgramme=43251589&callIdentifier=CERV-2026-CITIZENS-REM"
     ],
     "fields": {
       "budget": "€ 0"
@@ -2235,7 +2615,8 @@
     "url": "https://infobandi.csvnet.it/bando-per-attivita-formative-rivolte-ai-professionisti-della-giustizia/",
     "funding": "Non verificato",
     "documents": [
-      "https://infobandi.csvnet.it/bando-per-attivita-formative-rivolte-ai-professionisti-della-giustizia/"
+      "https://infobandi.csvnet.it/bando-per-attivita-formative-rivolte-ai-professionisti-della-giustizia/",
+      "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/JUST-2027-JTRA"
     ],
     "fields": {
       "grant": "90%"
@@ -2275,7 +2656,10 @@
     "url": "https://infobandi.csvnet.it/culture-moves-europe-bando-per-la-mobilita-individuale-di-artisti-e-professionisti-della-cultura-2/",
     "funding": "Non verificato",
     "documents": [
-      "https://infobandi.csvnet.it/culture-moves-europe-bando-per-la-mobilita-individuale-di-artisti-e-professionisti-della-cultura-2/"
+      "https://infobandi.csvnet.it/culture-moves-europe-bando-per-la-mobilita-individuale-di-artisti-e-professionisti-della-cultura-2/",
+      "https://culture.ec.europa.eu/culture-moves-europe/call-for-individual-mobility",
+      "https://culture.ec.europa.eu/resources/document-library/call-document-for-individual-mobility-2026-2027",
+      "https://www.youtube.com/playlist?list=PL9hMpxiJifge6s57uM9iruWWwEOG8jt1v"
     ],
     "fields": {},
     "candidates": [
@@ -2325,7 +2709,8 @@
     "url": "https://fondazioneconilsud.it/bandi/bando-per-la-valorizzazione-di-palazzo-amati/",
     "funding": "Non verificato",
     "documents": [
-      "https://fondazioneconilsud.it/bandi/bando-per-la-valorizzazione-di-palazzo-amati/"
+      "https://fondazioneconilsud.it/bandi/bando-per-la-valorizzazione-di-palazzo-amati/",
+      "https://fondazioneconilsud.it/bandi/bando-storico-artistico-e-culturale/"
     ],
     "fields": {},
     "candidates": [
@@ -2339,7 +2724,19 @@
         "page": null,
         "role": "segnalazione",
         "documentMethod": "HTML",
-        "sha256": "87bb9c5394517562d9d3918b07c165ef9fe403f653c2b563ef94bbbe7592de8a"
+        "sha256": "7eaeae2d865b967465b02246f1aa40a2486d464aa0962d7adeb954952bd0314f"
+      },
+      {
+        "field": "unclassified",
+        "value": "€ 500.000",
+        "quote": "nali – con il Terzo settore – organizzazioni non profit meridionali - per raccontare il Sud Italia attraverso… Risorse: 500.000€ Scadenza: 03/11/2025 Scopri di più Scaduto",
+        "kind": "money",
+        "method": "importo prima del contesto",
+        "url": "https://fondazioneconilsud.it/bandi/bando-storico-artistico-e-culturale/",
+        "page": null,
+        "role": "allegato collegato",
+        "documentMethod": "HTML",
+        "sha256": "324b3082faa30ce9cfcce7102c7e890bc6fd888f0112a499d5b7f6116ac320d9"
       }
     ]
   },
@@ -2351,10 +2748,24 @@
     "url": "https://fondazioneconilsud.it/bandi/bando-volontariato-2024/",
     "funding": "Non verificato",
     "documents": [
-      "https://fondazioneconilsud.it/bandi/bando-volontariato-2024/"
+      "https://fondazioneconilsud.it/bandi/bando-volontariato-2024/",
+      "https://fondazioneconilsud.it/bandi/bando-volontariato-2026/"
     ],
     "fields": {},
-    "candidates": []
+    "candidates": [
+      {
+        "field": "unclassified",
+        "value": "€ 3.000.000",
+        "quote": "one del Bando dedicato al volontariato, rivolto a organizzazioni del terzo settore - in particolare odv e aps… Risorse: 3.000.000 € Scadenza: 06/05/2024 Scopri di più Scaduto",
+        "kind": "money",
+        "method": "importo prima del contesto",
+        "url": "https://fondazioneconilsud.it/bandi/bando-volontariato-2026/",
+        "page": null,
+        "role": "allegato collegato",
+        "documentMethod": "HTML",
+        "sha256": "96cbcc180b277c76c25cb8f79bace66630d5ddadfea6ff979c71c52c1f6564a8"
+      }
+    ]
   },
   {
     "id": "auto-2b0b23332c9b7f67094c",
@@ -2364,7 +2775,8 @@
     "url": "https://fondazioneconilsud.it/bandi/bando-biblioteche-e-comunita-terza-edizione/",
     "funding": "Non verificato",
     "documents": [
-      "https://fondazioneconilsud.it/bandi/bando-biblioteche-e-comunita-terza-edizione/"
+      "https://fondazioneconilsud.it/bandi/bando-biblioteche-e-comunita-terza-edizione/",
+      "https://fondazioneconilsud.it/bandi/bando-storico-artistico-e-culturale/"
     ],
     "fields": {},
     "candidates": [
@@ -2378,7 +2790,19 @@
         "page": null,
         "role": "segnalazione",
         "documentMethod": "HTML",
-        "sha256": "537a445ae1fdeebabfb1bf70e6b75b9eb55296b59d5fa4d29589c2df8488d1c5"
+        "sha256": "42e76f9b86ea369f22df84df445635afc5973417d77cd955bdef82674c49c171"
+      },
+      {
+        "field": "unclassified",
+        "value": "€ 500.000",
+        "quote": "nali – con il Terzo settore – organizzazioni non profit meridionali - per raccontare il Sud Italia attraverso… Risorse: 500.000€ Scadenza: 03/11/2025 Scopri di più Scaduto",
+        "kind": "money",
+        "method": "importo prima del contesto",
+        "url": "https://fondazioneconilsud.it/bandi/bando-storico-artistico-e-culturale/",
+        "page": null,
+        "role": "allegato collegato",
+        "documentMethod": "HTML",
+        "sha256": "324b3082faa30ce9cfcce7102c7e890bc6fd888f0112a499d5b7f6116ac320d9"
       }
     ]
   },
@@ -2404,7 +2828,7 @@
         "page": null,
         "role": "segnalazione",
         "documentMethod": "HTML",
-        "sha256": "2fc2289dd11835befac31584df0bc562fc167803db2cd441ec700b748e2f9e82"
+        "sha256": "1b67849e26a95ed438de81dedada0ca45c889ae66863c3745416715bc0f7491c"
       }
     ]
   },
@@ -2431,7 +2855,7 @@
         "page": null,
         "role": "segnalazione",
         "documentMethod": "HTML",
-        "sha256": "ed0893dbfc23405b29a49b866dd7c9b53e6fe0d7311fee45fcd659ceccce2226"
+        "sha256": "0bb07d4a8a7345ea4a2f23de44fa7a797c8250d87a0a82c9b0f1efa09439dca7"
       },
       {
         "field": "unclassified",
@@ -2443,7 +2867,7 @@
         "page": null,
         "role": "segnalazione",
         "documentMethod": "HTML",
-        "sha256": "ed0893dbfc23405b29a49b866dd7c9b53e6fe0d7311fee45fcd659ceccce2226"
+        "sha256": "0bb07d4a8a7345ea4a2f23de44fa7a797c8250d87a0a82c9b0f1efa09439dca7"
       },
       {
         "field": "unclassified",
@@ -2455,7 +2879,7 @@
         "page": null,
         "role": "segnalazione",
         "documentMethod": "HTML",
-        "sha256": "ed0893dbfc23405b29a49b866dd7c9b53e6fe0d7311fee45fcd659ceccce2226"
+        "sha256": "0bb07d4a8a7345ea4a2f23de44fa7a797c8250d87a0a82c9b0f1efa09439dca7"
       }
     ]
   },
@@ -2484,7 +2908,7 @@
         "page": null,
         "role": "segnalazione",
         "documentMethod": "HTML",
-        "sha256": "a911a879abfac9100b50e0b927571b087f0d84532e283fc4f116b01f3f35dd12"
+        "sha256": "b5b426a16e2d62f22fd9b54fa3591f462cd90f76ea0f4c189afcd28dae2dbd52"
       },
       {
         "field": "unclassified",
@@ -2507,9 +2931,7 @@
     "official": "",
     "url": "https://www.irpiniasannio.camcom.it/notizie/bando-voucher-fieristico-ii-semestre-2026",
     "funding": "Non verificato",
-    "documents": [
-      "https://www.irpiniasannio.camcom.it/notizie/bando-voucher-fieristico-ii-semestre-2026"
-    ],
+    "documents": [],
     "fields": {
       "grant": "50%",
       "procedure": "A sportello valutativo"
@@ -2525,7 +2947,8 @@
         "page": null,
         "role": "segnalazione",
         "documentMethod": "HTML",
-        "sha256": "b373c5d93fd120c04097e305204f1847f7239b4be0f0bffcc7525e90ccbcd64d"
+        "sha256": "b373c5d93fd120c04097e305204f1847f7239b4be0f0bffcc7525e90ccbcd64d",
+        "carriedForward": true
       }
     ]
   },
@@ -2538,10 +2961,21 @@
     "funding": "Non verificato",
     "documents": [
       "https://www.irpiniasannio.camcom.it/notizie/avviso-pubblico-lassegnazione-del-marchio-ospitalita-italiana-anno-2026",
-      "https://www.irpiniasannio.camcom.it/sites/default/files/contenuto_redazione/notizie/file/Avviso%20Ospitalit%C3%A0%20Italiana%20CCIAA%20IS%20-%202026.pdf"
+      "https://www.irpiniasannio.camcom.it/sites/default/files/contenuto_redazione/notizie/file/Avviso%20Ospitalit%C3%A0%20Italiana%20CCIAA%20IS%20-%202026.pdf",
+      "https://www.irpiniasannio.camcom.it/notizie/bando-voucher-turismo-2026-al-via-contributi-fondo-perduto-imprese-irpinia-sannio-lunedi-9-novembre-alle-ore-1130-webinar-presentazione",
+      "https://www.irpiniasannio.camcom.it/bando-voucher-turismo-anno-2026",
+      "https://www.irpiniasannio.camcom.it/sites/default/files/contenuto_redazione/notizie/file/Disciplinare%20qualificazione%20alberghi.pdf",
+      "https://www.irpiniasannio.camcom.it/sites/default/files/contenuto_redazione/notizie/file/Disciplinare%20qualificazione_BB.pdf",
+      "https://www.irpiniasannio.camcom.it/sites/default/files/contenuto_redazione/notizie/file/Disciplinare%20qualificazione%20offerta%20ristorativa.pdf",
+      "https://www.irpiniasannio.camcom.it/sites/default/files/contenuto_redazione/notizie/file/Disciplinare%20qualificazione%20botteghe.pdf",
+      "https://www.irpiniasannio.camcom.it/sites/default/files/contenuto_redazione/pagina_base/allegati/bando%20voucher%20Turismo%202026.pdf",
+      "https://www.irpiniasannio.camcom.it/sites/default/files/contenuto_redazione/pagina_base/allegati/Modulo_rendicontazione_delle_spese.docx",
+      "https://www.irpiniasannio.camcom.it/sites/default/files/contenuto_redazione/pagina_base/allegati/Guida_Restart_3.pdf"
     ],
     "fields": {
-      "procedure": "A sportello"
+      "max": "€ 3.500",
+      "grant": "50%",
+      "budget": "€ 100.000"
     },
     "candidates": [
       {
@@ -2554,7 +2988,7 @@
         "page": null,
         "role": "segnalazione",
         "documentMethod": "HTML",
-        "sha256": "f2e69c2597f338d73f113243089e787788a1c32e7939c8818666801de192649c"
+        "sha256": "5de544d08dbc7e4066a000a3f3dbaef32f43abfea181a27eecb2ad188b2f4b81"
       },
       {
         "field": "unclassified",
@@ -2609,7 +3043,7 @@
         "page": null,
         "role": "segnalazione",
         "documentMethod": "HTML",
-        "sha256": "a5790a3d8888fd7396912b361c37beabc6dd5b10f73bb3eed0e807131afce58a"
+        "sha256": "bd9b4f2e4e050c5d7237d3ca251f717da0abcb80c1d4e78f0b132bd2a60aa1c1"
       },
       {
         "field": "unclassified",
@@ -2621,7 +3055,7 @@
         "page": null,
         "role": "segnalazione",
         "documentMethod": "HTML",
-        "sha256": "a5790a3d8888fd7396912b361c37beabc6dd5b10f73bb3eed0e807131afce58a"
+        "sha256": "bd9b4f2e4e050c5d7237d3ca251f717da0abcb80c1d4e78f0b132bd2a60aa1c1"
       },
       {
         "field": "unclassified",
@@ -2633,7 +3067,7 @@
         "page": null,
         "role": "segnalazione",
         "documentMethod": "HTML",
-        "sha256": "a5790a3d8888fd7396912b361c37beabc6dd5b10f73bb3eed0e807131afce58a"
+        "sha256": "bd9b4f2e4e050c5d7237d3ca251f717da0abcb80c1d4e78f0b132bd2a60aa1c1"
       }
     ]
   },
@@ -2649,7 +3083,8 @@
       "https://www.compagniadisanpaolo.it/wp-content/uploads/Bando-MISSIONE-Accelerare-linnovazione-Bando-per-lo-sviluppo-di-strategie-e-percorsi-di-uso-responsabile-e-sicuro-dellintelligenza-artificiale-nelleconomia-sociale-formazione.pdf",
       "https://www.compagniadisanpaolo.it/wp-content/uploads/CSP-Bando-uso-responsabile-e-sicuro-dellAI-nelleconomia-sociale.pdf",
       "https://www.compagniadisanpaolo.it/wp-content/uploads/CSP_SLIDE_Webinar-bando-AI-economia-sociale-30.10.2026-def.pdf",
-      "https://www.compagniadisanpaolo.it/wp-content/uploads/Bando-per-lo-sviluppo-di-strategie-e-percorsi-di-uso-responsabile-e-sicuro-dellintelligenza-artificiale-nelleconomia-sociale_FAQ_vF.pdf"
+      "https://www.compagniadisanpaolo.it/wp-content/uploads/Bando-per-lo-sviluppo-di-strategie-e-percorsi-di-uso-responsabile-e-sicuro-dellintelligenza-artificiale-nelleconomia-sociale_FAQ_vF.pdf",
+      "https://www.compagniadisanpaolo.it/wp-content/uploads/Bando-per-lo-sviluppo-di-strategie-e-percorsi-di-uso-responsabile-e-sicuro-dellintelligenza-artificiale-nelleconomia-sociale_Glossario_vF.pdf"
     ],
     "fields": {},
     "candidates": [
@@ -2663,7 +3098,7 @@
         "page": null,
         "role": "segnalazione",
         "documentMethod": "HTML",
-        "sha256": "9ac9a3f1f890319a47a788d3ab22b3ea15a19a07defc2d4c75b9ce51a2b27ead"
+        "sha256": "69d674724cb77726fd14d06fed48ae1448dd23eb00404e556e8676bb26387174"
       },
       {
         "field": "unclassified",
@@ -2675,7 +3110,7 @@
         "page": null,
         "role": "segnalazione",
         "documentMethod": "HTML",
-        "sha256": "9ac9a3f1f890319a47a788d3ab22b3ea15a19a07defc2d4c75b9ce51a2b27ead"
+        "sha256": "69d674724cb77726fd14d06fed48ae1448dd23eb00404e556e8676bb26387174"
       },
       {
         "field": "unclassified",
@@ -2687,7 +3122,7 @@
         "page": null,
         "role": "segnalazione",
         "documentMethod": "HTML",
-        "sha256": "9ac9a3f1f890319a47a788d3ab22b3ea15a19a07defc2d4c75b9ce51a2b27ead"
+        "sha256": "69d674724cb77726fd14d06fed48ae1448dd23eb00404e556e8676bb26387174"
       }
     ]
   },
@@ -2700,7 +3135,9 @@
     "funding": "Non verificato",
     "documents": [
       "https://www.politichegiovanili.gov.it/politiche-giovanili/avvisi-pubblici-e-progetti-di-politiche-giovanili/bando-play-district/",
-      "https://www.politichegiovanili.gov.it/media/ctaorjl0/avviso_pubblico_spazi_civici_di_comunita.pdf"
+      "https://www.politichegiovanili.gov.it/media/ctaorjl0/avviso_pubblico_spazi_civici_di_comunita.pdf",
+      "https://www.politichegiovanili.gov.it/media/tdkjh1r2/ses_spazicivici_brochure.pdf",
+      "https://www.politichegiovanili.gov.it/media/bctgfyqp/graduatoria_playdistrict_2023.pdf"
     ],
     "fields": {
       "max": "€ 14.000"

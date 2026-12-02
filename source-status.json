@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-02T12:17:45+00:00",
+  "checked": "2026-12-02T13:09:15+00:00",
   "sources": [
     {
       "name": "CSVnet",
@@ -8,8 +8,8 @@
       "errors": 0,
       "seedsReached": 6,
       "seedsTotal": 6,
-      "candidates": 13,
-      "rechecked": 11
+      "candidates": 14,
+      "rechecked": 12
     },
     {
       "name": "Regione Campania",
