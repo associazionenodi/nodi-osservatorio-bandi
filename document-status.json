@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-02T13:34:52+00:00",
+  "checked": "2026-12-02T14:48:51+00:00",
   "total": 77,
   "reviewedThisRun": 77,
   "everReviewed": 77,
@@ -11,8 +11,8 @@
     "budget": 15,
     "procedure": 7
   },
-  "readable": 66,
-  "semanticReviewed": 64,
+  "readable": 67,
+  "semanticReviewed": 59,
   "coveragePercent": {
     "max": 16.88,
     "grant": 9.09,
@@ -22,16 +22,16 @@
     "procedure": 9.09
   },
   "operationalCoverage": {
-    "requirements": 42,
+    "requirements": 41,
     "costs": 22,
-    "opening": 13,
-    "duration": 13,
-    "advance": 13,
+    "opening": 11,
+    "duration": 12,
+    "advance": 12,
     "guarantee": 7,
-    "partnership": 22
+    "partnership": 20
   },
   "moneyCandidateCoverage": 58,
-  "percentageCandidateCoverage": 39,
+  "percentageCandidateCoverage": 40,
   "financialAnyClassified": 23,
   "questionnaireCoverage": 77,
   "generativeExperiments": 1,
@@ -49,14 +49,36 @@
   "protocolFields": 60,
   "protocolRecords": 77,
   "protocolStatuses": {
-    "Da analizzare": 1875,
-    "Non individuato": 2001,
-    "Estratto automaticamente": 720,
+    "Da analizzare": 1664,
+    "Non individuato": 2187,
+    "Estratto automaticamente": 746,
     "Revisione registrata": 16,
-    "Discordante": 8
+    "Discordante": 7
   },
-  "protocolPending": 184,
+  "protocolPending": 225,
   "protocolComplete": 0,
+  "acquisitionFormats": {
+    "HTML": 105,
+    "non classificato": 231,
+    "ZIP": 8,
+    "PDF": 64,
+    "DOCX": 14,
+    "IMAGE": 1,
+    "XLSX": 1
+  },
+  "acquisitionReadableFormats": {
+    "HTML": 102,
+    "ZIP": 8,
+    "PDF": 64,
+    "DOCX": 14,
+    "non classificato": 109,
+    "IMAGE": 1,
+    "XLSX": 1
+  },
+  "archiveMembers": 41,
+  "archiveMembersRead": 25,
+  "documentVersionChanges": 66,
+  "dynamicPages": 23,
   "profileAssessed": 77,
   "verifiedFields": 18,
   "possibleBlocks": 0

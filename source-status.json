@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-02T13:09:15+00:00",
+  "checked": "2026-12-02T14:16:35+00:00",
   "sources": [
     {
       "name": "CSVnet",
@@ -8,7 +8,7 @@
       "errors": 0,
       "seedsReached": 6,
       "seedsTotal": 6,
-      "candidates": 14,
+      "candidates": 15,
       "rechecked": 12
     },
     {
@@ -22,12 +22,9 @@
     },
     {
       "name": "BURC",
-      "status": "nessun candidato nel campione",
+      "status": "accesso non riuscito: ValueError",
       "found": 0,
-      "errors": 0,
-      "seedsReached": 1,
-      "seedsTotal": 1,
-      "candidates": 0
+      "errors": 1
     },
     {
       "name": "Monitoraggio Campania",
@@ -50,13 +47,9 @@
     },
     {
       "name": "Politiche Giovanili",
-      "status": "campione esaminato",
+      "status": "accesso non riuscito: ValueError",
       "found": 0,
-      "errors": 0,
-      "seedsReached": 2,
-      "seedsTotal": 2,
-      "candidates": 11,
-      "rechecked": 2
+      "errors": 2
     },
     {
       "name": "Sport e Salute",
@@ -69,12 +62,9 @@
     },
     {
       "name": "Ministero Cultura",
-      "status": "campione esaminato",
+      "status": "accesso non riuscito: ValueError",
       "found": 0,
-      "errors": 0,
-      "seedsReached": 1,
-      "seedsTotal": 1,
-      "candidates": 9
+      "errors": 1
     },
     {
       "name": "Ministero Lavoro",
@@ -105,12 +95,9 @@
     },
     {
       "name": "Agenzia Italiana Gioventù",
-      "status": "campione esaminato",
+      "status": "accesso non riuscito: ValueError",
       "found": 0,
-      "errors": 0,
-      "seedsReached": 2,
-      "seedsTotal": 2,
-      "candidates": 3
+      "errors": 2
     },
     {
       "name": "Erasmus+",
@@ -141,12 +128,9 @@
     },
     {
       "name": "Corpo europeo solidarietà",
-      "status": "nessun candidato nel campione",
+      "status": "accesso non riuscito: ValueError",
       "found": 0,
-      "errors": 0,
-      "seedsReached": 1,
-      "seedsTotal": 1,
-      "candidates": 0
+      "errors": 1
     },
     {
       "name": "Otto per Mille Valdese",
@@ -219,13 +203,12 @@
     },
     {
       "name": "Fondazione Cattolica",
-      "status": "campione esaminato",
+      "status": "nessun candidato nel campione",
       "found": 0,
-      "errors": 0,
-      "seedsReached": 2,
+      "errors": 1,
+      "seedsReached": 1,
       "seedsTotal": 2,
-      "candidates": 3,
-      "rechecked": 1
+      "candidates": 0
     },
     {
       "name": "ACLI",
@@ -244,21 +227,15 @@
     },
     {
       "name": "Pari Opportunità",
-      "status": "nessun candidato nel campione",
+      "status": "accesso non riuscito: ValueError",
       "found": 0,
-      "errors": 0,
-      "seedsReached": 1,
-      "seedsTotal": 1,
-      "candidates": 0
+      "errors": 1
     },
     {
       "name": "Politiche della Famiglia",
-      "status": "campione esaminato",
+      "status": "accesso non riuscito: ValueError",
       "found": 0,
-      "errors": 0,
-      "seedsReached": 1,
-      "seedsTotal": 1,
-      "candidates": 2
+      "errors": 1
     },
     {
       "name": "AICS",
