@@ -1,5 +1,6 @@
 """Document Intelligence: bounded public-source review, page-level evidence, no legal certification."""
 import re, json, time, hashlib, datetime, urllib.parse
+import os
 from io import BytesIO
 from pathlib import Path
 import pdfplumber
@@ -153,7 +154,8 @@ def discover(item,data,cache):
             found.extend(u for score,u in ranked[:3] if score>=.55)
         except Exception:pass
     return list(dict.fromkeys(found))[:3]
-def review(item,cache,deadline,discovered=()):
+def review(item,cache,deadline,discovered=(),persistent=None):
+    if persistent is None:persistent={}
     evidence=[]; records=[]; attempted=set(); passages=[]; monetary=[]; protocol={}; checked=trace.now(); old=item.get('documentReview',{}); pending=[]
     # Do not treat portal indexes as the actual call.
     queue=[(u,"riferimento ufficiale riportato" if k=="official" else "segnalazione") for k in ("official","url") if (u:=item.get(k)) and specific(u)]
@@ -169,8 +171,26 @@ def review(item,cache,deadline,discovered=()):
             if url not in cache:
                 raw,final,kind=fetch_bytes(url)
                 digest=hashlib.sha256(raw).hexdigest()
-                if raw.startswith(b"%PDF") or "pdf" in kind.lower():
-                    pages,total=pdf_pages(raw,deadline=deadline)
+                prior=persistent.get(url,{})
+                if prior.get("sha256")==digest and prior.get("complete") and prior.get("version")==1:
+                    cache[url]=(final,digest,prior["pages"],prior["total"],prior["links"])
+                elif raw.startswith(b"%PDF") or "pdf" in kind.lower():
+                    previous=prior.get("pages",[]) if prior.get("sha256")==digest and prior.get("version")==1 else []
+                    offset=len(previous)
+                    pages,total=pdf_pages(raw,offset=offset,deadline=deadline)
+                    pages=previous+pages
+                    # Revisit scanned pages in bounded groups after reaching the final page.
+                    if len(pages)>=total and previous:
+                        missing=[i for i,p in enumerate(pages) if len(p["text"].strip())<70 and not p.get("ocrRetried")]
+                        if missing and time.monotonic()<deadline:
+                            with pdfplumber.open(BytesIO(raw)) as pdf:
+                                for i in missing[:16]:
+                                    if time.monotonic()>=deadline:break
+                                    try:
+                                        t=pytesseract.image_to_string(pdf.pages[i].to_image(resolution=150).original,lang="ita+eng",timeout=15)
+                                        if len(t.strip())>len(pages[i]["text"].strip()):pages[i].update(text=t,method="OCR")
+                                        pages[i]["ocrRetried"]=True
+                                    except Exception:pass
                     cache[url]=(final,digest,pages,total,[])
                 elif "wordprocessingml" in kind.lower() or final.lower().endswith(".docx"):
                     doc=Document(BytesIO(raw))
@@ -187,6 +207,8 @@ def review(item,cache,deadline,discovered=()):
                     cache[url]=(final,digest,[dict(page=None,text=text,method="HTML",tables=0)],1,docs)
                 else: raise ValueError("formato non supportato")
             final,digest,pages,total,docs=cache[url]
+            # Store extracted public text locally across runs via Actions cache, never in the published site.
+            persistent[url]=dict(version=1,sha256=digest,pages=pages,total=total,links=docs,complete=len(pages)>=total and all(len(p["text"].strip())>=70 or p.get("ocrRetried") for p in pages))
             queue.extend((u,"allegato collegato") for u in docs)
             method=pages[0]["method"] if pages else ""
             records.append(dict(url=final,role=role,kind=trace.doc_kind(final,role,method),sha256=digest,checked=checked,pagesRead=len(pages),pagesTotal=total,ocrPages=sum(p["method"]=="OCR" for p in pages),tableRows=sum(p["tables"] for p in pages),unreadPages=[p["page"] for p in pages if len(p["text"].strip())<70],status="letto" if any(p["text"].strip() for p in pages) else "testo assente",partial=len(pages)<total or any(len(p["text"].strip())<70 for p in pages)))
@@ -239,13 +261,18 @@ def run():
     source_map=json.loads((ROOT/"official-sources.json").read_text())
     experiment_done=False
     cache={}; discovery_cache={}; end=time.monotonic()+1800
+    cachefile=ROOT/".nodi-cache"/"documents.json"
+    try:persistent=json.loads(cachefile.read_text())
+    except (OSError,ValueError):persistent={}
+    # Bound persistent cache size; old entries may be reacquired.
+    if len(persistent)>1200:persistent=dict(list(persistent.items())[-1200:])
     # Oldest unreviewed first, then least recently reviewed; no record silently omitted.
     order=sorted(data,key=lambda x:(x.get("documentReview",{}).get("checked",""), not bool(x.get("date"))))
     reviewed=0
     for x in order:
         if time.monotonic()>=end: break
         if str(x["id"]) in source_map and not x.get("official"):x["official"]=source_map[str(x["id"])]
-        fresh=review(x,cache,end,discover(x,data,discovery_cache) if not x.get("official") else [])
+        fresh=review(x,cache,end,discover(x,data,discovery_cache) if not x.get("official") else [],persistent)
         old=x.get("documentReview",{})
         if old.get("fields") and not any(d.get("status")=="letto" for d in fresh["documents"]):
             fresh["fields"]=old["fields"]
@@ -253,6 +280,11 @@ def run():
         if not fresh.get("financialCandidates") and old.get("financialCandidates"):
             fresh["financialCandidates"]=[dict(e,carriedForward=True) for e in old["financialCandidates"]]
             fresh["financialCandidateCount"]=old.get("financialCandidateCount",len(fresh["financialCandidates"]))
+        # Preserve evidence from earlier batches with its original acquisition date.
+        for k,refs in old.get("protocolHits",{}).items():
+            target=fresh["protocolHits"].setdefault(k,[])
+            for ref in refs:
+                if len(target)<12 and not any(v["quote"]==ref["quote"] and v["url"]==ref["url"] for v in target):target.append(dict(ref,carriedForward=True))
         x["documentReview"]=smart.preserve(old,fresh)
         x["profileAssessment"]=smart.assess(x)
         smart.apply_verified(x,ledger)
@@ -284,5 +316,7 @@ def run():
     # Small public review index, avoids oversized full archive in manual review tools.
     compact=[dict(id=x["id"],title=x["title"],funder=x.get("funder"),official=x.get("official"),url=x.get("url"),funding=x.get("funding"),documents=[d.get("url") for d in x.get("documentReview",{}).get("documents",[]) if d.get("status")=="letto"],fields={k:v.get("value") for k,v in x.get("documentReview",{}).get("fields",{}).items() if v.get("value")},candidates=x.get("documentReview",{}).get("financialCandidates",[])[:3]) for x in data]
     (ROOT/"review-index.json").write_text(json.dumps(compact,ensure_ascii=False,indent=2)+"\n")
+    cachefile.parent.mkdir(exist_ok=True)
+    cachefile.write_text(json.dumps(persistent,ensure_ascii=False))
     print(json.dumps(stats,ensure_ascii=False))
 if __name__=="__main__": run()
