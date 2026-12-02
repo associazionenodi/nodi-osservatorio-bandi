@@ -37,6 +37,8 @@ on:
       - 'test_quality.py'
       - 'traceability.py'
       - 'test_traceability.py'
+      - 'universal_acquisition.py'
+      - 'test_universal.py'
 permissions:
   contents: write
   pages: write
@@ -56,6 +58,7 @@ jobs:
       - run: pip install torch --index-url https://download.pytorch.org/whl/cpu
       - run: pip install -r requirements.txt
       - run: sudo apt-get update && sudo apt-get install -y tesseract-ocr tesseract-ocr-ita tesseract-ocr-eng
+      - run: python -m playwright install --with-deps chromium
       - run: python -m unittest -v
       - run: python update_bandi.py
       - uses: actions/cache@v4
@@ -65,6 +68,7 @@ jobs:
           restore-keys: nodi-documents-v15-
       - run: python document_intelligence.py
         env:
+          NODI_DYNAMIC: '1'
           NODI_SEMANTIC: '1'
           NODI_GENERATIVE: '1'
           OMP_NUM_THREADS: '2'
