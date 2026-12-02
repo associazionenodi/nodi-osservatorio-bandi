@@ -1,5 +1,6 @@
 """Document Intelligence: bounded public-source review, page-level evidence, no legal certification."""
 import re, json, time, hashlib, datetime, urllib.parse
+import os
 from io import BytesIO
 from pathlib import Path
 import pdfplumber
@@ -12,15 +13,17 @@ import financial_deep as deep
 import hybrid_funding as hybrid
 import strategic_funding as strategic
 import data_quality as quality
+import traceability as trace
 from difflib import SequenceMatcher
 from docx import Document
 ROOT=Path(__file__).resolve().parent
-LIMIT=60
-def pdf_pages(raw, budget=8):
+LIMIT=120
+def pdf_pages(raw, budget=16, offset=0, deadline=float('inf')):
     result=[]
     with pdfplumber.open(BytesIO(raw)) as pdf:
         total=len(pdf.pages)
-        for i,p in enumerate(pdf.pages[:LIMIT],1):
+        for i,p in enumerate(pdf.pages[offset:offset+LIMIT],offset+1):
+            if time.monotonic()>=deadline:break
             text=p.extract_text() or ""
             method="testo"
             if len(text.strip())<70 and budget>0:
@@ -124,10 +127,10 @@ def links(raw,url):
         u=urllib.parse.urljoin(url,a["href"])
         if not specific(u) or u in docs: continue
         label=u+" "+a.get_text(" ",strip=True)
-        if urllib.parse.urlsplit(u).path.lower().endswith(".pdf") and re.search(r"bando|avviso|regolamento|proroga|decreto|call|guideline|allegato|notice",label,re.I):
+        if re.search(r"\.(pdf|docx|xlsx|zip)$",urllib.parse.urlsplit(u).path,re.I) or re.search(r"bando|avviso|regolamento|proroga|rettifica|decreto|call|guideline|allegato|notice|faq|formulario|piano economico",a.get_text(" ",strip=True),re.I):
             docs.append(u)
     docs.sort(key=lambda u:0 if re.search(r"bando|avviso|call",u,re.I) else 1)
-    return " ".join(body.stripped_strings),docs[:4]
+    return " ".join(body.stripped_strings),docs[:40]
 def title_tokens(t):
     return set(re.findall(r"\w{4,}",t.lower()))-{"bando","avviso","progetto","progetti","della","delle","anno"}
 def title_score(a,b):
@@ -151,13 +154,17 @@ def discover(item,data,cache):
             found.extend(u for score,u in ranked[:3] if score>=.55)
         except Exception:pass
     return list(dict.fromkeys(found))[:3]
-def review(item,cache,deadline,discovered=()):
-    evidence=[]; records=[]; attempted=set(); passages=[]; monetary=[]
+def review(item,cache,deadline,discovered=(),persistent=None):
+    if persistent is None:persistent={}
+    evidence=[]; records=[]; attempted=set(); passages=[]; monetary=[]; protocol={}; checked=trace.now(); old=item.get('documentReview',{}); pending=[]
     # Do not treat portal indexes as the actual call.
     queue=[(u,"riferimento ufficiale riportato" if k=="official" else "segnalazione") for k in ("official","url") if (u:=item.get(k)) and specific(u)]
     queue += [(u,"riferimento candidato da ricerca titolo") for u in discovered]
     queue += [(u,"allegato già censito") for u in item.get("documents",[]) if specific(u)]
-    while queue and len(attempted)<6 and time.monotonic()<deadline:
+    # Resume previously queued URLs before repeated links; never interpret a failed fetch as completion.
+    queue=[(v["url"],v["role"]) for v in old.get("pendingDocuments",[]) if v.get("url") and specific(v["url"])]+queue
+    queue=list(dict.fromkeys(queue))
+    while queue and len(attempted)<16 and time.monotonic()<deadline:
         url,role=queue.pop(0)
         if url in attempted: continue
         attempted.add(url)
@@ -165,8 +172,26 @@ def review(item,cache,deadline,discovered=()):
             if url not in cache:
                 raw,final,kind=fetch_bytes(url)
                 digest=hashlib.sha256(raw).hexdigest()
-                if raw.startswith(b"%PDF") or "pdf" in kind.lower():
-                    pages,total=pdf_pages(raw)
+                prior=persistent.get(url,{})
+                if prior.get("sha256")==digest and prior.get("complete") and prior.get("version")==1:
+                    cache[url]=(final,digest,prior["pages"],prior["total"],prior["links"])
+                elif raw.startswith(b"%PDF") or "pdf" in kind.lower():
+                    previous=prior.get("pages",[]) if prior.get("sha256")==digest and prior.get("version")==1 else []
+                    offset=len(previous)
+                    pages,total=pdf_pages(raw,offset=offset,deadline=deadline)
+                    pages=previous+pages
+                    # Revisit scanned pages in bounded groups after reaching the final page.
+                    if len(pages)>=total and previous:
+                        missing=[i for i,p in enumerate(pages) if len(p["text"].strip())<70 and not p.get("ocrRetried")]
+                        if missing and time.monotonic()<deadline:
+                            with pdfplumber.open(BytesIO(raw)) as pdf:
+                                for i in missing[:16]:
+                                    if time.monotonic()>=deadline:break
+                                    try:
+                                        t=pytesseract.image_to_string(pdf.pages[i].to_image(resolution=150).original,lang="ita+eng",timeout=15)
+                                        if len(t.strip())>len(pages[i]["text"].strip()):pages[i].update(text=t,method="OCR")
+                                        pages[i]["ocrRetried"]=True
+                                    except Exception:pass
                     cache[url]=(final,digest,pages,total,[])
                 elif "wordprocessingml" in kind.lower() or final.lower().endswith(".docx"):
                     doc=Document(BytesIO(raw))
@@ -179,21 +204,29 @@ def review(item,cache,deadline,discovered=()):
                         u=urllib.parse.urljoin(final,a["href"]); label=a.get_text(" ",strip=True)
                         if specific(u) and re.search(r"bando|avviso|official|regolamento|call|sito (?:ufficiale|web)|ente erogatore",label,re.I) and urllib.parse.urlsplit(u).hostname!=urllib.parse.urlsplit(final).hostname:
                             docs.append(u)
-                    docs=list(dict.fromkeys(docs))[:6]
+                    docs=list(dict.fromkeys(docs))[:50]
                     cache[url]=(final,digest,[dict(page=None,text=text,method="HTML",tables=0)],1,docs)
                 else: raise ValueError("formato non supportato")
             final,digest,pages,total,docs=cache[url]
+            # Store extracted public text locally across runs via Actions cache, never in the published site.
+            persistent[url]=dict(version=1,sha256=digest,pages=pages,total=total,links=docs,complete=len(pages)>=total and all(len(p["text"].strip())>=70 or p.get("ocrRetried") for p in pages))
             queue.extend((u,"allegato collegato") for u in docs)
-            records.append(dict(url=final,role=role,sha256=digest,pagesRead=len(pages),pagesTotal=total,ocrPages=sum(p["method"]=="OCR" for p in pages),tableRows=sum(p["tables"] for p in pages),status="letto" if any(p["text"].strip() for p in pages) else "testo assente"))
+            method=pages[0]["method"] if pages else ""
+            records.append(dict(url=final,role=role,kind=trace.doc_kind(final,role,method),sha256=digest,checked=checked,pagesRead=len(pages),pagesTotal=total,ocrPages=sum(p["method"]=="OCR" for p in pages),tableRows=sum(p["tables"] for p in pages),unreadPages=[p["page"] for p in pages if len(p["text"].strip())<70],status="letto" if any(p["text"].strip() for p in pages) else "testo assente",partial=len(pages)<total or any(len(p["text"].strip())<70 for p in pages)))
             for p in pages:
                 for article,part in sem.chunks(p["text"]):
                     passages.append((article,part,final,p["page"],role))
+                    for key,refs in trace.scan(part,article,final,p["page"],role,digest,checked).items():
+                        target=protocol.setdefault(key,[])
+                        for ref in refs:
+                            if len(target)<12 and not any(v["quote"]==ref["quote"] and v["url"]==ref["url"] for v in target):target.append(ref)
                 for e in deep.scan(p["text"])+hybrid.extract(p["text"],final):
                     monetary.append(dict(e,url=final,page=p["page"],role=role,documentMethod=p["method"],sha256=digest))
                 for e in extract(p):
                     evidence.append(dict(e,url=final,page=p["page"],method=p["method"],role=role))
         except Exception as e:
-            records.append(dict(url=url,role=role,status="errore: "+type(e).__name__))
+            records.append(dict(url=url,role=role,checked=checked,status="errore: "+type(e).__name__))
+            pending.append(dict(url=url,role=role))
     # Promote only unambiguous contextual matches; keep all other numbers as candidates.
     for e in monetary:
         if e["field"] in ("max","min","budget","grant","co") and not e["role"].startswith("riferimento candidato"):
@@ -210,7 +243,7 @@ def review(item,cache,deadline,discovered=()):
     semantic=[]
     try:
         # Bounded retrieval; never promotes a similarity hit into a verified value.
-        selected=passages[:80]
+        selected=passages if len(passages)<=160 else [passages[i*len(passages)//160] for i in range(160)]
         for hit in sem.semantic_passages([(a,t) for a,t,_,_,_ in selected]):
             match=next((p for p in selected if p[1].startswith(hit["quote"])),None)
             if match: semantic.append(dict(hit,url=match[2],page=match[3],role=match[4]))
@@ -220,20 +253,28 @@ def review(item,cache,deadline,discovered=()):
     for e in monetary:
         unique.setdefault((e["field"],e["value"],e["url"],e["page"],e["quote"]),e)
     candidates=list(unique.values())
-    return dict(financialCandidates=candidates[:160],financialCandidateCount=len(candidates),financialCandidatesTruncated=len(candidates)>160,semanticCandidates=semantic,checked=datetime.datetime.now(datetime.timezone.utc).isoformat(timespec="seconds"),status="riesame tentato" if attempted else "nessun riferimento specifico",documents=records,fields=fields,partial=bool(queue),validation="estrazione automatica da verificare")
+    pending=[dict(url=u,role=r) for u,r in queue if u not in attempted]+pending
+    pending=list({v["url"]:v for v in pending}.values())
+    return dict(protocolHits=protocol,pendingDocuments=pending,financialCandidates=candidates[:160],financialCandidateCount=len(candidates),financialCandidatesTruncated=len(candidates)>160,semanticCandidates=semantic,checked=datetime.datetime.now(datetime.timezone.utc).isoformat(timespec="seconds"),status="riesame tentato" if attempted else "nessun riferimento specifico",documents=records,fields=fields,partial=bool(pending) or any(d.get("partial") for d in records),validation="estrazione automatica da verificare")
 def run():
     data=json.loads((ROOT/"bandi.json").read_text())
     ledger=json.loads((ROOT/"verified-fields.json").read_text())
     source_map=json.loads((ROOT/"official-sources.json").read_text())
     experiment_done=False
     cache={}; discovery_cache={}; end=time.monotonic()+1800
+    cachefile=ROOT/".nodi-cache"/"documents.json"
+    try:persistent=json.loads(cachefile.read_text())
+    except (OSError,ValueError):persistent={}
+    # Bound persistent cache size; old entries may be reacquired.
+    if len(persistent)>1200:persistent=dict(list(persistent.items())[-1200:])
     # Oldest unreviewed first, then least recently reviewed; no record silently omitted.
-    order=sorted(data,key=lambda x:(x.get("documentReview",{}).get("checked",""), not bool(x.get("date"))))
+    today=datetime.date.today().isoformat()
+    order=sorted(data,key=lambda x:(x.get("documentReview",{}).get("checked","")[:10], not bool(x.get("date") and x["date"]>=today), x.get("priority")!="Alta", x.get("documentReview",{}).get("checked","")))
     reviewed=0
     for x in order:
         if time.monotonic()>=end: break
         if str(x["id"]) in source_map and not x.get("official"):x["official"]=source_map[str(x["id"])]
-        fresh=review(x,cache,end,discover(x,data,discovery_cache) if not x.get("official") else [])
+        fresh=review(x,cache,end,discover(x,data,discovery_cache) if not x.get("official") else [],persistent)
         old=x.get("documentReview",{})
         if old.get("fields") and not any(d.get("status")=="letto" for d in fresh["documents"]):
             fresh["fields"]=old["fields"]
@@ -241,6 +282,15 @@ def run():
         if not fresh.get("financialCandidates") and old.get("financialCandidates"):
             fresh["financialCandidates"]=[dict(e,carriedForward=True) for e in old["financialCandidates"]]
             fresh["financialCandidateCount"]=old.get("financialCandidateCount",len(fresh["financialCandidates"]))
+        # Preserve evidence from earlier batches with its original acquisition date.
+        for k,refs in old.get("protocolHits",{}).items():
+            target=fresh["protocolHits"].setdefault(k,[])
+            for ref in refs:
+                if len(target)<12 and not any(v["quote"]==ref["quote"] and v["url"]==ref["url"] for v in target):target.append(dict(ref,carriedForward=True))
+        # Retain previously inventoried documents separately from the current scan.
+        previous_docs={d.get("url"):dict(d,carriedForward=True) for d in old.get("documents",[]) if d.get("url")}
+        previous_docs.update({d.get("url"):d for d in fresh["documents"] if d.get("url")})
+        fresh["documents"]=list(previous_docs.values())
         x["documentReview"]=smart.preserve(old,fresh)
         x["profileAssessment"]=smart.assess(x)
         smart.apply_verified(x,ledger)
@@ -262,6 +312,8 @@ def run():
     stats["generativeExperiments"]=sum(any("suggestion" in e for e in x.get("documentReview",{}).get("generativeExperiment",[])) for x in data)
     stats.update(strategic.apply(data,json.loads((ROOT/"eligibility-ledger.json").read_text())))
     stats.update(quality.apply(data))
+    for x in data:x["fascicolo"]=trace.build(x,x.get("documentReview",{}),ledger.get(str(x["id"]),{}))
+    stats.update(trace.stats(data))
     stats["profileAssessed"]=sum("profileAssessment" in x for x in data)
     stats["verifiedFields"]=sum(len(x.get("verifiedFields",{})) for x in data)
     stats["possibleBlocks"]=sum(any(a.get("status")=="possibile vincolo ostativo" for a in x.get("profileAssessment",{}).get("alerts",[])) for x in data)
@@ -270,5 +322,7 @@ def run():
     # Small public review index, avoids oversized full archive in manual review tools.
     compact=[dict(id=x["id"],title=x["title"],funder=x.get("funder"),official=x.get("official"),url=x.get("url"),funding=x.get("funding"),documents=[d.get("url") for d in x.get("documentReview",{}).get("documents",[]) if d.get("status")=="letto"],fields={k:v.get("value") for k,v in x.get("documentReview",{}).get("fields",{}).items() if v.get("value")},candidates=x.get("documentReview",{}).get("financialCandidates",[])[:3]) for x in data]
     (ROOT/"review-index.json").write_text(json.dumps(compact,ensure_ascii=False,indent=2)+"\n")
+    cachefile.parent.mkdir(exist_ok=True)
+    cachefile.write_text(json.dumps(persistent,ensure_ascii=False))
     print(json.dumps(stats,ensure_ascii=False))
 if __name__=="__main__": run()

@@ -35,6 +35,8 @@ on:
       - 'quality_check.py'
       - 'data_quality.py'
       - 'test_quality.py'
+      - 'traceability.py'
+      - 'test_traceability.py'
 permissions:
   contents: write
   pages: write
@@ -56,6 +58,11 @@ jobs:
       - run: sudo apt-get update && sudo apt-get install -y tesseract-ocr tesseract-ocr-ita tesseract-ocr-eng
       - run: python -m unittest -v
       - run: python update_bandi.py
+      - uses: actions/cache@v4
+        with:
+          path: .nodi-cache/
+          key: nodi-documents-v15-${{ github.run_id }}
+          restore-keys: nodi-documents-v15-
       - run: python document_intelligence.py
         env:
           NODI_SEMANTIC: '1'
