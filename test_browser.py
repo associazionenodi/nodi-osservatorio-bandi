@@ -2,9 +2,11 @@ from pathlib import Path
 from threading import Thread
 from http.server import ThreadingHTTPServer,SimpleHTTPRequestHandler
 from playwright.sync_api import sync_playwright
-import json
+import json,base64,hashlib,re
 
 def main():
+    encoded=re.search(r'data:image/webp;base64,([^"]+)',Path("nodi-logo.svg").read_text()).group(1)
+    assert hashlib.sha256(base64.b64decode(encoded)).hexdigest()=="4418448aa118b35c371d9ba262d779e54bbf1651c873ab9350277f3839b701a5"
     server=ThreadingHTTPServer(("127.0.0.1",0),SimpleHTTPRequestHandler)
     Thread(target=server.serve_forever,daemon=True).start()
     with sync_playwright() as p:
@@ -20,6 +22,10 @@ def main():
             assert page.locator(".brandline img").evaluate("(e)=>e.complete && e.naturalWidth>0")
             assert not page.locator("#technical").evaluate("(e)=>e.open")
             assert not page.locator(".advanced").evaluate("(e)=>e.open")
+            assert not page.locator("#sourceRegistry").evaluate("(e)=>e.open")
+            page.locator("#sourceRegistry > summary").click()
+            assert page.locator("#sourceRegistry").evaluate("(e)=>e.open")
+            page.locator("#sourceRegistry > summary").click()
             outer=page.locator("#results .card-details").first
             assert not outer.evaluate("(e)=>e.open")
             outer.locator(":scope > summary").click()
@@ -33,7 +39,7 @@ def main():
                 page.locator(".load-more").click()
                 assert page.locator("#results article.item").count()>before
             sim=page.locator("#results .sim").first
-            sim.evaluate("(e)=>{e.closest('details').open=true;e.closest('.grant-section').open=true}")
+            sim.evaluate("(e)=>{e.closest('details').open=true;e.closest('.grant-section').open=true;e.closest('.card-details').open=true}")
             sim.locator('[data-sim="cost"]').fill("10000")
             sim.locator('[data-sim="rate"]').fill("80")
             sim.locator('[data-sim="cap"]').fill("5000")
