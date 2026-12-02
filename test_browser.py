@@ -17,6 +17,12 @@ def main():
             page.wait_for_selector("#results .grant-kpis",timeout=30000)
             assert page.locator("#results .grant-kpi").count()>=4
             assert page.locator("#results article.item").count()<=12
+            assert page.locator(".brandline img").evaluate("(e)=>e.complete && e.naturalWidth>0")
+            assert not page.locator("#technical").evaluate("(e)=>e.open")
+            assert not page.locator(".advanced").evaluate("(e)=>e.open")
+            outer=page.locator("#results .card-details").first
+            assert not outer.evaluate("(e)=>e.open")
+            outer.locator(":scope > summary").click()
             detail=page.locator("#results .compact-detail").first
             assert not detail.evaluate("(e)=>e.open")
             detail.locator("summary").click()
@@ -38,6 +44,7 @@ def main():
             assert page.locator("#procedure").input_value()=="Da verificare"
             page.click("#reset")
             assert page.locator("#procedure").input_value()==""
+            page.locator("#technical > summary").click()
             page.locator("#template-demo summary").click()
             assert page.locator("#template-demo").evaluate("(e)=>e.open")
             assert page.locator("#template-demo .grant-kpi").count()>=4
