@@ -1,15 +1,15 @@
 {
-  "checked": "2026-12-03T09:59:33+00:00",
+  "checked": "2026-12-03T19:16:45+00:00",
   "sources": [
     {
       "name": "CSVnet",
       "status": "campione esaminato",
-      "found": 0,
+      "found": 3,
       "errors": 0,
       "seedsReached": 6,
       "seedsTotal": 6,
-      "candidates": 14,
-      "rechecked": 11
+      "candidates": 16,
+      "rechecked": 12
     },
     {
       "name": "Regione Campania",
@@ -74,7 +74,7 @@
       "errors": 0,
       "seedsReached": 1,
       "seedsTotal": 1,
-      "candidates": 9
+      "candidates": 10
     },
     {
       "name": "Ministero Lavoro",
@@ -106,11 +106,11 @@
     {
       "name": "Agenzia Italiana Gioventù",
       "status": "campione esaminato",
-      "found": 0,
+      "found": 1,
       "errors": 0,
       "seedsReached": 2,
       "seedsTotal": 2,
-      "candidates": 3
+      "candidates": 4
     },
     {
       "name": "Erasmus+",
@@ -177,12 +177,13 @@
     },
     {
       "name": "Enel Cuore",
-      "status": "nessun candidato nel campione",
+      "status": "campione esaminato",
       "found": 0,
       "errors": 0,
-      "seedsReached": 1,
-      "seedsTotal": 1,
-      "candidates": 0
+      "seedsReached": 3,
+      "seedsTotal": 3,
+      "candidates": 1,
+      "rechecked": 1
     },
     {
       "name": "Invitalia",
