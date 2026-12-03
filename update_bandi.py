@@ -39,6 +39,7 @@ def fetch(u, pdf=False):
         if "html" not in kind: raise ValueError("non HTML")
         return BeautifulSoup(bytes(buf),"html.parser")
 KEY=re.compile(r"\b(band[oi]|avvis[oi]|call for proposals|call for ideas|finanziament[oi]|contribut[oi])\b",re.I)
+ONGOING=re.compile(r"\b(?:present(?:a|are|azione|azione di) (?:il tuo |un |una |di )?(?:progett[oi]|proposte progettuali)|richiest[ae] (?:di )?contribut[oi]|richied(?:i|ere) un contributo|proposte progettuali|iniziative in cofinanziamento|erogazioni liberali|submit (?:a |your )?project|apply for funding)\b",re.I)
 BAD=re.compile(r"\b(esiti|graduatori[ae]|rettifica|rendicontazione|aggiudicazione|appalto|concors[oi]|privacy|newsletter)\b",re.I)
 MONTHS="gennaio febbraio marzo aprile maggio giugno luglio agosto settembre ottobre novembre dicembre".split()
 def deadline(t):
@@ -57,7 +58,7 @@ def candidates(soup,url):
         title=" ".join(a.stripped_strings)
         u=urllib.parse.urljoin(url,a["href"]); p=urllib.parse.urlsplit(u)
         if p.scheme!="https" or not p.hostname or p.hostname.removeprefix("www.")!=host or p.query or p.fragment: continue
-        if canonical(u)==canonical(url) or canonical(u) in seen or len(title)<18 or len(title)>220 or not KEY.search(title) or BAD.search(title): continue
+        if canonical(u)==canonical(url) or canonical(u) in seen or len(title)<18 or len(title)>220 or not (KEY.search(title) or ONGOING.search(title)) or BAD.search(title): continue
         if re.search(r"\.(docx?|xlsx?|zip)$",p.path,re.I): continue
         seen.add(canonical(u))
         yield title,u
@@ -152,6 +153,9 @@ def run():
     data=json.loads((ROOT/"bandi.json").read_text())
     sources=json.loads((ROOT/"sources.json").read_text())
     checked=datetime.datetime.now(datetime.timezone.utc).isoformat(timespec="seconds")
+    source_map=json.loads((ROOT/"official-sources.json").read_text())
+    for x in data:
+        if str(x["id"]) in source_map and not x.get("official"):x["official"]=source_map[str(x["id"])]
     known={canonical(x[k]):x for x in data for k in ("official","url") if x.get(k)}
     titles={re.sub(r"\W+"," ",x["title"].lower()).strip() for x in data}
     logs=[]
@@ -169,7 +173,10 @@ def run():
                 try:
                     page=fetch(seed)
                     successful+=1
-                    if not isinstance(page,str):links.extend(candidates(page,seed))
+                    if not isinstance(page,str):
+                        links.extend(candidates(page,seed))
+                        if seed in src.get("applicationPages",[]):
+                            links.insert(0,(src["name"]+" – Presentazione progetti e richieste di contributo",seed))
                 except Exception: log["errors"]+=1
             if not successful:raise ValueError("nessun seed accessibile")
             log["seedsReached"]=successful
@@ -197,11 +204,13 @@ def run():
                         existing["ageReview"]=age_review(txt,d)
                         log["rechecked"]=log.get("rechecked",0)+1
                         continue
-                    if not d: continue
+                    ongoing=bool(ONGOING.search(title) and (ONGOING.search(txt) or url in src.get("applicationPages",[])))
+                    if not d and not ongoing: continue
                     # These are leads, not verified open grants. Do not copy article text.
-                    item=dict(id="auto-"+hashlib.sha256(canonical(url).encode()).hexdigest()[:20],title=title,source=src["name"],funder=src["name"],date="",candidateDate=d,category="Da classificare",priority="Media",description="Segnalazione automatica di un possibile avviso. Data rilevata: "+d+". Finalità, attività e destinatari richiedono lettura dell'avviso originale.",note="Non classificato come aperto: data, eventuali proroghe, requisiti RUNTS e anzianità da verificare manualmente.",funding="Non verificato",idea="Da valutare dopo verifica dell'avviso",statuto="Da verificare",amm="Da verificare",official="",url=url,sourceStatus="Pagina individuata; natura dell'avviso da verificare",acquisition=src["name"]+" (scansione)",verified=checked+" · pagina consultata, contenuto non validato",report="Segnalazione automatica",page=0)
+                    item=dict(id="auto-"+hashlib.sha256(canonical(url).encode()).hexdigest()[:20],title=title,source=src["name"],funder=src["name"],date="",candidateDate=d,category="Da classificare",priority="Media",description="Segnalazione automatica di una possibile opportunità. "+("Data rilevata: "+d+". " if d else "Modalità di presentazione da verificare. ")+"Finalità, attività e destinatari richiedono lettura della fonte originale.",note="Non classificato come aperto: data, eventuali proroghe, requisiti RUNTS e anzianità da verificare manualmente.",funding="Non verificato",idea="Da valutare dopo verifica dell'avviso",statuto="Da verificare",amm="Da verificare",official="",url=url,sourceStatus="Pagina individuata; natura dell'avviso da verificare",acquisition=src["name"]+" (scansione)",verified=checked+" · pagina consultata, contenuto non validato",report="Segnalazione automatica",page=0)
                     info=assess(txt)
                     item.update(category=info["category"],statuto=info["statuto"],priority=info["priority"],documentEvidence=info,documents=docs,lastScan=checked,ageReview=age_review(txt,d))
+                    item["opportunityKind"]="Richiesta di contributo / proposta progettuale" if ongoing else "Avviso candidato"
                     data.append(item);known[canonical(url)]=item;titles.add(norm);log["found"]+=1
                 except Exception: log["errors"]+=1
         except Exception as e: log["status"]="accesso non riuscito: "+type(e).__name__

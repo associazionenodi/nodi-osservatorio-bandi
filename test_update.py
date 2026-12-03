@@ -9,6 +9,9 @@ class Tests(unittest.TestCase):
     def test_links(self):
         soup=BeautifulSoup('<main><a href="/bando-giovani">Bando per progetti giovani</a><a href="/esiti">Esiti bando per giovani</a><a href="https://other.example/bando">Bando di altro ente</a></main>',"html.parser")
         self.assertEqual(len(list(candidates(soup,"https://example.org/bandi"))),1)
+    def test_application_links_without_deadline(self):
+        soup=BeautifulSoup('<main><a href="/presenta">Presenta il tuo progetto</a><a href="/esiti">Esiti bando per giovani</a></main>',"html.parser")
+        self.assertEqual(list(candidates(soup,"https://example.org/bandi")),[("Presenta il tuo progetto","https://example.org/presenta")])
     def test_canonical(self):
         self.assertEqual(canonical("https://www.example.org/a/?x=1"),"https://example.org/a")
     def test_assess(self):

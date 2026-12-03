@@ -61,6 +61,32 @@
       "scope": "Edizione 2026"
     }
   },
+  "32": {
+    "submission": {
+      "value": "Piattaforma digitale dedicata con area riservata",
+      "source": "https://www.enelcuore.it/supporto-presentazione-progetti-terzo-settore",
+      "quote": "piattaforma digitale dedicata alla presentazione dei progetti",
+      "reviewed": "2026-12-03"
+    },
+    "territory": {
+      "value": "Prevalentemente Italia",
+      "source": "https://www.enelcuore.it/supporto-presentazione-progetti-terzo-settore",
+      "quote": "Enel Cuore sostiene prevalentemente progetti che insistono sul territorio italiano.",
+      "reviewed": "2026-12-03"
+    },
+    "exclusions": {
+      "value": "Sponsorizzazioni, ricerca ed eventi di comunicazione",
+      "source": "https://www.enelcuore.it/supporto-presentazione-progetti-terzo-settore",
+      "quote": "Campagne di sponsorizzazione, Attività di ricerca ed Eventi di comunicazione",
+      "reviewed": "2026-12-03"
+    },
+    "sector": {
+      "value": "Educazione, autonomia, inclusione sociale, salute",
+      "source": "https://www.enelcuore.it/progetti",
+      "quote": "cultura dell’educazione, accompagnamento all'autonomia, povertà e inclusione sociale, tutela della salute",
+      "reviewed": "2026-12-03"
+    }
+  },
   "53": {
     "grant": {
       "value": "80%",
