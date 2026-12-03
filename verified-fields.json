@@ -62,42 +62,28 @@
     }
   },
   "32": {
-    "deadlineDate": {
-      "value": "Presentazione continuativa, salvo indicazioni specifiche",
+    "submission": {
+      "value": "Piattaforma digitale dedicata con area riservata",
       "source": "https://www.enelcuore.it/supporto-presentazione-progetti-terzo-settore",
-      "quote": "non sono previste finestre temporali",
-      "reviewed": "2026-12-03",
-      "scope": "FAQ ufficiali, condizioni ordinarie"
+      "quote": "piattaforma digitale dedicata alla presentazione dei progetti",
+      "reviewed": "2026-12-03"
     },
     "territory": {
       "value": "Prevalentemente Italia",
       "source": "https://www.enelcuore.it/supporto-presentazione-progetti-terzo-settore",
-      "quote": "prevalentemente progetti che insistono sul territorio italiano",
+      "quote": "Enel Cuore sostiene prevalentemente progetti che insistono sul territorio italiano.",
       "reviewed": "2026-12-03"
     },
-    "partnership": {
-      "value": "Consentito",
+    "exclusions": {
+      "value": "Sponsorizzazioni, ricerca ed eventi di comunicazione",
       "source": "https://www.enelcuore.it/supporto-presentazione-progetti-terzo-settore",
-      "quote": "Sì, è possibile.",
-      "reviewed": "2026-12-03",
-      "scope": "FAQ sul partenariato"
-    },
-    "submission": {
-      "value": "Piattaforma digitale con registrazione dell’ente",
-      "source": "https://www.enelcuore.it/supporto-presentazione-progetti-terzo-settore",
-      "quote": "Registra l’Ente Proponente",
+      "quote": "Campagne di sponsorizzazione, Attività di ricerca ed Eventi di comunicazione",
       "reviewed": "2026-12-03"
     },
-    "costs": {
-      "value": "Escluse le spese già sostenute per attività in corso",
-      "source": "https://www.enelcuore.it/supporto-presentazione-progetti-terzo-settore",
-      "quote": "ma non per spese già sostenute",
-      "reviewed": "2026-12-03"
-    },
-    "requirements": {
-      "value": "Non presentare ulteriori progetti durante valutazione o realizzazione di un progetto precedente",
-      "source": "https://www.enelcuore.it/supporto-presentazione-progetti-terzo-settore",
-      "quote": "Non è possibile presentare ulteriori progetti",
+    "sector": {
+      "value": "Educazione, autonomia, inclusione sociale, salute",
+      "source": "https://www.enelcuore.it/progetti",
+      "quote": "cultura dell’educazione, accompagnamento all'autonomia, povertà e inclusione sociale, tutela della salute",
       "reviewed": "2026-12-03"
     }
   },
