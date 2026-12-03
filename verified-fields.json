@@ -61,6 +61,46 @@
       "scope": "Edizione 2026"
     }
   },
+  "32": {
+    "deadlineDate": {
+      "value": "Presentazione continuativa, salvo indicazioni specifiche",
+      "source": "https://www.enelcuore.it/supporto-presentazione-progetti-terzo-settore",
+      "quote": "non sono previste finestre temporali",
+      "reviewed": "2026-12-03",
+      "scope": "FAQ ufficiali, condizioni ordinarie"
+    },
+    "territory": {
+      "value": "Prevalentemente Italia",
+      "source": "https://www.enelcuore.it/supporto-presentazione-progetti-terzo-settore",
+      "quote": "prevalentemente progetti che insistono sul territorio italiano",
+      "reviewed": "2026-12-03"
+    },
+    "partnership": {
+      "value": "Consentito",
+      "source": "https://www.enelcuore.it/supporto-presentazione-progetti-terzo-settore",
+      "quote": "Sì, è possibile.",
+      "reviewed": "2026-12-03",
+      "scope": "FAQ sul partenariato"
+    },
+    "submission": {
+      "value": "Piattaforma digitale con registrazione dell’ente",
+      "source": "https://www.enelcuore.it/supporto-presentazione-progetti-terzo-settore",
+      "quote": "Registra l’Ente Proponente",
+      "reviewed": "2026-12-03"
+    },
+    "costs": {
+      "value": "Escluse le spese già sostenute per attività in corso",
+      "source": "https://www.enelcuore.it/supporto-presentazione-progetti-terzo-settore",
+      "quote": "ma non per spese già sostenute",
+      "reviewed": "2026-12-03"
+    },
+    "requirements": {
+      "value": "Non presentare ulteriori progetti durante valutazione o realizzazione di un progetto precedente",
+      "source": "https://www.enelcuore.it/supporto-presentazione-progetti-terzo-settore",
+      "quote": "Non è possibile presentare ulteriori progetti",
+      "reviewed": "2026-12-03"
+    }
+  },
   "53": {
     "grant": {
       "value": "80%",
