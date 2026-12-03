@@ -147,9 +147,12 @@
     "name": "Enel Cuore",
     "url": "https://www.enelcuore.it/",
     "pages": [
-      "https://www.enelcuore.it/",
       "https://www.enelcuore.it/supporto-presentazione-progetti-terzo-settore",
+      "https://www.enelcuore.it/",
       "https://www.enelcuore.it/progetti"
+    ],
+    "applicationPages": [
+      "https://www.enelcuore.it/supporto-presentazione-progetti-terzo-settore"
     ]
   },
   {
