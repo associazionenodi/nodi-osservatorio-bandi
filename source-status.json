@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-02T14:16:35+00:00",
+  "checked": "2026-12-03T09:59:33+00:00",
   "sources": [
     {
       "name": "CSVnet",
@@ -8,8 +8,8 @@
       "errors": 0,
       "seedsReached": 6,
       "seedsTotal": 6,
-      "candidates": 15,
-      "rechecked": 12
+      "candidates": 14,
+      "rechecked": 11
     },
     {
       "name": "Regione Campania",
@@ -18,13 +18,16 @@
       "errors": 0,
       "seedsReached": 2,
       "seedsTotal": 2,
-      "candidates": 10
+      "candidates": 9
     },
     {
       "name": "BURC",
-      "status": "accesso non riuscito: ValueError",
+      "status": "nessun candidato nel campione",
       "found": 0,
-      "errors": 1
+      "errors": 0,
+      "seedsReached": 1,
+      "seedsTotal": 1,
+      "candidates": 0
     },
     {
       "name": "Monitoraggio Campania",
@@ -33,7 +36,7 @@
       "errors": 0,
       "seedsReached": 1,
       "seedsTotal": 1,
-      "candidates": 10
+      "candidates": 9
     },
     {
       "name": "Fondazione CON IL SUD",
@@ -47,9 +50,13 @@
     },
     {
       "name": "Politiche Giovanili",
-      "status": "accesso non riuscito: ValueError",
+      "status": "campione esaminato",
       "found": 0,
-      "errors": 2
+      "errors": 0,
+      "seedsReached": 2,
+      "seedsTotal": 2,
+      "candidates": 11,
+      "rechecked": 2
     },
     {
       "name": "Sport e Salute",
@@ -62,9 +69,12 @@
     },
     {
       "name": "Ministero Cultura",
-      "status": "accesso non riuscito: ValueError",
+      "status": "campione esaminato",
       "found": 0,
-      "errors": 1
+      "errors": 0,
+      "seedsReached": 1,
+      "seedsTotal": 1,
+      "candidates": 9
     },
     {
       "name": "Ministero Lavoro",
@@ -95,9 +105,12 @@
     },
     {
       "name": "Agenzia Italiana Gioventù",
-      "status": "accesso non riuscito: ValueError",
+      "status": "campione esaminato",
       "found": 0,
-      "errors": 2
+      "errors": 0,
+      "seedsReached": 2,
+      "seedsTotal": 2,
+      "candidates": 3
     },
     {
       "name": "Erasmus+",
@@ -128,9 +141,12 @@
     },
     {
       "name": "Corpo europeo solidarietà",
-      "status": "accesso non riuscito: ValueError",
+      "status": "nessun candidato nel campione",
       "found": 0,
-      "errors": 1
+      "errors": 0,
+      "seedsReached": 1,
+      "seedsTotal": 1,
+      "candidates": 0
     },
     {
       "name": "Otto per Mille Valdese",
@@ -199,16 +215,17 @@
       "errors": 0,
       "seedsReached": 1,
       "seedsTotal": 1,
-      "candidates": 2
+      "candidates": 1
     },
     {
       "name": "Fondazione Cattolica",
-      "status": "nessun candidato nel campione",
+      "status": "campione esaminato",
       "found": 0,
-      "errors": 1,
-      "seedsReached": 1,
+      "errors": 0,
+      "seedsReached": 2,
       "seedsTotal": 2,
-      "candidates": 0
+      "candidates": 3,
+      "rechecked": 1
     },
     {
       "name": "ACLI",
@@ -227,15 +244,21 @@
     },
     {
       "name": "Pari Opportunità",
-      "status": "accesso non riuscito: ValueError",
+      "status": "nessun candidato nel campione",
       "found": 0,
-      "errors": 1
+      "errors": 0,
+      "seedsReached": 1,
+      "seedsTotal": 1,
+      "candidates": 0
     },
     {
       "name": "Politiche della Famiglia",
-      "status": "accesso non riuscito: ValueError",
+      "status": "campione esaminato",
       "found": 0,
-      "errors": 1
+      "errors": 0,
+      "seedsReached": 1,
+      "seedsTotal": 1,
+      "candidates": 2
     },
     {
       "name": "AICS",
