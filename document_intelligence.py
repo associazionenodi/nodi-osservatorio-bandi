@@ -15,6 +15,7 @@ import strategic_funding as strategic
 import data_quality as quality
 import traceability as trace
 import universal_acquisition as universal
+import hybrid_research as research
 from difflib import SequenceMatcher
 from docx import Document
 ROOT=Path(__file__).resolve().parent
@@ -66,6 +67,7 @@ def extract(page):
     out=[]
     for article,part in sem.chunks(page["text"]):
         out.extend(sem.extract_rules(part,article))
+        out.extend(research.contextual(part,article))
     for field,v in core.finance_evidence(t).items():
         if v.get("value"):
             val=sem.normal_money(v["value"]) if field=="max" else v["value"]
@@ -247,10 +249,10 @@ def review(item,cache,deadline,discovered=(),persistent=None):
         if e["field"] in ("max","min","budget","grant","co") and not e["role"].startswith("riferimento candidato"):
             evidence.append(e)
     fields={}
-    for key in ("max","grant","co","min","budget","costs","excludedCosts","requirements","territory","duration","objective","deadline","payment","procedure","opening","advance","guarantee","partnership","exhaustion"):
+    for key in ("max","grant","co","min","budget","costs","excludedCosts","requirements","territory","duration","objective","deadline","payment","procedure","opening","advance","guarantee","partnership","exhaustion","constitutionAge"):
         matches=[e for e in evidence if e["field"]==key]
         # Multiple values are not silently resolved; prefer no numeric value to a wrong one.
-        if key in ("max","grant","co","min","budget","procedure"):
+        if key in ("max","grant","co","min","budget","procedure","constitutionAge"):
             vals={e.get("value") for e in matches if e.get("value")}
             conflict=any(e.get("conflict") for e in matches) or len(vals)>1
             fields[key]={"conflict":True,"references":matches[:6]} if conflict else {"value":next(iter(vals)),"references":matches[:6]} if vals else {}
@@ -330,6 +332,11 @@ def run():
     for x in data:x["fascicolo"]=trace.build(x,x.get("documentReview",{}),ledger.get(str(x["id"]),{}))
     stats.update(trace.stats(data))
     stats.update(universal.metrics(data))
+    reference=json.loads((ROOT/"reference-sample.json").read_text())
+    evaluation=research.evaluate(data,reference)
+    (ROOT/"benchmark-results.json").write_text(json.dumps(evaluation,ensure_ascii=False,indent=2)+"\n")
+    (ROOT/"research-queue.json").write_text(json.dumps(research.queue(data),ensure_ascii=False,indent=2)+"\n")
+    stats["benchmark"]={k:v for k,v in evaluation.items() if k!="details"}
     stats["profileAssessed"]=sum("profileAssessment" in x for x in data)
     stats["verifiedFields"]=sum(len(x.get("verifiedFields",{})) for x in data)
     stats["possibleBlocks"]=sum(any(a.get("status")=="possibile vincolo ostativo" for a in x.get("profileAssessment",{}).get("alerts",[])) for x in data)

@@ -69,8 +69,10 @@ def semantic_passages(parts):
     """Retrieve literal passages, not values. Similarity is not proof."""
     m=model()
     if not m or not parts:return []
-    q=list(QUERIES)
-    a=m.encode(["query: "+QUERIES[k] for k in q],normalize_embeddings=True,show_progress_bar=False)
+    from traceability import FIELDS
+    queries={k:QUERIES.get(k, label+" — condizioni, valori, clausole e requisiti del bando") for k,(_,label,_) in FIELDS.items()}
+    q=list(queries)
+    a=m.encode(["query: "+queries[k] for k in q],normalize_embeddings=True,show_progress_bar=False)
     b=m.encode(["passage: "+t for _,t in parts],normalize_embeddings=True,show_progress_bar=False,batch_size=16)
     scores=a@b.T
     result=[]
