@@ -298,10 +298,12 @@ def run():
     today=datetime.date.today().isoformat()
     order=sorted(data,key=lambda x:(x.get("documentReview",{}).get("checked","")[:10], not bool(x.get("date") and x["date"]>=today), x.get("priority")!="Alta", x.get("documentReview",{}).get("checked","")))
     reviewed=0
+    fresh_automatic={}
     for x in order:
         if time.monotonic()>=end: break
         if str(x["id"]) in source_map and not x.get("official"):x["official"]=source_map[str(x["id"])]
         fresh=review(x,cache,end,discover(x,data,discovery_cache) if not x.get("official") else [],persistent)
+        fresh_automatic[str(x["id"])]=json.loads(json.dumps(fresh.get("fields",{})))
         old=x.get("documentReview",{})
         if old.get("fields") and not any(d.get("status")=="letto" for d in fresh["documents"]):
             fresh["fields"]={k:dict(v,carriedForward=True) for k,v in old["fields"].items()}
@@ -350,7 +352,7 @@ def run():
     stats.update(trace.stats(data))
     stats.update(universal.metrics(data))
     reference=json.loads((ROOT/"reference-sample.json").read_text())
-    evaluation=research.evaluate(data,reference)
+    evaluation=research.evaluate([dict(id=x["id"],documentReview={"fields":fresh_automatic.get(str(x["id"]),{})}) for x in data],reference)
     baseline=json.loads((ROOT/"benchmark-baseline-160.json").read_text())
     evaluation["comparison"]=research.compare_baseline(evaluation,baseline)
     (ROOT/"benchmark-results.json").write_text(json.dumps(evaluation,ensure_ascii=False,indent=2)+"\n")
