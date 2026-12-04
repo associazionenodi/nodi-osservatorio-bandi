@@ -16,6 +16,7 @@ import data_quality as quality
 import traceability as trace
 import universal_acquisition as universal
 import hybrid_research as research
+import legal_intelligence as legal
 import financial_temporal as ft
 from difflib import SequenceMatcher
 from docx import Document
@@ -341,6 +342,7 @@ def run():
     stats["generativeExperiments"]=sum(any("suggestion" in e for e in x.get("documentReview",{}).get("generativeExperiment",[])) for x in data)
     stats.update(strategic.apply(data,json.loads((ROOT/"eligibility-ledger.json").read_text())))
     stats.update(quality.apply(data))
+    stats.update(legal.apply(data,json.loads((ROOT/"eligibility-ledger.json").read_text())))
     indexed=json.loads((ROOT/"reference-indexed-candidates.json").read_text())
     for x in data:
         x["fascicolo"]=trace.build(x,x.get("documentReview",{}),ledger.get(str(x["id"]),{}))
