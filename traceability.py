@@ -53,7 +53,7 @@ def build(item,review,ledger):
             except ValueError:return None
         a,b=amount(fields["max"]["value"]),amount(fields["min"]["value"])
         if a is not None and b is not None and a<b:warnings.append(dict(warning="Massimo inferiore al minimo: verificare classificazione"))
-    return dict(version="15.1",checked=checked,fields=fields,documents=docs,pending=review.get("pendingDocuments",[]),statusCounts=dict(Counter(v["status"] for v in fields.values())),complete=False,identityStatus="Corrispondenza documentale da verificare",officialPage=primary,identityWarnings=warnings)
+    return dict(version="16.0",checked=checked,fields=fields,documents=docs,pending=review.get("pendingDocuments",[]),statusCounts=dict(Counter(v["status"] for v in fields.values())),complete=False,identityStatus="Corrispondenza documentale da verificare",officialPage=primary,identityWarnings=warnings)
 def stats(data):
     allfields=[v for x in data for v in x.get("fascicolo",{}).get("fields",{}).values()]
     return dict(protocolFields=len(FIELDS),protocolRecords=sum("fascicolo" in x for x in data),protocolStatuses=dict(Counter(v["status"] for v in allfields)),protocolPending=sum(len(x.get("fascicolo",{}).get("pending",[])) for x in data),protocolComplete=0)
