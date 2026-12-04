@@ -31,6 +31,12 @@ def extract(text,article=""):
                 clock=re.match(r"\s*(?:alle ore|alle|ore|at)\s*(\d{1,2})[:.](\d{2})",tail,re.I)
                 if clock and int(clock[1])<24 and int(clock[2])<60:
                     out.append(dict(field="closingTime",value=f"{int(clock[1]):02}:{clock[2]}",quote=m.group()+clock.group(),article=article,extractionMethod="orario associato a scadenza"))
+    for m in re.finditer(r"(?:proposte|candidature|domande|istanze)\s+(?:dovranno|devono) essere (?:inoltrate|presentate|inviate)\s+entro(?: e non oltre)?\s+le ore\s+(\d{1,2})[:.](\d{2})(?:\s+ora di Roma(?:\s*\(UTC\s*[+-]\d{2}\))?)?\s+del\s+("+DATE+")",t,re.I):
+        d=iso(m[3])
+        if d and int(m[1])<24 and int(m[2])<60:
+            emit("deadlineDate",d,m);emit("closingTime",f"{int(m[1]):02}:{m[2]}",m)
+    for m in re.finditer(r"(?:hai tempo|è possibile)\s+fino al\s+("+DATE+r")\s+per\s+(?:inviare|presentare)\s+(?:la tua |una |la )?proposta progettuale",t,re.I):
+        emit("deadlineDate",iso(m[1]),m)
     for m in re.finditer(r"(?:candidature|domande|istanze)\s+(?:potranno|possono) essere presentate\s+dalle ore\s+(\d{1,2})[:.](\d{2})\s+del\s+(\d{1,2}\s+\w+)\s+alle ore\s+(\d{1,2})[:.](\d{2})\s+del\s+("+DATE+")",t,re.I):
         # Shared year only for a complete explicit interval, same calendar year and chronological order.
         end=iso(m[6]); start=iso(m[3]+" "+m[6][-4:])
@@ -49,7 +55,7 @@ def extract(text,article=""):
     for k,label in [("advance",r"anticipo|anticipazione|acconto|pre-financing"),("sal",r"stato di avanzamento|interim payment"),("balance",r"saldo finale|saldo|final payment")]:
         for m in re.finditer(r"\b(?:"+label+r")\s*(?:pari al|del|di|:|of)\s*(\d{1,3}(?:[.,]\d+)?)\s*%",t,re.I):
             if float(m[1].replace(",","."))<=100:emit(k,m[1].replace(".",",")+"%",m)
-    for m in re.finditer(r"(?:durata (?:del progetto )?(?:compresa )?tra|project duration[: ]*(?:between )?)\s*(\d{1,2})\s*(?:e|and|to|–|-)\s*(\d{1,2})\s*(?:mesi|months)\b",t,re.I):
+    for m in re.finditer(r"(?:durata (?:del progetto )?(?:compresa )?tra|(?:project duration|duration of (?:the )?project)[: ]*(?:between )?)\s*(?:i\s+)?(\d{1,2})\s*(?:e|and|to|–|-)\s*(?:i\s+)?(\d{1,2})\s*(?:mesi|months)\b",t,re.I):
         if int(m[1])<=int(m[2]):emit("duration",m[1]+"–"+m[2]+" mesi",m)
     for m in re.finditer(r"(?:contributo unitario|costo unitario finanziato|unit grant|coprendo)\s*(?:di|pari a|:)?\s*("+MONEY+r")\s+(?:per|a)\s+(persona|partecipante|giorno|mese|participant|day|month)\b",t,re.I):
         v=money(m[1])
