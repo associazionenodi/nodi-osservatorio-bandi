@@ -45,6 +45,8 @@ on:
       - 'reference-indexed-candidates.json'
       - 'benchmark-baseline-160.json'
       - 'financial_temporal.py'
+      - 'legal_intelligence.py'
+      - 'test_legal_intelligence.py'
       - 'test_financial_temporal.py'
 permissions:
   contents: write
