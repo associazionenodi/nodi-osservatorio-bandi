@@ -352,7 +352,13 @@ def run():
             if field is not None:
                 field["references"].insert(0,dict(value=r["value"],quote=r["quote"],url=r["source"],checked=r["reviewed"],scope=r.get("scope"),status="Fonte ufficiale indicizzata; verifica integrale necessaria"))
                 field["references"]=field["references"][:5]
-    stats["informationQuality"]=historical.apply(data,json.loads((ROOT/"historical-funding.json").read_text()))
+    history_ledger=json.loads((ROOT/"historical-funding.json").read_text())
+    stats["informationQuality"]=historical.apply(data,history_ledger)
+    report_inventory=historical.discover_reports(history_ledger,fetch_bytes,min(end,time.monotonic()+120))
+    for x in data:
+        if str(x["id"]) in report_inventory and x.get("historicalFunding"):
+            x["historicalFunding"]["reportInventory"]=report_inventory[str(x["id"])]
+    stats["historicalReports"]={k:len(v) for k,v in report_inventory.items()}
     stats.update(trace.stats(data))
     stats.update(universal.metrics(data))
     reference=json.loads((ROOT/"reference-sample.json").read_text())
