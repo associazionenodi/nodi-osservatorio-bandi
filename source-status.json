@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-04T14:52:31+00:00",
+  "checked": "2026-12-04T17:12:12+00:00",
   "sources": [
     {
       "name": "CSVnet",
@@ -203,9 +203,12 @@
     },
     {
       "name": "Centro per il libro",
-      "status": "accesso non riuscito: ValueError",
+      "status": "nessun candidato nel campione",
       "found": 0,
-      "errors": 1
+      "errors": 0,
+      "seedsReached": 1,
+      "seedsTotal": 1,
+      "candidates": 0
     },
     {
       "name": "Sviluppo Campania",
@@ -218,12 +221,13 @@
     },
     {
       "name": "Fondazione Cattolica",
-      "status": "nessun candidato nel campione",
+      "status": "campione esaminato",
       "found": 0,
-      "errors": 1,
-      "seedsReached": 1,
+      "errors": 0,
+      "seedsReached": 2,
       "seedsTotal": 2,
-      "candidates": 0
+      "candidates": 3,
+      "rechecked": 1
     },
     {
       "name": "ACLI",
@@ -232,7 +236,7 @@
       "errors": 0,
       "seedsReached": 1,
       "seedsTotal": 1,
-      "candidates": 1
+      "candidates": 2
     },
     {
       "name": "ANCI",

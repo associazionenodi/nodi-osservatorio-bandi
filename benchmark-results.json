@@ -1,13 +1,14 @@
 {
-  "sampleRecords": 20,
-  "fields": 40,
+  "sampleRecords": 23,
+  "fields": 43,
   "counts": {
-    "conflict": 3,
+    "conflict": 5,
     "match": 17,
-    "missing": 20
+    "missing": 20,
+    "different": 1
   },
-  "exactMatchCoverage": 42.5,
-  "precisionOnComparablePredictions": 100.0,
+  "exactMatchCoverage": 39.53,
+  "precisionOnComparablePredictions": 94.44,
   "method": "Corrispondenza esatta normalizzata; estrazione fresca prima di conservazione e revisioni; fonti e ambiti da auditare; non stima generalizzabile",
   "details": [
     {
@@ -329,6 +330,30 @@
       "automatic": null,
       "status": "missing",
       "referenceStatus": "legacy-rechecked-index"
+    },
+    {
+      "id": "auto-b7c1303433601022c068",
+      "field": "deadlineDate",
+      "expected": "2026-03-18",
+      "automatic": "2025-11-03",
+      "status": "different",
+      "referenceStatus": "direct"
+    },
+    {
+      "id": "auto-aecd83976c7751153986",
+      "field": "deadlineDate",
+      "expected": "2024-11-29",
+      "automatic": null,
+      "status": "conflict",
+      "referenceStatus": "direct"
+    },
+    {
+      "id": "auto-2b0b23332c9b7f67094c",
+      "field": "deadlineDate",
+      "expected": "2023-07-28",
+      "automatic": null,
+      "status": "conflict",
+      "referenceStatus": "direct"
     }
   ],
   "comparison": {
