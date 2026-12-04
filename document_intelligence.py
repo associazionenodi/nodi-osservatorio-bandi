@@ -256,7 +256,7 @@ def review(item,cache,deadline,discovered=(),persistent=None):
         # Multiple values are not silently resolved; prefer no numeric value to a wrong one.
         if key in ("max","grant","co","min","budget","procedure","constitutionAge","openingDate","deadlineDate","closingTime","duration","advance","sal","balance"):
             if key in ("duration","advance","sal","balance","openingDate","deadlineDate","closingTime"):
-                typed=[e for e in matches if e.get("method") in ("contesto 16.2","orario associato a scadenza")]
+                typed=[e for e in matches if e.get("extractionMethod") in ("contesto 16.2","orario associato a scadenza")]
                 if not typed:
                     if matches:fields[key]={"references":matches[:4]}
                     continue
