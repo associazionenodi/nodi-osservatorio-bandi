@@ -15,7 +15,9 @@ const review=Object.fromEntries(Object.entries(weights).map(([k,points])=>[k,{po
 assert.equal(c.scoreInfo({compatibilityReview:review}).text,'100/100');
 assert.equal(c.scoreInfo({compatibilityReview:{...review,hardBlock:true}}).text,'Vincolo rilevato');
 assert.equal(c.countdown({candidateDate:'2027-01-01'}),'Data da validare');
-assert.equal(c.countdown({date:'2027-01-01'}),'42 giorni');
+assert.equal(c.countdown({date:'2027-01-01'}),'Data da validare');
+assert.equal(c.countdown({verifiedFields:{deadlineDate:{value:'2027-01-01'}}}),'42 giorni');
+assert.equal(c.countdown({verifiedFields:{deadlineDate:{value:'2027-01-01'}},dataQuality:{temporalConflicts:['deadlineDate']}}),'Data da validare');
 assert.equal(c.docLinks({url:'javascript:alert(1)',documents:['https://example.org/faq.pdf']}).length,1);
 assert.equal(c.docType('https://example.org/faq.pdf'),'FAQ / chiarimenti');
 for(let i=1;i<=7;i++)assert(html.includes('0'+i+' | '));
