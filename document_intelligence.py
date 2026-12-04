@@ -17,6 +17,7 @@ import traceability as trace
 import universal_acquisition as universal
 import hybrid_research as research
 import legal_intelligence as legal
+import historical_funding as historical
 import financial_temporal as ft
 from difflib import SequenceMatcher
 from docx import Document
@@ -351,6 +352,7 @@ def run():
             if field is not None:
                 field["references"].insert(0,dict(value=r["value"],quote=r["quote"],url=r["source"],checked=r["reviewed"],scope=r.get("scope"),status="Fonte ufficiale indicizzata; verifica integrale necessaria"))
                 field["references"]=field["references"][:5]
+    stats["informationQuality"]=historical.apply(data,json.loads((ROOT/"historical-funding.json").read_text()))
     stats.update(trace.stats(data))
     stats.update(universal.metrics(data))
     reference=json.loads((ROOT/"reference-sample.json").read_text())
