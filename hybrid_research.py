@@ -22,8 +22,9 @@ def contextual(text,article=""):
     return out
 def evaluate(data,reference):
     counts=Counter();details=[]
-    for item in data:
-        expected=reference.get(str(item["id"]),{})
+    by_id={str(item["id"]):item for item in data}
+    for id_,expected in reference.items():
+        item=by_id.get(str(id_),{"id":id_})
         for k,r in expected.items():
             f=item.get("documentReview",{}).get("fields",{}).get(k,{})
             value=f.get("value")
@@ -35,7 +36,7 @@ def evaluate(data,reference):
             counts[status]+=1
             details.append(dict(id=item["id"],field=k,expected=r["value"],automatic=value,status=status,referenceStatus=r.get("referenceStatus","legacy")))
     n=sum(counts.values());pred=counts["match"]+counts["different"]
-    return dict(sampleRecords=len(reference),fields=n,counts=dict(counts),exactMatchCoverage=round(100*counts["match"]/n,2) if n else None,precisionOnComparablePredictions=round(100*counts["match"]/pred,2) if pred else None,method="Corrispondenza esatta normalizzata; valori automatici soltanto; mancanti e conflitti separati; non stima generalizzabile",details=details)
+    return dict(sampleRecords=len(reference),fields=n,counts=dict(counts),exactMatchCoverage=round(100*counts["match"]/n,2) if n else None,precisionOnComparablePredictions=round(100*counts["match"]/pred,2) if pred else None,method="Corrispondenza esatta normalizzata; estrazione fresca prima di conservazione e revisioni; fonti e ambiti da auditare; non stima generalizzabile",details=details)
 def queue(data):
     out=[]
     for x in data:
