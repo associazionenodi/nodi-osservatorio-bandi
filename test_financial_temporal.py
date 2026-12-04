@@ -13,6 +13,10 @@ class FinancialTemporalTests(unittest.TestCase):
         self.assertEqual(self.values("Scadenza 29 gennaio. Pubblicato nel 2026."),{})
     def test_publication_not_deadline(self):
         self.assertEqual(self.values("Pubblicato il 10 dicembre 2026; rendicontazione entro il 9 marzo 2027"),{})
+    def test_time_before_date(self):
+        self.assertEqual(self.values("le proposte dovranno essere inoltrate entro e non oltre le ore 11.59 ora di Roma (UTC +01) del 29 gennaio 2027"),{"deadlineDate":"2027-01-29","closingTime":"11:59"})
+    def test_proposal_deadline(self):
+        self.assertEqual(self.values("Hai tempo fino al 7 dicembre 2026 per inviare la tua proposta progettuale"),{"deadlineDate":"2026-12-07"})
     def test_interval(self):
         self.assertEqual(self.values("Le candidature potranno essere presentate dalle ore 12:00 del 4 novembre alle ore 12:00 del 18 dicembre 2026"),{"openingDate":"2026-11-04","deadlineDate":"2026-12-18","closingTime":"12:00"})
     def test_range(self):
@@ -29,6 +33,6 @@ class FinancialTemporalTests(unittest.TestCase):
     def test_costs_loans(self):
         self.assertEqual(self.values("massimale di spesa di € 2.000; prestito agevolato di € 10.000"),{"costLimit":"€ 2.000","loan":"€ 10.000"})
     def test_duration(self):
-        self.assertEqual(self.values("durata tra i 18 e i 24 mesi".replace("tra i","tra").replace("e i","e")),{"duration":"18–24 mesi"})
+        self.assertEqual(self.values("durata tra i 18 e i 24 mesi"),{"duration":"18–24 mesi"})
         self.assertEqual(self.values("project duration between 12 and 36 months"),{"duration":"12–36 mesi"})
 if __name__=="__main__":unittest.main()
