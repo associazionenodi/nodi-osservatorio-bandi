@@ -22,8 +22,9 @@ def contextual(text,article=""):
     return out
 def evaluate(data,reference):
     counts=Counter();details=[]
-    for item in data:
-        expected=reference.get(str(item["id"]),{})
+    by_id={str(item["id"]):item for item in data}
+    for id_,expected in reference.items():
+        item=by_id.get(str(id_),{"id":id_})
         for k,r in expected.items():
             f=item.get("documentReview",{}).get("fields",{}).get(k,{})
             value=f.get("value")
@@ -33,9 +34,9 @@ def evaluate(data,reference):
             elif value is not None and not f.get("carriedForward"):
                 status="match" if normalize(value)==normalize(r["value"]) else "different"
             counts[status]+=1
-            details.append(dict(id=item["id"],field=k,expected=r["value"],automatic=value,status=status))
+            details.append(dict(id=item["id"],field=k,expected=r["value"],automatic=value,status=status,referenceStatus=r.get("referenceStatus","legacy")))
     n=sum(counts.values());pred=counts["match"]+counts["different"]
-    return dict(sampleRecords=len(reference),fields=n,counts=dict(counts),exactMatchCoverage=round(100*counts["match"]/n,2) if n else None,precisionOnComparablePredictions=round(100*counts["match"]/pred,2) if pred else None,method="Corrispondenza esatta normalizzata; valori automatici soltanto; mancanti e conflitti separati; non stima generalizzabile",details=details)
+    return dict(sampleRecords=len(reference),fields=n,counts=dict(counts),exactMatchCoverage=round(100*counts["match"]/n,2) if n else None,precisionOnComparablePredictions=round(100*counts["match"]/pred,2) if pred else None,method="Corrispondenza esatta normalizzata; estrazione fresca prima di conservazione e revisioni; fonti e ambiti da auditare; non stima generalizzabile",details=details)
 def queue(data):
     out=[]
     for x in data:
@@ -47,3 +48,12 @@ def queue(data):
         priority=(0 if state=="Aperto" else 1 if state=="In apertura" else 3 if state=="Scaduto" else 2,0 if x.get("priority")=="Alta" else 1,0 if not x.get("official") else 1)
         out.append(dict(id=x["id"],title=x["title"],official=x.get("official"),url=x.get("url"),status=state,priority=list(priority),missing=gaps,queries=[x["title"]+" "+FIELDS[k][1]+" fonte ufficiale" for k in gaps[:8]]))
     return sorted(out,key=lambda r:(r["priority"],-len(r["missing"]),r["title"]))
+
+def compare_baseline(current,baseline):
+    old={(str(r["id"]),r["field"]):r for r in baseline["details"]}
+    paired=[(old[(str(r["id"]),r["field"])],r) for r in current["details"] if (str(r["id"]),r["field"]) in old and old[(str(r["id"]),r["field"])]["expected"]==r["expected"]]
+    result={}
+    for name,pairs in (("all",paired),("legacy10",[p for p in paired if p[0]["baselineMethod"]=="benchmark 16.0"]),("directNew",[p for p in paired if p[1].get("referenceStatus")=="direct"]),("indexedOnly",[p for p in paired if p[1].get("referenceStatus")=="indexed-only"])):
+        n=len(pairs);before=sum(a["status"]=="match" for a,b in pairs);after=sum(b["status"]=="match" for a,b in pairs)
+        result[name]=dict(fields=n,beforeMatches=before,afterMatches=after,beforePercent=round(100*before/n,2) if n else None,afterPercent=round(100*after/n,2) if n else None)
+    return dict(groups=result,note="Baseline campione esteso da indice 16.0; provenienza non integralmente verificabile. Estratti indicizzati e riscontri diretti separati. Campione legacy da rivalidare; corrispondenza non equivale ad accuratezza generale.")

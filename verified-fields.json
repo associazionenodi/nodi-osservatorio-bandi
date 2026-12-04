@@ -1,4 +1,15 @@
 {
+  "8": {
+    "budget": {
+      "value": "€ 2.000.000",
+      "source": "https://www.fondazioneconilsud.it/bandi/iniziativa-2026-per-la-valorizzazione-dei-beni-confiscati-alle-mafie/",
+      "quote": "Risorse 2.000.000 €",
+      "scope": "Iniziativa 2026, dotazione complessiva",
+      "reviewed": "2026-12-04",
+      "reviewMethod": "Pagina ufficiale consultata",
+      "referenceStatus": "direct"
+    }
+  },
   "9": {
     "max": {
       "value": "€ 150.000",
@@ -22,6 +33,37 @@
       "quote": "L'importo del finanziamento richiesto deve essere compreso tra un minimo di 150.000 euro e un massimo di 250.000 euro.",
       "reviewed": "2026-12-01",
       "scope": "Avviso specifico 2026"
+    }
+  },
+  "14": {
+    "budget": {
+      "value": "Circa € 9.500.000",
+      "source": "https://www.fondorepubblicadigitale.it/iniziative-cofinanziamento/",
+      "quote": "attualmente mette a disposizione circa 9,5 milioni di euro",
+      "scope": "Seconda edizione; importo indicativo, non massimale",
+      "reviewed": "2026-12-04",
+      "reviewMethod": "Pagina ufficiale consultata",
+      "referenceStatus": "direct"
+    },
+    "co": {
+      "value": "50% minimo da enti cofinanziatori",
+      "source": "https://www.fondorepubblicadigitale.it/iniziative-cofinanziamento/",
+      "quote": "sostenuti almeno al 50% da uno o più cofinanziatori",
+      "scope": "Progetti proposti direttamente da ente non profit; non necessariamente risorse proprie",
+      "reviewed": "2026-12-04",
+      "reviewMethod": "Pagina ufficiale consultata",
+      "referenceStatus": "direct"
+    }
+  },
+  "16": {
+    "constitutionAge": {
+      "value": "2 anni, salvo cooperative e imprese sociali",
+      "source": "https://group.intesasanpaolo.com/it/sociale/fondo-di-beneficenza/linee-guida",
+      "quote": "costituiti da almeno due anni (vincolo temporale non richiesto per cooperative e imprese sociali)",
+      "scope": "Linee guida 2025–2026",
+      "reviewed": "2026-12-04",
+      "reviewMethod": "Pagina ufficiale consultata",
+      "referenceStatus": "direct"
     }
   },
   "18": {
@@ -123,6 +165,17 @@
       "source": "https://www.enelcuore.it/progetti",
       "quote": "cultura dell’educazione, accompagnamento all'autonomia, povertà e inclusione sociale, tutela della salute",
       "reviewed": "2026-12-03"
+    }
+  },
+  "33": {
+    "requirements": {
+      "value": "Enti erogatori e soggetti non profit",
+      "source": "https://www.fondazioneconilsud.it/bandi/iniziative-in-cofinanziamento/",
+      "quote": "rivolto ad enti erogatori e a soggetti del non profit",
+      "scope": "Collaborazione per infrastrutturazione sociale nel Mezzogiorno",
+      "reviewed": "2026-12-04",
+      "reviewMethod": "Pagina ufficiale consultata",
+      "referenceStatus": "direct"
     }
   },
   "41": {

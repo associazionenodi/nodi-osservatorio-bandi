@@ -1,4 +1,158 @@
 {
+  "7": {
+    "deadlineDate": {
+      "value": "2026-12-07",
+      "source": "https://www.naveitalia.org/progetti/presenta-il-tuo-progetto/",
+      "quote": "Hai tempo fino al 7 dicembre 2026",
+      "scope": "Preselezione stagione 2027",
+      "reviewed": "2026-12-04",
+      "reviewMethod": "Estratto indicizzato della fonte ufficiale; accesso diretto non riuscito",
+      "referenceStatus": "indexed-only"
+    },
+    "openingDate": {
+      "value": "2026-09-23",
+      "source": "https://www.naveitalia.org/progetti/presenta-il-tuo-progetto/",
+      "quote": "L’apertura ufficiale del bando è fissata per il 23 settembre 2026",
+      "scope": "Stagione 2027",
+      "reviewed": "2026-12-04",
+      "reviewMethod": "Testo della fonte ufficiale disponibile nell'indice; accesso diretto non riuscito",
+      "referenceStatus": "indexed-only"
+    },
+    "unitGrant": {
+      "value": "€ 900 per partecipante",
+      "source": "https://www.naveitalia.org/progetti/presenta-il-tuo-progetto/",
+      "quote": "coprendo € 900,00 a persona",
+      "scope": "Sostegno ordinario; possibili incrementi; non massimale per progetto",
+      "reviewed": "2026-12-04",
+      "reviewMethod": "Testo della fonte ufficiale disponibile nell'indice; accesso diretto non riuscito",
+      "referenceStatus": "indexed-only"
+    },
+    "co": {
+      "value": "50% del costo a bordo, oltre ai trasferimenti",
+      "source": "https://www.naveitalia.org/progetti/presenta-il-tuo-progetto/",
+      "quote": "All’ente proponente è richiesto di raccogliere il restante 50%",
+      "scope": "Quota ordinaria; possono essere raccolti fondi da terzi",
+      "reviewed": "2026-12-04",
+      "reviewMethod": "Testo della fonte ufficiale disponibile nell'indice; accesso diretto non riuscito",
+      "referenceStatus": "indexed-only"
+    }
+  },
+  "8": {
+    "budget": {
+      "value": "€ 2.000.000",
+      "source": "https://www.fondazioneconilsud.it/bandi/iniziativa-2026-per-la-valorizzazione-dei-beni-confiscati-alle-mafie/",
+      "quote": "Risorse 2.000.000 €",
+      "scope": "Iniziativa 2026, dotazione complessiva",
+      "reviewed": "2026-12-04",
+      "reviewMethod": "Pagina ufficiale consultata",
+      "referenceStatus": "direct"
+    },
+    "procedure": {
+      "value": "A sportello",
+      "source": "https://fondazioneconilsud.it/2026/02/13/beni-confiscati-assegnazione-e-valorizzazione-presentazione-online/",
+      "quote": "modalità erogativa “a sportello”",
+      "scope": "Regolamento 2025–2027",
+      "reviewed": "2026-12-04",
+      "reviewMethod": "Estratto indicizzato della fonte ufficiale; accesso diretto non riuscito",
+      "referenceStatus": "indexed-only"
+    }
+  },
+  "10": {
+    "min": {
+      "value": "€ 150.000",
+      "source": "https://www.politichegiovanili.gov.it/comunicazione/avvisi-e-bandi/politiche-giovanili/fabbrica/",
+      "quote": "finanziamento compreso tra € 150.000,00 e € 250.000,00",
+      "scope": "Edizione 2026; per progetto",
+      "reviewed": "2026-12-04",
+      "reviewMethod": "Estratto indicizzato della fonte ufficiale; accesso diretto non riuscito",
+      "referenceStatus": "indexed-only"
+    },
+    "max": {
+      "value": "€ 250.000",
+      "source": "https://www.politichegiovanili.gov.it/comunicazione/avvisi-e-bandi/politiche-giovanili/fabbrica/",
+      "quote": "finanziamento compreso tra € 150.000,00 e € 250.000,00",
+      "scope": "Edizione 2026; per progetto",
+      "reviewed": "2026-12-04",
+      "reviewMethod": "Estratto indicizzato della fonte ufficiale; accesso diretto non riuscito",
+      "referenceStatus": "indexed-only"
+    },
+    "duration": {
+      "value": "18–24 mesi",
+      "source": "https://www.politichegiovanili.gov.it/comunicazione/avvisi-e-bandi/politiche-giovanili/fabbrica/",
+      "quote": "durata tra i 18 e i 24 mesi",
+      "scope": "Edizione 2026",
+      "reviewed": "2026-12-04",
+      "reviewMethod": "Estratto indicizzato della fonte ufficiale; accesso diretto non riuscito",
+      "referenceStatus": "indexed-only"
+    },
+    "openingDate": {
+      "value": "2026-11-04",
+      "source": "https://www.politichegiovanili.gov.it/comunicazione/avvisi-e-bandi/politiche-giovanili/fabbrica/",
+      "quote": "dalle ore 12:00 del 4 novembre alle ore 12:00 del 18 dicembre 2026",
+      "scope": "2026; ora italiana; verificare rettifiche",
+      "reviewed": "2026-12-04",
+      "reviewMethod": "Estratto indicizzato della fonte ufficiale; accesso diretto non riuscito",
+      "referenceStatus": "indexed-only"
+    },
+    "deadlineDate": {
+      "value": "2026-12-18",
+      "source": "https://www.politichegiovanili.gov.it/comunicazione/avvisi-e-bandi/politiche-giovanili/fabbrica/",
+      "quote": "dalle ore 12:00 del 4 novembre alle ore 12:00 del 18 dicembre 2026",
+      "scope": "2026; ora italiana; verificare rettifiche",
+      "reviewed": "2026-12-04",
+      "reviewMethod": "Estratto indicizzato della fonte ufficiale; accesso diretto non riuscito",
+      "referenceStatus": "indexed-only"
+    },
+    "closingTime": {
+      "value": "12:00",
+      "source": "https://www.politichegiovanili.gov.it/comunicazione/avvisi-e-bandi/politiche-giovanili/fabbrica/",
+      "quote": "dalle ore 12:00 del 4 novembre alle ore 12:00 del 18 dicembre 2026",
+      "scope": "2026; ora italiana; verificare rettifiche",
+      "reviewed": "2026-12-04",
+      "reviewMethod": "Estratto indicizzato della fonte ufficiale; accesso diretto non riuscito",
+      "referenceStatus": "indexed-only"
+    },
+    "budget": {
+      "value": "€ 27.000.000",
+      "source": "https://www.politichegiovanili.gov.it/comunicazione/news/2026/10/webinar-fabbrica",
+      "quote": "mette a disposizione 27 milioni di euro",
+      "scope": "Programma Fabbrica 2026",
+      "reviewed": "2026-12-04",
+      "reviewMethod": "Estratto indicizzato della fonte ufficiale; accesso diretto non riuscito",
+      "referenceStatus": "indexed-only"
+    }
+  },
+  "14": {
+    "budget": {
+      "value": "Circa € 9.500.000",
+      "source": "https://www.fondorepubblicadigitale.it/iniziative-cofinanziamento/",
+      "quote": "attualmente mette a disposizione circa 9,5 milioni di euro",
+      "scope": "Seconda edizione; importo indicativo, non massimale",
+      "reviewed": "2026-12-04",
+      "reviewMethod": "Pagina ufficiale consultata",
+      "referenceStatus": "direct"
+    },
+    "co": {
+      "value": "50% minimo da enti cofinanziatori",
+      "source": "https://www.fondorepubblicadigitale.it/iniziative-cofinanziamento/",
+      "quote": "sostenuti almeno al 50% da uno o più cofinanziatori",
+      "scope": "Progetti proposti direttamente da ente non profit; non necessariamente risorse proprie",
+      "reviewed": "2026-12-04",
+      "reviewMethod": "Pagina ufficiale consultata",
+      "referenceStatus": "direct"
+    }
+  },
+  "16": {
+    "constitutionAge": {
+      "value": "2 anni, salvo cooperative e imprese sociali",
+      "source": "https://group.intesasanpaolo.com/it/sociale/fondo-di-beneficenza/linee-guida",
+      "quote": "costituiti da almeno due anni (vincolo temporale non richiesto per cooperative e imprese sociali)",
+      "scope": "Linee guida 2025–2026",
+      "reviewed": "2026-12-04",
+      "reviewMethod": "Pagina ufficiale consultata",
+      "referenceStatus": "direct"
+    }
+  },
   "18": {
     "budget": {
       "value": "€ 25.000.000",
@@ -6,7 +160,9 @@
       "quote": "mette a disposizione 25 milioni di euro",
       "scope": "Polaris+ seconda fase 2026",
       "reviewed": "2026-12-04",
-      "reviewMethod": "Consultazione fonte ufficiale; campione parziale"
+      "reviewMethod": "Riscontro 16.0 ricontrollato nella fonte ufficiale disponibile; verifica integrale degli allegati non effettuata",
+      "rechecked": "2026-12-04",
+      "referenceStatus": "legacy-rechecked-index"
     }
   },
   "20": {
@@ -16,7 +172,9 @@
       "quote": "aperto dal 7 gennaio 2027 alle ore 09.00",
       "scope": "2027, ora Roma",
       "reviewed": "2026-12-04",
-      "reviewMethod": "Consultazione fonte ufficiale; campione parziale"
+      "reviewMethod": "Riscontro 16.0 ricontrollato nella fonte ufficiale disponibile; verifica integrale degli allegati non effettuata",
+      "rechecked": "2026-12-04",
+      "referenceStatus": "legacy-rechecked-index"
     },
     "deadlineDate": {
       "value": "2027-01-29",
@@ -24,7 +182,9 @@
       "quote": "del 29 gennaio 2027",
       "scope": "2027",
       "reviewed": "2026-12-04",
-      "reviewMethod": "Consultazione fonte ufficiale; campione parziale"
+      "reviewMethod": "Riscontro 16.0 ricontrollato nella fonte ufficiale disponibile; verifica integrale degli allegati non effettuata",
+      "rechecked": "2026-12-04",
+      "referenceStatus": "legacy-rechecked-index"
     },
     "closingTime": {
       "value": "11:59",
@@ -32,7 +192,53 @@
       "quote": "ore 11.59 ora di Roma",
       "scope": "2027",
       "reviewed": "2026-12-04",
-      "reviewMethod": "Consultazione fonte ufficiale; campione parziale"
+      "reviewMethod": "Riscontro 16.0 ricontrollato nella fonte ufficiale disponibile; verifica integrale degli allegati non effettuata",
+      "rechecked": "2026-12-04",
+      "referenceStatus": "legacy-rechecked-index"
+    }
+  },
+  "23": {
+    "deadlineDate": {
+      "value": "2027-02-11",
+      "source": "https://erasmus-plus.ec.europa.eu/mt/resources-and-tools/documents-and-guidelines/call-for-proposals-2027-erasmus-programme",
+      "quote": "Mobility of staff in the field of sport | 11 February 2027 at 12:00",
+      "scope": "Prima scadenza 2027; ora Bruxelles",
+      "reviewed": "2026-12-04",
+      "reviewMethod": "Estratto indicizzato della fonte ufficiale; accesso diretto non riuscito",
+      "referenceStatus": "indexed-only"
+    }
+  },
+  "25": {
+    "deadlineDate": {
+      "value": "2027-02-18",
+      "source": "https://erasmus-plus.ec.europa.eu/mt/resources-and-tools/documents-and-guidelines/call-for-proposals-2027-erasmus-programme",
+      "quote": "Mobility of individuals in VET, school education and adult education fields | 18 February 2027 at 12:00",
+      "scope": "Prima scadenza 2027; ora Bruxelles",
+      "reviewed": "2026-12-04",
+      "reviewMethod": "Estratto indicizzato della fonte ufficiale; accesso diretto non riuscito",
+      "referenceStatus": "indexed-only"
+    }
+  },
+  "26": {
+    "deadlineDate": {
+      "value": "2027-02-18",
+      "source": "https://erasmus-plus.ec.europa.eu/mt/resources-and-tools/documents-and-guidelines/call-for-proposals-2027-erasmus-programme",
+      "quote": "Mobility of individuals in VET, school education and adult education fields | 18 February 2027 at 12:00",
+      "scope": "Prima scadenza 2027; ora Bruxelles",
+      "reviewed": "2026-12-04",
+      "reviewMethod": "Estratto indicizzato della fonte ufficiale; accesso diretto non riuscito",
+      "referenceStatus": "indexed-only"
+    }
+  },
+  "27": {
+    "deadlineDate": {
+      "value": "2027-02-18",
+      "source": "https://erasmus-plus.ec.europa.eu/mt/resources-and-tools/documents-and-guidelines/call-for-proposals-2027-erasmus-programme",
+      "quote": "Mobility of individuals in VET, school education and adult education fields | 18 February 2027 at 12:00",
+      "scope": "Prima scadenza 2027; ora Bruxelles",
+      "reviewed": "2026-12-04",
+      "reviewMethod": "Estratto indicizzato della fonte ufficiale; accesso diretto non riuscito",
+      "referenceStatus": "indexed-only"
     }
   },
   "32": {
@@ -42,7 +248,20 @@
       "quote": "piattaforma digitale dedicata alla presentazione dei progetti",
       "scope": "Procedura continuativa da confermare",
       "reviewed": "2026-12-04",
-      "reviewMethod": "Consultazione fonte ufficiale; campione parziale"
+      "reviewMethod": "Riscontro 16.0 ricontrollato nella fonte ufficiale disponibile; verifica integrale degli allegati non effettuata",
+      "rechecked": "2026-12-04",
+      "referenceStatus": "legacy-rechecked-direct"
+    }
+  },
+  "33": {
+    "requirements": {
+      "value": "Enti erogatori e soggetti non profit",
+      "source": "https://www.fondazioneconilsud.it/bandi/iniziative-in-cofinanziamento/",
+      "quote": "rivolto ad enti erogatori e a soggetti del non profit",
+      "scope": "Collaborazione per infrastrutturazione sociale nel Mezzogiorno",
+      "reviewed": "2026-12-04",
+      "reviewMethod": "Pagina ufficiale consultata",
+      "referenceStatus": "direct"
     }
   },
   "41": {
@@ -52,7 +271,9 @@
       "quote": "Small-scale partnerships in the fields of school education, vocational education and training, adult education and youth | 9 March 2027 at 12:00",
       "scope": "Prima scadenza ordinaria; ora Bruxelles; non sport",
       "reviewed": "2026-12-04",
-      "reviewMethod": "Consultazione fonte ufficiale; campione parziale"
+      "reviewMethod": "Riscontro 16.0 ricontrollato nella fonte ufficiale disponibile; verifica integrale degli allegati non effettuata",
+      "rechecked": "2026-12-04",
+      "referenceStatus": "legacy-rechecked-index"
     },
     "max": {
       "value": "€ 60.000",
@@ -60,7 +281,9 @@
       "quote": "EUR 30 000 and EUR 60 000",
       "scope": "Importi forfettari alternativi; guida online",
       "reviewed": "2026-12-04",
-      "reviewMethod": "Consultazione fonte ufficiale; campione parziale"
+      "reviewMethod": "Riscontro 16.0 ricontrollato nella fonte ufficiale disponibile; verifica integrale degli allegati non effettuata",
+      "rechecked": "2026-12-04",
+      "referenceStatus": "legacy-rechecked-index"
     },
     "min": {
       "value": "€ 30.000",
@@ -68,7 +291,9 @@
       "quote": "EUR 30 000 and EUR 60 000",
       "scope": "Importi forfettari alternativi; guida online",
       "reviewed": "2026-12-04",
-      "reviewMethod": "Consultazione fonte ufficiale; campione parziale"
+      "reviewMethod": "Riscontro 16.0 ricontrollato nella fonte ufficiale disponibile; verifica integrale degli allegati non effettuata",
+      "rechecked": "2026-12-04",
+      "referenceStatus": "legacy-rechecked-index"
     }
   },
   "42": {
@@ -78,7 +303,9 @@
       "quote": "EUR 120 000, EUR 250 000 and EUR 400 000",
       "scope": "Tre importi forfettari alternativi; 2027",
       "reviewed": "2026-12-04",
-      "reviewMethod": "Consultazione fonte ufficiale; campione parziale"
+      "reviewMethod": "Riscontro 16.0 ricontrollato nella fonte ufficiale disponibile; verifica integrale degli allegati non effettuata",
+      "rechecked": "2026-12-04",
+      "referenceStatus": "legacy-rechecked-index"
     },
     "min": {
       "value": "€ 120.000",
@@ -86,7 +313,9 @@
       "quote": "EUR 120 000, EUR 250 000 and EUR 400 000",
       "scope": "Tre importi forfettari alternativi; 2027",
       "reviewed": "2026-12-04",
-      "reviewMethod": "Consultazione fonte ufficiale; campione parziale"
+      "reviewMethod": "Riscontro 16.0 ricontrollato nella fonte ufficiale disponibile; verifica integrale degli allegati non effettuata",
+      "rechecked": "2026-12-04",
+      "referenceStatus": "legacy-rechecked-index"
     },
     "constitutionAge": {
       "value": "2 anni per il coordinatore",
@@ -94,7 +323,10 @@
       "quote": "legally established at least 2 years before the application deadline",
       "scope": "2027; requisito del richiedente/coordinatore, non automaticamente del partner",
       "reviewed": "2026-12-04",
-      "reviewMethod": "Consultazione fonte ufficiale; campione parziale"
+      "reviewMethod": "Riscontro 16.0 ricontrollato nella fonte ufficiale disponibile; verifica integrale degli allegati non effettuata",
+      "rechecked": "2026-12-04",
+      "referenceStatus": "legacy-rechecked-index",
+      "recheckedSource": "https://erasmus-plus.ec.europa.eu/el/programme-guide/part-b/key-action-2/cooperation-partnerships"
     },
     "duration": {
       "value": "12–36 mesi",
@@ -102,7 +334,10 @@
       "quote": "Between 12 and 36 months.",
       "scope": "2027",
       "reviewed": "2026-12-04",
-      "reviewMethod": "Consultazione fonte ufficiale; campione parziale"
+      "reviewMethod": "Riscontro 16.0 ricontrollato nella fonte ufficiale disponibile; verifica integrale degli allegati non effettuata",
+      "rechecked": "2026-12-04",
+      "referenceStatus": "legacy-rechecked-direct",
+      "recheckedSource": "https://erasmus-plus.ec.europa.eu/programme-guide/part-b/key-action-2/cooperation-partnerships"
     }
   },
   "47": {
@@ -112,7 +347,9 @@
       "quote": "Mobility of individuals in the field of youth | 11 February 2027 at 12:00",
       "scope": "Prima scadenza ordinaria; ora Bruxelles; non sport",
       "reviewed": "2026-12-04",
-      "reviewMethod": "Consultazione fonte ufficiale; campione parziale"
+      "reviewMethod": "Riscontro 16.0 ricontrollato nella fonte ufficiale disponibile; verifica integrale degli allegati non effettuata",
+      "rechecked": "2026-12-04",
+      "referenceStatus": "legacy-rechecked-index"
     }
   },
   "48": {
@@ -122,7 +359,9 @@
       "quote": "Mobility of individuals in the field of youth | 11 February 2027 at 12:00",
       "scope": "Prima scadenza ordinaria; ora Bruxelles; non sport",
       "reviewed": "2026-12-04",
-      "reviewMethod": "Consultazione fonte ufficiale; campione parziale"
+      "reviewMethod": "Riscontro 16.0 ricontrollato nella fonte ufficiale disponibile; verifica integrale degli allegati non effettuata",
+      "rechecked": "2026-12-04",
+      "referenceStatus": "legacy-rechecked-index"
     }
   },
   "49": {
@@ -132,7 +371,9 @@
       "quote": "Mobility of individuals in the field of youth | 11 February 2027 at 12:00",
       "scope": "Prima scadenza ordinaria; ora Bruxelles; non sport",
       "reviewed": "2026-12-04",
-      "reviewMethod": "Consultazione fonte ufficiale; campione parziale"
+      "reviewMethod": "Riscontro 16.0 ricontrollato nella fonte ufficiale disponibile; verifica integrale degli allegati non effettuata",
+      "rechecked": "2026-12-04",
+      "referenceStatus": "legacy-rechecked-index"
     }
   },
   "50": {
@@ -142,7 +383,9 @@
       "quote": "DiscoverEU Inclusion Action | 11 February 2027 at 12:00",
       "scope": "Prima scadenza ordinaria; ora Bruxelles; non sport",
       "reviewed": "2026-12-04",
-      "reviewMethod": "Consultazione fonte ufficiale; campione parziale"
+      "reviewMethod": "Riscontro 16.0 ricontrollato nella fonte ufficiale disponibile; verifica integrale degli allegati non effettuata",
+      "rechecked": "2026-12-04",
+      "referenceStatus": "legacy-rechecked-index"
     }
   },
   "auto-64ea499646dc829b5967": {
@@ -152,7 +395,10 @@
       "quote": "4 milioni di euro",
       "scope": "2026",
       "reviewed": "2026-12-04",
-      "reviewMethod": "Consultazione fonte ufficiale; campione parziale"
+      "reviewMethod": "Riscontro 16.0 ricontrollato nella fonte ufficiale disponibile; verifica integrale degli allegati non effettuata",
+      "rechecked": "2026-12-04",
+      "referenceStatus": "legacy-rechecked-index",
+      "recheckedSource": "https://www.fondazioneconilsud.it/bandi/bando-volontariato-2026/"
     },
     "deadlineDate": {
       "value": "2026-09-30",
@@ -160,7 +406,10 @@
       "quote": "fino al 30 settembre 2026",
       "scope": "2026",
       "reviewed": "2026-12-04",
-      "reviewMethod": "Consultazione fonte ufficiale; campione parziale"
+      "reviewMethod": "Riscontro 16.0 ricontrollato nella fonte ufficiale disponibile; verifica integrale degli allegati non effettuata",
+      "rechecked": "2026-12-04",
+      "referenceStatus": "legacy-rechecked-index",
+      "recheckedSource": "https://www.fondazioneconilsud.it/bandi/bando-volontariato-2026/"
     },
     "territory": {
       "value": "Piccoli comuni delle aree interne del Mezzogiorno, massimo 5.000 abitanti",
@@ -168,7 +417,10 @@
       "quote": "popolazione residente non superiore a 5000 abitanti",
       "scope": "Verificare elenco comuni allegato",
       "reviewed": "2026-12-04",
-      "reviewMethod": "Consultazione fonte ufficiale; campione parziale"
+      "reviewMethod": "Riscontro 16.0 ricontrollato nella fonte ufficiale disponibile; verifica integrale degli allegati non effettuata",
+      "rechecked": "2026-12-04",
+      "referenceStatus": "legacy-rechecked-index",
+      "recheckedSource": "https://www.fondazioneconilsud.it/bandi/bando-volontariato-2026/"
     }
   }
 }

@@ -18,3 +18,10 @@ for x in data:
         for ref in field["references"]:
             assert ref.get("quote") and ref.get("url")
 print("Protocollo 60 campi: integrità strutturale OK; non equivale a verifica documentale")
+
+benchmark=json.loads(Path("benchmark-results.json").read_text())
+assert benchmark["sampleRecords"]==20
+assert benchmark["fields"]==sum(benchmark["counts"].values())
+assert benchmark["comparison"]["groups"]["all"]["fields"]==benchmark["fields"]
+assert len({(str(x["id"]),x["field"]) for x in benchmark["details"]})==benchmark["fields"]
+print("Benchmark 16.2: denominatore stabile e confronto appaiato")
