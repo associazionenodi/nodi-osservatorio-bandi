@@ -56,7 +56,9 @@
       "https://www.transfund.org/news/11th-cycle-deadline-extended-to-7th-december",
       "https://www.transfund.org/news/call-for-applications-grant-making-panel-gmp"
     ],
-    "fields": {},
+    "fields": {
+      "deadlineDate": "2026-12-07"
+    },
     "candidates": [
       {
         "field": "unclassified",
@@ -68,7 +70,7 @@
         "page": null,
         "role": "allegato collegato",
         "documentMethod": "HTML",
-        "sha256": "057b23ce4ac9c428ab48c1880676451833e62d64704a2c6dc08124ca93164bd6",
+        "sha256": "ab6842c1ee3a0805592b25402006fff5bd89a5e3558273d4d7388c37520c694c",
         "member": null,
         "locator": null,
         "contentSha256": null
@@ -90,7 +92,8 @@
       "https://infobandi.csvnet.it/cerca-bandi/"
     ],
     "fields": {
-      "budget": "€ 90.000"
+      "budget": "€ 90.000",
+      "deadlineDate": "2026-12-04"
     },
     "candidates": [
       {
@@ -103,7 +106,7 @@
         "page": null,
         "role": "riferimento ufficiale riportato",
         "documentMethod": "HTML",
-        "sha256": "78caf9e7bf2cf96a488b1634dcd59ce5ed8c2cd1b85a7e7aadcafdd7315ba8d2",
+        "sha256": "b17c9a8e18044b5bbe98827957eca97a7d491c65c30245b3cee67511bdca3010",
         "member": null,
         "locator": null,
         "contentSha256": null
@@ -118,7 +121,7 @@
         "page": null,
         "role": "riferimento ufficiale riportato",
         "documentMethod": "HTML",
-        "sha256": "78caf9e7bf2cf96a488b1634dcd59ce5ed8c2cd1b85a7e7aadcafdd7315ba8d2",
+        "sha256": "b17c9a8e18044b5bbe98827957eca97a7d491c65c30245b3cee67511bdca3010",
         "member": null,
         "locator": null,
         "contentSha256": null
@@ -133,7 +136,7 @@
         "page": null,
         "role": "riferimento ufficiale riportato",
         "documentMethod": "HTML",
-        "sha256": "78caf9e7bf2cf96a488b1634dcd59ce5ed8c2cd1b85a7e7aadcafdd7315ba8d2",
+        "sha256": "b17c9a8e18044b5bbe98827957eca97a7d491c65c30245b3cee67511bdca3010",
         "member": null,
         "locator": null,
         "contentSha256": null
@@ -153,7 +156,10 @@
       "https://www.naveitalia.org/wp-content/uploads/2026/10/Bando-2027-Nave-Italia.zip",
       "https://www.naveitalia.org/faq-bando/"
     ],
-    "fields": {},
+    "fields": {
+      "openingDate": "2026-09-23",
+      "unitGrant": "€ 900 per partecipante"
+    },
     "candidates": [
       {
         "field": "unclassified",
@@ -212,7 +218,9 @@
     "documents": [
       "https://fondazioneconilsud.it/bandi/iniziativa-2026-per-la-valorizzazione-dei-beni-confiscati-alle-mafie/"
     ],
-    "fields": {},
+    "fields": {
+      "deadlineDate": "2025-09-30"
+    },
     "candidates": [
       {
         "field": "unclassified",
@@ -224,7 +232,7 @@
         "page": null,
         "role": "riferimento ufficiale riportato",
         "documentMethod": "HTML",
-        "sha256": "ce0789c133fa99c416d4d72d3f28e7438f848ea393a07d4b7fffa06420f21a7b",
+        "sha256": "b69e5bc94a95273a608323d853c8ee6b7c7054efa273b05c7937296ab8dafc12",
         "member": null,
         "locator": null,
         "contentSha256": null
@@ -241,7 +249,9 @@
     "documents": [
       "https://umanamente.allianz.it/content/dam/onemarketing/azit/faum-it/call-for-ideas-2026/Call-for-Ideas-2026_FINAL2.pdf"
     ],
-    "fields": {},
+    "fields": {
+      "openingDate": "2026-11-11"
+    },
     "candidates": [
       {
         "field": "unclassified",
@@ -302,7 +312,9 @@
     ],
     "fields": {
       "max": "€ 250.000",
-      "min": "€ 150.000"
+      "min": "€ 150.000",
+      "openingDate": "2026-11-04",
+      "deadlineDate": "2026-12-18"
     },
     "candidates": [
       {
@@ -315,7 +327,7 @@
         "page": null,
         "role": "segnalazione",
         "documentMethod": "HTML",
-        "sha256": "587cf5890457a192e15a2d7ba4f43ac63834378af1a69159c65c7e13b4e75b18",
+        "sha256": "ba3569acfe21cdefe928f34b397d2b7049a8ec7bc9631ce7c11d14ceb0093710",
         "member": null,
         "locator": null,
         "contentSha256": null
@@ -330,7 +342,7 @@
         "page": null,
         "role": "segnalazione",
         "documentMethod": "HTML",
-        "sha256": "587cf5890457a192e15a2d7ba4f43ac63834378af1a69159c65c7e13b4e75b18",
+        "sha256": "ba3569acfe21cdefe928f34b397d2b7049a8ec7bc9631ce7c11d14ceb0093710",
         "member": null,
         "locator": null,
         "contentSha256": null
@@ -346,7 +358,7 @@
         "page": null,
         "role": "segnalazione",
         "documentMethod": "HTML",
-        "sha256": "587cf5890457a192e15a2d7ba4f43ac63834378af1a69159c65c7e13b4e75b18",
+        "sha256": "ba3569acfe21cdefe928f34b397d2b7049a8ec7bc9631ce7c11d14ceb0093710",
         "member": null,
         "locator": null,
         "contentSha256": null
@@ -367,7 +379,9 @@
       "https://www.rameplatform.com/wp-content/uploads/2026/10/Regolamento-Premio-Edufin-Index-Donne-che-contano.pdf"
     ],
     "fields": {
-      "budget": "€ 15.000"
+      "budget": "€ 15.000",
+      "deadlineDate": "2026-12-20",
+      "closingTime": "23:59"
     },
     "candidates": [
       {
@@ -380,7 +394,7 @@
         "page": null,
         "role": "riferimento ufficiale riportato",
         "documentMethod": "HTML",
-        "sha256": "a1b106175288f1d07c40221b3b05a2ff46914e863ee97493fb30b47e684cd670",
+        "sha256": "072f0a76b80f2831b2bd707f89e5b956fd9f1a2264784362e1caa661cad7b11c",
         "member": null,
         "locator": null,
         "contentSha256": null
@@ -395,7 +409,7 @@
         "page": null,
         "role": "riferimento ufficiale riportato",
         "documentMethod": "HTML",
-        "sha256": "a1b106175288f1d07c40221b3b05a2ff46914e863ee97493fb30b47e684cd670",
+        "sha256": "072f0a76b80f2831b2bd707f89e5b956fd9f1a2264784362e1caa661cad7b11c",
         "member": null,
         "locator": null,
         "contentSha256": null
@@ -410,7 +424,7 @@
         "page": null,
         "role": "riferimento ufficiale riportato",
         "documentMethod": "HTML",
-        "sha256": "a1b106175288f1d07c40221b3b05a2ff46914e863ee97493fb30b47e684cd670",
+        "sha256": "072f0a76b80f2831b2bd707f89e5b956fd9f1a2264784362e1caa661cad7b11c",
         "member": null,
         "locator": null,
         "contentSha256": null
@@ -436,7 +450,9 @@
     "fields": {
       "grant": "100%",
       "co": "100%",
-      "budget": "€ 70.000"
+      "budget": "€ 70.000",
+      "deadlineDate": "2026-12-23",
+      "closingTime": "17:00"
     },
     "candidates": [
       {
@@ -516,7 +532,7 @@
       "https://www.fondorepubblicadigitale.it/wp-content/uploads/2026/03/2026_Form-di-primo-contatto-1.docx"
     ],
     "fields": {
-      "budget": "€ 9.480.452"
+      "deadlineDate": "2026-12-31"
     },
     "candidates": [
       {
@@ -583,7 +599,9 @@
       "https://disabilita.governo.it/media/x1ncx2ex/dichiarazione-sostitutiva.pdf",
       "https://disabilita.governo.it/media/nr3hitv1/faq-su-inclusione-lavorativa-definitiva-agg-27-11-2026.pdf"
     ],
-    "fields": {},
+    "fields": {
+      "deadlineDate": "2026-12-31"
+    },
     "candidates": [
       {
         "field": "unclassified",
@@ -595,7 +613,7 @@
         "page": null,
         "role": "segnalazione",
         "documentMethod": "HTML",
-        "sha256": "b0784badf1eb247d1aeedfe71884a7315655861c90cbd3ace3fa49f866897487",
+        "sha256": "4d0a1252aa14ec5d4eafda1fa9842a2cd2d55ca2308e472f8d114f4b00d0c164",
         "member": null,
         "locator": null,
         "contentSha256": null
@@ -610,7 +628,7 @@
         "page": null,
         "role": "segnalazione",
         "documentMethod": "HTML",
-        "sha256": "b0784badf1eb247d1aeedfe71884a7315655861c90cbd3ace3fa49f866897487",
+        "sha256": "4d0a1252aa14ec5d4eafda1fa9842a2cd2d55ca2308e472f8d114f4b00d0c164",
         "member": null,
         "locator": null,
         "contentSha256": null
@@ -715,7 +733,8 @@
       "max": "€ 500.000",
       "grant": "70%",
       "co": "70%",
-      "budget": "€ 3.500.000"
+      "budget": "€ 3.500.000",
+      "deadlineDate": "2027-01-20"
     },
     "candidates": [
       {
@@ -785,7 +804,12 @@
       "https://www.fondorepubblicadigitale.it/wp-content/uploads/2026/09/Guida-presentazione-progetti-Polaris.pdf",
       "https://www.fondorepubblicadigitale.it/wp-content/uploads/2026/09/Manuale-di-registrazione_Re@dy.pdf"
     ],
-    "fields": {},
+    "fields": {
+      "budget": "€ 25.000.000",
+      "advance": "25%",
+      "deadlineDate": "2027-01-21",
+      "closingTime": "13:00"
+    },
     "candidates": [
       {
         "field": "unclassified",
@@ -850,7 +874,8 @@
     "fields": {
       "grant": "90%",
       "co": "90%",
-      "budget": "€ 3.000.000"
+      "budget": "€ 3.000.000",
+      "deadlineDate": "2027-01-27"
     },
     "candidates": [
       {
@@ -893,7 +918,7 @@
         "page": null,
         "role": "allegato collegato",
         "documentMethod": "HTML",
-        "sha256": "fa5a93ef89bcf69e5718902db1480c869fc3dc5d4cba9bccfddb5af8b02bb647",
+        "sha256": "f20b8f2ab882e6ee9ce69f8153f07cf04ffc2b88b1c950ebb7dbec67eaa123d9",
         "member": null,
         "locator": null,
         "contentSha256": null
@@ -918,7 +943,11 @@
       "https://www.ottopermillevaldese.org/wp-content/uploads/2025/11/Istruzioni-e-moduli.zip",
       "https://www.ottopermillevaldese.org/wp-content/uploads/2026/12/Allegati-al-bando.zip"
     ],
-    "fields": {},
+    "fields": {
+      "openingDate": "2027-01-07",
+      "deadlineDate": "2027-01-29",
+      "closingTime": "11:59"
+    },
     "candidates": [
       {
         "field": "unclassified",
@@ -1022,51 +1051,69 @@
       "https://spettacolo.cultura.gov.it/bando-rilancio-dello-spettacolo-dal-vivo-in-fase-postpandemica-attivazione-della-modulistica-consuntivi-2022/",
       "https://spettacolo.cultura.gov.it/wp-content/uploads/2023/02/Verbale-Commissione-valutazione-avviso-pubblico-2120-12.12.2022.pdf",
       "https://spettacolo.cultura.gov.it/wp-content/uploads/2023/02/Punteggi-avviso-pubblico-2120-12.12.2022.pdf",
-      "https://spettacolo.cultura.gov.it/wp-content/uploads/2023/02/Delibera-disabilita-Rep.-51_signed.pdf"
+      "https://spettacolo.cultura.gov.it/wp-content/uploads/2023/02/Delibera-disabilita-Rep.-51_signed.pdf",
+      "https://spettacolo.cultura.gov.it/wp-content/uploads/2023/06/Atto-di-Avviso-di-Notifica-per-pubblici-proclami_Ministero-appellante-principale-1.pdf",
+      "https://spettacolo.cultura.gov.it/wp-content/uploads/2023/06/Avviso-notificazione-pubblici-proclami-su-istanza-di-TRIDENT.pdf",
+      "https://spettacolo.cultura.gov.it/wp-content/uploads/2023/06/Allegato-1_Appello_principale-1.pdf",
+      "https://spettacolo.cultura.gov.it/wp-content/uploads/2023/06/Allegato-2_Atto-appello-incidentale-TRIDENT_signed.pdf",
+      "https://spettacolo.cultura.gov.it/wp-content/uploads/2023/06/Allegato-3_-Istanza-notificazione-pp-e-integrazione-contraddit-TRIDENT.pdf",
+      "https://spettacolo.cultura.gov.it/wp-content/uploads/2023/06/Allegato-4_Controinteressati_soggetti-ammessi_all-1-a-DD-2021.09.20.pdf",
+      "https://spettacolo.cultura.gov.it/wp-content/uploads/2023/06/Allegato-5_Controinteressati_Elenco-integrativo-sogg-ammessi_all-1-a-DD-2021.11.02.pdf",
+      "https://spettacolo.cultura.gov.it/wp-content/uploads/2023/06/Allegato-6_Decreto-presidenziale.pdf",
+      "https://spettacolo.cultura.gov.it/wp-content/uploads/2022/03/Decreto-assegnazione-Dm-354_21_signed.pdf",
+      "https://spettacolo.cultura.gov.it/wp-content/uploads/2022/03/Allegato_1_DM-354_2021.pdf",
+      "https://spettacolo.cultura.gov.it/wp-content/uploads/2022/03/Allegato_2_DM-354_2021.pdf",
+      "https://spettacolo.cultura.gov.it/wp-content/uploads/2022/07/DDG-n.-753-2022-Decadenza-contributi-DM-363-2021.pdf",
+      "https://spettacolo.cultura.gov.it/wp-content/uploads/2022/09/Integrazione_D.M.-369_2021_EDITORIA_MUSICALE_D.D.G._ammessi-con-riserva__-signed-Rep.-1130.pdf",
+      "https://spettacolo.cultura.gov.it/wp-content/uploads/2022/04/DecretoAssegnazione381-2021_signed.pdf",
+      "https://spettacolo.cultura.gov.it/wp-content/uploads/2022/04/Allegato-1.pdf",
+      "https://spettacolo.cultura.gov.it/wp-content/uploads/2022/04/Allegato-2.pdf"
     ],
-    "fields": {},
+    "fields": {
+      "budget": "€ 8.515.759"
+    },
     "candidates": [
       {
         "field": "unclassified",
-        "value": "€ 70.000",
-        "quote": "egnazione dei contributi - a favore di progetti per la promozione e la valorizzazione della musica jazz, per non più di 70 mila euro ciascuno - previa acquisizione di un parere tecnico, espresso in punti, da parte della Commissione",
+        "value": "€ 25.000.000",
+        "quote": "previsto dal Decreto ministeriale n. 107/2021 era “parziale” (cfr. art. 1 comma 2 del d.m. 107/2021: “Una quota pari a euro 25 milioni per l’anno 2021 del fondo di cui all’articolo 183, comma 2, del decreto-legge 19 maggio 2020, n. 34",
         "kind": "money",
         "method": "importo prima del contesto",
-        "url": "https://spettacolo.cultura.gov.it/wp-content/uploads/2022/06/Delbera-Jazz-23.6.2022_-signed_Rep.-412-1.pdf",
+        "url": "https://spettacolo.cultura.gov.it/wp-content/uploads/2023/06/Atto-di-Avviso-di-Notifica-per-pubblici-proclami_Ministero-appellante-principale-1.pdf",
         "page": 2,
         "role": "allegato collegato",
         "documentMethod": "testo",
-        "sha256": "feb2e6d1452c6fa4eecd2d96a082988f9178649efb7ed726c1856bef3765cb93",
+        "sha256": "67fb1b5c20031740761808ae703fec913a4436e91942dfa4b461331b78f338af",
         "member": null,
         "locator": null,
         "contentSha256": null
       },
       {
         "field": "unclassified",
-        "value": "€ 36.972,04",
-        "quote": "ottoindicati organismi il contributo a fianco di ciascuno indicato: N. COMUNE SOGGETTO CONTRIBUTO 1 Ancona Spaziomusica € 36.972,04 2 Berchidda Associazione culturale Time in Jazz € 39.612,90 3 Bologna Associazione Bologna in Music",
+        "value": "€ 15.623.497",
+        "quote": "onibili, avendo dichiarato per il periodo 1/08 – 31/12 2020, rispetto al medesimo periodo del 2019, una perdita pari ad euro 15.623.497,00 e per il periodo 23/02 – 31/07/2020 una perdita pari ad euro 14.980.348,02. A fronte delle predette",
         "kind": "money",
         "method": "importo prima del contesto",
-        "url": "https://spettacolo.cultura.gov.it/wp-content/uploads/2022/06/Delbera-Jazz-23.6.2022_-signed_Rep.-412-1.pdf",
-        "page": 21,
+        "url": "https://spettacolo.cultura.gov.it/wp-content/uploads/2023/06/Atto-di-Avviso-di-Notifica-per-pubblici-proclami_Ministero-appellante-principale-1.pdf",
+        "page": 2,
         "role": "allegato collegato",
         "documentMethod": "testo",
-        "sha256": "feb2e6d1452c6fa4eecd2d96a082988f9178649efb7ed726c1856bef3765cb93",
+        "sha256": "67fb1b5c20031740761808ae703fec913a4436e91942dfa4b461331b78f338af",
         "member": null,
         "locator": null,
         "contentSha256": null
       },
       {
         "field": "unclassified",
-        "value": "€ 39.612,90",
-        "quote": "dicato: N. COMUNE SOGGETTO CONTRIBUTO 1 Ancona Spaziomusica € 36.972,04 2 Berchidda Associazione culturale Time in Jazz € 39.612,90 3 Bologna Associazione Bologna in Musica € 34.331,18 4 Cagliari Festival Internazionale Jazz in Sar",
+        "value": "€ 14.980.348,02",
+        "quote": "desimo periodo del 2019, una perdita pari ad euro 15.623.497,00 e per il periodo 23/02 – 31/07/2020 una perdita pari ad euro 14.980.348,02. A fronte delle predette quasi identiche perdite, senza la previsione di un tetto massimo di contri",
         "kind": "money",
         "method": "importo prima del contesto",
-        "url": "https://spettacolo.cultura.gov.it/wp-content/uploads/2022/06/Delbera-Jazz-23.6.2022_-signed_Rep.-412-1.pdf",
-        "page": 21,
+        "url": "https://spettacolo.cultura.gov.it/wp-content/uploads/2023/06/Atto-di-Avviso-di-Notifica-per-pubblici-proclami_Ministero-appellante-principale-1.pdf",
+        "page": 2,
         "role": "allegato collegato",
         "documentMethod": "testo",
-        "sha256": "feb2e6d1452c6fa4eecd2d96a082988f9178649efb7ed726c1856bef3765cb93",
+        "sha256": "67fb1b5c20031740761808ae703fec913a4436e91942dfa4b461331b78f338af",
         "member": null,
         "locator": null,
         "contentSha256": null
@@ -1088,12 +1135,60 @@
     "id": 23,
     "title": "KA1 mobilità personale nello sport",
     "funder": "Commissione europea Erasmus+",
-    "official": "",
+    "official": "https://erasmus-plus.ec.europa.eu/programme-guide/part-b/key-action-1/sports-staff",
     "url": "https://infobandi.csvnet.it/home/bandi-attivi/?sf_paged=3",
     "funding": "Importo non documentato nella scheda disponibile",
-    "documents": [],
+    "documents": [
+      "https://erasmus-plus.ec.europa.eu/programme-guide/part-b/key-action-1/sports-staff"
+    ],
     "fields": {},
-    "candidates": []
+    "candidates": [
+      {
+        "field": "unclassified",
+        "value": "€ 350",
+        "quote": "ibution to unit costs. Rule of allocation : based on the number of participants, excluding accompanying persons. Amount 350 EUR per participant Budget category: Travel Eligible costs and applicable rules Contribution to travel",
+        "kind": "money",
+        "method": "importo prima del contesto",
+        "url": "https://erasmus-plus.ec.europa.eu/programme-guide/part-b/key-action-1/sports-staff",
+        "page": null,
+        "role": "riferimento ufficiale riportato",
+        "documentMethod": "HTML",
+        "sha256": "9739383429fcdf16e48b0156d8beec5dff2387c159a6eb0fba21d92be78fb61d",
+        "member": null,
+        "locator": null,
+        "contentSha256": null
+      },
+      {
+        "field": "unclassified",
+        "value": "€ 56",
+        "quote": "stance calculator supported by the European Commission. Amount Travel distance Green travel Non-Green travel 10 – 99 km 56 EUR 28 EUR 100 – 499 km 285 EUR 211 EUR 500 – 1999 km 417 EUR 309 EUR 2000 – 2999 km 535 EUR 395 EUR 30",
+        "kind": "money",
+        "method": "importo prima del contesto",
+        "url": "https://erasmus-plus.ec.europa.eu/programme-guide/part-b/key-action-1/sports-staff",
+        "page": null,
+        "role": "riferimento ufficiale riportato",
+        "documentMethod": "HTML",
+        "sha256": "9739383429fcdf16e48b0156d8beec5dff2387c159a6eb0fba21d92be78fb61d",
+        "member": null,
+        "locator": null,
+        "contentSha256": null
+      },
+      {
+        "field": "unclassified",
+        "value": "€ 28",
+        "quote": "calculator supported by the European Commission. Amount Travel distance Green travel Non-Green travel 10 – 99 km 56 EUR 28 EUR 100 – 499 km 285 EUR 211 EUR 500 – 1999 km 417 EUR 309 EUR 2000 – 2999 km 535 EUR 395 EUR 3000 – 39",
+        "kind": "money",
+        "method": "importo prima del contesto",
+        "url": "https://erasmus-plus.ec.europa.eu/programme-guide/part-b/key-action-1/sports-staff",
+        "page": null,
+        "role": "riferimento ufficiale riportato",
+        "documentMethod": "HTML",
+        "sha256": "9739383429fcdf16e48b0156d8beec5dff2387c159a6eb0fba21d92be78fb61d",
+        "member": null,
+        "locator": null,
+        "contentSha256": null
+      }
+    ]
   },
   {
     "id": 24,
@@ -1161,26 +1256,60 @@
     "id": 25,
     "title": "KA1 mobilità istruzione e formazione professionale",
     "funder": "Commissione europea Erasmus+",
-    "official": "",
+    "official": "https://erasmus-plus.ec.europa.eu/programme-guide/part-b/key-action-1/vet-learners-and-staff",
     "url": "https://infobandi.csvnet.it/home/bandi-attivi/?sf_paged=3",
     "funding": "Importo non documentato nella scheda disponibile",
     "documents": [
       "https://infobandi.csvnet.it/ka1-mobilita-nel-settore-dellistruzione-e-formazione-professionale-5-2/",
-      "https://www.erasmusplus.it/news/programma/call-2027/"
+      "https://www.erasmusplus.it/news/programma/call-2027/",
+      "https://erasmus-plus.ec.europa.eu/programme-guide/part-b/key-action-1/vet-learners-and-staff",
+      "https://www.cedefop.europa.eu/files/osnabrueck_declaration_eu2020.pdf"
     ],
-    "fields": {},
+    "fields": {
+      "max": "€ 50.000"
+    },
     "candidates": [
       {
         "field": "unclassified",
-        "value": "€ 13",
-        "quote": "iattaforma “Find your Plus” 26/10/2026 Erasmus+ 2028-2034: il Parlamento europeo propone un budget da 47,39 miliardi di euro 13/10/2026 Insieme per Erasmus+. Lo Staff meeting delle Agenzie nazionali di tutta Europa, un’occasion",
+        "value": "40%",
+        "quote": "learning programme and learning outcomes. The total grant 2 for 'Courses and training' will be limited to a maximum of 40% of the awarded project grant. As an exception, for projects with total awarded grant up to 50 000 E",
+        "kind": "percent",
+        "method": "importo prima del contesto",
+        "url": "https://erasmus-plus.ec.europa.eu/programme-guide/part-b/key-action-1/vet-learners-and-staff",
+        "page": null,
+        "role": "riferimento ufficiale riportato",
+        "documentMethod": "HTML",
+        "sha256": "b42c9451b06ed44ac4fd2789c08f56e6a695ea4523f7b9aa5063d26e3d49e750",
+        "member": null,
+        "locator": null,
+        "contentSha256": null
+      },
+      {
+        "field": "max",
+        "value": "€ 50.000",
+        "quote": "limited to a maximum of 40% of the awarded project grant. As an exception, for projects with total awarded grant up to 50 000 EUR, this limit will be set at 20 000 EUR. A maximum of three persons from the same sending organisatio",
         "kind": "money",
         "method": "importo prima del contesto",
-        "url": "https://www.erasmusplus.it/news/programma/call-2027/",
+        "url": "https://erasmus-plus.ec.europa.eu/programme-guide/part-b/key-action-1/vet-learners-and-staff",
         "page": null,
-        "role": "allegato collegato",
+        "role": "riferimento ufficiale riportato",
         "documentMethod": "HTML",
-        "sha256": "5550d9ad76d1f6b89c2cdee54a0995e4b969d9538775bc30c8eb24ef8355dc56",
+        "sha256": "b42c9451b06ed44ac4fd2789c08f56e6a695ea4523f7b9aa5063d26e3d49e750",
+        "member": null,
+        "locator": null,
+        "contentSha256": null
+      },
+      {
+        "field": "unclassified",
+        "value": "€ 20.000",
+        "quote": "arded project grant. As an exception, for projects with total awarded grant up to 50 000 EUR, this limit will be set at 20 000 EUR. A maximum of three persons from the same sending organisation and a maximum of ten persons from th",
+        "kind": "money",
+        "method": "importo prima del contesto",
+        "url": "https://erasmus-plus.ec.europa.eu/programme-guide/part-b/key-action-1/vet-learners-and-staff",
+        "page": null,
+        "role": "riferimento ufficiale riportato",
+        "documentMethod": "HTML",
+        "sha256": "b42c9451b06ed44ac4fd2789c08f56e6a695ea4523f7b9aa5063d26e3d49e750",
         "member": null,
         "locator": null,
         "contentSha256": null
@@ -1191,37 +1320,118 @@
     "id": 26,
     "title": "KA1 mobilità educazione adulti",
     "funder": "Commissione europea Erasmus+",
-    "official": "",
+    "official": "https://erasmus-plus.ec.europa.eu/programme-guide/part-b/key-action-1/adult-learners-and-staff",
     "url": "https://infobandi.csvnet.it/home/bandi-attivi/?sf_paged=3",
     "funding": "Importo non documentato nella scheda disponibile",
-    "documents": [],
+    "documents": [
+      "https://erasmus-plus.ec.europa.eu/programme-guide/part-b/key-action-1/adult-learners-and-staff"
+    ],
     "fields": {},
-    "candidates": []
+    "candidates": [
+      {
+        "field": "costLimit",
+        "value": "80%",
+        "quote": "ded based on the co-financing principle. Accordingly, the unit costs defined in the table below are calculated to cover 80% of actual costs on average. Projects can include participants whose entire grant or a part of it is",
+        "kind": "percent",
+        "method": "importo prima del contesto",
+        "url": "https://erasmus-plus.ec.europa.eu/programme-guide/part-b/key-action-1/adult-learners-and-staff",
+        "page": null,
+        "role": "riferimento ufficiale riportato",
+        "documentMethod": "HTML",
+        "sha256": "a649c2f21732aba14d8fce5fde4a11742efb2c89fac1ab48d5b002400dedc8e0",
+        "member": null,
+        "locator": null,
+        "contentSha256": null
+      },
+      {
+        "field": "unclassified",
+        "value": "€ 100",
+        "quote": "not participants in learning mobility activities and are not counted for calculation of Organisational support. Amount 100 EUR Per participant in staff mobility for courses and training Per invited expert Per hosted teacher or",
+        "kind": "money",
+        "method": "importo prima del contesto",
+        "url": "https://erasmus-plus.ec.europa.eu/programme-guide/part-b/key-action-1/adult-learners-and-staff",
+        "page": null,
+        "role": "riferimento ufficiale riportato",
+        "documentMethod": "HTML",
+        "sha256": "a649c2f21732aba14d8fce5fde4a11742efb2c89fac1ab48d5b002400dedc8e0",
+        "member": null,
+        "locator": null,
+        "contentSha256": null
+      },
+      {
+        "field": "unclassified",
+        "value": "€ 125",
+        "quote": "er participant in staff mobility for courses and training Per invited expert Per hosted teacher or educator in training 125 EUR Per learner group mobility. 350 EUR; 200 EUR after one hundred participants in the same type of act",
+        "kind": "money",
+        "method": "importo prima del contesto",
+        "url": "https://erasmus-plus.ec.europa.eu/programme-guide/part-b/key-action-1/adult-learners-and-staff",
+        "page": null,
+        "role": "riferimento ufficiale riportato",
+        "documentMethod": "HTML",
+        "sha256": "a649c2f21732aba14d8fce5fde4a11742efb2c89fac1ab48d5b002400dedc8e0",
+        "member": null,
+        "locator": null,
+        "contentSha256": null
+      }
+    ]
   },
   {
     "id": 27,
     "title": "KA1 mobilità nel settore scuola",
     "funder": "Commissione europea Erasmus+",
-    "official": "",
+    "official": "https://erasmus-plus.ec.europa.eu/programme-guide/part-b/key-action-1/school-pupils-and-staff",
     "url": "https://infobandi.csvnet.it/home/bandi-attivi/?sf_paged=3",
     "funding": "Importo non documentato nella scheda disponibile",
     "documents": [
       "https://infobandi.csvnet.it/ka1-mobilita-nel-settore-della-scuola-2/",
-      "https://www.erasmusplus.it/news/programma/call-2027/"
+      "https://www.erasmusplus.it/news/programma/call-2027/",
+      "https://erasmus-plus.ec.europa.eu/programme-guide/part-b/key-action-1/school-pupils-and-staff"
     ],
-    "fields": {},
+    "fields": {
+      "max": "€ 50.000"
+    },
     "candidates": [
       {
         "field": "unclassified",
-        "value": "€ 13",
-        "quote": "iattaforma “Find your Plus” 26/10/2026 Erasmus+ 2028-2034: il Parlamento europeo propone un budget da 47,39 miliardi di euro 13/10/2026 Insieme per Erasmus+. Lo Staff meeting delle Agenzie nazionali di tutta Europa, un’occasion",
+        "value": "40%",
+        "quote": "hes or mass conferences are not supported. The total grant 1 for ‘Courses and training’ will be limited to a maximum of 40% of the awarded project grant. As an exception, for projects with total awarded grant up to 50 000 E",
+        "kind": "percent",
+        "method": "importo prima del contesto",
+        "url": "https://erasmus-plus.ec.europa.eu/programme-guide/part-b/key-action-1/school-pupils-and-staff",
+        "page": null,
+        "role": "riferimento ufficiale riportato",
+        "documentMethod": "HTML",
+        "sha256": "8345a700307b4dc86b9734f4767eef4f8b5f492ce5100ffc272cd9db36f15006",
+        "member": null,
+        "locator": null,
+        "contentSha256": null
+      },
+      {
+        "field": "max",
+        "value": "€ 50.000",
+        "quote": "limited to a maximum of 40% of the awarded project grant. As an exception, for projects with total awarded grant up to 50 000 EUR, this limit will be set at 20 000 EUR. A maximum of three persons from the same sending organisatio",
         "kind": "money",
         "method": "importo prima del contesto",
-        "url": "https://www.erasmusplus.it/news/programma/call-2027/",
+        "url": "https://erasmus-plus.ec.europa.eu/programme-guide/part-b/key-action-1/school-pupils-and-staff",
         "page": null,
-        "role": "allegato collegato",
+        "role": "riferimento ufficiale riportato",
         "documentMethod": "HTML",
-        "sha256": "5550d9ad76d1f6b89c2cdee54a0995e4b969d9538775bc30c8eb24ef8355dc56",
+        "sha256": "8345a700307b4dc86b9734f4767eef4f8b5f492ce5100ffc272cd9db36f15006",
+        "member": null,
+        "locator": null,
+        "contentSha256": null
+      },
+      {
+        "field": "unclassified",
+        "value": "€ 20.000",
+        "quote": "arded project grant. As an exception, for projects with total awarded grant up to 50 000 EUR, this limit will be set at 20 000 EUR. A maximum of three persons from the same sending organisation and a maximum of ten persons from th",
+        "kind": "money",
+        "method": "importo prima del contesto",
+        "url": "https://erasmus-plus.ec.europa.eu/programme-guide/part-b/key-action-1/school-pupils-and-staff",
+        "page": null,
+        "role": "riferimento ufficiale riportato",
+        "documentMethod": "HTML",
+        "sha256": "8345a700307b4dc86b9734f4767eef4f8b5f492ce5100ffc272cd9db36f15006",
         "member": null,
         "locator": null,
         "contentSha256": null
@@ -1351,50 +1561,53 @@
     "fields": {
       "min": "€ 1.968.272,70",
       "budget": "€ 0",
-      "procedure": "A graduatoria"
+      "duration": "2–12 mesi",
+      "procedure": "A graduatoria",
+      "deadlineDate": "2022-02-23",
+      "balance": "20%"
     },
     "candidates": [
       {
         "field": "unclassified",
-        "value": "€ 23",
-        "quote": "In caso di viaggio Costi ammissibili Importo Norma di assegnazione finanziamento ecologico Per distanze tra 0 e 99 km: 23 EUR per partecipante. Per distanze tra 100 e 499 km: 180 EUR per 210 EUR partecipante. Per distanze tra",
+        "value": "€ 145.400.000",
+        "quote": "ta dei progetti La dotazione di bilancio complessiva stanziata per il presente invito a presentare proposte è stimata a 145 400 000 EUR. Il bilancio totale destinato all’invito a presentare proposte e la sua ripartizione sono precisati",
         "kind": "money",
         "method": "importo prima del contesto",
-        "url": "https://agenziagioventu.gov.it/wp-content/uploads/2021/11/european_solidarity_corps_guide_2022_it.pdf",
-        "page": 26,
+        "url": "https://agenziagioventu.gov.it/wp-content/uploads/2026/11/OJ_C_202606150_IT_TXT.pdf",
+        "page": 2,
         "role": "allegato collegato",
         "documentMethod": "testo",
-        "sha256": "bfe75700b84e9d607bff3b17c861599585a8219f955c68f2f1cb3815d2c82175",
+        "sha256": "5c5e786547f06168f102ff78470aa843a56b0977b5a387e973a1b0cb63c8921e",
         "member": null,
         "locator": null,
         "contentSha256": null
       },
       {
         "field": "unclassified",
-        "value": "€ 180",
-        "quote": "ssegnazione finanziamento ecologico Per distanze tra 0 e 99 km: 23 EUR per partecipante. Per distanze tra 100 e 499 km: 180 EUR per 210 EUR partecipante. Per distanze tra 500 e 1 999 km: 275 EUR per 320 EUR In base alle distanz",
+        "value": "€ 129.595.000",
+        "quote": "ta dei progetti La dotazione di bilancio complessiva stanziata per il presente invito a presentare proposte è stimata a 129 595 000 EUR. Il bilancio totale destinato all'invito a presentare proposte e la sua ripartizione sono precisati",
         "kind": "money",
         "method": "importo prima del contesto",
-        "url": "https://agenziagioventu.gov.it/wp-content/uploads/2021/11/european_solidarity_corps_guide_2022_it.pdf",
-        "page": 26,
+        "url": "https://agenziagioventu.gov.it/wp-content/uploads/2026/03/Invito-a-presentare-proposte-Corpo-Europeo-di-Solidarieta-2026.pdf",
+        "page": 2,
         "role": "allegato collegato",
         "documentMethod": "testo",
-        "sha256": "bfe75700b84e9d607bff3b17c861599585a8219f955c68f2f1cb3815d2c82175",
+        "sha256": "58c174ff643125d4de0817949c1678c022b1a28804215eefba315d3a7d8d145f",
         "member": null,
         "locator": null,
         "contentSha256": null
       },
       {
         "field": "unclassified",
-        "value": "€ 210",
-        "quote": "finanziamento ecologico Per distanze tra 0 e 99 km: 23 EUR per partecipante. Per distanze tra 100 e 499 km: 180 EUR per 210 EUR partecipante. Per distanze tra 500 e 1 999 km: 275 EUR per 320 EUR In base alle distanze di viaggio",
+        "value": "€ 145.000.000",
+        "quote": "ta dei progetti La dotazione di bilancio complessiva stanziata per il presente invito a presentare proposte è stimata a 145 000 000 EUR. La dotazione di bilancio complessiva stanziata per l'invito a presentare proposte nonché la sua ri",
         "kind": "money",
         "method": "importo prima del contesto",
-        "url": "https://agenziagioventu.gov.it/wp-content/uploads/2021/11/european_solidarity_corps_guide_2022_it.pdf",
-        "page": 26,
+        "url": "https://agenziagioventu.gov.it/wp-content/uploads/2023/12/OJ_C_202301263_IT_TXT.pdf",
+        "page": 1,
         "role": "allegato collegato",
         "documentMethod": "testo",
-        "sha256": "bfe75700b84e9d607bff3b17c861599585a8219f955c68f2f1cb3815d2c82175",
+        "sha256": "e3f366fd387fe77973dd544803f3c9dfe96cb0308c00420ecab27a73cae6f9c1",
         "member": null,
         "locator": null,
         "contentSha256": null
@@ -1426,7 +1639,9 @@
       "https://www.fondazioneconilsud.it/bandi/bando-volontariato-2026/",
       "https://www.fondazioneconilsud.it/bandi/bando-volontariato-2024/"
     ],
-    "fields": {},
+    "fields": {
+      "budget": "€ 4.000.000"
+    },
     "candidates": [
       {
         "field": "unclassified",
@@ -1438,7 +1653,7 @@
         "page": null,
         "role": "allegato collegato",
         "documentMethod": "HTML",
-        "sha256": "e3e2bcd3e66ae1522b4294682412083e696ce75d47f905c0de32bc1e0776bce0",
+        "sha256": "0d0bfdf67cddd1500ce20dc719fddf58377d725695858bffcc962dd2203a4507",
         "member": null,
         "locator": null,
         "contentSha256": null
@@ -1490,48 +1705,48 @@
     "candidates": [
       {
         "field": "unclassified",
-        "value": "€ 651.540",
-        "quote": ". ANNO 2024 Finanziamento: ig Caritas 138 MICROPROGETTI € 651.540 4S Italiana organismo pastorale della CEL 109 in Africa | 11 in America Latina 14 in Asia | 2 in",
+        "value": "€ 4.945",
+        "quote": "o di favorire la coesione sociale, l'inclusione e il benessere dei bambini ■ Causale: “MP 126/26 REP. CENTRAFRICANA ” | 4.945 euro TANZANIA | DIOCESI DI DAR ES SALAAM Formazione e supporto per l’autonomia delle donne rurali IIl mi",
         "kind": "money",
         "method": "importo prima del contesto",
-        "url": "https://www.caritas.it/wp-content/uploads/sites/2/2024/12/Microprogetti_2024.jpg",
-        "page": null,
+        "url": "https://www.caritas.it/wp-content/uploads/sites/2/2026/10/Lista-Micro_ottobre_Caritas_Italiana.pdf",
+        "page": 1,
         "role": "allegato collegato",
-        "documentMethod": "OCR immagine",
-        "sha256": "51cfa7b4cd39cdf8f30a7002e5c96712a6149449879e62a08a85b4b7c4e21108",
+        "documentMethod": "testo",
+        "sha256": "ce5e9d7b8cf85ecd6cf6085ecab94a02299673c9d5e55a9eaddb898659021bca",
         "member": null,
         "locator": null,
-        "contentSha256": "51cfa7b4cd39cdf8f30a7002e5c96712a6149449879e62a08a85b4b7c4e21108"
+        "contentSha256": null
       },
       {
         "field": "unclassified",
-        "value": "€ 10.000",
-        "quote": "smo pastorale della CEL 109 in Africa | 11 in America Latina 14 in Asia | 2 in Europa | 2 in Medio Oriente SERBIA 2MP-€ 10.000 LIBANO 2 MP -€ 9.900 SENEGAL CUBA 4 MP -€ 19.300 1 MP -€ 4.800 GUINEA BISSAU 1 MP-€ 5.000 GUIN",
+        "value": "€ 3.700",
+        "quote": "elle perdite post-raccolta e l'avvio di processi di trasformazione a valore aggiunto. ■ Causale: “MP 122/26 TANZANIA” | 3.700 euro | | | | | COMUNICAZIONI MMMIIICCCRRROOOPPPRRROOOGGGEEETTTTTTIII DDDIII SSSVVVIIILLLUUUPPPPPPO",
         "kind": "money",
         "method": "importo prima del contesto",
-        "url": "https://www.caritas.it/wp-content/uploads/sites/2/2024/12/Microprogetti_2024.jpg",
-        "page": null,
+        "url": "https://www.caritas.it/wp-content/uploads/sites/2/2026/10/Lista-Micro_ottobre_Caritas_Italiana.pdf",
+        "page": 1,
         "role": "allegato collegato",
-        "documentMethod": "OCR immagine",
-        "sha256": "51cfa7b4cd39cdf8f30a7002e5c96712a6149449879e62a08a85b4b7c4e21108",
+        "documentMethod": "testo",
+        "sha256": "ce5e9d7b8cf85ecd6cf6085ecab94a02299673c9d5e55a9eaddb898659021bca",
         "member": null,
         "locator": null,
-        "contentSha256": "51cfa7b4cd39cdf8f30a7002e5c96712a6149449879e62a08a85b4b7c4e21108"
+        "contentSha256": null
       },
       {
         "field": "unclassified",
-        "value": "€ 9.900",
-        "quote": "109 in Africa | 11 in America Latina 14 in Asia | 2 in Europa | 2 in Medio Oriente SERBIA 2MP-€ 10.000 LIBANO 2 MP -€ 9.900 SENEGAL CUBA 4 MP -€ 19.300 1 MP -€ 4.800 GUINEA BISSAU 1 MP-€ 5.000 GUINEA CONAKRY \\) 3MP-€14.",
+        "value": "€ 3.700",
+        "quote": "ite post-raccolta e l'avvio di processi di | | | trasformazione a valore aggiunto. ■ Causale: “MP 122/26 TANZANIA” | 3.700 euro | |",
         "kind": "money",
         "method": "importo prima del contesto",
-        "url": "https://www.caritas.it/wp-content/uploads/sites/2/2024/12/Microprogetti_2024.jpg",
-        "page": null,
+        "url": "https://www.caritas.it/wp-content/uploads/sites/2/2026/10/Lista-Micro_ottobre_Caritas_Italiana.pdf",
+        "page": 1,
         "role": "allegato collegato",
-        "documentMethod": "OCR immagine",
-        "sha256": "51cfa7b4cd39cdf8f30a7002e5c96712a6149449879e62a08a85b4b7c4e21108",
+        "documentMethod": "testo",
+        "sha256": "ce5e9d7b8cf85ecd6cf6085ecab94a02299673c9d5e55a9eaddb898659021bca",
         "member": null,
         "locator": null,
-        "contentSha256": "51cfa7b4cd39cdf8f30a7002e5c96712a6149449879e62a08a85b4b7c4e21108"
+        "contentSha256": null
       }
     ]
   },
@@ -1560,7 +1775,8 @@
         "sha256": "e5e09418bf00e3b94b8a5baedd07bd7d5bbd3a5a0d982f186c3638285d5fea6e",
         "member": null,
         "locator": null,
-        "contentSha256": null
+        "contentSha256": null,
+        "carriedForward": true
       },
       {
         "field": "unclassified",
@@ -1575,7 +1791,8 @@
         "sha256": "e5e09418bf00e3b94b8a5baedd07bd7d5bbd3a5a0d982f186c3638285d5fea6e",
         "member": null,
         "locator": null,
-        "contentSha256": null
+        "contentSha256": null,
+        "carriedForward": true
       },
       {
         "field": "unclassified",
@@ -1590,7 +1807,8 @@
         "sha256": "e5e09418bf00e3b94b8a5baedd07bd7d5bbd3a5a0d982f186c3638285d5fea6e",
         "member": null,
         "locator": null,
-        "contentSha256": null
+        "contentSha256": null,
+        "carriedForward": true
       }
     ]
   },
@@ -1621,7 +1839,8 @@
         "sha256": "ac7d87195d28d474d96ff3700cef9513555ca538623b39146d7870223f9ef234",
         "member": null,
         "locator": null,
-        "contentSha256": null
+        "contentSha256": null,
+        "carriedForward": true
       },
       {
         "field": "unclassified",
@@ -1636,7 +1855,8 @@
         "sha256": "90460144567a3cfa8ca44e6ac11cf1df8c0cc4612e92d21a587240c7ee193651",
         "member": null,
         "locator": null,
-        "contentSha256": null
+        "contentSha256": null,
+        "carriedForward": true
       },
       {
         "field": "unclassified",
@@ -1651,7 +1871,8 @@
         "sha256": "90460144567a3cfa8ca44e6ac11cf1df8c0cc4612e92d21a587240c7ee193651",
         "member": null,
         "locator": null,
-        "contentSha256": null
+        "contentSha256": null,
+        "carriedForward": true
       }
     ]
   },
@@ -1703,11 +1924,10 @@
         "page": null,
         "role": "riferimento candidato da ricerca titolo",
         "documentMethod": "HTML",
-        "sha256": "ebac0747878524f800077b39501e4a42eb3bf19df1aeb5b432dba343da4ef405",
+        "sha256": "8359d41d784b467c0f41faac554774f078665627a48e474b956fcd72083aa4d6",
         "member": null,
         "locator": null,
-        "contentSha256": null,
-        "carriedForward": true
+        "contentSha256": null
       }
     ]
   },
@@ -1723,7 +1943,8 @@
     ],
     "fields": {
       "max": "€ 60.000",
-      "min": "€ 30.000"
+      "min": "€ 30.000",
+      "duration": "6–24 mesi"
     },
     "candidates": [
       {
@@ -1736,7 +1957,7 @@
         "page": null,
         "role": "riferimento ufficiale riportato",
         "documentMethod": "HTML",
-        "sha256": "e66a98a8fc8cbf0f96d1225e093b9e90a7e20fa14dc40d063318b0dd54072d4c",
+        "sha256": "190be1a628860707f53834fff7159bf2e8d3093fdb882d1ed2ccb4f9f1106de4",
         "member": null,
         "locator": null,
         "contentSha256": null
@@ -1751,7 +1972,7 @@
         "page": null,
         "role": "riferimento ufficiale riportato",
         "documentMethod": "HTML",
-        "sha256": "e66a98a8fc8cbf0f96d1225e093b9e90a7e20fa14dc40d063318b0dd54072d4c",
+        "sha256": "190be1a628860707f53834fff7159bf2e8d3093fdb882d1ed2ccb4f9f1106de4",
         "member": null,
         "locator": null,
         "contentSha256": null
@@ -1766,7 +1987,7 @@
         "page": null,
         "role": "riferimento ufficiale riportato",
         "documentMethod": "HTML",
-        "sha256": "e66a98a8fc8cbf0f96d1225e093b9e90a7e20fa14dc40d063318b0dd54072d4c",
+        "sha256": "190be1a628860707f53834fff7159bf2e8d3093fdb882d1ed2ccb4f9f1106de4",
         "member": null,
         "locator": null,
         "contentSha256": null
@@ -1786,6 +2007,7 @@
     "fields": {
       "max": "€ 400.000",
       "min": "€ 120.000",
+      "duration": "12–36 mesi",
       "constitutionAge": "2 anni per il coordinatore"
     },
     "candidates": [
@@ -1799,7 +2021,7 @@
         "page": null,
         "role": "riferimento ufficiale riportato",
         "documentMethod": "HTML",
-        "sha256": "35280471e71da9d68725154526bc3257a7ab88dc13432ccfe3eb072d460b6342",
+        "sha256": "592392641a8c67b8fb1a0cbd0ce5ff824da68eca22eca51a0acd1ea45032fc71",
         "member": null,
         "locator": null,
         "contentSha256": null
@@ -1814,7 +2036,7 @@
         "page": null,
         "role": "riferimento ufficiale riportato",
         "documentMethod": "HTML",
-        "sha256": "35280471e71da9d68725154526bc3257a7ab88dc13432ccfe3eb072d460b6342",
+        "sha256": "592392641a8c67b8fb1a0cbd0ce5ff824da68eca22eca51a0acd1ea45032fc71",
         "member": null,
         "locator": null,
         "contentSha256": null
@@ -1829,7 +2051,7 @@
         "page": null,
         "role": "riferimento ufficiale riportato",
         "documentMethod": "HTML",
-        "sha256": "35280471e71da9d68725154526bc3257a7ab88dc13432ccfe3eb072d460b6342",
+        "sha256": "592392641a8c67b8fb1a0cbd0ce5ff824da68eca22eca51a0acd1ea45032fc71",
         "member": null,
         "locator": null,
         "contentSha256": null
@@ -1874,6 +2096,7 @@
       "https://agenziagioventu.gov.it/wp-content/uploads/2020/06/Info-kit-European-Solidarity-Corps.pdf",
       "https://agenziagioventu.gov.it/wp-content/uploads/2020/09/template-volunteering-agreement-2019.pdf",
       "https://agenziagioventu.gov.it/wp-content/uploads/2021/10/modulo-dati-per-VISA-Volunteering-ESC.xlsx",
+      "https://youth.europa.eu/sites/default/files/inline-files/Call-2026-Quality-label-decentralised-ESC50-QLA_watermark.pdf",
       "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3AC%2F2026%2F06150&qid=1795079458597",
       "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3AC%2F2025%2F06214&qid=1763111296591",
       "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=OJ%3AC_202407189&qid=1732867833846",
@@ -1885,6 +2108,8 @@
       "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3AC2018%2F281%2F07&qid=1732115905650",
       "https://youth.europa.eu/sites/default/files/inline-files/european_solidarity_corps_guide_2027_EN.pdf",
       "https://youth.europa.eu/sites/default/files/inline-files/european_solidarity_corps_guide_2026_EN.pdf",
+      "https://youth.europa.eu/sites/default/files/inline-files/european_solidarity_corps_guide_2024_en_v2.pdf",
+      "https://youth.europa.eu/sites/default/files/inline-files/european_solidarity_corps_guide_2024_corrigendum.pdf",
       "https://youth.europa.eu/sites/default/files/inline-files/European_solidarity_corps_guide_2024_en.pdf",
       "https://youth.europa.eu/sites/default/files/inline-files/european_solidarity_corps_guide_2023_en.pdf",
       "https://youth.europa.eu/sites/default/files/european_solidarity_corps_guide_2022_en_v2.pdf",
@@ -1900,50 +2125,52 @@
     "fields": {
       "min": "€ 1.968.272,70",
       "budget": "€ 0",
-      "procedure": "A graduatoria"
+      "duration": "2–12 mesi",
+      "procedure": "A graduatoria",
+      "balance": "20%"
     },
     "candidates": [
       {
         "field": "unclassified",
-        "value": "€ 1.009.000.000.000",
-        "quote": "– What is the budget WHAT IS THE BUDGET? The European Solidarity Corps has an overall indicative financial envelope of EUR 1.009 billion of the EU Budget for the period 2021-2027. The annual budget is adopted by the Budgetary Authority.",
-        "kind": "money",
+        "value": "25%",
+        "quote": "associati al programma28 può essere limitato, in quanto i beneficiari delle sovvenzioni possono utilizzare solo fino al 25 % della sovvenzione del progetto per coinvolgere partecipanti di tali paesi29. Le attività nei paesi",
+        "kind": "percent",
         "method": "importo prima del contesto",
-        "url": "https://agenziagioventu.gov.it/wp-content/uploads/2022/02/european_solidarity_corps_guide_2022_en_v2.pdf",
-        "page": 13,
+        "url": "https://agenziagioventu.gov.it/wp-content/uploads/2026/11/european_solidarity_corps_guide_2027_IT_0.pdf",
+        "page": 16,
         "role": "allegato collegato",
         "documentMethod": "testo",
-        "sha256": "083fd18f68b771c806aa6cbe80ab765342d80f714667e536b7fa98f523cbce3d",
+        "sha256": "70a8a20b366abdb7a4621b00b65bd38b65c6d72309843626441ed81403b6c8a2",
         "member": null,
         "locator": null,
         "contentSha256": null
       },
       {
         "field": "unclassified",
-        "value": "€ 1.009.000.000.000",
-        "quote": "ons/reference-documents-resources_en). 13 The European Solidarity Corps has an overall indicative financial envelope of EUR 1.009 billion of the EU Budget for the period 2021-2027. The annual budget is adopted by the Budgetary Authority.",
-        "kind": "money",
+        "value": "25%",
+        "quote": "tari che sono cittadini ucraini (che soggiornano legalmente nell'UE o in Ucraina) sono esentati da tale limitazione del 25 %. Ai fini dell'applicazione della limitazione, essi sono considerati partecipanti provenienti da uno",
+        "kind": "percent",
         "method": "importo prima del contesto",
-        "url": "https://agenziagioventu.gov.it/wp-content/uploads/2022/02/european_solidarity_corps_guide_2022_en_v2.pdf",
-        "page": 13,
+        "url": "https://agenziagioventu.gov.it/wp-content/uploads/2026/11/european_solidarity_corps_guide_2027_IT_0.pdf",
+        "page": 16,
         "role": "allegato collegato",
         "documentMethod": "testo",
-        "sha256": "083fd18f68b771c806aa6cbe80ab765342d80f714667e536b7fa98f523cbce3d",
+        "sha256": "70a8a20b366abdb7a4621b00b65bd38b65c6d72309843626441ed81403b6c8a2",
         "member": null,
         "locator": null,
         "contentSha256": null
       },
       {
         "field": "unclassified",
-        "value": "€ 23",
-        "quote": "g In case of “green” Eligible costs Amount Rule of allocation mechanism travel For travel distances between 0 and 99KM: EUR 23 per participant For travel distances between 100 and 499 KM: EUR 180 210 EUR per participant For tr",
-        "kind": "money",
+        "value": "25%",
+        "quote": "tezione temporanea sarà prorogata oltre tale data). 29 Nel caso di progetti con quattro volontari o meno, il limite del 25 % può essere superato per consentire la partecipazione di un volontario di un paese terzo non associa",
+        "kind": "percent",
         "method": "importo prima del contesto",
-        "url": "https://agenziagioventu.gov.it/wp-content/uploads/2022/02/european_solidarity_corps_guide_2022_en_v2.pdf",
-        "page": 26,
+        "url": "https://agenziagioventu.gov.it/wp-content/uploads/2026/11/european_solidarity_corps_guide_2027_IT_0.pdf",
+        "page": 16,
         "role": "allegato collegato",
         "documentMethod": "testo",
-        "sha256": "083fd18f68b771c806aa6cbe80ab765342d80f714667e536b7fa98f523cbce3d",
+        "sha256": "70a8a20b366abdb7a4621b00b65bd38b65c6d72309843626441ed81403b6c8a2",
         "member": null,
         "locator": null,
         "contentSha256": null
@@ -2016,86 +2243,10 @@
     "fields": {
       "min": "€ 1.968.272,70",
       "budget": "€ 0",
-      "procedure": "A graduatoria"
+      "duration": "2–12 mesi",
+      "procedure": "A graduatoria",
+      "balance": "20%"
     },
-    "candidates": [
-      {
-        "field": "unclassified",
-        "value": "80%",
-        "quote": "able Not Applicable submission deadline 3 months from the 3 9 months from the Within 60 calendar days from the Prefin.: 80 % Volunteering grant request 1 Yes submission deadline submission deadline receipt of the final repor",
-        "kind": "percent",
-        "method": "importo prima del contesto",
-        "url": "https://agenziagioventu.gov.it/wp-content/uploads/2022/02/european_solidarity_corps_guide_2022_corrigendum.pdf",
-        "page": 4,
-        "role": "allegato collegato",
-        "documentMethod": "testo",
-        "sha256": "b6883d6180836964b4a01eb49ceed2fae6cce02661d8ddf70326c2f8a72bfdd2",
-        "member": null,
-        "locator": null,
-        "contentSha256": null
-      },
-      {
-        "field": "unclassified",
-        "value": "20%",
-        "quote": "0 % Volunteering grant request 1 Yes submission deadline submission deadline receipt of the final report by NA Balance: 20 % Volunteering Teams in High 6 months from the 9 months from the Within 60 calendar days from the Dep",
-        "kind": "percent",
-        "method": "importo prima del contesto",
-        "url": "https://agenziagioventu.gov.it/wp-content/uploads/2022/02/european_solidarity_corps_guide_2022_corrigendum.pdf",
-        "page": 4,
-        "role": "allegato collegato",
-        "documentMethod": "testo",
-        "sha256": "b6883d6180836964b4a01eb49ceed2fae6cce02661d8ddf70326c2f8a72bfdd2",
-        "member": null,
-        "locator": null,
-        "contentSha256": null
-      },
-      {
-        "field": "unclassified",
-        "value": "80%",
-        "quote": "Volunteering Teams in High 6 months from the 9 months from the Within 60 calendar days from the Depends on the Prefin.: 80 % 1 Priority Areas submission deadline submission deadline receipt of the final report by EACEA lengt",
-        "kind": "percent",
-        "method": "importo prima del contesto",
-        "url": "https://agenziagioventu.gov.it/wp-content/uploads/2022/02/european_solidarity_corps_guide_2022_corrigendum.pdf",
-        "page": 4,
-        "role": "allegato collegato",
-        "documentMethod": "testo",
-        "sha256": "b6883d6180836964b4a01eb49ceed2fae6cce02661d8ddf70326c2f8a72bfdd2",
-        "member": null,
-        "locator": null,
-        "contentSha256": null
-      }
-    ]
-  },
-  {
-    "id": 45,
-    "title": "Corpo europeo di solidarietà – squadre in aree prioritarie",
-    "funder": "Corpo europeo di solidarietà",
-    "official": "https://youth.europa.eu/solidarity/organisations/calls-for-proposals_en/",
-    "url": "https://youth.europa.eu/solidarity/organisations/calls-for-proposals_en/",
-    "funding": "Importo non documentato nella scheda disponibile",
-    "documents": [
-      "https://youth.europa.eu/solidarity/organisations/calls-for-proposals_en/",
-      "https://youth.europa.eu/sites/default/files/inline-files/Call-2026-Quality-label-decentralised-ESC50-QLA_watermark.pdf",
-      "https://youth.europa.eu/sites/default/files/inline-files/ESC51-VTJ-5B8C2150_watermark.pdf",
-      "https://youth.europa.eu/sites/default/files/inline-files/ESC30-SOL-236FC38A_watermark.pdf",
-      "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3AC%2F2026%2F06150&qid=1795079458597",
-      "https://youth.europa.eu/sites/default/files/inline-files/european_solidarity_corps_guide_2027_EN.pdf",
-      "https://youth.europa.eu/sites/default/files/inline-files/european_solidarity_corps_guide_2026_EN.pdf",
-      "https://youth.europa.eu/sites/default/files/inline-files/European_solidarity_corps_guide_2025.pdf",
-      "https://youth.europa.eu/sites/default/files/inline-files/european_solidarity_corps_guide_2024_en_v2.pdf",
-      "https://youth.europa.eu/sites/default/files/inline-files/european_solidarity_corps_guide_2024_corrigendum.pdf",
-      "https://youth.europa.eu/sites/default/files/inline-files/European_solidarity_corps_guide_2024_en.pdf",
-      "https://youth.europa.eu/sites/default/files/inline-files/european_solidarity_corps_guide_2023_en.pdf",
-      "https://youth.europa.eu/sites/default/files/european_solidarity_corps_guide_2022_en_v2.pdf",
-      "https://youth.europa.eu/sites/default/files/european_solidarity_corps_guide_2021_v2.pdf",
-      "https://youth.europa.eu/sites/default/files/european_solidarity_corps_guide_2021_corrigendum.pdf",
-      "https://youth.europa.eu/sites/default/files/european_solidarity_corps_guide_2021.pdf",
-      "https://youth.europa.eu/sites/default/files/european-solidarity-corps-guide_2020_en.pdf",
-      "https://youth.europa.eu/sites/default/files/european-solidarity-corps-guide-2019_en.pdf",
-      "https://youth.europa.eu/sites/default/files/european-solidarity-corps-guide-2018_en.pdf",
-      "https://youth.europa.eu/sites/default/files/inline-files/ESC-Declaration-of-Honour-for-Lead-Applicant-%28Coordinator%29.pdf"
-    ],
-    "fields": {},
     "candidates": [
       {
         "field": "unclassified",
@@ -2145,6 +2296,84 @@
     ]
   },
   {
+    "id": 45,
+    "title": "Corpo europeo di solidarietà – squadre in aree prioritarie",
+    "funder": "Corpo europeo di solidarietà",
+    "official": "https://youth.europa.eu/solidarity/organisations/calls-for-proposals_en/",
+    "url": "https://youth.europa.eu/solidarity/organisations/calls-for-proposals_en/",
+    "funding": "Importo non documentato nella scheda disponibile",
+    "documents": [
+      "https://youth.europa.eu/solidarity/organisations/calls-for-proposals_en/",
+      "https://youth.europa.eu/sites/default/files/inline-files/Call-2026-Quality-label-decentralised-ESC50-QLA_watermark.pdf",
+      "https://youth.europa.eu/sites/default/files/inline-files/ESC51-VTJ-5B8C2150_watermark.pdf",
+      "https://youth.europa.eu/sites/default/files/inline-files/ESC30-SOL-236FC38A_watermark.pdf",
+      "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3AC%2F2026%2F06150&qid=1795079458597",
+      "https://youth.europa.eu/sites/default/files/inline-files/european_solidarity_corps_guide_2027_EN.pdf",
+      "https://youth.europa.eu/sites/default/files/inline-files/european_solidarity_corps_guide_2026_EN.pdf",
+      "https://youth.europa.eu/sites/default/files/inline-files/European_solidarity_corps_guide_2025.pdf",
+      "https://youth.europa.eu/sites/default/files/inline-files/european_solidarity_corps_guide_2024_en_v2.pdf",
+      "https://youth.europa.eu/sites/default/files/inline-files/european_solidarity_corps_guide_2024_corrigendum.pdf",
+      "https://youth.europa.eu/sites/default/files/inline-files/European_solidarity_corps_guide_2024_en.pdf",
+      "https://youth.europa.eu/sites/default/files/inline-files/european_solidarity_corps_guide_2023_en.pdf",
+      "https://youth.europa.eu/sites/default/files/european_solidarity_corps_guide_2022_en_v2.pdf",
+      "https://youth.europa.eu/sites/default/files/european_solidarity_corps_guide_2021_v2.pdf",
+      "https://youth.europa.eu/sites/default/files/european_solidarity_corps_guide_2021_corrigendum.pdf",
+      "https://youth.europa.eu/sites/default/files/european_solidarity_corps_guide_2021.pdf",
+      "https://youth.europa.eu/sites/default/files/european-solidarity-corps-guide_2020_en.pdf",
+      "https://youth.europa.eu/sites/default/files/european-solidarity-corps-guide-2019_en.pdf",
+      "https://youth.europa.eu/sites/default/files/european-solidarity-corps-guide-2018_en.pdf",
+      "https://youth.europa.eu/sites/default/files/inline-files/ESC-Declaration-of-Honour-for-Lead-Applicant-%28Coordinator%29.pdf"
+    ],
+    "fields": {},
+    "candidates": [
+      {
+        "field": "unclassified",
+        "value": "25%",
+        "quote": "ipants from third countries not associated to the Programme28 may be limited, as grant beneficiaries may use only up to 25% of the project grant to involve participants from such countries.29 Activities in third countries n",
+        "kind": "percent",
+        "method": "importo prima del contesto",
+        "url": "https://youth.europa.eu/sites/default/files/inline-files/european_solidarity_corps_guide_2027_EN.pdf",
+        "page": 15,
+        "role": "allegato collegato",
+        "documentMethod": "testo",
+        "sha256": "e4d0c2e0e40b25ab55f9e7f84d56c5434b01a1fb45df8d20e40b9156dede8a33",
+        "member": null,
+        "locator": null,
+        "contentSha256": null
+      },
+      {
+        "field": "unclassified",
+        "value": "25%",
+        "quote": ", volunteers who are Ukrainian nationals (whether legally residing in the EU or in Ukraine) shall be exempted from this 25% limitation. For the purposes of applying the limitation, they shall be counted as participants comi",
+        "kind": "percent",
+        "method": "importo prima del contesto",
+        "url": "https://youth.europa.eu/sites/default/files/inline-files/european_solidarity_corps_guide_2027_EN.pdf",
+        "page": 15,
+        "role": "allegato collegato",
+        "documentMethod": "testo",
+        "sha256": "e4d0c2e0e40b25ab55f9e7f84d56c5434b01a1fb45df8d20e40b9156dede8a33",
+        "member": null,
+        "locator": null,
+        "contentSha256": null
+      },
+      {
+        "field": "unclassified",
+        "value": "25%",
+        "quote": "nger, if the temporary protection is extended beyond this date). 29 In case of projects of four volunteers or less, the 25% limitation may be exceeded in order to allow participation of one volunteer from a third country no",
+        "kind": "percent",
+        "method": "importo prima del contesto",
+        "url": "https://youth.europa.eu/sites/default/files/inline-files/european_solidarity_corps_guide_2027_EN.pdf",
+        "page": 15,
+        "role": "allegato collegato",
+        "documentMethod": "testo",
+        "sha256": "e4d0c2e0e40b25ab55f9e7f84d56c5434b01a1fb45df8d20e40b9156dede8a33",
+        "member": null,
+        "locator": null,
+        "contentSha256": null
+      }
+    ]
+  },
+  {
     "id": 46,
     "title": "Cultura nei piccoli comuni – Edizione 2",
     "funder": "Ministero della Cultura",
@@ -2152,6 +2381,7 @@
     "url": "https://pianoolivetti.cultura.gov.it/news/apertura-band-cultura-nei-piccoli-comuni-seconda-edizione",
     "funding": "Dotazione €1.445.162; contributo massimo €130.000 secondo il report. Cofinanziamento da verificare.",
     "documents": [
+      "https://pianoolivetti.cultura.gov.it/news/apertura-band-cultura-nei-piccoli-comuni-seconda-edizione",
       "https://creativitacontemporanea.cultura.gov.it/wp-content/uploads/2026/11/Decreto-621_Avviso_Cultura-piccoli-comuni-EDIZIONE-2.pdf"
     ],
     "fields": {
@@ -2173,8 +2403,7 @@
         "sha256": "8f0e14b8f4e4bea4f45bd9f59eb94726d58982ee8e83d283fab881166d7a3f53",
         "member": null,
         "locator": null,
-        "contentSha256": null,
-        "carriedForward": true
+        "contentSha256": null
       },
       {
         "field": "unclassified",
@@ -2189,8 +2418,7 @@
         "sha256": "8f0e14b8f4e4bea4f45bd9f59eb94726d58982ee8e83d283fab881166d7a3f53",
         "member": null,
         "locator": null,
-        "contentSha256": null,
-        "carriedForward": true
+        "contentSha256": null
       },
       {
         "field": "budget",
@@ -2205,8 +2433,7 @@
         "sha256": "8f0e14b8f4e4bea4f45bd9f59eb94726d58982ee8e83d283fab881166d7a3f53",
         "member": null,
         "locator": null,
-        "contentSha256": null,
-        "carriedForward": true
+        "contentSha256": null
       }
     ]
   },
@@ -2232,7 +2459,7 @@
         "page": null,
         "role": "riferimento ufficiale riportato",
         "documentMethod": "HTML",
-        "sha256": "4b8995135c662b9f1fc8e29db93339a571b21340748d71e8ecd7eb9a07148e20",
+        "sha256": "4cccc4d9c4865854236eccd9eb1b39048c75a1d49de14d4dabbb82ccc9b7e694",
         "member": null,
         "locator": null,
         "contentSha256": null
@@ -2247,7 +2474,7 @@
         "page": null,
         "role": "riferimento ufficiale riportato",
         "documentMethod": "HTML",
-        "sha256": "4b8995135c662b9f1fc8e29db93339a571b21340748d71e8ecd7eb9a07148e20",
+        "sha256": "4cccc4d9c4865854236eccd9eb1b39048c75a1d49de14d4dabbb82ccc9b7e694",
         "member": null,
         "locator": null,
         "contentSha256": null
@@ -2262,7 +2489,7 @@
         "page": null,
         "role": "riferimento ufficiale riportato",
         "documentMethod": "HTML",
-        "sha256": "4b8995135c662b9f1fc8e29db93339a571b21340748d71e8ecd7eb9a07148e20",
+        "sha256": "4cccc4d9c4865854236eccd9eb1b39048c75a1d49de14d4dabbb82ccc9b7e694",
         "member": null,
         "locator": null,
         "contentSha256": null
@@ -2291,7 +2518,7 @@
         "page": null,
         "role": "riferimento ufficiale riportato",
         "documentMethod": "HTML",
-        "sha256": "c02716617d88882d40bc40726b4e877b2c29a8b6c9bbbc7d66d83b60c5f9794a",
+        "sha256": "702ff472a004de64b1ded56a5fd79c8126f6efeaacb3d84429d421ecb37bbcb5",
         "member": null,
         "locator": null,
         "contentSha256": null
@@ -2306,7 +2533,7 @@
         "page": null,
         "role": "riferimento ufficiale riportato",
         "documentMethod": "HTML",
-        "sha256": "c02716617d88882d40bc40726b4e877b2c29a8b6c9bbbc7d66d83b60c5f9794a",
+        "sha256": "702ff472a004de64b1ded56a5fd79c8126f6efeaacb3d84429d421ecb37bbcb5",
         "member": null,
         "locator": null,
         "contentSha256": null
@@ -2321,7 +2548,7 @@
         "page": null,
         "role": "riferimento ufficiale riportato",
         "documentMethod": "HTML",
-        "sha256": "c02716617d88882d40bc40726b4e877b2c29a8b6c9bbbc7d66d83b60c5f9794a",
+        "sha256": "702ff472a004de64b1ded56a5fd79c8126f6efeaacb3d84429d421ecb37bbcb5",
         "member": null,
         "locator": null,
         "contentSha256": null
@@ -2352,7 +2579,7 @@
         "page": null,
         "role": "riferimento ufficiale riportato",
         "documentMethod": "HTML",
-        "sha256": "d2e1038da4a71320baed4ce71d4cf33f4ef081da652014d26df9406dc55b61ea",
+        "sha256": "99d0ed3b1ade15555017fca07b492c8d05f8f5ac23467a9f1a34e0fcf4e4d827",
         "member": null,
         "locator": null,
         "contentSha256": null
@@ -2367,7 +2594,7 @@
         "page": null,
         "role": "riferimento ufficiale riportato",
         "documentMethod": "HTML",
-        "sha256": "d2e1038da4a71320baed4ce71d4cf33f4ef081da652014d26df9406dc55b61ea",
+        "sha256": "99d0ed3b1ade15555017fca07b492c8d05f8f5ac23467a9f1a34e0fcf4e4d827",
         "member": null,
         "locator": null,
         "contentSha256": null
@@ -2382,7 +2609,7 @@
         "page": null,
         "role": "riferimento ufficiale riportato",
         "documentMethod": "HTML",
-        "sha256": "d2e1038da4a71320baed4ce71d4cf33f4ef081da652014d26df9406dc55b61ea",
+        "sha256": "99d0ed3b1ade15555017fca07b492c8d05f8f5ac23467a9f1a34e0fcf4e4d827",
         "member": null,
         "locator": null,
         "contentSha256": null
@@ -2412,7 +2639,7 @@
         "page": null,
         "role": "riferimento ufficiale riportato",
         "documentMethod": "HTML",
-        "sha256": "d337339188efe61f20e64b0832f4974b8a3e57fee546e1718e9af2a214765021",
+        "sha256": "927f27efa30551cffb09a5d87d7dde6f8fc455076fea387cfe7c5bcc81f76821",
         "member": null,
         "locator": null,
         "contentSha256": null
@@ -2427,7 +2654,7 @@
         "page": null,
         "role": "riferimento ufficiale riportato",
         "documentMethod": "HTML",
-        "sha256": "d337339188efe61f20e64b0832f4974b8a3e57fee546e1718e9af2a214765021",
+        "sha256": "927f27efa30551cffb09a5d87d7dde6f8fc455076fea387cfe7c5bcc81f76821",
         "member": null,
         "locator": null,
         "contentSha256": null
@@ -2442,7 +2669,7 @@
         "page": null,
         "role": "riferimento ufficiale riportato",
         "documentMethod": "HTML",
-        "sha256": "d337339188efe61f20e64b0832f4974b8a3e57fee546e1718e9af2a214765021",
+        "sha256": "927f27efa30551cffb09a5d87d7dde6f8fc455076fea387cfe7c5bcc81f76821",
         "member": null,
         "locator": null,
         "contentSha256": null
@@ -2527,7 +2754,11 @@
     "documents": [
       "https://bandi.sportesalute.eu/bandi/6ac4fb40dc055c152ef00b7c"
     ],
-    "fields": {},
+    "fields": {
+      "budget": "€ 25.000.000",
+      "openingDate": "2026-11-18",
+      "deadlineDate": "2026-12-21"
+    },
     "candidates": [
       {
         "field": "unclassified",
@@ -2539,7 +2770,7 @@
         "page": null,
         "role": "riferimento ufficiale riportato",
         "documentMethod": "HTML",
-        "sha256": "eaec36bb4bd12c4cdb4c3e760e0a5361de1b012517b04a1593ac878295bb0535",
+        "sha256": "6c0d9491b5603d70551d1080d378a380bff59a37fac998cbc2d3ebaaa701d9f2",
         "member": null,
         "locator": null,
         "contentSha256": null
@@ -2554,7 +2785,7 @@
         "page": null,
         "role": "riferimento ufficiale riportato",
         "documentMethod": "HTML",
-        "sha256": "eaec36bb4bd12c4cdb4c3e760e0a5361de1b012517b04a1593ac878295bb0535",
+        "sha256": "6c0d9491b5603d70551d1080d378a380bff59a37fac998cbc2d3ebaaa701d9f2",
         "member": null,
         "locator": null,
         "contentSha256": null
@@ -2569,7 +2800,7 @@
         "page": null,
         "role": "riferimento ufficiale riportato",
         "documentMethod": "HTML",
-        "sha256": "eaec36bb4bd12c4cdb4c3e760e0a5361de1b012517b04a1593ac878295bb0535",
+        "sha256": "6c0d9491b5603d70551d1080d378a380bff59a37fac998cbc2d3ebaaa701d9f2",
         "member": null,
         "locator": null,
         "contentSha256": null
@@ -2610,7 +2841,7 @@
         "page": null,
         "role": "riferimento ufficiale riportato",
         "documentMethod": "HTML",
-        "sha256": "42f77f7147a490020a27d285b273d2a6a3a928d026530bcfcb41817e111ef779",
+        "sha256": "023d192052ed4bc6703cc6982ce0626bd8b8af1780c0b693f8b26f9b82601409",
         "member": null,
         "locator": null,
         "contentSha256": null
@@ -2625,7 +2856,7 @@
         "page": null,
         "role": "riferimento ufficiale riportato",
         "documentMethod": "HTML",
-        "sha256": "42f77f7147a490020a27d285b273d2a6a3a928d026530bcfcb41817e111ef779",
+        "sha256": "023d192052ed4bc6703cc6982ce0626bd8b8af1780c0b693f8b26f9b82601409",
         "member": null,
         "locator": null,
         "contentSha256": null
@@ -2640,7 +2871,7 @@
         "page": null,
         "role": "riferimento ufficiale riportato",
         "documentMethod": "HTML",
-        "sha256": "42f77f7147a490020a27d285b273d2a6a3a928d026530bcfcb41817e111ef779",
+        "sha256": "023d192052ed4bc6703cc6982ce0626bd8b8af1780c0b693f8b26f9b82601409",
         "member": null,
         "locator": null,
         "contentSha256": null
@@ -2658,7 +2889,9 @@
       "https://fondazioneconilsud.it/bandi/bando-volontariato-2026/",
       "https://fondazioneconilsud.it/bandi/bando-volontariato-2024/"
     ],
-    "fields": {},
+    "fields": {
+      "budget": "€ 4.000.000"
+    },
     "candidates": [
       {
         "field": "unclassified",
@@ -2670,7 +2903,7 @@
         "page": null,
         "role": "riferimento ufficiale riportato",
         "documentMethod": "HTML",
-        "sha256": "e27a3f16aa00d7b9f7e7eaaa26c79ff549a8448ab3850e487640b7319d2cb1da",
+        "sha256": "1e2898b69231c0c779c651e719c1419bcd8292fde318771b8cfe5ab60a3c1a28",
         "member": null,
         "locator": null,
         "contentSha256": null
@@ -2687,7 +2920,9 @@
     "documents": [
       "https://fondazioneconilsud.it/bandi/bando-storico-artistico-e-culturale/"
     ],
-    "fields": {},
+    "fields": {
+      "deadlineDate": "2025-11-03"
+    },
     "candidates": [
       {
         "field": "unclassified",
@@ -2699,7 +2934,7 @@
         "page": null,
         "role": "segnalazione",
         "documentMethod": "HTML",
-        "sha256": "7d5ec525dfcc89d1e2c3132cbde2854c820a164824fa0dee3b948bd61d91a2fd",
+        "sha256": "4ee074aeeabc06eae0087507f0dbd42bcc14ef11440b8386dfe21dc62a0614b7",
         "member": null,
         "locator": null,
         "contentSha256": null
@@ -2729,7 +2964,7 @@
         "page": null,
         "role": "segnalazione",
         "documentMethod": "HTML",
-        "sha256": "c8a8b325f96e92a755dec43aff9aa3ebf6cb90a043be96c9ae92deb3995fe17e",
+        "sha256": "4b8898fc504e522567443e13adff78b1b4e69d21926071db249dc753ad192f6e",
         "member": null,
         "locator": null,
         "contentSha256": null
@@ -2744,7 +2979,7 @@
         "page": null,
         "role": "allegato collegato",
         "documentMethod": "HTML",
-        "sha256": "7d5ec525dfcc89d1e2c3132cbde2854c820a164824fa0dee3b948bd61d91a2fd",
+        "sha256": "4ee074aeeabc06eae0087507f0dbd42bcc14ef11440b8386dfe21dc62a0614b7",
         "member": null,
         "locator": null,
         "contentSha256": null
@@ -2774,7 +3009,7 @@
         "page": null,
         "role": "segnalazione",
         "documentMethod": "HTML",
-        "sha256": "4137fc31898115cc5e4481e74204ffe35b0755ed21d2b38aa45c741a77e8e315",
+        "sha256": "b3f7bff240e83eeb5dd4fa551ecb034803e05565e762862a7fd29fe181ded76d",
         "member": null,
         "locator": null,
         "contentSha256": null
@@ -2789,7 +3024,7 @@
         "page": null,
         "role": "allegato collegato",
         "documentMethod": "HTML",
-        "sha256": "7d5ec525dfcc89d1e2c3132cbde2854c820a164824fa0dee3b948bd61d91a2fd",
+        "sha256": "4ee074aeeabc06eae0087507f0dbd42bcc14ef11440b8386dfe21dc62a0614b7",
         "member": null,
         "locator": null,
         "contentSha256": null
@@ -2819,7 +3054,7 @@
         "page": null,
         "role": "allegato collegato",
         "documentMethod": "HTML",
-        "sha256": "b12bc62e73258b7844ef4a7f4e17f1e28dcb73a93750a25e3d7888bceb7cb31e",
+        "sha256": "eca97b18942c429beb981fa75aa3f3a226ef25779a0212d98569c91a54450705",
         "member": null,
         "locator": null,
         "contentSha256": null
@@ -2892,55 +3127,66 @@
       "https://www.politichegiovanili.gov.it/faq/?c=82960",
       "https://www.politichegiovanili.gov.it/faq/?c=83167",
       "https://www.politichegiovanili.gov.it/faq/?c=94594",
-      "https://www.politichegiovanili.gov.it/faq/?c=90094"
+      "https://www.politichegiovanili.gov.it/faq/?c=90094",
+      "https://www.politichegiovanili.gov.it/faq/?c=90095",
+      "https://www.politichegiovanili.gov.it/faq/?c=83372",
+      "https://www.politichegiovanili.gov.it/faq/?c=83259",
+      "https://www.politichegiovanili.gov.it/faq/?c=83288",
+      "https://www.politichegiovanili.gov.it/faq/?c=83431",
+      "https://www.politichegiovanili.gov.it/faq/?c=82988",
+      "https://www.politichegiovanili.gov.it/faq/?c=82919",
+      "https://www.politichegiovanili.gov.it/media/e2gfl0fh/allegato-b.pdf",
+      "https://www.politichegiovanili.gov.it/media/bflbuigh/allegato-c.pdf"
     ],
     "fields": {
-      "max": "€ 14.000",
-      "budget": "€ 15.950.000",
-      "procedure": "A graduatoria"
+      "min": "€ 150.000",
+      "duration": "18–24 mesi",
+      "openingDate": "2026-11-04",
+      "deadlineDate": "2026-12-18",
+      "closingTime": "12:00"
     },
     "candidates": [
       {
         "field": "unclassified",
-        "value": "€ 19.150.677,49",
-        "quote": "2020, l’importo complessivo da destinare ai progetti esecutivi ed esecutivi sinergici ammessi a finanziamento è pari ad euro 19.150.677,49; CONSIDERATO che all’art. 1, comma 3, del suddetto decreto dipartimentale n. 622/2020, per mero ref",
-        "kind": "money",
+        "value": "75%",
+        "quote": "nto indicato allart. 4 punti 2, 3 e 4 dellAvviso, nel caso in cui il costo totale del progetto sia dato dalla somma del 75% del finanziamento pubblico + il 25% a carico del capofila/ATS (escluso eventuale incremento support",
+        "kind": "percent",
         "method": "importo prima del contesto",
-        "url": "https://www.politichegiovanili.gov.it/media/2ntlsngl/decreto_813_2020.pdf",
-        "page": 2,
+        "url": "https://www.politichegiovanili.gov.it/faq/?c=90095",
+        "page": null,
         "role": "allegato collegato",
-        "documentMethod": "testo",
-        "sha256": "77cdad21135fe84e1a0ad25ff43c5b556204ad0d7d9205e1f145c6fed0b6d278",
+        "documentMethod": "HTML",
+        "sha256": "2be1a83c16e5aa61cc4216fcbaa9dc095278ed169b3cc3f9b9d4e620fe134db5",
         "member": null,
         "locator": null,
         "contentSha256": null
       },
       {
         "field": "unclassified",
-        "value": "€ 18.876.447,49",
-        "quote": "1, comma 3, del suddetto decreto dipartimentale n. 622/2020, per mero refuso, è stato indicato l’importo complessivo di euro 18.876.447,49 anziché il riferito importo di euro 19.150.677,49; RITENUTO pertanto necessario procedere alla sudd",
-        "kind": "money",
+        "value": "25%",
+        "quote": "4 dellAvviso, nel caso in cui il costo totale del progetto sia dato dalla somma del 75% del finanziamento pubblico + il 25% a carico del capofila/ATS (escluso eventuale incremento supportato da associati esterni), è da inte",
+        "kind": "percent",
         "method": "importo prima del contesto",
-        "url": "https://www.politichegiovanili.gov.it/media/2ntlsngl/decreto_813_2020.pdf",
-        "page": 2,
+        "url": "https://www.politichegiovanili.gov.it/faq/?c=90095",
+        "page": null,
         "role": "allegato collegato",
-        "documentMethod": "testo",
-        "sha256": "77cdad21135fe84e1a0ad25ff43c5b556204ad0d7d9205e1f145c6fed0b6d278",
+        "documentMethod": "HTML",
+        "sha256": "2be1a83c16e5aa61cc4216fcbaa9dc095278ed169b3cc3f9b9d4e620fe134db5",
         "member": null,
         "locator": null,
         "contentSha256": null
       },
       {
-        "field": "unclassified",
-        "value": "€ 19.150.677,49",
-        "quote": "622/2020, per mero refuso, è stato indicato l’importo complessivo di euro 18.876.447,49 anziché il riferito importo di euro 19.150.677,49; RITENUTO pertanto necessario procedere alla suddetta rettifica; DECRETA Art. 1 All’art. 1, comma 3",
-        "kind": "money",
+        "field": "co",
+        "value": "25%",
+        "quote": "+ 25%di cofinanziamento? Il costo totale del progetto è da intendersi pari al cofinanziamento pubblico richiesto più il 25% di cofinanziamento a carico del proponente, fermo restando quanto stabilito dallart. 4, punto 4. (R",
+        "kind": "percent",
         "method": "importo prima del contesto",
-        "url": "https://www.politichegiovanili.gov.it/media/2ntlsngl/decreto_813_2020.pdf",
-        "page": 2,
+        "url": "https://www.politichegiovanili.gov.it/faq/?c=90095",
+        "page": null,
         "role": "allegato collegato",
-        "documentMethod": "testo",
-        "sha256": "77cdad21135fe84e1a0ad25ff43c5b556204ad0d7d9205e1f145c6fed0b6d278",
+        "documentMethod": "HTML",
+        "sha256": "2be1a83c16e5aa61cc4216fcbaa9dc095278ed169b3cc3f9b9d4e620fe134db5",
         "member": null,
         "locator": null,
         "contentSha256": null
@@ -2959,7 +3205,9 @@
       "https://infobandi.csvnet.it/call-for-ideas-2026-di-fondazione-allianz-umanamente/"
     ],
     "fields": {
-      "max": "€ 150.000"
+      "max": "€ 150.000",
+      "openingDate": "2026-11-11",
+      "closingTime": "12:00"
     },
     "candidates": [
       {
@@ -3027,7 +3275,11 @@
     "fields": {
       "max": "€ 250.000",
       "min": "€ 150.000",
-      "budget": "€ 27.000.000"
+      "budget": "€ 27.000.000",
+      "duration": "18–24 mesi",
+      "openingDate": "2026-11-04",
+      "deadlineDate": "2026-12-18",
+      "closingTime": "12:00"
     },
     "candidates": [
       {
@@ -3040,7 +3292,7 @@
         "page": null,
         "role": "riferimento ufficiale riportato",
         "documentMethod": "HTML",
-        "sha256": "587cf5890457a192e15a2d7ba4f43ac63834378af1a69159c65c7e13b4e75b18",
+        "sha256": "ba3569acfe21cdefe928f34b397d2b7049a8ec7bc9631ce7c11d14ceb0093710",
         "member": null,
         "locator": null,
         "contentSha256": null
@@ -3055,7 +3307,7 @@
         "page": null,
         "role": "riferimento ufficiale riportato",
         "documentMethod": "HTML",
-        "sha256": "587cf5890457a192e15a2d7ba4f43ac63834378af1a69159c65c7e13b4e75b18",
+        "sha256": "ba3569acfe21cdefe928f34b397d2b7049a8ec7bc9631ce7c11d14ceb0093710",
         "member": null,
         "locator": null,
         "contentSha256": null
@@ -3071,7 +3323,7 @@
         "page": null,
         "role": "riferimento ufficiale riportato",
         "documentMethod": "HTML",
-        "sha256": "587cf5890457a192e15a2d7ba4f43ac63834378af1a69159c65c7e13b4e75b18",
+        "sha256": "ba3569acfe21cdefe928f34b397d2b7049a8ec7bc9631ce7c11d14ceb0093710",
         "member": null,
         "locator": null,
         "contentSha256": null
@@ -3133,51 +3385,66 @@
       "https://spettacolo.cultura.gov.it/bando-rilancio-dello-spettacolo-dal-vivo-in-fase-postpandemica-attivazione-della-modulistica-consuntivi-2022/",
       "https://spettacolo.cultura.gov.it/wp-content/uploads/2023/02/Verbale-Commissione-valutazione-avviso-pubblico-2120-12.12.2022.pdf",
       "https://spettacolo.cultura.gov.it/wp-content/uploads/2023/02/Punteggi-avviso-pubblico-2120-12.12.2022.pdf",
-      "https://spettacolo.cultura.gov.it/wp-content/uploads/2023/02/Delibera-disabilita-Rep.-51_signed.pdf"
+      "https://spettacolo.cultura.gov.it/wp-content/uploads/2023/02/Delibera-disabilita-Rep.-51_signed.pdf",
+      "https://spettacolo.cultura.gov.it/wp-content/uploads/2023/06/Atto-di-Avviso-di-Notifica-per-pubblici-proclami_Ministero-appellante-principale-1.pdf",
+      "https://spettacolo.cultura.gov.it/wp-content/uploads/2023/06/Avviso-notificazione-pubblici-proclami-su-istanza-di-TRIDENT.pdf",
+      "https://spettacolo.cultura.gov.it/wp-content/uploads/2023/06/Allegato-1_Appello_principale-1.pdf",
+      "https://spettacolo.cultura.gov.it/wp-content/uploads/2023/06/Allegato-2_Atto-appello-incidentale-TRIDENT_signed.pdf",
+      "https://spettacolo.cultura.gov.it/wp-content/uploads/2023/06/Allegato-3_-Istanza-notificazione-pp-e-integrazione-contraddit-TRIDENT.pdf",
+      "https://spettacolo.cultura.gov.it/wp-content/uploads/2023/06/Allegato-4_Controinteressati_soggetti-ammessi_all-1-a-DD-2021.09.20.pdf",
+      "https://spettacolo.cultura.gov.it/wp-content/uploads/2023/06/Allegato-5_Controinteressati_Elenco-integrativo-sogg-ammessi_all-1-a-DD-2021.11.02.pdf",
+      "https://spettacolo.cultura.gov.it/wp-content/uploads/2023/06/Allegato-6_Decreto-presidenziale.pdf",
+      "https://spettacolo.cultura.gov.it/wp-content/uploads/2022/03/Decreto-assegnazione-Dm-354_21_signed.pdf",
+      "https://spettacolo.cultura.gov.it/wp-content/uploads/2022/03/Allegato_1_DM-354_2021.pdf",
+      "https://spettacolo.cultura.gov.it/wp-content/uploads/2022/03/Allegato_2_DM-354_2021.pdf",
+      "https://spettacolo.cultura.gov.it/wp-content/uploads/2022/07/DDG-n.-753-2022-Decadenza-contributi-DM-363-2021.pdf"
     ],
-    "fields": {},
+    "fields": {
+      "deadlineDate": "2027-01-31",
+      "closingTime": "16:00"
+    },
     "candidates": [
       {
         "field": "unclassified",
-        "value": "€ 4.000",
-        "quote": "020 rep. n. 515 e, in particolare l’articolo 2, comma 4 che dispone che le risorse sono ripartite fino ad un massimo di € 4.000,00 tra tutti i richiedenti ammessi, comprensivo dell’importo eventualmente maturato ai sensi del d.M.",
+        "value": "€ 25.000.000",
+        "quote": "previsto dal Decreto ministeriale n. 107/2021 era “parziale” (cfr. art. 1 comma 2 del d.m. 107/2021: “Una quota pari a euro 25 milioni per l’anno 2021 del fondo di cui all’articolo 183, comma 2, del decreto-legge 19 maggio 2020, n. 34",
         "kind": "money",
         "method": "importo prima del contesto",
-        "url": "https://spettacolo.cultura.gov.it/wp-content/uploads/2022/12/Decreto-di-revoca-d.m.515_2020-14.12.2022_-signed.pdf",
+        "url": "https://spettacolo.cultura.gov.it/wp-content/uploads/2023/06/Atto-di-Avviso-di-Notifica-per-pubblici-proclami_Ministero-appellante-principale-1.pdf",
         "page": 2,
         "role": "allegato collegato",
         "documentMethod": "testo",
-        "sha256": "3f2b20305857044d82ec7011ca71a5d52da70bd367f7c0eeffe2c9fb6e133b5c",
+        "sha256": "67fb1b5c20031740761808ae703fec913a4436e91942dfa4b461331b78f338af",
         "member": null,
         "locator": null,
         "contentSha256": null
       },
       {
         "field": "unclassified",
-        "value": "€ 4.000",
-        "quote": "ti; CONSIDERATO che il titolare della domanda n. DOM-2020-49147-SCRMDC-0001, è risultato beneficiario del contributo di € 4.000,00 (euro quattromila/00) al lordo della ritenuta di bollo e che lo stesso non risulta erogato; CONSIDE",
+        "value": "€ 15.623.497",
+        "quote": "onibili, avendo dichiarato per il periodo 1/08 – 31/12 2020, rispetto al medesimo periodo del 2019, una perdita pari ad euro 15.623.497,00 e per il periodo 23/02 – 31/07/2020 una perdita pari ad euro 14.980.348,02. A fronte delle predette",
         "kind": "money",
         "method": "importo prima del contesto",
-        "url": "https://spettacolo.cultura.gov.it/wp-content/uploads/2022/12/Decreto-di-revoca-d.m.515_2020-14.12.2022_-signed.pdf",
-        "page": 3,
+        "url": "https://spettacolo.cultura.gov.it/wp-content/uploads/2023/06/Atto-di-Avviso-di-Notifica-per-pubblici-proclami_Ministero-appellante-principale-1.pdf",
+        "page": 2,
         "role": "allegato collegato",
         "documentMethod": "testo",
-        "sha256": "3f2b20305857044d82ec7011ca71a5d52da70bd367f7c0eeffe2c9fb6e133b5c",
+        "sha256": "67fb1b5c20031740761808ae703fec913a4436e91942dfa4b461331b78f338af",
         "member": null,
         "locator": null,
         "contentSha256": null
       },
       {
         "field": "unclassified",
-        "value": "€ 2.915,10",
-        "quote": "NSIDERATO che il titolare della domanda n. DOM-2020-52430-SCRMDC-0001, è risultato beneficiario del contributo netto di € 2.915,10 (euro duemilanovecentoquindici/10) al lordo della ritenuta di bollo e che lo stesso non risulta ero",
+        "value": "€ 14.980.348,02",
+        "quote": "desimo periodo del 2019, una perdita pari ad euro 15.623.497,00 e per il periodo 23/02 – 31/07/2020 una perdita pari ad euro 14.980.348,02. A fronte delle predette quasi identiche perdite, senza la previsione di un tetto massimo di contri",
         "kind": "money",
         "method": "importo prima del contesto",
-        "url": "https://spettacolo.cultura.gov.it/wp-content/uploads/2022/12/Decreto-di-revoca-d.m.515_2020-14.12.2022_-signed.pdf",
-        "page": 3,
+        "url": "https://spettacolo.cultura.gov.it/wp-content/uploads/2023/06/Atto-di-Avviso-di-Notifica-per-pubblici-proclami_Ministero-appellante-principale-1.pdf",
+        "page": 2,
         "role": "allegato collegato",
         "documentMethod": "testo",
-        "sha256": "3f2b20305857044d82ec7011ca71a5d52da70bd367f7c0eeffe2c9fb6e133b5c",
+        "sha256": "67fb1b5c20031740761808ae703fec913a4436e91942dfa4b461331b78f338af",
         "member": null,
         "locator": null,
         "contentSha256": null
@@ -3197,7 +3464,8 @@
     ],
     "fields": {
       "max": "€ 20.000",
-      "budget": "€ 500.000"
+      "budget": "€ 500.000",
+      "deadlineDate": "2027-02-16"
     },
     "candidates": [
       {
@@ -3259,7 +3527,8 @@
       "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/calls-for-proposals?order=DESC&pageNumber=1&pageSize=50&sortBy=startDate&isExactMatch=true&type=1&status=31094501,31094502&programmePeriod=2021%20-%202027&frameworkProgramme=43251589&callIdentifier=CERV-2026-CITIZENS-REM"
     ],
     "fields": {
-      "budget": "€ 0"
+      "budget": "€ 0",
+      "deadlineDate": "2027-02-24"
     },
     "candidates": [
       {
@@ -3321,7 +3590,9 @@
       "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/JUST-2027-JTRA"
     ],
     "fields": {
-      "grant": "90%"
+      "grant": "90%",
+      "duration": "12–24 mesi",
+      "deadlineDate": "2027-03-04"
     },
     "candidates": [
       {
@@ -3369,7 +3640,9 @@
       "https://culture.ec.europa.eu/resources/document-library/call-document-for-individual-mobility-2026-2027",
       "https://www.youtube.com/playlist?list=PL9hMpxiJifge6s57uM9iruWWwEOG8jt1v"
     ],
-    "fields": {},
+    "fields": {
+      "deadlineDate": "2027-04-30"
+    },
     "candidates": [
       {
         "field": "costLimit",
@@ -3441,7 +3714,7 @@
         "page": null,
         "role": "segnalazione",
         "documentMethod": "HTML",
-        "sha256": "4d66f973503b2131bfa8f2768da52aa577a30fb9c5428a634905345b2627e0f1",
+        "sha256": "b3b855a52783dcf009e1d31c55760cabc1c3bbc58e83a5f548dcb3ba9c00e754",
         "member": null,
         "locator": null,
         "contentSha256": null
@@ -3456,7 +3729,7 @@
         "page": null,
         "role": "allegato collegato",
         "documentMethod": "HTML",
-        "sha256": "7d5ec525dfcc89d1e2c3132cbde2854c820a164824fa0dee3b948bd61d91a2fd",
+        "sha256": "4ee074aeeabc06eae0087507f0dbd42bcc14ef11440b8386dfe21dc62a0614b7",
         "member": null,
         "locator": null,
         "contentSha256": null
@@ -3474,7 +3747,9 @@
       "https://fondazioneconilsud.it/bandi/bando-volontariato-2024/",
       "https://fondazioneconilsud.it/bandi/bando-volontariato-2026/"
     ],
-    "fields": {},
+    "fields": {
+      "budget": "€ 4.000.000"
+    },
     "candidates": [
       {
         "field": "unclassified",
@@ -3486,7 +3761,7 @@
         "page": null,
         "role": "allegato collegato",
         "documentMethod": "HTML",
-        "sha256": "e27a3f16aa00d7b9f7e7eaaa26c79ff549a8448ab3850e487640b7319d2cb1da",
+        "sha256": "1e2898b69231c0c779c651e719c1419bcd8292fde318771b8cfe5ab60a3c1a28",
         "member": null,
         "locator": null,
         "contentSha256": null
@@ -3516,7 +3791,7 @@
         "page": null,
         "role": "segnalazione",
         "documentMethod": "HTML",
-        "sha256": "14034c82696d4d9afacf8343a42ba29258498bd8a2f92138707209a77d46df59",
+        "sha256": "3afd57575e0d0b6dc3a2d02ff49f260a5f5c91318354b116cc7af22ce37f486f",
         "member": null,
         "locator": null,
         "contentSha256": null
@@ -3531,7 +3806,7 @@
         "page": null,
         "role": "allegato collegato",
         "documentMethod": "HTML",
-        "sha256": "7d5ec525dfcc89d1e2c3132cbde2854c820a164824fa0dee3b948bd61d91a2fd",
+        "sha256": "4ee074aeeabc06eae0087507f0dbd42bcc14ef11440b8386dfe21dc62a0614b7",
         "member": null,
         "locator": null,
         "contentSha256": null
@@ -3548,7 +3823,9 @@
     "documents": [
       "https://fondazioneconilsud.it/bandi/bando-per-la-valorizzazione-dei-beni-confiscati-alle-mafie/"
     ],
-    "fields": {},
+    "fields": {
+      "deadlineDate": "2026-12-10"
+    },
     "candidates": [
       {
         "field": "unclassified",
@@ -3560,7 +3837,7 @@
         "page": null,
         "role": "segnalazione",
         "documentMethod": "HTML",
-        "sha256": "e06fd371fb1aa3003f9befe91c12b172eb4ff59466f3905a341ed4fa718568ac",
+        "sha256": "656cf373e84e7204ad3a5d52e7c1afd4a8cc0fbccc948724616f1d91dc7c8329",
         "member": null,
         "locator": null,
         "contentSha256": null
@@ -3590,7 +3867,7 @@
         "page": null,
         "role": "segnalazione",
         "documentMethod": "HTML",
-        "sha256": "4c7d6409a66d12fe9ad0086a6af5d74acc1734c0b3a6e642d649f501793bd407",
+        "sha256": "1ce20df78c211acad9903a733e603f6cdcf2b716a4091cd46f6567a9488a5311",
         "member": null,
         "locator": null,
         "contentSha256": null
@@ -3605,7 +3882,7 @@
         "page": null,
         "role": "segnalazione",
         "documentMethod": "HTML",
-        "sha256": "4c7d6409a66d12fe9ad0086a6af5d74acc1734c0b3a6e642d649f501793bd407",
+        "sha256": "1ce20df78c211acad9903a733e603f6cdcf2b716a4091cd46f6567a9488a5311",
         "member": null,
         "locator": null,
         "contentSha256": null
@@ -3620,7 +3897,7 @@
         "page": null,
         "role": "segnalazione",
         "documentMethod": "HTML",
-        "sha256": "4c7d6409a66d12fe9ad0086a6af5d74acc1734c0b3a6e642d649f501793bd407",
+        "sha256": "1ce20df78c211acad9903a733e603f6cdcf2b716a4091cd46f6567a9488a5311",
         "member": null,
         "locator": null,
         "contentSha256": null
@@ -3652,7 +3929,7 @@
         "page": null,
         "role": "segnalazione",
         "documentMethod": "HTML",
-        "sha256": "f0fa77b8d5b41167e5c0d7e8ab4fbe8a64e4b023bdd9b7ed0580f254a7461e33",
+        "sha256": "99555ceb86f5d6aba25b91bd7e1f95d7dc2806daa8928da74fca305918345caa",
         "member": null,
         "locator": null,
         "contentSha256": null
@@ -3699,7 +3976,7 @@
         "page": null,
         "role": "segnalazione",
         "documentMethod": "HTML",
-        "sha256": "c3dd9e5908bd3a28f0ad697f971b8206f74dc6e624877314c0480b1c96db7eac",
+        "sha256": "fbeac3a747db6fd5e12c4190b183b4413b268aafc4f9132f7aa160cab038a19d",
         "member": null,
         "locator": null,
         "contentSha256": null
@@ -3731,7 +4008,8 @@
     "fields": {
       "max": "€ 3.500",
       "grant": "50%",
-      "budget": "€ 100.000"
+      "budget": "€ 100.000",
+      "advance": "4%"
     },
     "candidates": [
       {
@@ -3744,7 +4022,7 @@
         "page": null,
         "role": "segnalazione",
         "documentMethod": "HTML",
-        "sha256": "34bb3ae9d7429aeb8f4c9c13fa6728b926ecfb0e21cf6bc042850e4143578ff1",
+        "sha256": "3a97aad59ba52573b519552bf4f3568d5886cd85d7499263db17b6b4ee65d18e",
         "member": null,
         "locator": null,
         "contentSha256": null
@@ -3796,7 +4074,8 @@
       "https://www.compagniadisanpaolo.it/wp-content/uploads/Bando-Anticipazione-Geopolitica-Tecnologia-Demografia_ALLEGATI.zip"
     ],
     "fields": {
-      "max": "€ 110.000"
+      "max": "€ 110.000",
+      "deadlineDate": "2027-03-01"
     },
     "candidates": [
       {
@@ -3861,7 +4140,9 @@
       "https://www.compagniadisanpaolo.it/wp-content/uploads/Bando-per-lo-sviluppo-di-strategie-e-percorsi-di-uso-responsabile-e-sicuro-dellintelligenza-artificiale-nelleconomia-sociale_FAQ_vF.pdf",
       "https://www.compagniadisanpaolo.it/wp-content/uploads/Bando-per-lo-sviluppo-di-strategie-e-percorsi-di-uso-responsabile-e-sicuro-dellintelligenza-artificiale-nelleconomia-sociale_Glossario_vF.pdf"
     ],
-    "fields": {},
+    "fields": {
+      "deadlineDate": "2026-12-18"
+    },
     "candidates": [
       {
         "field": "unclassified",
@@ -3873,7 +4154,7 @@
         "page": null,
         "role": "segnalazione",
         "documentMethod": "HTML",
-        "sha256": "f4af2efefed743b850e38377609d8403605ea33ba08a808c2d795d974af9d78f",
+        "sha256": "ac92a1d75d4c3df8daedade52c0fc9091fd3a8f2d15b9bf2213c0dab9e095490",
         "member": null,
         "locator": null,
         "contentSha256": null
@@ -3888,7 +4169,7 @@
         "page": null,
         "role": "segnalazione",
         "documentMethod": "HTML",
-        "sha256": "f4af2efefed743b850e38377609d8403605ea33ba08a808c2d795d974af9d78f",
+        "sha256": "ac92a1d75d4c3df8daedade52c0fc9091fd3a8f2d15b9bf2213c0dab9e095490",
         "member": null,
         "locator": null,
         "contentSha256": null
@@ -3903,7 +4184,7 @@
         "page": null,
         "role": "segnalazione",
         "documentMethod": "HTML",
-        "sha256": "f4af2efefed743b850e38377609d8403605ea33ba08a808c2d795d974af9d78f",
+        "sha256": "ac92a1d75d4c3df8daedade52c0fc9091fd3a8f2d15b9bf2213c0dab9e095490",
         "member": null,
         "locator": null,
         "contentSha256": null
@@ -3924,7 +4205,8 @@
       "https://www.politichegiovanili.gov.it/media/bctgfyqp/graduatoria_playdistrict_2023.pdf"
     ],
     "fields": {
-      "max": "€ 14.000"
+      "max": "€ 14.000",
+      "deadlineDate": "2022-09-30"
     },
     "candidates": [
       {
@@ -3998,7 +4280,7 @@
         "page": null,
         "role": "segnalazione",
         "documentMethod": "HTML",
-        "sha256": "4617a42c2ab240686f94afd9eb761b30f714ebe2b9ecba16b3e559111877030c",
+        "sha256": "16872d77787613617728fa1ce94b639f8581a078a78e44dce17e8811447a989f",
         "member": null,
         "locator": null,
         "contentSha256": null
@@ -4013,7 +4295,7 @@
         "page": null,
         "role": "segnalazione",
         "documentMethod": "HTML",
-        "sha256": "4617a42c2ab240686f94afd9eb761b30f714ebe2b9ecba16b3e559111877030c",
+        "sha256": "16872d77787613617728fa1ce94b639f8581a078a78e44dce17e8811447a989f",
         "member": null,
         "locator": null,
         "contentSha256": null
@@ -4028,7 +4310,7 @@
         "page": null,
         "role": "segnalazione",
         "documentMethod": "HTML",
-        "sha256": "4617a42c2ab240686f94afd9eb761b30f714ebe2b9ecba16b3e559111877030c",
+        "sha256": "16872d77787613617728fa1ce94b639f8581a078a78e44dce17e8811447a989f",
         "member": null,
         "locator": null,
         "contentSha256": null
@@ -4059,7 +4341,7 @@
         "page": null,
         "role": "segnalazione",
         "documentMethod": "HTML",
-        "sha256": "3c62b4f9d5f0be22fe9e4a746890f9d6b1d84011a2d6379c39d50d27c4ce62e1",
+        "sha256": "3b6ca6882d7f5c0c34dc5ecfaa8b58722a4c0aadf5b86633f34a213280c43db0",
         "member": null,
         "locator": null,
         "contentSha256": null
@@ -4082,7 +4364,8 @@
     ],
     "fields": {
       "co": "30%",
-      "min": "€ 100.000"
+      "min": "€ 100.000",
+      "budget": "€ 4.000.000"
     },
     "candidates": [
       {
@@ -4152,7 +4435,9 @@
       "https://agenziagioventu.gov.it/wp-content/uploads/2024/07/European-Solidarity-Corps-Guide-2024-Corrigendum-V1.0.pdf"
     ],
     "fields": {
-      "procedure": "A graduatoria"
+      "duration": "2–12 mesi",
+      "procedure": "A graduatoria",
+      "balance": "20%"
     },
     "candidates": [
       {

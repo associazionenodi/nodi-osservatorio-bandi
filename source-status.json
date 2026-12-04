@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-04T12:20:08+00:00",
+  "checked": "2026-12-04T14:52:31+00:00",
   "sources": [
     {
       "name": "CSVnet",
@@ -142,12 +142,9 @@
     },
     {
       "name": "Corpo europeo solidarietà",
-      "status": "nessun candidato nel campione",
+      "status": "accesso non riuscito: ValueError",
       "found": 0,
-      "errors": 0,
-      "seedsReached": 1,
-      "seedsTotal": 1,
-      "candidates": 0
+      "errors": 1
     },
     {
       "name": "Otto per Mille Valdese",
@@ -221,13 +218,12 @@
     },
     {
       "name": "Fondazione Cattolica",
-      "status": "campione esaminato",
+      "status": "nessun candidato nel campione",
       "found": 0,
-      "errors": 0,
-      "seedsReached": 2,
+      "errors": 1,
+      "seedsReached": 1,
       "seedsTotal": 2,
-      "candidates": 3,
-      "rechecked": 1
+      "candidates": 0
     },
     {
       "name": "ACLI",

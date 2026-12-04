@@ -1,146 +1,367 @@
 {
-  "sampleRecords": 10,
-  "fields": 19,
+  "sampleRecords": 20,
+  "fields": 40,
   "counts": {
-    "missing": 14,
-    "match": 5
+    "conflict": 3,
+    "match": 17,
+    "missing": 20
   },
-  "exactMatchCoverage": 26.32,
+  "exactMatchCoverage": 42.5,
   "precisionOnComparablePredictions": 100.0,
-  "method": "Corrispondenza esatta normalizzata; valori automatici soltanto; mancanti e conflitti separati; non stima generalizzabile",
+  "method": "Corrispondenza esatta normalizzata; estrazione fresca prima di conservazione e revisioni; fonti e ambiti da auditare; non stima generalizzabile",
   "details": [
+    {
+      "id": 7,
+      "field": "deadlineDate",
+      "expected": "2026-12-07",
+      "automatic": null,
+      "status": "conflict",
+      "referenceStatus": "indexed-only"
+    },
+    {
+      "id": 7,
+      "field": "openingDate",
+      "expected": "2026-09-23",
+      "automatic": "2026-09-23",
+      "status": "match",
+      "referenceStatus": "indexed-only"
+    },
+    {
+      "id": 7,
+      "field": "unitGrant",
+      "expected": "€ 900 per partecipante",
+      "automatic": "€ 900 per partecipante",
+      "status": "match",
+      "referenceStatus": "indexed-only"
+    },
+    {
+      "id": 7,
+      "field": "co",
+      "expected": "50% del costo a bordo, oltre ai trasferimenti",
+      "automatic": null,
+      "status": "missing",
+      "referenceStatus": "indexed-only"
+    },
+    {
+      "id": 8,
+      "field": "budget",
+      "expected": "€ 2.000.000",
+      "automatic": null,
+      "status": "missing",
+      "referenceStatus": "direct"
+    },
+    {
+      "id": 8,
+      "field": "procedure",
+      "expected": "A sportello",
+      "automatic": null,
+      "status": "missing",
+      "referenceStatus": "indexed-only"
+    },
+    {
+      "id": 10,
+      "field": "min",
+      "expected": "€ 150.000",
+      "automatic": "€ 150.000",
+      "status": "match",
+      "referenceStatus": "indexed-only"
+    },
+    {
+      "id": 10,
+      "field": "max",
+      "expected": "€ 250.000",
+      "automatic": "€ 250.000",
+      "status": "match",
+      "referenceStatus": "indexed-only"
+    },
+    {
+      "id": 10,
+      "field": "duration",
+      "expected": "18–24 mesi",
+      "automatic": null,
+      "status": "missing",
+      "referenceStatus": "indexed-only"
+    },
+    {
+      "id": 10,
+      "field": "openingDate",
+      "expected": "2026-11-04",
+      "automatic": "2026-11-04",
+      "status": "match",
+      "referenceStatus": "indexed-only"
+    },
+    {
+      "id": 10,
+      "field": "deadlineDate",
+      "expected": "2026-12-18",
+      "automatic": "2026-12-18",
+      "status": "match",
+      "referenceStatus": "indexed-only"
+    },
+    {
+      "id": 10,
+      "field": "closingTime",
+      "expected": "12:00",
+      "automatic": null,
+      "status": "missing",
+      "referenceStatus": "indexed-only"
+    },
+    {
+      "id": 10,
+      "field": "budget",
+      "expected": "€ 27.000.000",
+      "automatic": null,
+      "status": "missing",
+      "referenceStatus": "indexed-only"
+    },
+    {
+      "id": 14,
+      "field": "budget",
+      "expected": "Circa € 9.500.000",
+      "automatic": null,
+      "status": "conflict",
+      "referenceStatus": "direct"
+    },
+    {
+      "id": 14,
+      "field": "co",
+      "expected": "50% minimo da enti cofinanziatori",
+      "automatic": null,
+      "status": "missing",
+      "referenceStatus": "direct"
+    },
+    {
+      "id": 16,
+      "field": "constitutionAge",
+      "expected": "2 anni, salvo cooperative e imprese sociali",
+      "automatic": null,
+      "status": "missing",
+      "referenceStatus": "direct"
+    },
     {
       "id": 18,
       "field": "budget",
       "expected": "€ 25.000.000",
-      "automatic": null,
-      "status": "missing"
+      "automatic": "€ 25.000.000",
+      "status": "match",
+      "referenceStatus": "legacy-rechecked-index"
     },
     {
       "id": 20,
       "field": "openingDate",
       "expected": "2027-01-07",
-      "automatic": null,
-      "status": "missing"
+      "automatic": "2027-01-07",
+      "status": "match",
+      "referenceStatus": "legacy-rechecked-index"
     },
     {
       "id": 20,
       "field": "deadlineDate",
       "expected": "2027-01-29",
-      "automatic": null,
-      "status": "missing"
+      "automatic": "2027-01-29",
+      "status": "match",
+      "referenceStatus": "legacy-rechecked-index"
     },
     {
       "id": 20,
       "field": "closingTime",
       "expected": "11:59",
+      "automatic": "11:59",
+      "status": "match",
+      "referenceStatus": "legacy-rechecked-index"
+    },
+    {
+      "id": 23,
+      "field": "deadlineDate",
+      "expected": "2027-02-11",
       "automatic": null,
-      "status": "missing"
+      "status": "missing",
+      "referenceStatus": "indexed-only"
+    },
+    {
+      "id": 25,
+      "field": "deadlineDate",
+      "expected": "2027-02-18",
+      "automatic": null,
+      "status": "missing",
+      "referenceStatus": "indexed-only"
+    },
+    {
+      "id": 26,
+      "field": "deadlineDate",
+      "expected": "2027-02-18",
+      "automatic": null,
+      "status": "missing",
+      "referenceStatus": "indexed-only"
+    },
+    {
+      "id": 27,
+      "field": "deadlineDate",
+      "expected": "2027-02-18",
+      "automatic": null,
+      "status": "missing",
+      "referenceStatus": "indexed-only"
     },
     {
       "id": 32,
       "field": "submission",
       "expected": "Piattaforma digitale dedicata",
       "automatic": null,
-      "status": "missing"
+      "status": "missing",
+      "referenceStatus": "legacy-rechecked-direct"
+    },
+    {
+      "id": 33,
+      "field": "requirements",
+      "expected": "Enti erogatori e soggetti non profit",
+      "automatic": null,
+      "status": "missing",
+      "referenceStatus": "direct"
     },
     {
       "id": 41,
       "field": "deadlineDate",
       "expected": "2027-03-09",
       "automatic": null,
-      "status": "missing"
+      "status": "missing",
+      "referenceStatus": "legacy-rechecked-index"
     },
     {
       "id": 41,
       "field": "max",
       "expected": "€ 60.000",
       "automatic": "€ 60.000",
-      "status": "match"
+      "status": "match",
+      "referenceStatus": "legacy-rechecked-index"
     },
     {
       "id": 41,
       "field": "min",
       "expected": "€ 30.000",
       "automatic": "€ 30.000",
-      "status": "match"
+      "status": "match",
+      "referenceStatus": "legacy-rechecked-index"
     },
     {
       "id": 42,
       "field": "max",
       "expected": "€ 400.000",
       "automatic": "€ 400.000",
-      "status": "match"
+      "status": "match",
+      "referenceStatus": "legacy-rechecked-index"
     },
     {
       "id": 42,
       "field": "min",
       "expected": "€ 120.000",
       "automatic": "€ 120.000",
-      "status": "match"
+      "status": "match",
+      "referenceStatus": "legacy-rechecked-index"
     },
     {
       "id": 42,
       "field": "constitutionAge",
       "expected": "2 anni per il coordinatore",
       "automatic": "2 anni per il coordinatore",
-      "status": "match"
+      "status": "match",
+      "referenceStatus": "legacy-rechecked-index"
     },
     {
       "id": 42,
       "field": "duration",
       "expected": "12–36 mesi",
-      "automatic": null,
-      "status": "missing"
+      "automatic": "12–36 mesi",
+      "status": "match",
+      "referenceStatus": "legacy-rechecked-direct"
     },
     {
       "id": 47,
       "field": "deadlineDate",
       "expected": "2027-02-11",
       "automatic": null,
-      "status": "missing"
+      "status": "missing",
+      "referenceStatus": "legacy-rechecked-index"
     },
     {
       "id": 48,
       "field": "deadlineDate",
       "expected": "2027-02-11",
       "automatic": null,
-      "status": "missing"
+      "status": "missing",
+      "referenceStatus": "legacy-rechecked-index"
     },
     {
       "id": 49,
       "field": "deadlineDate",
       "expected": "2027-02-11",
       "automatic": null,
-      "status": "missing"
+      "status": "missing",
+      "referenceStatus": "legacy-rechecked-index"
     },
     {
       "id": 50,
       "field": "deadlineDate",
       "expected": "2027-02-11",
       "automatic": null,
-      "status": "missing"
+      "status": "missing",
+      "referenceStatus": "legacy-rechecked-index"
     },
     {
       "id": "auto-64ea499646dc829b5967",
       "field": "budget",
       "expected": "€ 4.000.000",
-      "automatic": null,
-      "status": "missing"
+      "automatic": "€ 4.000.000",
+      "status": "match",
+      "referenceStatus": "legacy-rechecked-index"
     },
     {
       "id": "auto-64ea499646dc829b5967",
       "field": "deadlineDate",
       "expected": "2026-09-30",
       "automatic": null,
-      "status": "missing"
+      "status": "conflict",
+      "referenceStatus": "legacy-rechecked-index"
     },
     {
       "id": "auto-64ea499646dc829b5967",
       "field": "territory",
       "expected": "Piccoli comuni delle aree interne del Mezzogiorno, massimo 5.000 abitanti",
       "automatic": null,
-      "status": "missing"
+      "status": "missing",
+      "referenceStatus": "legacy-rechecked-index"
     }
-  ]
+  ],
+  "comparison": {
+    "groups": {
+      "all": {
+        "fields": 40,
+        "beforeMatches": 7,
+        "afterMatches": 17,
+        "beforePercent": 17.5,
+        "afterPercent": 42.5
+      },
+      "legacy10": {
+        "fields": 19,
+        "beforeMatches": 5,
+        "afterMatches": 11,
+        "beforePercent": 26.32,
+        "afterPercent": 57.89
+      },
+      "directNew": {
+        "fields": 5,
+        "beforeMatches": 0,
+        "afterMatches": 0,
+        "beforePercent": 0.0,
+        "afterPercent": 0.0
+      },
+      "indexedOnly": {
+        "fields": 16,
+        "beforeMatches": 2,
+        "afterMatches": 6,
+        "beforePercent": 12.5,
+        "afterPercent": 37.5
+      }
+    },
+    "note": "Baseline campione esteso da indice 16.0; provenienza non integralmente verificabile. Estratti indicizzati e riscontri diretti separati. Campione legacy da rivalidare; corrispondenza non equivale ad accuratezza generale."
+  }
 }

@@ -1,38 +1,38 @@
 {
-  "checked": "2026-12-04T12:47:21+00:00",
+  "checked": "2026-12-04T15:19:02+00:00",
   "total": 81,
   "reviewedThisRun": 81,
   "everReviewed": 81,
   "fields": {
-    "max": 15,
+    "max": 16,
     "grant": 7,
     "co": 6,
-    "min": 8,
-    "budget": 18,
-    "procedure": 9
+    "min": 9,
+    "budget": 23,
+    "procedure": 8
   },
-  "readable": 73,
-  "semanticReviewed": 68,
+  "readable": 75,
+  "semanticReviewed": 71,
   "coveragePercent": {
-    "max": 18.52,
+    "max": 19.75,
     "grant": 8.64,
     "co": 7.41,
-    "min": 9.88,
-    "budget": 22.22,
-    "procedure": 11.11
+    "min": 11.11,
+    "budget": 28.4,
+    "procedure": 9.88
   },
   "operationalCoverage": {
-    "requirements": 46,
-    "costs": 23,
+    "requirements": 48,
+    "costs": 27,
     "opening": 12,
-    "duration": 15,
+    "duration": 18,
     "advance": 14,
-    "guarantee": 6,
+    "guarantee": 7,
     "partnership": 25
   },
-  "moneyCandidateCoverage": 64,
-  "percentageCandidateCoverage": 43,
-  "financialAnyClassified": 29,
+  "moneyCandidateCoverage": 66,
+  "percentageCandidateCoverage": 48,
+  "financialAnyClassified": 36,
   "questionnaireCoverage": 81,
   "generativeExperiments": 1,
   "decisions": {
@@ -42,57 +42,90 @@
   "generic": 1,
   "eligibilityComplete": 0,
   "availability": {
-    "Da verificare": 79,
-    "In apertura": 1,
-    "Scaduto": 1
+    "Da verificare": 80,
+    "In apertura": 1
   },
-  "missingOfficial": 44,
+  "missingOfficial": 40,
   "classificationIncomplete": 81,
   "protocolFields": 60,
   "protocolRecords": 81,
   "protocolStatuses": {
-    "Da analizzare": 1413,
-    "Non individuato": 2552,
-    "Estratto automaticamente": 847,
-    "Revisione registrata": 38,
-    "Discordante": 10
+    "Da analizzare": 1348,
+    "Non individuato": 2560,
+    "Estratto automaticamente": 882,
+    "Discordante": 29,
+    "Revisione registrata": 41
   },
-  "protocolPending": 298,
+  "protocolPending": 259,
   "protocolComplete": 0,
   "acquisitionFormats": {
-    "HTML": 239,
-    "non classificato": 58,
+    "HTML": 255,
+    "non classificato": 28,
     "ZIP": 11,
-    "PDF": 229,
+    "PDF": 286,
     "DOCX": 19,
     "XLSX": 5,
     "IMAGE": 2
   },
   "acquisitionReadableFormats": {
-    "HTML": 228,
+    "HTML": 244,
     "ZIP": 11,
-    "PDF": 229,
+    "PDF": 286,
     "DOCX": 19,
     "XLSX": 5,
     "IMAGE": 2,
-    "non classificato": 38
+    "non classificato": 11
   },
   "archiveMembers": 79,
   "archiveMembersRead": 55,
-  "documentVersionChanges": 107,
-  "dynamicPages": 46,
+  "documentVersionChanges": 80,
+  "dynamicPages": 49,
   "benchmark": {
-    "sampleRecords": 10,
-    "fields": 19,
+    "sampleRecords": 20,
+    "fields": 40,
     "counts": {
-      "missing": 14,
-      "match": 5
+      "conflict": 3,
+      "match": 17,
+      "missing": 20
     },
-    "exactMatchCoverage": 26.32,
+    "exactMatchCoverage": 42.5,
     "precisionOnComparablePredictions": 100.0,
-    "method": "Corrispondenza esatta normalizzata; valori automatici soltanto; mancanti e conflitti separati; non stima generalizzabile"
+    "method": "Corrispondenza esatta normalizzata; estrazione fresca prima di conservazione e revisioni; fonti e ambiti da auditare; non stima generalizzabile",
+    "comparison": {
+      "groups": {
+        "all": {
+          "fields": 40,
+          "beforeMatches": 7,
+          "afterMatches": 17,
+          "beforePercent": 17.5,
+          "afterPercent": 42.5
+        },
+        "legacy10": {
+          "fields": 19,
+          "beforeMatches": 5,
+          "afterMatches": 11,
+          "beforePercent": 26.32,
+          "afterPercent": 57.89
+        },
+        "directNew": {
+          "fields": 5,
+          "beforeMatches": 0,
+          "afterMatches": 0,
+          "beforePercent": 0.0,
+          "afterPercent": 0.0
+        },
+        "indexedOnly": {
+          "fields": 16,
+          "beforeMatches": 2,
+          "afterMatches": 6,
+          "beforePercent": 12.5,
+          "afterPercent": 37.5
+        }
+      },
+      "note": "Baseline campione esteso da indice 16.0; provenienza non integralmente verificabile. Estratti indicizzati e riscontri diretti separati. Campione legacy da rivalidare; corrispondenza non equivale ad accuratezza generale."
+    }
   },
   "profileAssessed": 81,
-  "verifiedFields": 40,
+  "verifiedFields": 45,
   "possibleBlocks": 0
 }
