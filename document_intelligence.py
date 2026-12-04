@@ -251,17 +251,17 @@ def review(item,cache,deadline,discovered=(),persistent=None):
         if e["field"] in ("max","min","budget","grant","co") and not e["role"].startswith("riferimento candidato"):
             evidence.append(e)
     fields={}
-    for key in ("max","grant","co","min","budget","costs","excludedCosts","requirements","territory","duration","objective","deadline","payment","procedure","opening","advance","guarantee","partnership","exhaustion","constitutionAge","openingDate","deadlineDate","closingTime","sal","balance"):
+    for key in ("max","grant","co","min","budget","costs","excludedCosts","requirements","territory","duration","objective","deadline","payment","procedure","opening","advance","guarantee","partnership","exhaustion","constitutionAge","openingDate","deadlineDate","closingTime","sal","balance","unitGrant","costLimit","loan"):
         matches=[e for e in evidence if e["field"]==key]
         # Multiple values are not silently resolved; prefer no numeric value to a wrong one.
-        if key in ("max","grant","co","min","budget","procedure","constitutionAge","openingDate","deadlineDate","closingTime","duration","advance","sal","balance"):
-            if key in ("duration","advance","sal","balance","openingDate","deadlineDate","closingTime"):
+        if key in ("max","grant","co","min","budget","procedure","constitutionAge","openingDate","deadlineDate","closingTime","duration","advance","sal","balance","unitGrant","costLimit","loan"):
+            if key in ("duration","advance","sal","balance","openingDate","deadlineDate","closingTime","unitGrant","costLimit","loan"):
                 typed=[e for e in matches if e.get("extractionMethod") in ("contesto 16.2","orario associato a scadenza")]
                 if not typed:
                     if matches:fields[key]={"references":matches[:4]}
                     continue
                 matches=typed
-            if key in ("openingDate","deadlineDate","closingTime","duration","advance","sal","balance"):
+            if key in ("openingDate","deadlineDate","closingTime","duration","advance","sal","balance","unitGrant","costLimit","loan"):
                 matches=[e for e in matches if not e.get("role","").startswith("riferimento candidato")]
             vals={e.get("value") for e in matches if e.get("value")}
             conflict=any(e.get("conflict") for e in matches) or len(vals)>1
