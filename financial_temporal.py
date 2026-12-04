@@ -34,7 +34,9 @@ def extract(text,article=""):
         if start and end and start<=end and int(m[4])<24 and int(m[5])<60:
             emit("openingDate",start,m);emit("deadlineDate",end,m);emit("closingTime",f"{int(m[4]):02}:{m[5]}",m)
     for m in re.finditer(r"(?:dotazione complessiva|dotazione finanziaria|risorse stanziate|mette a disposizione|total budget)\s*(?:di|pari a|:|è di|ammonta a)?\s*("+MONEY+")",t,re.I):
-        emit("budget",money(m[1]),m)
+        # A labelled budget must not be a per-person, per-day or per-project rate.
+        if not re.match(r"\s*(?:per|a)\s+(?:persona|partecipante|giorno|progetto|participant|day|project)\b",t[m.end():m.end()+45],re.I):
+            emit("budget",money(m[1]),m)
     for m in re.finditer(r"(?:finanziamento|contributo)(?: richiesto)?\s+compreso tra\s+("+MONEY+r")\s+e\s+("+MONEY+")",t,re.I):
         emit("min",money(m[1]),m);emit("max",money(m[2]),m)
     for k,label in [("advance",r"anticipo|anticipazione|acconto|pre-financing"),("sal",r"stato di avanzamento|interim payment"),("balance",r"saldo finale|saldo|final payment")]:
@@ -42,4 +44,11 @@ def extract(text,article=""):
             if float(m[1].replace(",","."))<=100:emit(k,m[1].replace(".",",")+"%",m)
     for m in re.finditer(r"(?:durata (?:del progetto )?(?:compresa )?tra|project duration[: ]*(?:between )?)\s*(\d{1,2})\s*(?:e|and|to|–|-)\s*(\d{1,2})\s*(?:mesi|months)\b",t,re.I):
         if int(m[1])<=int(m[2]):emit("duration",m[1]+"–"+m[2]+" mesi",m)
+    for m in re.finditer(r"(?:contributo unitario|costo unitario finanziato|unit grant)\s*(?:di|pari a|:)?\s*("+MONEY+r")\s+(?:per|a)\s+(persona|partecipante|giorno|mese|participant|day|month)\b",t,re.I):
+        v=money(m[1])
+        if v:emit("unitGrant",v+" per "+m[2].lower(),m)
+    for m in re.finditer(r"(?:massimale di spesa|limite di spesa|limite massimo di costo)\s*(?:di|pari a|:)?\s*("+MONEY+")",t,re.I):
+        emit("costLimit",money(m[1]),m)
+    for m in re.finditer(r"(?:finanziamento agevolato|prestito agevolato|subsidised loan)\s*(?:di|pari a|:)?\s*("+MONEY+")",t,re.I):
+        emit("loan",money(m[1]),m)
     return out
