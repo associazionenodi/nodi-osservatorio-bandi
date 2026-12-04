@@ -42,6 +42,10 @@ on:
       - 'hybrid_research.py'
       - 'test_hybrid_research.py'
       - 'reference-sample.json'
+      - 'reference-indexed-candidates.json'
+      - 'benchmark-baseline-160.json'
+      - 'financial_temporal.py'
+      - 'test_financial_temporal.py'
 permissions:
   contents: write
   pages: write
