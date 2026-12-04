@@ -339,7 +339,14 @@ def run():
     stats["generativeExperiments"]=sum(any("suggestion" in e for e in x.get("documentReview",{}).get("generativeExperiment",[])) for x in data)
     stats.update(strategic.apply(data,json.loads((ROOT/"eligibility-ledger.json").read_text())))
     stats.update(quality.apply(data))
-    for x in data:x["fascicolo"]=trace.build(x,x.get("documentReview",{}),ledger.get(str(x["id"]),{}))
+    indexed=json.loads((ROOT/"reference-indexed-candidates.json").read_text())
+    for x in data:
+        x["fascicolo"]=trace.build(x,x.get("documentReview",{}),ledger.get(str(x["id"]),{}))
+        for k,r in indexed.get(str(x["id"]),{}).items():
+            field=x["fascicolo"]["fields"].get(k)
+            if field is not None:
+                field["references"].insert(0,dict(value=r["value"],quote=r["quote"],url=r["source"],checked=r["reviewed"],scope=r.get("scope"),status="Fonte ufficiale indicizzata; verifica integrale necessaria"))
+                field["references"]=field["references"][:5]
     stats.update(trace.stats(data))
     stats.update(universal.metrics(data))
     reference=json.loads((ROOT/"reference-sample.json").read_text())
