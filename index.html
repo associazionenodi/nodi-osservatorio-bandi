@@ -61,8 +61,8 @@ function docLinks(x){
   (Array.isArray(x.documents)?x.documents:[]).forEach(u=>add(docType(String(u)),u));
   return list;
 }
-function calendarDate(x){const v=x.verifiedFields?.deadlineDate?.value;return /^20\d{2}-\d{2}-\d{2}$/.test(String(v||''))&&!x.documentReview?.fields?.deadlineDate?.conflict?v:''}
-function calendarCandidate(x){return x.documentReview?.fields?.deadlineDate?.value||x.verifiedFields?.deadlineDate?.value||x.candidateDate||x.date||''}
+function calendarDate(x){const v=x.verifiedFields?.deadlineDate?.value;return /^20\d{2}-\d{2}-\d{2}$/.test(String(v||''))&&!x.documentReview?.fields?.deadlineDate?.conflict&&!(x.dataQuality?.temporalConflicts||[]).length?v:''}
+function calendarCandidate(x){return x.documentReview?.fields?.deadlineDate?.value||x.verifiedFields?.deadlineDate?.value||x.fascicolo?.fields?.deadlineDate?.references?.find(e=>e.status?.startsWith('Fonte ufficiale indicizzata'))?.value||x.candidateDate||x.date||''}
 function countdown(x){const date=calendarDate(x);if(!date)return calendarCandidate(x)?'Data da validare':'Non rilevato';const d=daysBetween(date);return !Number.isFinite(d)?'Non rilevato':d<0?'Scaduto':d===0?'Oggi':d+' giorni'}
 
 function fascicoloMarkup(x){
