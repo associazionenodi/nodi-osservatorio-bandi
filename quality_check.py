@@ -20,8 +20,13 @@ for x in data:
 print("Protocollo 60 campi: integrità strutturale OK; non equivale a verifica documentale")
 
 benchmark=json.loads(Path("benchmark-results.json").read_text())
-assert benchmark["sampleRecords"]==20
+reference=json.loads(Path("reference-sample.json").read_text())
+assert benchmark["sampleRecords"]==len(reference)
+assert benchmark["fields"]==sum(len(v) for v in reference.values())
 assert benchmark["fields"]==sum(benchmark["counts"].values())
-assert benchmark["comparison"]["groups"]["all"]["fields"]==benchmark["fields"]
+assert 0<=benchmark["comparison"]["groups"]["all"]["fields"]<=benchmark["fields"]
+assert {(str(x["id"]),x["field"]) for x in benchmark["details"]}=={(str(i),k) for i,fields in reference.items() for k in fields}
+assert all(x.get("fascicolo",{}).get("version")=="16.4" for x in data)
+assert stats.get("informationQuality",{}).get("uniqueRecords")==sum(x.get("archiveQuality",{}).get("duplicateOf") is None and x.get("archiveQuality",{}).get("kind")!="indice generico" for x in data)
 assert len({(str(x["id"]),x["field"]) for x in benchmark["details"]})==benchmark["fields"]
-print("Benchmark 16.2: denominatore stabile e confronto appaiato")
+print("Benchmark: denominatore verificato rispetto al registro; confronto appaiato sul sottoinsieme comune")
