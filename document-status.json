@@ -1,38 +1,38 @@
 {
-  "checked": "2026-12-03T19:46:47+00:00",
+  "checked": "2026-12-04T12:47:21+00:00",
   "total": 81,
   "reviewedThisRun": 81,
   "everReviewed": 81,
   "fields": {
-    "max": 13,
+    "max": 15,
     "grant": 7,
     "co": 6,
-    "min": 4,
-    "budget": 15,
-    "procedure": 8
+    "min": 8,
+    "budget": 18,
+    "procedure": 9
   },
   "readable": 73,
-  "semanticReviewed": 69,
+  "semanticReviewed": 68,
   "coveragePercent": {
-    "max": 16.05,
+    "max": 18.52,
     "grant": 8.64,
     "co": 7.41,
-    "min": 4.94,
-    "budget": 18.52,
-    "procedure": 9.88
+    "min": 9.88,
+    "budget": 22.22,
+    "procedure": 11.11
   },
   "operationalCoverage": {
     "requirements": 46,
-    "costs": 24,
-    "opening": 13,
+    "costs": 23,
+    "opening": 12,
     "duration": 15,
     "advance": 14,
-    "guarantee": 7,
+    "guarantee": 6,
     "partnership": 25
   },
-  "moneyCandidateCoverage": 63,
-  "percentageCandidateCoverage": 44,
-  "financialAnyClassified": 25,
+  "moneyCandidateCoverage": 64,
+  "percentageCandidateCoverage": 43,
+  "financialAnyClassified": 29,
   "questionnaireCoverage": 81,
   "generativeExperiments": 1,
   "decisions": {
@@ -42,44 +42,57 @@
   "generic": 1,
   "eligibilityComplete": 0,
   "availability": {
-    "Da verificare": 81
+    "Da verificare": 79,
+    "In apertura": 1,
+    "Scaduto": 1
   },
-  "missingOfficial": 45,
+  "missingOfficial": 44,
   "classificationIncomplete": 81,
   "protocolFields": 60,
   "protocolRecords": 81,
   "protocolStatuses": {
-    "Da analizzare": 1483,
-    "Non individuato": 2501,
-    "Estratto automaticamente": 845,
-    "Revisione registrata": 20,
-    "Discordante": 11
+    "Da analizzare": 1413,
+    "Non individuato": 2552,
+    "Estratto automaticamente": 847,
+    "Revisione registrata": 38,
+    "Discordante": 10
   },
-  "protocolPending": 287,
+  "protocolPending": 298,
   "protocolComplete": 0,
   "acquisitionFormats": {
-    "HTML": 218,
-    "non classificato": 100,
-    "ZIP": 10,
-    "PDF": 181,
+    "HTML": 239,
+    "non classificato": 58,
+    "ZIP": 11,
+    "PDF": 229,
     "DOCX": 19,
-    "XLSX": 2,
+    "XLSX": 5,
     "IMAGE": 2
   },
   "acquisitionReadableFormats": {
-    "HTML": 207,
-    "ZIP": 10,
-    "PDF": 181,
+    "HTML": 228,
+    "ZIP": 11,
+    "PDF": 229,
     "DOCX": 19,
-    "non classificato": 48,
-    "XLSX": 2,
-    "IMAGE": 2
+    "XLSX": 5,
+    "IMAGE": 2,
+    "non classificato": 38
   },
-  "archiveMembers": 66,
-  "archiveMembersRead": 50,
-  "documentVersionChanges": 93,
+  "archiveMembers": 79,
+  "archiveMembersRead": 55,
+  "documentVersionChanges": 107,
   "dynamicPages": 46,
+  "benchmark": {
+    "sampleRecords": 10,
+    "fields": 19,
+    "counts": {
+      "missing": 14,
+      "match": 5
+    },
+    "exactMatchCoverage": 26.32,
+    "precisionOnComparablePredictions": 100.0,
+    "method": "Corrispondenza esatta normalizzata; valori automatici soltanto; mancanti e conflitti separati; non stima generalizzabile"
+  },
   "profileAssessed": 81,
-  "verifiedFields": 22,
+  "verifiedFields": 40,
   "possibleBlocks": 0
 }

@@ -1,15 +1,15 @@
 {
-  "checked": "2026-12-03T19:16:45+00:00",
+  "checked": "2026-12-04T12:20:08+00:00",
   "sources": [
     {
       "name": "CSVnet",
       "status": "campione esaminato",
-      "found": 3,
+      "found": 0,
       "errors": 0,
       "seedsReached": 6,
       "seedsTotal": 6,
       "candidates": 16,
-      "rechecked": 12
+      "rechecked": 15
     },
     {
       "name": "Regione Campania",
@@ -106,11 +106,12 @@
     {
       "name": "Agenzia Italiana Gioventù",
       "status": "campione esaminato",
-      "found": 1,
+      "found": 0,
       "errors": 0,
       "seedsReached": 2,
       "seedsTotal": 2,
-      "candidates": 4
+      "candidates": 4,
+      "rechecked": 1
     },
     {
       "name": "Erasmus+",
@@ -216,7 +217,7 @@
       "errors": 0,
       "seedsReached": 1,
       "seedsTotal": 1,
-      "candidates": 1
+      "candidates": 2
     },
     {
       "name": "Fondazione Cattolica",

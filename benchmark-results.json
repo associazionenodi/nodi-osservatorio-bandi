@@ -1,0 +1,146 @@
+{
+  "sampleRecords": 10,
+  "fields": 19,
+  "counts": {
+    "missing": 14,
+    "match": 5
+  },
+  "exactMatchCoverage": 26.32,
+  "precisionOnComparablePredictions": 100.0,
+  "method": "Corrispondenza esatta normalizzata; valori automatici soltanto; mancanti e conflitti separati; non stima generalizzabile",
+  "details": [
+    {
+      "id": 18,
+      "field": "budget",
+      "expected": "€ 25.000.000",
+      "automatic": null,
+      "status": "missing"
+    },
+    {
+      "id": 20,
+      "field": "openingDate",
+      "expected": "2027-01-07",
+      "automatic": null,
+      "status": "missing"
+    },
+    {
+      "id": 20,
+      "field": "deadlineDate",
+      "expected": "2027-01-29",
+      "automatic": null,
+      "status": "missing"
+    },
+    {
+      "id": 20,
+      "field": "closingTime",
+      "expected": "11:59",
+      "automatic": null,
+      "status": "missing"
+    },
+    {
+      "id": 32,
+      "field": "submission",
+      "expected": "Piattaforma digitale dedicata",
+      "automatic": null,
+      "status": "missing"
+    },
+    {
+      "id": 41,
+      "field": "deadlineDate",
+      "expected": "2027-03-09",
+      "automatic": null,
+      "status": "missing"
+    },
+    {
+      "id": 41,
+      "field": "max",
+      "expected": "€ 60.000",
+      "automatic": "€ 60.000",
+      "status": "match"
+    },
+    {
+      "id": 41,
+      "field": "min",
+      "expected": "€ 30.000",
+      "automatic": "€ 30.000",
+      "status": "match"
+    },
+    {
+      "id": 42,
+      "field": "max",
+      "expected": "€ 400.000",
+      "automatic": "€ 400.000",
+      "status": "match"
+    },
+    {
+      "id": 42,
+      "field": "min",
+      "expected": "€ 120.000",
+      "automatic": "€ 120.000",
+      "status": "match"
+    },
+    {
+      "id": 42,
+      "field": "constitutionAge",
+      "expected": "2 anni per il coordinatore",
+      "automatic": "2 anni per il coordinatore",
+      "status": "match"
+    },
+    {
+      "id": 42,
+      "field": "duration",
+      "expected": "12–36 mesi",
+      "automatic": null,
+      "status": "missing"
+    },
+    {
+      "id": 47,
+      "field": "deadlineDate",
+      "expected": "2027-02-11",
+      "automatic": null,
+      "status": "missing"
+    },
+    {
+      "id": 48,
+      "field": "deadlineDate",
+      "expected": "2027-02-11",
+      "automatic": null,
+      "status": "missing"
+    },
+    {
+      "id": 49,
+      "field": "deadlineDate",
+      "expected": "2027-02-11",
+      "automatic": null,
+      "status": "missing"
+    },
+    {
+      "id": 50,
+      "field": "deadlineDate",
+      "expected": "2027-02-11",
+      "automatic": null,
+      "status": "missing"
+    },
+    {
+      "id": "auto-64ea499646dc829b5967",
+      "field": "budget",
+      "expected": "€ 4.000.000",
+      "automatic": null,
+      "status": "missing"
+    },
+    {
+      "id": "auto-64ea499646dc829b5967",
+      "field": "deadlineDate",
+      "expected": "2026-09-30",
+      "automatic": null,
+      "status": "missing"
+    },
+    {
+      "id": "auto-64ea499646dc829b5967",
+      "field": "territory",
+      "expected": "Piccoli comuni delle aree interne del Mezzogiorno, massimo 5.000 abitanti",
+      "automatic": null,
+      "status": "missing"
+    }
+  ]
+}
