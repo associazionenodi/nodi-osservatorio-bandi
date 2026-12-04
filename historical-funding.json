@@ -71,7 +71,17 @@
         "note": "Importo minimo da confermare",
         "source": "https://www.enelcuore.it/supporto-presentazione-progetti-terzo-settore",
         "checked": "2026-12-04"
+      },
+      "requirements": {
+        "status": "Da approfondire",
+        "note": "Le FAQ indicizzate richiedono bilanci degli ultimi tre anni; verificare eccezioni per enti neo-costituiti.",
+        "source": "https://www.enelcuore.it/supporto-presentazione-progetti-terzo-settore",
+        "checked": "2026-12-04"
       }
-    }
+    },
+    "reportUrls": [
+      "https://www.enelcuore.it/content/dam/enel-cuore/documenti/bilanci/2025/BILANCIOSOCIALE_2025__.pdf",
+      "https://www.enelcuore.it/content/dam/enel-cuore/documenti/bilanci/2024/Enelcuore_Bilancio_Sociale_2024.pdf"
+    ]
   }
 }
