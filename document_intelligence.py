@@ -16,6 +16,7 @@ import data_quality as quality
 import traceability as trace
 import universal_acquisition as universal
 import hybrid_research as research
+import financial_temporal as ft
 from difflib import SequenceMatcher
 from docx import Document
 ROOT=Path(__file__).resolve().parent
@@ -68,6 +69,7 @@ def extract(page):
     for article,part in sem.chunks(page["text"]):
         out.extend(sem.extract_rules(part,article))
         out.extend(research.contextual(part,article))
+        out.extend(ft.extract(part,article))
     for field,v in core.finance_evidence(t).items():
         if v.get("value"):
             val=sem.normal_money(v["value"]) if field=="max" else v["value"]
@@ -249,10 +251,18 @@ def review(item,cache,deadline,discovered=(),persistent=None):
         if e["field"] in ("max","min","budget","grant","co") and not e["role"].startswith("riferimento candidato"):
             evidence.append(e)
     fields={}
-    for key in ("max","grant","co","min","budget","costs","excludedCosts","requirements","territory","duration","objective","deadline","payment","procedure","opening","advance","guarantee","partnership","exhaustion","constitutionAge"):
+    for key in ("max","grant","co","min","budget","costs","excludedCosts","requirements","territory","duration","objective","deadline","payment","procedure","opening","advance","guarantee","partnership","exhaustion","constitutionAge","openingDate","deadlineDate","closingTime","sal","balance"):
         matches=[e for e in evidence if e["field"]==key]
         # Multiple values are not silently resolved; prefer no numeric value to a wrong one.
-        if key in ("max","grant","co","min","budget","procedure","constitutionAge"):
+        if key in ("max","grant","co","min","budget","procedure","constitutionAge","openingDate","deadlineDate","closingTime","duration","advance","sal","balance"):
+            if key in ("duration","advance","sal","balance","openingDate","deadlineDate","closingTime"):
+                typed=[e for e in matches if e.get("method") in ("contesto 16.2","orario associato a scadenza")]
+                if not typed:
+                    if matches:fields[key]={"references":matches[:4]}
+                    continue
+                matches=typed
+            if key in ("openingDate","deadlineDate","closingTime","duration","advance","sal","balance"):
+                matches=[e for e in matches if not e.get("role","").startswith("riferimento candidato")]
             vals={e.get("value") for e in matches if e.get("value")}
             conflict=any(e.get("conflict") for e in matches) or len(vals)>1
             fields[key]={"conflict":True,"references":matches[:6]} if conflict else {"value":next(iter(vals)),"references":matches[:6]} if vals else {}
@@ -294,7 +304,7 @@ def run():
         fresh=review(x,cache,end,discover(x,data,discovery_cache) if not x.get("official") else [],persistent)
         old=x.get("documentReview",{})
         if old.get("fields") and not any(d.get("status")=="letto" for d in fresh["documents"]):
-            fresh["fields"]=old["fields"]
+            fresh["fields"]={k:dict(v,carriedForward=True) for k,v in old["fields"].items()}
             fresh["status"]+="; riscontri precedenti conservati"
         if not fresh.get("financialCandidates") and old.get("financialCandidates"):
             fresh["financialCandidates"]=[dict(e,carriedForward=True) for e in old["financialCandidates"]]
@@ -334,6 +344,8 @@ def run():
     stats.update(universal.metrics(data))
     reference=json.loads((ROOT/"reference-sample.json").read_text())
     evaluation=research.evaluate(data,reference)
+    baseline=json.loads((ROOT/"benchmark-baseline-160.json").read_text())
+    evaluation["comparison"]=research.compare_baseline(evaluation,baseline)
     (ROOT/"benchmark-results.json").write_text(json.dumps(evaluation,ensure_ascii=False,indent=2)+"\n")
     (ROOT/"research-queue.json").write_text(json.dumps(research.queue(data),ensure_ascii=False,indent=2)+"\n")
     stats["benchmark"]={k:v for k,v in evaluation.items() if k!="details"}
