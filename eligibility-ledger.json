@@ -18,6 +18,23 @@
       }
     ]
   },
+  "16": {
+    "complete": false,
+    "conditions": [
+      {
+        "field": "constitutionAge",
+        "role": "capofila",
+        "amount": 2,
+        "unit": "years",
+        "anchor": "presentazione",
+        "source": "https://group.intesasanpaolo.com/it/sociale/fondo-di-beneficenza/linee-guida",
+        "quote": "costituiti da almeno due anni (vincolo temporale non richiesto per cooperative e imprese sociali)",
+        "reviewed": "2026-12-04",
+        "status": "conditional",
+        "note": "Linee guida 2025–2026; APS non ricade nell'eccezione dichiarata; verificare nuove linee guida"
+      }
+    ]
+  },
   "24": {
     "complete": false,
     "conditions": [
@@ -41,6 +58,24 @@
         "status": "conditional",
         "note": "Non superare il limite del 20% per investimenti in strutture",
         "reviewed": "2026-12-01"
+      }
+    ]
+  },
+  "42": {
+    "complete": false,
+    "conditions": [
+      {
+        "field": "constitutionAge",
+        "role": "capofila",
+        "amount": 2,
+        "unit": "years",
+        "anchor": "scadenza",
+        "referenceDate": "2027-03-09",
+        "source": "https://erasmus-plus.ec.europa.eu/programme-guide/part-b/key-action-2/cooperation-partnerships",
+        "quote": "applicant/coordinator organisations must have been legally established at least 2 years before the application deadline",
+        "reviewed": "2026-12-04",
+        "status": "conditional",
+        "note": "Prima finestra 2027; il requisito è del coordinatore, non prova ammissibilità del partner"
       }
     ]
   }
