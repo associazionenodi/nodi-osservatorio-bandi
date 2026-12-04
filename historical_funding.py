@@ -32,3 +32,39 @@ def apply(data,ledger):
         counts.update(v["status"] for v in x.get("fascicolo",{}).get("fields",{}).values())
     n=sum(counts.values());na=counts["Non applicabile"];resolved=sum(counts[k] for k in RESOLVED);app=n-na
     return dict(uniqueRecords=len(catalog),fields=n,statuses=dict(counts),documentedResponsePercent=round(100*resolved/n,2) if n else None,applicableResolvedPercent=round(100*(resolved-na)/app,2) if app else None,historyRecords=sum(bool(x.get("historicalFunding",{}).get("statistics",{}).get("count")) for x in catalog),note="Revisioni registrate non equivalgono a validazione indipendente; storico e stime esclusi dalla copertura ufficiale.")
+
+def discover_reports(ledger,fetch,deadline,max_reports=12):
+    """Bounded separate report inventory, not automatic verified awards."""
+    import time,hashlib,urllib.parse
+    from bs4 import BeautifulSoup
+    result={}
+    for id_,h in ledger.items():
+        urls=list(h.get("reportUrls",[]))
+        index=h.get("reportIndex")
+        if index and time.monotonic()<deadline:
+            try:
+                raw,final,mime=fetch(index)
+                origin=urllib.parse.urlsplit(final).hostname
+                soup=BeautifulSoup(raw,"html.parser")
+                for a in soup.select("a[href]"):
+                    u=urllib.parse.urljoin(final,a["href"])
+                    p=urllib.parse.urlsplit(u)
+                    if p.scheme=="https" and p.hostname==origin and p.path.lower().endswith(".pdf") and any(w in u.lower() for w in ("bilanc","report")):urls.append(u)
+            except Exception:pass
+        inventory=[]
+        for u in list(dict.fromkeys(urls))[:max_reports]:
+            if time.monotonic()>=deadline:break
+            row=dict(url=u,status="da acquisire")
+            try:
+                raw,final,mime=fetch(u)
+                if not raw.startswith(b"%PDF-"):raise ValueError("non PDF")
+                row.update(status="acquisito; contenuto da analizzare",sha256=hashlib.sha256(raw).hexdigest(),bytes=len(raw),finalUrl=final)
+            except Exception as e:row.update(status="non accessibile",error=type(e).__name__)
+            inventory.append(row)
+        result[id_]=inventory
+    return result
+
+def scenarios(cost,rate):
+    """User-defined assumptions only; no inferred approval probability or cap."""
+    if cost<0 or not 0<=rate<=100:raise ValueError("scenario non valido")
+    return dict(cost=cost,requested=round(cost*rate/100,2),otherResources=round(cost*(100-rate)/100,2),status="ipotesi non ufficiale")
