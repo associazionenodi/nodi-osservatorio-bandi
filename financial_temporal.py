@@ -18,16 +18,16 @@ def extract(text,article=""):
     t=" ".join(text.split())
     out=[]
     def emit(k,v,m,**kw):
-        if v:out.append(dict(field=k,value=v,quote=m.group(0),article=article,method="contesto 16.2",**kw))
+        if v:out.append(dict(field=k,value=v,quote=m.group(0),article=article,extractionMethod="contesto 16.2",**kw))
     # Do not infer the year from an adjacent date or a publication year.
-    for k,label in [("openingDate",r"(?:apertura(?: delle domande)?|aperto dal|a partire dal|applications open on|opening date)\s*(?:[:è]|il|dal)?\s*"),("deadlineDate",r"(?:scadenza(?: delle domande)?|termine per la presentazione|entro il|fino al|application deadline|deadline for submission)\s*(?:[:è]|il|del|is)?\s*")]:
+    for k,label in [("openingDate",r"(?:apertura(?: delle domande)?|aperto dal|(?:domande|candidature) (?:presentabili|aperte) dal|applications open on|opening date)\s*(?:[:è]|il|dal)?\s*"),("deadlineDate",r"(?:scadenza(?: delle domande)?|termine per la presentazione(?: delle domande)?|(?:domande|candidature) (?:presentabili|da presentare) (?:entro il|fino al)|application deadline|deadline for submission)\s*(?:[:è]|il|del|is)?\s*")]:
         for m in re.finditer(label+"("+DATE+")",t,re.I):
             emit(k,iso(m[1]),m)
             if k=="deadlineDate":
                 tail=t[m.end():m.end()+45]
                 clock=re.match(r"\s*(?:alle ore|alle|ore|at)\s*(\d{1,2})[:.](\d{2})",tail,re.I)
                 if clock and int(clock[1])<24 and int(clock[2])<60:
-                    out.append(dict(field="closingTime",value=f"{int(clock[1]):02}:{clock[2]}",quote=m.group()+clock.group(),article=article,method="orario associato a scadenza"))
+                    out.append(dict(field="closingTime",value=f"{int(clock[1]):02}:{clock[2]}",quote=m.group()+clock.group(),article=article,extractionMethod="orario associato a scadenza"))
     for m in re.finditer(r"(?:candidature|domande|istanze)\s+(?:potranno|possono) essere presentate\s+dalle ore\s+(\d{1,2})[:.](\d{2})\s+del\s+(\d{1,2}\s+\w+)\s+alle ore\s+(\d{1,2})[:.](\d{2})\s+del\s+("+DATE+")",t,re.I):
         # Shared year only for a complete explicit interval, same calendar year and chronological order.
         end=iso(m[6]); start=iso(m[3]+" "+m[6][-4:])
@@ -40,6 +40,6 @@ def extract(text,article=""):
     for k,label in [("advance",r"anticipo|anticipazione|acconto|pre-financing"),("sal",r"stato di avanzamento|interim payment"),("balance",r"saldo finale|saldo|final payment")]:
         for m in re.finditer(r"\b(?:"+label+r")\s*(?:pari al|del|di|:|of)\s*(\d{1,3}(?:[.,]\d+)?)\s*%",t,re.I):
             if float(m[1].replace(",","."))<=100:emit(k,m[1].replace(".",",")+"%",m)
-    for m in re.finditer(r"(?:durata (?:del progetto )?(?:compresa )?tra|project duration[: ]*|between)\s*(\d{1,2})\s*(?:e|and|to|–|-)\s*(\d{1,2})\s*(?:mesi|months)\b",t,re.I):
+    for m in re.finditer(r"(?:durata (?:del progetto )?(?:compresa )?tra|project duration[: ]*(?:between )?)\s*(\d{1,2})\s*(?:e|and|to|–|-)\s*(\d{1,2})\s*(?:mesi|months)\b",t,re.I):
         if int(m[1])<=int(m[2]):emit("duration",m[1]+"–"+m[2]+" mesi",m)
     return out
