@@ -24,6 +24,42 @@
       "scope": "Avviso specifico 2026"
     }
   },
+  "18": {
+    "budget": {
+      "value": "€ 25.000.000",
+      "source": "https://www.fondorepubblicadigitale.it/al-via-polaris-2/",
+      "quote": "mette a disposizione 25 milioni di euro",
+      "scope": "Polaris+ seconda fase 2026",
+      "reviewed": "2026-12-04",
+      "reviewMethod": "Consultazione fonte ufficiale; campione parziale"
+    }
+  },
+  "20": {
+    "openingDate": {
+      "value": "2027-01-07",
+      "source": "https://www.ottopermillevaldese.org/bando-otto-per-mille-valdese-2027-le-nuove-linee-guida/",
+      "quote": "aperto dal 7 gennaio 2027 alle ore 09.00",
+      "scope": "2027, ora Roma",
+      "reviewed": "2026-12-04",
+      "reviewMethod": "Consultazione fonte ufficiale; campione parziale"
+    },
+    "deadlineDate": {
+      "value": "2027-01-29",
+      "source": "https://www.ottopermillevaldese.org/bando-otto-per-mille-valdese-2027-le-nuove-linee-guida/",
+      "quote": "del 29 gennaio 2027",
+      "scope": "2027",
+      "reviewed": "2026-12-04",
+      "reviewMethod": "Consultazione fonte ufficiale; campione parziale"
+    },
+    "closingTime": {
+      "value": "11:59",
+      "source": "https://www.ottopermillevaldese.org/bando-otto-per-mille-valdese-2027-le-nuove-linee-guida/",
+      "quote": "ore 11.59 ora di Roma",
+      "scope": "2027",
+      "reviewed": "2026-12-04",
+      "reviewMethod": "Consultazione fonte ufficiale; campione parziale"
+    }
+  },
   "24": {
     "max": {
       "value": "€ 20.000",
@@ -63,10 +99,12 @@
   },
   "32": {
     "submission": {
-      "value": "Piattaforma digitale dedicata con area riservata",
+      "value": "Piattaforma digitale dedicata",
       "source": "https://www.enelcuore.it/supporto-presentazione-progetti-terzo-settore",
       "quote": "piattaforma digitale dedicata alla presentazione dei progetti",
-      "reviewed": "2026-12-03"
+      "scope": "Procedura continuativa da confermare",
+      "reviewed": "2026-12-04",
+      "reviewMethod": "Consultazione fonte ufficiale; campione parziale"
     },
     "territory": {
       "value": "Prevalentemente Italia",
@@ -85,6 +123,106 @@
       "source": "https://www.enelcuore.it/progetti",
       "quote": "cultura dell’educazione, accompagnamento all'autonomia, povertà e inclusione sociale, tutela della salute",
       "reviewed": "2026-12-03"
+    }
+  },
+  "41": {
+    "deadlineDate": {
+      "value": "2027-03-09",
+      "source": "https://erasmus-plus.ec.europa.eu/it/resources-and-tools/documents-and-guidelines/call-for-proposals-2027-erasmus-programme",
+      "quote": "Small-scale partnerships in the fields of school education, vocational education and training, adult education and youth | 9 March 2027 at 12:00",
+      "scope": "Prima scadenza ordinaria; ora Bruxelles; non sport",
+      "reviewed": "2026-12-04",
+      "reviewMethod": "Consultazione fonte ufficiale; campione parziale"
+    },
+    "max": {
+      "value": "€ 60.000",
+      "source": "https://erasmus-plus.ec.europa.eu/programme-guide/part-b/key-action-2/small-scale-partnerships?trk=article-ssr-frontend-pulse_little-text-block",
+      "quote": "EUR 30 000 and EUR 60 000",
+      "scope": "Importi forfettari alternativi; guida online",
+      "reviewed": "2026-12-04",
+      "reviewMethod": "Consultazione fonte ufficiale; campione parziale"
+    },
+    "min": {
+      "value": "€ 30.000",
+      "source": "https://erasmus-plus.ec.europa.eu/programme-guide/part-b/key-action-2/small-scale-partnerships?trk=article-ssr-frontend-pulse_little-text-block",
+      "quote": "EUR 30 000 and EUR 60 000",
+      "scope": "Importi forfettari alternativi; guida online",
+      "reviewed": "2026-12-04",
+      "reviewMethod": "Consultazione fonte ufficiale; campione parziale"
+    }
+  },
+  "42": {
+    "max": {
+      "value": "€ 400.000",
+      "source": "https://erasmus-plus.ec.europa.eu/it/programme-guide/part-b/key-action-2/cooperation-partnerships",
+      "quote": "EUR 120 000, EUR 250 000 and EUR 400 000",
+      "scope": "Tre importi forfettari alternativi; 2027",
+      "reviewed": "2026-12-04",
+      "reviewMethod": "Consultazione fonte ufficiale; campione parziale"
+    },
+    "min": {
+      "value": "€ 120.000",
+      "source": "https://erasmus-plus.ec.europa.eu/it/programme-guide/part-b/key-action-2/cooperation-partnerships",
+      "quote": "EUR 120 000, EUR 250 000 and EUR 400 000",
+      "scope": "Tre importi forfettari alternativi; 2027",
+      "reviewed": "2026-12-04",
+      "reviewMethod": "Consultazione fonte ufficiale; campione parziale"
+    },
+    "constitutionAge": {
+      "value": "2 anni per il coordinatore",
+      "source": "https://erasmus-plus.ec.europa.eu/it/programme-guide/part-b/key-action-2/cooperation-partnerships",
+      "quote": "legally established at least 2 years before the application deadline",
+      "scope": "2027; requisito del richiedente/coordinatore, non automaticamente del partner",
+      "reviewed": "2026-12-04",
+      "reviewMethod": "Consultazione fonte ufficiale; campione parziale"
+    },
+    "duration": {
+      "value": "12–36 mesi",
+      "source": "https://erasmus-plus.ec.europa.eu/it/programme-guide/part-b/key-action-2/cooperation-partnerships",
+      "quote": "Between 12 and 36 months.",
+      "scope": "2027",
+      "reviewed": "2026-12-04",
+      "reviewMethod": "Consultazione fonte ufficiale; campione parziale"
+    }
+  },
+  "47": {
+    "deadlineDate": {
+      "value": "2027-02-11",
+      "source": "https://erasmus-plus.ec.europa.eu/it/resources-and-tools/documents-and-guidelines/call-for-proposals-2027-erasmus-programme",
+      "quote": "Mobility of individuals in the field of youth | 11 February 2027 at 12:00",
+      "scope": "Prima scadenza ordinaria; ora Bruxelles; non sport",
+      "reviewed": "2026-12-04",
+      "reviewMethod": "Consultazione fonte ufficiale; campione parziale"
+    }
+  },
+  "48": {
+    "deadlineDate": {
+      "value": "2027-02-11",
+      "source": "https://erasmus-plus.ec.europa.eu/it/resources-and-tools/documents-and-guidelines/call-for-proposals-2027-erasmus-programme",
+      "quote": "Mobility of individuals in the field of youth | 11 February 2027 at 12:00",
+      "scope": "Prima scadenza ordinaria; ora Bruxelles; non sport",
+      "reviewed": "2026-12-04",
+      "reviewMethod": "Consultazione fonte ufficiale; campione parziale"
+    }
+  },
+  "49": {
+    "deadlineDate": {
+      "value": "2027-02-11",
+      "source": "https://erasmus-plus.ec.europa.eu/it/resources-and-tools/documents-and-guidelines/call-for-proposals-2027-erasmus-programme",
+      "quote": "Mobility of individuals in the field of youth | 11 February 2027 at 12:00",
+      "scope": "Prima scadenza ordinaria; ora Bruxelles; non sport",
+      "reviewed": "2026-12-04",
+      "reviewMethod": "Consultazione fonte ufficiale; campione parziale"
+    }
+  },
+  "50": {
+    "deadlineDate": {
+      "value": "2027-02-11",
+      "source": "https://erasmus-plus.ec.europa.eu/it/resources-and-tools/documents-and-guidelines/call-for-proposals-2027-erasmus-programme",
+      "quote": "DiscoverEU Inclusion Action | 11 February 2027 at 12:00",
+      "scope": "Prima scadenza ordinaria; ora Bruxelles; non sport",
+      "reviewed": "2026-12-04",
+      "reviewMethod": "Consultazione fonte ufficiale; campione parziale"
     }
   },
   "53": {
@@ -163,6 +301,32 @@
       "quote": "I Soggetti ammessi al contributo riceveranno i fondi a conclusione del progetto",
       "reviewed": "2026-12-01",
       "scope": "Edizione 2026"
+    }
+  },
+  "auto-64ea499646dc829b5967": {
+    "budget": {
+      "value": "€ 4.000.000",
+      "source": "https://fondazioneconilsud.it/bandi/bando-volontariato-2026/",
+      "quote": "4 milioni di euro",
+      "scope": "2026",
+      "reviewed": "2026-12-04",
+      "reviewMethod": "Consultazione fonte ufficiale; campione parziale"
+    },
+    "deadlineDate": {
+      "value": "2026-09-30",
+      "source": "https://fondazioneconilsud.it/bandi/bando-volontariato-2026/",
+      "quote": "fino al 30 settembre 2026",
+      "scope": "2026",
+      "reviewed": "2026-12-04",
+      "reviewMethod": "Consultazione fonte ufficiale; campione parziale"
+    },
+    "territory": {
+      "value": "Piccoli comuni delle aree interne del Mezzogiorno, massimo 5.000 abitanti",
+      "source": "https://fondazioneconilsud.it/bandi/bando-volontariato-2026/",
+      "quote": "popolazione residente non superiore a 5000 abitanti",
+      "scope": "Verificare elenco comuni allegato",
+      "reviewed": "2026-12-04",
+      "reviewMethod": "Consultazione fonte ufficiale; campione parziale"
     }
   }
 }
