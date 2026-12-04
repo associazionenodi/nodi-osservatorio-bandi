@@ -13,6 +13,15 @@ class HybridResearchTests(unittest.TestCase):
     def test_conflict(self):
         d=[{"id":1,"documentReview":{"fields":{"max":{"conflict":True,"value":"€ 100"}}}}]
         self.assertEqual(h.evaluate(d,{"1":{"max":{"value":"€ 100"}}})["counts"],{"conflict":1})
+    def test_missing_record_keeps_denominator(self):
+        r=h.evaluate([],{"99":{"max":{"value":"€ 100"}}})
+        self.assertEqual(r["fields"],1)
+        self.assertEqual(r["counts"],{"missing":1})
+    def test_paired_comparison(self):
+        current={"details":[{"id":1,"field":"max","expected":"€ 100","status":"match","referenceStatus":"direct"}]}
+        baseline={"details":[{"id":"1","field":"max","expected":"€ 100","status":"missing","baselineMethod":"indice 16.0"}]}
+        result=h.compare_baseline(current,baseline)["groups"]["all"]
+        self.assertEqual((result["beforeMatches"],result["afterMatches"]),(0,1))
     def test_queue(self):
         d=[{"id":1,"title":"Bando A","priority":"Alta","fascicolo":{"fields":{}}}]
         self.assertEqual(len(h.queue(d)[0]["missing"]),60)
