@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-04T17:38:27+00:00",
+  "checked": "2026-12-05T17:16:40+00:00",
   "total": 81,
   "reviewedThisRun": 81,
   "everReviewed": 81,
@@ -12,7 +12,7 @@
     "procedure": 8
   },
   "readable": 75,
-  "semanticReviewed": 71,
+  "semanticReviewed": 72,
   "coveragePercent": {
     "max": 20.99,
     "grant": 8.64,
@@ -26,12 +26,12 @@
     "costs": 28,
     "opening": 12,
     "duration": 18,
-    "advance": 14,
-    "guarantee": 6,
-    "partnership": 24
+    "advance": 15,
+    "guarantee": 7,
+    "partnership": 25
   },
   "moneyCandidateCoverage": 66,
-  "percentageCandidateCoverage": 48,
+  "percentageCandidateCoverage": 46,
   "financialAnyClassified": 36,
   "questionnaireCoverage": 81,
   "generativeExperiments": 1,
@@ -49,42 +49,41 @@
   "classificationIncomplete": 81,
   "legalAssessed": 81,
   "legalWithCandidates": 5,
-  "legalWithThemes": 34,
+  "legalWithThemes": 33,
   "legalRoleObstacles": 2,
   "legalComplete": 0,
   "protocolFields": 60,
   "protocolRecords": 81,
   "protocolStatuses": {
-    "Da analizzare": 1449,
-    "Non individuato": 2455,
+    "Da analizzare": 1401,
+    "Non individuato": 2503,
     "Estratto automaticamente": 888,
     "Discordante": 26,
     "Revisione registrata": 42
   },
-  "protocolPending": 269,
+  "protocolPending": 313,
   "protocolComplete": 0,
   "acquisitionFormats": {
-    "HTML": 259,
-    "non classificato": 27,
+    "HTML": 262,
+    "non classificato": 24,
     "ZIP": 11,
     "PDF": 311,
-    "DOCX": 20,
+    "DOCX": 21,
     "XLSX": 5,
     "IMAGE": 2
   },
   "acquisitionReadableFormats": {
-    "HTML": 248,
+    "HTML": 251,
     "ZIP": 11,
     "PDF": 311,
-    "DOCX": 20,
+    "DOCX": 21,
     "XLSX": 5,
-    "IMAGE": 2,
-    "non classificato": 8
+    "IMAGE": 2
   },
   "archiveMembers": 79,
   "archiveMembersRead": 55,
-  "documentVersionChanges": 85,
-  "dynamicPages": 46,
+  "documentVersionChanges": 124,
+  "dynamicPages": 49,
   "benchmark": {
     "sampleRecords": 23,
     "fields": 43,
