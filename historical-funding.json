@@ -1,0 +1,87 @@
+{
+  "32": {
+    "issuer": "Enel Cuore",
+    "reportIndex": "https://www.enelcuore.it/chi-siamo/bilanci",
+    "observations": [
+      {
+        "beneficiary": "La Brigata Indipendente APS",
+        "project": "L’impresa della brigata indipendente",
+        "territory": "Perugia",
+        "legalForm": "APS",
+        "year": 2024,
+        "approved": 60000,
+        "paid": 30000,
+        "page": 27,
+        "source": "https://www.enelcuore.it/content/dam/enel-cuore/documenti/bilanci/2024/Enelcuore_Bilancio_Sociale_2024.pdf#page=27",
+        "evidenceStatus": "indexed-only"
+      },
+      {
+        "beneficiary": "MOIGE APS",
+        "project": "Edu Cyber generation",
+        "territory": "Nazionale",
+        "legalForm": "APS",
+        "year": 2024,
+        "approved": 110000,
+        "paid": 55000,
+        "page": 38,
+        "source": "https://www.enelcuore.it/content/dam/enel-cuore/documenti/bilanci/2024/Enelcuore_Bilancio_Sociale_2024.pdf#page=38",
+        "evidenceStatus": "indexed-only"
+      },
+      {
+        "beneficiary": "La Casa di Toti APS ETS",
+        "project": "Abitare e lavorare a Casa di Toti",
+        "territory": "Modica",
+        "legalForm": "APS",
+        "year": 2024,
+        "approved": 150000,
+        "paid": 50000,
+        "page": 23,
+        "source": "https://www.enelcuore.it/content/dam/enel-cuore/documenti/bilanci/2024/Enelcuore_Bilancio_Sociale_2024.pdf#page=23",
+        "evidenceStatus": "indexed-only"
+      },
+      {
+        "beneficiary": "Differenza Donna APS",
+        "project": "Attive",
+        "territory": "Palazzo San Gervasio",
+        "legalForm": "APS",
+        "year": 2024,
+        "approved": 225000,
+        "paid": 0,
+        "page": 26,
+        "source": "https://www.enelcuore.it/content/dam/enel-cuore/documenti/bilanci/2024/Enelcuore_Bilancio_Sociale_2024.pdf#page=26",
+        "evidenceStatus": "indexed-only"
+      }
+    ],
+    "questions": [
+      "Quale contributo minimo e massimo è richiedibile?",
+      "È richiesto un cofinanziamento?",
+      "Sono accettati i soli bilanci disponibili per APS neo-costituite?",
+      "Come sono definite le tranche e la durata?"
+    ],
+    "contactPage": "https://www.enelcuore.it/supporto-presentazione-progetti-terzo-settore",
+    "missing": {
+      "max": {
+        "status": "Da approfondire",
+        "note": "Nessun massimale generale individuato nella pagina consultata; assenza non accertata integralmente.",
+        "source": "https://www.enelcuore.it/supporto-presentazione-progetti-terzo-settore",
+        "checked": "2026-12-04"
+      },
+      "min": {
+        "status": "Da approfondire",
+        "note": "Importo minimo da confermare",
+        "source": "https://www.enelcuore.it/supporto-presentazione-progetti-terzo-settore",
+        "checked": "2026-12-04"
+      },
+      "requirements": {
+        "status": "Da approfondire",
+        "note": "Le FAQ indicizzate richiedono bilanci degli ultimi tre anni; verificare eccezioni per enti neo-costituiti.",
+        "source": "https://www.enelcuore.it/supporto-presentazione-progetti-terzo-settore",
+        "checked": "2026-12-04"
+      }
+    },
+    "reportUrls": [
+      "https://www.enelcuore.it/content/dam/enel-cuore/documenti/bilanci/2025/BILANCIOSOCIALE_2025__.pdf",
+      "https://www.enelcuore.it/content/dam/enel-cuore/documenti/bilanci/2024/Enelcuore_Bilancio_Sociale_2024.pdf"
+    ]
+  }
+}
