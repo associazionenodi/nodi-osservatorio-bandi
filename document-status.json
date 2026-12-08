@@ -1,24 +1,24 @@
 {
-  "checked": "2026-12-07T21:56:56+00:00",
+  "checked": "2026-12-08T20:30:45+00:00",
   "total": 81,
   "reviewedThisRun": 81,
   "everReviewed": 81,
   "fields": {
-    "max": 18,
+    "max": 16,
     "grant": 7,
     "co": 6,
     "min": 9,
-    "budget": 22,
+    "budget": 23,
     "procedure": 8
   },
   "readable": 75,
-  "semanticReviewed": 71,
+  "semanticReviewed": 70,
   "coveragePercent": {
-    "max": 22.22,
+    "max": 19.75,
     "grant": 8.64,
     "co": 7.41,
     "min": 11.11,
-    "budget": 27.16,
+    "budget": 28.4,
     "procedure": 9.88
   },
   "operationalCoverage": {
@@ -28,10 +28,10 @@
     "duration": 18,
     "advance": 14,
     "guarantee": 6,
-    "partnership": 25
+    "partnership": 24
   },
   "moneyCandidateCoverage": 66,
-  "percentageCandidateCoverage": 48,
+  "percentageCandidateCoverage": 47,
   "financialAnyClassified": 35,
   "questionnaireCoverage": 81,
   "generativeExperiments": 1,
@@ -49,61 +49,61 @@
   "classificationIncomplete": 81,
   "legalAssessed": 81,
   "legalWithCandidates": 5,
-  "legalWithThemes": 34,
+  "legalWithThemes": 33,
   "legalRoleObstacles": 2,
   "legalComplete": 0,
   "protocolFields": 60,
   "protocolRecords": 81,
   "protocolStatuses": {
-    "Da analizzare": 1431,
-    "Non individuato": 2471,
-    "Estratto automaticamente": 890,
+    "Da analizzare": 1485,
+    "Non individuato": 2418,
+    "Estratto automaticamente": 889,
     "Discordante": 26,
     "Revisione registrata": 42
   },
-  "protocolPending": 252,
+  "protocolPending": 290,
   "protocolComplete": 0,
   "acquisitionFormats": {
-    "HTML": 261,
-    "non classificato": 34,
-    "ZIP": 11,
-    "PDF": 312,
+    "HTML": 260,
+    "non classificato": 50,
+    "PDF": 299,
     "DOCX": 21,
+    "ZIP": 9,
     "XLSX": 5,
     "IMAGE": 2
   },
   "acquisitionReadableFormats": {
-    "HTML": 258,
-    "ZIP": 11,
-    "PDF": 312,
+    "HTML": 252,
+    "PDF": 299,
     "DOCX": 21,
+    "ZIP": 9,
     "XLSX": 5,
     "IMAGE": 2
   },
-  "archiveMembers": 79,
-  "archiveMembersRead": 55,
+  "archiveMembers": 68,
+  "archiveMembersRead": 48,
   "documentVersionChanges": 116,
-  "dynamicPages": 58,
+  "dynamicPages": 59,
   "benchmark": {
     "sampleRecords": 23,
     "fields": 43,
     "counts": {
-      "conflict": 5,
-      "match": 17,
-      "missing": 20,
+      "missing": 23,
+      "match": 15,
+      "conflict": 4,
       "different": 1
     },
-    "exactMatchCoverage": 39.53,
-    "precisionOnComparablePredictions": 94.44,
+    "exactMatchCoverage": 34.88,
+    "precisionOnComparablePredictions": 93.75,
     "method": "Corrispondenza esatta normalizzata; estrazione fresca prima di conservazione e revisioni; fonti e ambiti da auditare; non stima generalizzabile",
     "comparison": {
       "groups": {
         "all": {
           "fields": 40,
           "beforeMatches": 7,
-          "afterMatches": 17,
+          "afterMatches": 15,
           "beforePercent": 17.5,
-          "afterPercent": 42.5
+          "afterPercent": 37.5
         },
         "legacy10": {
           "fields": 19,
@@ -122,9 +122,9 @@
         "indexedOnly": {
           "fields": 16,
           "beforeMatches": 2,
-          "afterMatches": 6,
+          "afterMatches": 4,
           "beforePercent": 12.5,
-          "afterPercent": 37.5
+          "afterPercent": 25.0
         }
       },
       "note": "Baseline campione esteso da indice 16.0; provenienza non integralmente verificabile. Estratti indicizzati e riscontri diretti separati. Campione legacy da rivalidare; corrispondenza non equivale ad accuratezza generale."

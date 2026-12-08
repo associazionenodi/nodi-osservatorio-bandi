@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-07T21:33:43+00:00",
+  "checked": "2026-12-08T20:08:42+00:00",
   "sources": [
     {
       "name": "CSVnet",
@@ -9,7 +9,7 @@
       "seedsReached": 6,
       "seedsTotal": 6,
       "candidates": 16,
-      "rechecked": 16
+      "rechecked": 15
     },
     {
       "name": "Regione Campania",
@@ -18,7 +18,7 @@
       "errors": 0,
       "seedsReached": 2,
       "seedsTotal": 2,
-      "candidates": 9
+      "candidates": 8
     },
     {
       "name": "BURC",
@@ -36,7 +36,7 @@
       "errors": 0,
       "seedsReached": 1,
       "seedsTotal": 1,
-      "candidates": 9
+      "candidates": 8
     },
     {
       "name": "Fondazione CON IL SUD",
@@ -142,9 +142,12 @@
     },
     {
       "name": "Corpo europeo solidarietà",
-      "status": "accesso non riuscito: ValueError",
+      "status": "nessun candidato nel campione",
       "found": 0,
-      "errors": 1
+      "errors": 0,
+      "seedsReached": 1,
+      "seedsTotal": 1,
+      "candidates": 0
     },
     {
       "name": "Otto per Mille Valdese",

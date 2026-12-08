@@ -2,13 +2,13 @@
   "sampleRecords": 23,
   "fields": 43,
   "counts": {
-    "conflict": 5,
-    "match": 17,
-    "missing": 20,
+    "missing": 23,
+    "match": 15,
+    "conflict": 4,
     "different": 1
   },
-  "exactMatchCoverage": 39.53,
-  "precisionOnComparablePredictions": 94.44,
+  "exactMatchCoverage": 34.88,
+  "precisionOnComparablePredictions": 93.75,
   "method": "Corrispondenza esatta normalizzata; estrazione fresca prima di conservazione e revisioni; fonti e ambiti da auditare; non stima generalizzabile",
   "details": [
     {
@@ -16,23 +16,23 @@
       "field": "deadlineDate",
       "expected": "2026-12-07",
       "automatic": null,
-      "status": "conflict",
+      "status": "missing",
       "referenceStatus": "indexed-only"
     },
     {
       "id": 7,
       "field": "openingDate",
       "expected": "2026-09-23",
-      "automatic": "2026-09-23",
-      "status": "match",
+      "automatic": null,
+      "status": "missing",
       "referenceStatus": "indexed-only"
     },
     {
       "id": 7,
       "field": "unitGrant",
       "expected": "€ 900 per partecipante",
-      "automatic": "€ 900 per partecipante",
-      "status": "match",
+      "automatic": null,
+      "status": "missing",
       "referenceStatus": "indexed-only"
     },
     {
@@ -361,9 +361,9 @@
       "all": {
         "fields": 40,
         "beforeMatches": 7,
-        "afterMatches": 17,
+        "afterMatches": 15,
         "beforePercent": 17.5,
-        "afterPercent": 42.5
+        "afterPercent": 37.5
       },
       "legacy10": {
         "fields": 19,
@@ -382,9 +382,9 @@
       "indexedOnly": {
         "fields": 16,
         "beforeMatches": 2,
-        "afterMatches": 6,
+        "afterMatches": 4,
         "beforePercent": 12.5,
-        "afterPercent": 37.5
+        "afterPercent": 25.0
       }
     },
     "note": "Baseline campione esteso da indice 16.0; provenienza non integralmente verificabile. Estratti indicizzati e riscontri diretti separati. Campione legacy da rivalidare; corrispondenza non equivale ad accuratezza generale."
