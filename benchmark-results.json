@@ -2,37 +2,37 @@
   "sampleRecords": 23,
   "fields": 43,
   "counts": {
-    "missing": 23,
-    "match": 15,
-    "conflict": 4,
-    "different": 1
+    "different": 2,
+    "match": 17,
+    "missing": 20,
+    "conflict": 4
   },
-  "exactMatchCoverage": 34.88,
-  "precisionOnComparablePredictions": 93.75,
+  "exactMatchCoverage": 39.53,
+  "precisionOnComparablePredictions": 89.47,
   "method": "Corrispondenza esatta normalizzata; estrazione fresca prima di conservazione e revisioni; fonti e ambiti da auditare; non stima generalizzabile",
   "details": [
     {
       "id": 7,
       "field": "deadlineDate",
       "expected": "2026-12-07",
-      "automatic": null,
-      "status": "missing",
+      "automatic": "2026-12-21",
+      "status": "different",
       "referenceStatus": "indexed-only"
     },
     {
       "id": 7,
       "field": "openingDate",
       "expected": "2026-09-23",
-      "automatic": null,
-      "status": "missing",
+      "automatic": "2026-09-23",
+      "status": "match",
       "referenceStatus": "indexed-only"
     },
     {
       "id": 7,
       "field": "unitGrant",
       "expected": "€ 900 per partecipante",
-      "automatic": null,
-      "status": "missing",
+      "automatic": "€ 900 per partecipante",
+      "status": "match",
       "referenceStatus": "indexed-only"
     },
     {
@@ -361,9 +361,9 @@
       "all": {
         "fields": 40,
         "beforeMatches": 7,
-        "afterMatches": 15,
+        "afterMatches": 17,
         "beforePercent": 17.5,
-        "afterPercent": 37.5
+        "afterPercent": 42.5
       },
       "legacy10": {
         "fields": 19,
@@ -382,9 +382,9 @@
       "indexedOnly": {
         "fields": 16,
         "beforeMatches": 2,
-        "afterMatches": 4,
+        "afterMatches": 6,
         "beforePercent": 12.5,
-        "afterPercent": 25.0
+        "afterPercent": 37.5
       }
     },
     "note": "Baseline campione esteso da indice 16.0; provenienza non integralmente verificabile. Estratti indicizzati e riscontri diretti separati. Campione legacy da rivalidare; corrispondenza non equivale ad accuratezza generale."
