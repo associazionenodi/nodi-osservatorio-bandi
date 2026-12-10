@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-09T23:13:43+00:00",
+  "checked": "2026-12-10T11:33:25+00:00",
   "sources": [
     {
       "name": "CSVnet",
@@ -9,16 +9,16 @@
       "seedsReached": 6,
       "seedsTotal": 6,
       "candidates": 16,
-      "rechecked": 16
+      "rechecked": 15
     },
     {
       "name": "Regione Campania",
       "status": "campione esaminato",
-      "found": 0,
+      "found": 1,
       "errors": 0,
       "seedsReached": 2,
       "seedsTotal": 2,
-      "candidates": 8
+      "candidates": 9
     },
     {
       "name": "BURC",
@@ -206,9 +206,12 @@
     },
     {
       "name": "Centro per il libro",
-      "status": "accesso non riuscito: ValueError",
+      "status": "nessun candidato nel campione",
       "found": 0,
-      "errors": 1
+      "errors": 0,
+      "seedsReached": 1,
+      "seedsTotal": 1,
+      "candidates": 0
     },
     {
       "name": "Sviluppo Campania",
@@ -221,13 +224,12 @@
     },
     {
       "name": "Fondazione Cattolica",
-      "status": "campione esaminato",
+      "status": "nessun candidato nel campione",
       "found": 0,
-      "errors": 0,
-      "seedsReached": 2,
+      "errors": 1,
+      "seedsReached": 1,
       "seedsTotal": 2,
-      "candidates": 3,
-      "rechecked": 1
+      "candidates": 0
     },
     {
       "name": "ACLI",
