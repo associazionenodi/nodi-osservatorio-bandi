@@ -19,9 +19,29 @@ for x in data:
             assert ref.get("quote") and ref.get("url")
 print("Protocollo 60 campi: integrità strutturale OK; non equivale a verifica documentale")
 
+# The current reference set and the historical paired cohort are distinct.
+from collections import Counter
 benchmark=json.loads(Path("benchmark-results.json").read_text())
-assert benchmark["sampleRecords"]==20
-assert benchmark["fields"]==sum(benchmark["counts"].values())
-assert benchmark["comparison"]["groups"]["all"]["fields"]==benchmark["fields"]
-assert len({(str(x["id"]),x["field"]) for x in benchmark["details"]})==benchmark["fields"]
-print("Benchmark 16.2: denominatore stabile e confronto appaiato")
+reference=json.loads(Path("reference-sample.json").read_text())
+baseline=json.loads(Path("benchmark-baseline-160.json").read_text())
+details=benchmark["details"]
+keys=lambda rows: {(str(x["id"]),x["field"]):x for x in rows}
+current=keys(details)
+old=keys(baseline["details"])
+expected={(str(i),k):v["value"] for i,fields in reference.items() for k,v in fields.items()}
+assert benchmark["sampleRecords"]==len(reference), "Reference sample size mismatch"
+assert len(current)==len(details)==benchmark["fields"]==len(expected)
+assert set(current)==set(expected)
+assert all(current[k]["expected"]==v for k,v in expected.items())
+assert dict(Counter(x["status"] for x in details))==benchmark["counts"]
+assert all(x["status"] in ("match","different","missing","conflict") for x in details)
+assert len(old)==len(baseline["details"])==baseline["fields"]
+paired=[(old[k],v) for k,v in current.items() if k in old and old[k]["expected"]==v["expected"]]
+assert len(paired)==len(old), "Historical cohort lost or changed"
+groups=benchmark["comparison"]["groups"]
+for name,pairs in (("all",paired),("legacy10",[p for p in paired if p[0]["baselineMethod"]=="benchmark 16.0"]),("directNew",[p for p in paired if p[1].get("referenceStatus")=="direct"]),("indexedOnly",[p for p in paired if p[1].get("referenceStatus")=="indexed-only"])):
+    n=len(pairs)
+    before=sum(a["status"]=="match" for a,b in pairs)
+    after=sum(b["status"]=="match" for a,b in pairs)
+    assert groups[name]==dict(fields=n,beforeMatches=before,afterMatches=after,beforePercent=round(100*before/n,2) if n else None,afterPercent=round(100*after/n,2) if n else None), name
+print(f"Benchmark: {len(reference)} schede, {len(details)} campi, {len(paired)} confronti storici appaiati")
