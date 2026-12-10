@@ -82,15 +82,6 @@ jobs:
           NODI_GENERATIVE: '1'
           OMP_NUM_THREADS: '2'
           MKL_NUM_THREADS: '2'
-      - name: Save archive
-        run: |
-          git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add bandi.json source-status.json document-status.json review-index.json benchmark-results.json research-queue.json
-          if ! git diff --cached --quiet; then
-            git commit -m "Aggiornamento automatico NODI"
-            git push
-          fi
       - name: Archive acquisition result
         uses: actions/upload-artifact@v4
         with:
@@ -137,11 +128,33 @@ jobs:
         run: |
           mkdir -p public
           cp index.html nodi-logo.svg bandi.json source-status.json document-status.json public/
+          (cd public && sha256sum bandi.json source-status.json document-status.json > checksums.sha256)
       - uses: actions/upload-pages-artifact@v3
         with:
           path: public
-  deploy:
+  archive:
     needs: [quality, interface]
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/download-artifact@v4
+        with:
+          name: nodi-data
+      - run: python quality_check.py
+      - name: Commit validated snapshot atomically
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add bandi.json source-status.json document-status.json review-index.json benchmark-results.json research-queue.json
+          if ! git diff --cached --quiet; then
+            git commit -m "Aggiornamento NODI validato"
+            git push origin HEAD:main
+          fi
+  deploy:
+    needs: [quality, interface, archive]
     runs-on: ubuntu-latest
     environment:
       name: github-pages
@@ -150,3 +163,22 @@ jobs:
       - name: Publish
         id: deployment
         uses: actions/deploy-pages@v4
+      - uses: actions/download-artifact@v4
+        with:
+          name: nodi-data
+      - name: Verify published JSON bytes
+        env:
+          SITE: ${{ steps.deployment.outputs.page_url }}
+        run: |
+          set -eu
+          for file in bandi.json source-status.json document-status.json; do
+            ok=0
+            for attempt in 1 2 3 4 5; do
+              if curl --fail --silent --show-error --max-time 30 "${SITE%/}/$file?run=${GITHUB_RUN_ID}&attempt=$attempt" -o "/tmp/nodi-$file" && cmp -s "$file" "/tmp/nodi-$file"; then
+                ok=1
+                break
+              fi
+              sleep 15
+            done
+            test "$ok" = 1 || { echo "::error::Published file mismatch: $file"; exit 1; }
+          done
