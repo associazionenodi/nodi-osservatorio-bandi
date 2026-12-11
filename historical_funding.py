@@ -37,13 +37,13 @@ def discover_reports(ledger,fetch,deadline,max_reports=12):
     """Bounded separate report inventory, not automatic verified awards."""
     import time,hashlib,urllib.parse
     from bs4 import BeautifulSoup
-    result={}
-    # Fair allocation: each issuer gets an opportunity before the next round.
-    per_issuer=max(1,max_reports//max(1,len(ledger)))
+    result={id_:[] for id_ in ledger}
+    queues={}
+    max_reports=max(0,max_reports)
     for id_,h in ledger.items():
         urls=list(h.get("reportUrls",[]))
-        index=h.get("reportIndex")
-        if index and time.monotonic()<deadline:
+        for index in dict.fromkeys(u for u in (h.get("reportIndex"),h.get("projectIndex")) if u):
+            if time.monotonic()>=deadline:break
             try:
                 raw,final,mime=fetch(index)
                 origin=urllib.parse.urlsplit(final).hostname
@@ -51,19 +51,25 @@ def discover_reports(ledger,fetch,deadline,max_reports=12):
                 for a in soup.select("a[href]"):
                     u=urllib.parse.urljoin(final,a["href"])
                     p=urllib.parse.urlsplit(u)
-                    if p.scheme=="https" and p.hostname==origin and p.path.lower().endswith(".pdf") and any(w in u.lower() for w in ("bilanc","report")):urls.append(u)
-            except Exception:pass
-        inventory=[]
-        for u in list(dict.fromkeys(urls))[:per_issuer]:
-            if time.monotonic()>=deadline:break
+                    label=(u+" "+a.get_text(" ",strip=True)).lower()
+                    if p.scheme=="https" and p.hostname==origin and p.path.lower().endswith(".pdf") and any(w in label for w in ("bilanc","report","rendicont","missione","progetti selezionati","graduatoria","esiti")):urls.append(u)
+            except Exception:
+                pass
+        queues[id_]=list(dict.fromkeys(u for u in urls if urllib.parse.urlsplit(u).scheme=="https"))
+    attempts=0
+    while attempts<max_reports and time.monotonic()<deadline and any(queues.values()):
+        for id_,urls in queues.items():
+            if attempts>=max_reports or time.monotonic()>=deadline:break
+            if not urls:continue
+            u=urls.pop(0)
+            attempts+=1
             row=dict(url=u,status="da acquisire")
             try:
                 raw,final,mime=fetch(u)
                 if not raw.startswith(b"%PDF-"):raise ValueError("non PDF")
                 row.update(status="acquisito; contenuto da analizzare",sha256=hashlib.sha256(raw).hexdigest(),bytes=len(raw),finalUrl=final)
             except Exception as e:row.update(status="non accessibile",error=type(e).__name__)
-            inventory.append(row)
-        result[id_]=inventory
+            result[id_].append(row)
     return result
 
 def scenarios(cost,rate):
