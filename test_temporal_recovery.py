@@ -24,3 +24,9 @@ class TemporalRecoveryTests(unittest.TestCase):
         self.assertEqual(audit[0]["reconciliation"],"possible-other-edition")
     def test_no_extension_inferred(self):
         self.assertEqual(t.extension_candidates("Pubblicato il 3 novembre 2025"),[])
+    def test_new_deadline_english(self):
+        self.assertEqual(t.extension_candidates("The new application deadline is 7 December 2026.")[0]["value"],"2026-12-07")
+    def test_new_deadline_italian(self):
+        self.assertEqual(t.extension_candidates("Nuova scadenza delle domande: 31 gennaio 2027.")[0]["value"],"2027-01-31")
+    def test_other_date_not_extension(self):
+        self.assertEqual(t.extension_candidates("Termine di rendicontazione prorogato al 21 dicembre 2026"),[])
