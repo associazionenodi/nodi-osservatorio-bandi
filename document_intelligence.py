@@ -131,6 +131,14 @@ def links(raw,url):
     body=soup.select_one("article") or soup.select_one("main") or soup.body
     if not body: return "",[]
     for n in body.select("nav,footer,script,style"): n.decompose()
+    # Related-call cards are not part of the current notice. On the issuer
+    # pages they follow a dedicated heading; truncate at that boundary.
+    if temporal.canonical(url)[0]=="fondazioneconilsud.it":
+        heading=next((h for h in body.select("h2,h3,h4") if h.get_text(" ",strip=True).casefold()=="bandi correlati"),None)
+        if heading is not None:
+            for node in list(heading.find_all_next()):
+                if node.parent is not None:node.extract()
+            heading.extract()
     docs=[]
     for a in body.select("a[href]"):
         u=urllib.parse.urljoin(url,a["href"])
