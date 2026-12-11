@@ -37,7 +37,12 @@ assert dict(Counter(x["status"] for x in details))==benchmark["counts"]
 assert all(x["status"] in ("match","different","missing","conflict") for x in details)
 assert len(old)==len(baseline["details"])==baseline["fields"]
 paired=[(old[k],v) for k,v in current.items() if k in old and old[k]["expected"]==v["expected"]]
-assert len(paired)==len(old), "Historical cohort lost or changed"
+revisions=json.loads(Path("reference-revisions.json").read_text())
+changed={(str(r["id"]),r["field"]):r for r in revisions["changes"]}
+for k,v in old.items():
+    assert k in current, "Historical cohort lost"
+    if v["expected"]!=current[k]["expected"]:
+        assert k in changed and changed[k]["previous"]["value"]==v["expected"] and changed[k]["current"]["value"]==current[k]["expected"], "Undocumented reference change"
 groups=benchmark["comparison"]["groups"]
 for name,pairs in (("all",paired),("legacy10",[p for p in paired if p[0]["baselineMethod"]=="benchmark 16.0"]),("directNew",[p for p in paired if p[1].get("referenceStatus")=="direct"]),("indexedOnly",[p for p in paired if p[1].get("referenceStatus")=="indexed-only"])):
     n=len(pairs)
@@ -46,7 +51,7 @@ for name,pairs in (("all",paired),("legacy10",[p for p in paired if p[0]["baseli
     assert groups[name]==dict(fields=n,beforeMatches=before,afterMatches=after,beforePercent=round(100*before/n,2) if n else None,afterPercent=round(100*after/n,2) if n else None), name
 print(f"Benchmark: {len(reference)} schede, {len(details)} campi, {len(paired)} confronti storici appaiati")
 
-assert all(x.get("fascicolo",{}).get("version")=="16.4" for x in data)
+assert all(x.get("fascicolo",{}).get("version")=="16.4.1" for x in data)
 assert stats.get("informationQuality",{}).get("uniqueRecords")==sum(x.get("archiveQuality",{}).get("duplicateOf") is None and x.get("archiveQuality",{}).get("kind")!="indice generico" for x in data)
 for x in data:
     h=x.get("historicalFunding",{})

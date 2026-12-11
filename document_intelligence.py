@@ -19,6 +19,7 @@ import hybrid_research as research
 import legal_intelligence as legal
 import historical_funding as historical
 import financial_temporal as ft
+import temporal_recovery as temporal
 from difflib import SequenceMatcher
 from docx import Document
 ROOT=Path(__file__).resolve().parent
@@ -72,6 +73,7 @@ def extract(page):
         out.extend(sem.extract_rules(part,article))
         out.extend(research.contextual(part,article))
         out.extend(ft.extract(part,article))
+        out.extend(temporal.extension_candidates(part,article))
     for field,v in core.finance_evidence(t).items():
         if v.get("value"):
             val=sem.normal_money(v["value"]) if field=="max" else v["value"]
@@ -252,19 +254,21 @@ def review(item,cache,deadline,discovered=(),persistent=None):
     for e in monetary:
         if e["field"] in ("max","min","budget","grant","co") and not e["role"].startswith("riferimento candidato"):
             evidence.append(e)
-    fields={}
+    fields={}; temporal_audit=[]
     for key in ("max","grant","co","min","budget","costs","excludedCosts","requirements","territory","duration","objective","deadline","payment","procedure","opening","advance","guarantee","partnership","exhaustion","constitutionAge","openingDate","deadlineDate","closingTime","sal","balance","unitGrant","costLimit","loan"):
         matches=[e for e in evidence if e["field"]==key]
         # Multiple values are not silently resolved; prefer no numeric value to a wrong one.
         if key in ("max","grant","co","min","budget","procedure","constitutionAge","openingDate","deadlineDate","closingTime","duration","advance","sal","balance","unitGrant","costLimit","loan"):
             if key in ("duration","advance","sal","balance","openingDate","deadlineDate","closingTime","unitGrant","costLimit","loan"):
-                typed=[e for e in matches if e.get("extractionMethod") in ("contesto 16.2","orario associato a scadenza")]
+                typed=[e for e in matches if e.get("extractionMethod") in ("contesto 16.2","orario associato a scadenza","proroga esplicita")]
                 if not typed:
                     if matches:fields[key]={"references":matches[:4]}
                     continue
                 matches=typed
             if key in ("openingDate","deadlineDate","closingTime","duration","advance","sal","balance","unitGrant","costLimit","loan"):
                 matches=[e for e in matches if not e.get("role","").startswith("riferimento candidato")]
+            matches,audit=temporal.reconcile(item,key,matches)
+            temporal_audit.extend(audit)
             vals={e.get("value") for e in matches if e.get("value")}
             conflict=any(e.get("conflict") for e in matches) or len(vals)>1
             fields[key]={"conflict":True,"references":matches[:6]} if conflict else {"value":next(iter(vals)),"references":matches[:6]} if vals else {}
@@ -284,7 +288,7 @@ def review(item,cache,deadline,discovered=(),persistent=None):
     candidates=list(unique.values())
     pending=[dict(url=u,role=r) for u,r in queue if u not in attempted]+pending
     pending=list({v["url"]:v for v in pending}.values())
-    return dict(versionChanges=universal.versions(old.get("documents",[]),records),protocolHits=protocol,pendingDocuments=pending,financialCandidates=candidates[:160],financialCandidateCount=len(candidates),financialCandidatesTruncated=len(candidates)>160,semanticCandidates=semantic,checked=datetime.datetime.now(datetime.timezone.utc).isoformat(timespec="seconds"),status="riesame tentato" if attempted else "nessun riferimento specifico",documents=records,fields=fields,partial=bool(pending) or any(d.get("partial") for d in records),validation="estrazione automatica da verificare")
+    return dict(temporalAudit=temporal_audit,versionChanges=universal.versions(old.get("documents",[]),records),protocolHits=protocol,pendingDocuments=pending,financialCandidates=candidates[:160],financialCandidateCount=len(candidates),financialCandidatesTruncated=len(candidates)>160,semanticCandidates=semantic,checked=datetime.datetime.now(datetime.timezone.utc).isoformat(timespec="seconds"),status="riesame tentato" if attempted else "nessun riferimento specifico",documents=records,fields=fields,partial=bool(pending) or any(d.get("partial") for d in records),validation="estrazione automatica da verificare")
 def run():
     data=json.loads((ROOT/"bandi.json").read_text())
     ledger=json.loads((ROOT/"verified-fields.json").read_text())

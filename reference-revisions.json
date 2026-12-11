@@ -1,0 +1,64 @@
+{
+  "version": "16.4.1",
+  "checked": "2026-12-11",
+  "changes": [
+    {
+      "id": 7,
+      "field": "deadlineDate",
+      "previous": {
+        "value": "2026-12-07",
+        "source": "https://www.naveitalia.org/progetti/presenta-il-tuo-progetto/",
+        "quote": "Hai tempo fino al 7 dicembre 2026",
+        "scope": "Preselezione stagione 2027",
+        "reviewed": "2026-12-04",
+        "reviewMethod": "Estratto indicizzato della fonte ufficiale; accesso diretto non riuscito",
+        "referenceStatus": "indexed-only"
+      },
+      "current": {
+        "value": "2026-12-21",
+        "source": "https://www.naveitalia.org/progetti/presenta-il-tuo-progetto/",
+        "quote": "Hai tempo fino al 21 dicembre 2026",
+        "scope": "Edizione 2027; scadenza attualmente indicata, verifica diretta integrale da effettuare",
+        "reviewed": "2026-12-11",
+        "reviewMethod": "Estratto indicizzato della fonte ufficiale; accesso diretto non riuscito",
+        "referenceStatus": "indexed-only"
+      },
+      "reason": "Pagina ufficiale indicizzata riporta data aggiornata; non confermata la data formale della proroga"
+    }
+  ],
+  "findings": [
+    {
+      "id": 14,
+      "field": "budget",
+      "status": "precisione diversa",
+      "value": "€ 9.480.452",
+      "source": "https://www.fondorepubblicadigitale.it/wp-content/uploads/2026/03/Regolamento-iniziative-in-cofinanziamento_Seconda-edizione.pdf#page=2",
+      "note": "Riscontro indicizzato; valore approssimato precedente conservato nel benchmark"
+    },
+    {
+      "id": "auto-b7c1303433601022c068",
+      "field": "deadlineDate",
+      "value": "2026-03-18",
+      "source": "https://www.fondazioneconilsud.it/bandi/bando-storico-artistico-e-culturale/",
+      "note": "Edizione 2025, scadenza 2026"
+    },
+    {
+      "id": "auto-64ea499646dc829b5967",
+      "field": "deadlineDate",
+      "value": "2026-09-30",
+      "source": "https://fondazioneconilsud.it/bandi/bando-volontariato-2026/"
+    },
+    {
+      "id": "auto-aecd83976c7751153986",
+      "field": "deadlineDate",
+      "value": "2024-11-29",
+      "source": "https://www.fondazioneconilsud.it/bandi/bando-per-leconomia-circolare-al-sud/"
+    },
+    {
+      "id": "auto-2b0b23332c9b7f67094c",
+      "field": "deadlineDate",
+      "value": "2023-07-28",
+      "source": "https://fondazioneconilsud.it/bandi/bando-biblioteche-e-comunita-terza-edizione/"
+    }
+  ]
+}
