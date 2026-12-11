@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-10T11:33:25+00:00",
+  "checked": "2026-12-11T01:17:54+00:00",
   "sources": [
     {
       "name": "CSVnet",
@@ -14,11 +14,12 @@
     {
       "name": "Regione Campania",
       "status": "campione esaminato",
-      "found": 1,
+      "found": 0,
       "errors": 0,
       "seedsReached": 2,
       "seedsTotal": 2,
-      "candidates": 9
+      "candidates": 9,
+      "rechecked": 1
     },
     {
       "name": "BURC",
@@ -36,7 +37,7 @@
       "errors": 0,
       "seedsReached": 1,
       "seedsTotal": 1,
-      "candidates": 8
+      "candidates": 7
     },
     {
       "name": "Fondazione CON IL SUD",
@@ -206,12 +207,9 @@
     },
     {
       "name": "Centro per il libro",
-      "status": "nessun candidato nel campione",
+      "status": "accesso non riuscito: ValueError",
       "found": 0,
-      "errors": 0,
-      "seedsReached": 1,
-      "seedsTotal": 1,
-      "candidates": 0
+      "errors": 1
     },
     {
       "name": "Sviluppo Campania",
