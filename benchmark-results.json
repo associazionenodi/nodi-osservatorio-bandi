@@ -3,12 +3,12 @@
   "fields": 43,
   "counts": {
     "different": 2,
-    "match": 17,
-    "missing": 20,
+    "match": 15,
+    "missing": 22,
     "conflict": 4
   },
-  "exactMatchCoverage": 39.53,
-  "precisionOnComparablePredictions": 89.47,
+  "exactMatchCoverage": 34.88,
+  "precisionOnComparablePredictions": 88.24,
   "method": "Corrispondenza esatta normalizzata; estrazione fresca prima di conservazione e revisioni; fonti e ambiti da auditare; non stima generalizzabile",
   "details": [
     {
@@ -231,16 +231,16 @@
       "id": 41,
       "field": "max",
       "expected": "€ 60.000",
-      "automatic": "€ 60.000",
-      "status": "match",
+      "automatic": null,
+      "status": "missing",
       "referenceStatus": "legacy-rechecked-index"
     },
     {
       "id": 41,
       "field": "min",
       "expected": "€ 30.000",
-      "automatic": "€ 30.000",
-      "status": "match",
+      "automatic": null,
+      "status": "missing",
       "referenceStatus": "legacy-rechecked-index"
     },
     {
@@ -361,16 +361,16 @@
       "all": {
         "fields": 40,
         "beforeMatches": 7,
-        "afterMatches": 17,
+        "afterMatches": 15,
         "beforePercent": 17.5,
-        "afterPercent": 42.5
+        "afterPercent": 37.5
       },
       "legacy10": {
         "fields": 19,
         "beforeMatches": 5,
-        "afterMatches": 11,
+        "afterMatches": 9,
         "beforePercent": 26.32,
-        "afterPercent": 57.89
+        "afterPercent": 47.37
       },
       "directNew": {
         "fields": 5,
