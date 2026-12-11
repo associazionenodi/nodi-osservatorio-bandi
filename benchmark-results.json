@@ -2,13 +2,13 @@
   "sampleRecords": 40,
   "fields": 68,
   "counts": {
-    "match": 24,
-    "missing": 37,
-    "conflict": 4,
-    "different": 3
+    "match": 23,
+    "missing": 40,
+    "conflict": 1,
+    "different": 4
   },
-  "exactMatchCoverage": 35.29,
-  "precisionOnComparablePredictions": 88.89,
+  "exactMatchCoverage": 33.82,
+  "precisionOnComparablePredictions": 85.19,
   "method": "Corrispondenza esatta normalizzata; estrazione fresca prima di conservazione e revisioni; fonti e ambiti da auditare; non stima generalizzabile",
   "details": [
     {
@@ -447,8 +447,8 @@
       "id": "auto-64ea499646dc829b5967",
       "field": "budget",
       "expected": "€ 4.000.000",
-      "automatic": "€ 4.000.000",
-      "status": "match",
+      "automatic": null,
+      "status": "missing",
       "referenceStatus": "legacy-rechecked-index"
     },
     {
@@ -456,7 +456,7 @@
       "field": "deadlineDate",
       "expected": "2026-09-30",
       "automatic": null,
-      "status": "conflict",
+      "status": "missing",
       "referenceStatus": "legacy-rechecked-index"
     },
     {
@@ -479,16 +479,16 @@
       "id": "auto-aecd83976c7751153986",
       "field": "deadlineDate",
       "expected": "2024-11-29",
-      "automatic": null,
-      "status": "conflict",
+      "automatic": "2024-07-19",
+      "status": "different",
       "referenceStatus": "direct"
     },
     {
       "id": "auto-2b0b23332c9b7f67094c",
       "field": "deadlineDate",
       "expected": "2023-07-28",
-      "automatic": null,
-      "status": "conflict",
+      "automatic": "2026-03-18",
+      "status": "different",
       "referenceStatus": "direct"
     },
     {
@@ -519,8 +519,8 @@
       "id": "auto-ab38ed9d59c730b313bd",
       "field": "deadlineDate",
       "expected": "2023-09-14",
-      "automatic": "2026-12-10",
-      "status": "different",
+      "automatic": null,
+      "status": "missing",
       "referenceStatus": "direct"
     },
     {
@@ -561,16 +561,16 @@
       "all": {
         "fields": 39,
         "beforeMatches": 7,
-        "afterMatches": 17,
+        "afterMatches": 16,
         "beforePercent": 17.95,
-        "afterPercent": 43.59
+        "afterPercent": 41.03
       },
       "legacy10": {
         "fields": 19,
         "beforeMatches": 5,
-        "afterMatches": 11,
+        "afterMatches": 10,
         "beforePercent": 26.32,
-        "afterPercent": 57.89
+        "afterPercent": 52.63
       },
       "directNew": {
         "fields": 5,
