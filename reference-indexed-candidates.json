@@ -1,4 +1,26 @@
 {
+  "5": {
+    "deadlineDate": {
+      "value": "2026-12-07",
+      "source": "https://www.transfund.org/news/11th-cycle-deadline-extended-to-7th-december",
+      "quote": "The new application deadline is 7 December 2026, at 11:59 PM ET.",
+      "scope": "Ora ET; non Roma",
+      "reviewed": "2026-12-11",
+      "referenceStatus": "indexed-only",
+      "reviewMethod": "Estratto indicizzato dell'ente ufficiale; da verificare direttamente"
+    }
+  },
+  "6": {
+    "deadlineDate": {
+      "value": "2026-12-11",
+      "source": "https://www.eraseindifference.org/challenge/",
+      "quote": "Submit your project before December 11, 2026 (12:00 CET)",
+      "scope": "Scadenza prorogata",
+      "reviewed": "2026-12-11",
+      "referenceStatus": "indexed-only",
+      "reviewMethod": "Estratto indicizzato dell'ente ufficiale; da verificare direttamente"
+    }
+  },
   "7": {
     "deadlineDate": {
       "value": "2026-12-07",
@@ -113,6 +135,37 @@
       "referenceStatus": "indexed-only"
     }
   },
+  "15": {
+    "target": {
+      "value": "Persone con disabilità di età inferiore a 35 anni",
+      "source": "https://disabilita.governo.it/it/avvisi-e-bandi/pubblicato-il-decreto-per-gli-incentivi-al-lavoro-delle-persone-con-disabilita-negli-enti-del-terzo-settore/",
+      "quote": "persone con disabilità di età inferiore ai 35 anni",
+      "scope": "31 dicembre è termine assunzione, non necessariamente domanda",
+      "reviewed": "2026-12-11",
+      "referenceStatus": "indexed-only",
+      "reviewMethod": "Estratto indicizzato dell'ente ufficiale; da verificare direttamente"
+    }
+  },
+  "21": {
+    "openingDate": {
+      "value": "2026-11-03",
+      "source": "https://spettacolo.cultura.gov.it/bando-fondo-nazionale-rievocazione-storica-2027-attivazione-della-modulistica-online-per-la-presentazione-delle-domande-di-contributo/",
+      "quote": "Dalle ore 16:00 del 3 novembre 2026",
+      "scope": "Modulistica 2027",
+      "reviewed": "2026-12-11",
+      "referenceStatus": "indexed-only",
+      "reviewMethod": "Estratto indicizzato dell'ente ufficiale; da verificare direttamente"
+    },
+    "deadlineDate": {
+      "value": "2027-01-31",
+      "source": "https://spettacolo.cultura.gov.it/bando-fondo-nazionale-rievocazione-storica-2027-attivazione-della-modulistica-online-per-la-presentazione-delle-domande-di-contributo/",
+      "quote": "fino alle ore 16:00 del 31 gennaio 2027",
+      "scope": "Modulistica 2027",
+      "reviewed": "2026-12-11",
+      "referenceStatus": "indexed-only",
+      "reviewMethod": "Estratto indicizzato dell'ente ufficiale; da verificare direttamente"
+    }
+  },
   "23": {
     "deadlineDate": {
       "value": "2027-02-11",
@@ -155,6 +208,72 @@
       "reviewed": "2026-12-04",
       "reviewMethod": "Estratto indicizzato della fonte ufficiale; accesso diretto non riuscito",
       "referenceStatus": "indexed-only"
+    }
+  },
+  "45": {
+    "deadlineDate": {
+      "value": "2027-03-04",
+      "source": "https://youth.europa.eu/solidarity/organisations/calls-for-proposals_en/",
+      "quote": "Volunteer teams in high-priority areas | 4 March 2027",
+      "scope": "Invito 2027",
+      "reviewed": "2026-12-11",
+      "referenceStatus": "indexed-only",
+      "reviewMethod": "Riscontro puntuale; fascicolo non integralmente validato"
+    }
+  },
+  "46": {
+    "territory": {
+      "value": "Comuni italiani con meno di 25.000 abitanti",
+      "source": "https://pianoolivetti.cultura.gov.it/percorsi/piccoli-comuni-seconda-edizione",
+      "quote": "comuni italiani con popolazione inferiore a 25.000 abitanti",
+      "scope": "Seconda edizione",
+      "reviewed": "2026-12-11",
+      "referenceStatus": "indexed-only",
+      "reviewMethod": "Estratto indicizzato dell'ente ufficiale; da verificare direttamente"
+    }
+  },
+  "52": {
+    "deadlineDate": {
+      "value": "2026-12-21",
+      "source": "https://bandi.sportesalute.eu/bandi/6ac4fb40dc055c152ef00b7c",
+      "quote": "alle ore 12:00 del 21 dicembre 2026",
+      "scope": "Fase 3",
+      "reviewed": "2026-12-11",
+      "referenceStatus": "indexed-only",
+      "reviewMethod": "Estratto indicizzato dell'ente ufficiale; da verificare direttamente"
+    }
+  },
+  "53": {
+    "deadlineDate": {
+      "value": "2026-09-24",
+      "source": "https://www.regione.campania.it/regione-informa/notizie/terzo-settore-richiesta-contributi-iniziative-rilevanza-locale-al-servizio-digitale",
+      "quote": "fino alle ore 17:00 del 24 settembre 2026",
+      "scope": "Scadenza originaria; eventuali proroghe da verificare",
+      "reviewed": "2026-12-11",
+      "referenceStatus": "direct",
+      "reviewMethod": "Consultazione diretta HTML ufficiale; validazione del singolo campo"
+    }
+  },
+  "auto-432c68a9288a0fd30ac9": {
+    "deadlineDate": {
+      "value": "2027-04-30",
+      "source": "https://culture.ec.europa.eu/culture-moves-europe/call-for-individual-mobility",
+      "quote": "Deadline: 30 April 2027",
+      "scope": "Mobilità individuale; non candidatura APS",
+      "reviewed": "2026-12-11",
+      "referenceStatus": "indexed-only",
+      "reviewMethod": "Riscontro puntuale; fascicolo non integralmente validato"
+    }
+  },
+  "auto-8474e4943e6db404068a": {
+    "deadlineDate": {
+      "value": "2026-12-18",
+      "source": "https://www.compagniadisanpaolo.it/it/news/intelligenza-artificiale-ed-economia-sociale-al-via-un-nuovo-bando-per-gli-enti/",
+      "quote": "entro le ore 17:00 del 18 dicembre 2026",
+      "scope": "Fase 1 manifestazione di interesse",
+      "reviewed": "2026-12-11",
+      "referenceStatus": "indexed-only",
+      "reviewMethod": "Estratto indicizzato dell'ente ufficiale; da verificare direttamente"
     }
   }
 }
