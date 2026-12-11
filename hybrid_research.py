@@ -42,7 +42,7 @@ def queue(data):
     for x in data:
         if x.get("archiveQuality",{}).get("duplicateOf") is not None or x.get("archiveQuality",{}).get("kind")=="indice generico":continue
         f=x.get("fascicolo",{}).get("fields",{})
-        gaps=[k for k in FIELDS if f.get(k,{}).get("status") not in ("Revisione registrata","Non applicabile")]
+        gaps=[k for k in FIELDS if f.get(k,{}).get("status") not in ("Revisione registrata","Non applicabile","Esplicitamente non previsto","Non pubblicato","Definito caso per caso")]
         if not gaps:continue
         state=x.get("dataQuality",{}).get("status")
         priority=(0 if state=="Aperto" else 1 if state=="In apertura" else 3 if state=="Scaduto" else 2,0 if x.get("priority")=="Alta" else 1,0 if not x.get("official") else 1)
