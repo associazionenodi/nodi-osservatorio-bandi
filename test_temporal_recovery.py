@@ -1,0 +1,26 @@
+import unittest
+import temporal_recovery as t
+class TemporalRecoveryTests(unittest.TestCase):
+    def test_explicit_extension(self):
+        self.assertEqual(t.extension_candidates("La scadenza è stata prorogata al 21 dicembre 2026.")[0]["value"],"2026-12-21")
+    def test_same_page(self):
+        url="https://example.org/call"
+        item={"official":url,"title":"Bando 2026"}
+        a={"url":url,"value":"2026-12-07","quote":"Scadenza 7 dicembre 2026"}
+        b=dict(t.extension_candidates("La scadenza è prorogata al 21 dicembre 2026")[0],url=url)
+        active,audit=t.reconcile(item,"deadlineDate",[a,b])
+        self.assertEqual(active,[b])
+        self.assertEqual(len(audit),1)
+    def test_distinct_phase(self):
+        url="https://example.org/call"
+        a={"url":url,"value":"2026-12-07","quote":"Prima fase"}
+        b=dict(t.extension_candidates("La scadenza è prorogata al 21 dicembre 2026")[0],url=url)
+        self.assertEqual(len(t.reconcile({"official":url},"deadlineDate",[a,b])[0]),2)
+    def test_edition_warning(self):
+        a={"url":"https://example.org/volontariato-2024","value":"2024-12-07"}
+        b={"url":"https://example.org/volontariato-2026","value":"2026-09-30"}
+        active,audit=t.reconcile({"title":"Volontariato 2026"},"deadlineDate",[a,b])
+        self.assertEqual(len(active),2)
+        self.assertEqual(audit[0]["reconciliation"],"possible-other-edition")
+    def test_no_extension_inferred(self):
+        self.assertEqual(t.extension_candidates("Pubblicato il 3 novembre 2025"),[])
