@@ -34,8 +34,30 @@ def reconcile(item,key,matches):
         if scope(item,e)=="possible-other-edition":
             audit.append(dict(e,reconciliation="possible-other-edition"))
         else:active.append(e)
-    # Scope is only a warning; never discard a possibly different edition and silently resolve.
-    if audit:return matches,audit
+    # A distinct grant landing page is not an attachment establishing the current call.
+    official=canonical(item.get("official"))
+    if official[0] and "/bandi/" in official[1]:
+        kept=[]
+        for e in active:
+            target=canonical(e.get("url"))
+            if target[0]==official[0] and target[1].startswith("/bandi/") and target[1].count("/")==2 and target[1]!=official[1] and not target[1].lower().endswith(".pdf"):
+                audit.append(dict(e,reconciliation="distinct-grant-page"))
+            else:kept.append(e)
+        active=kept
+    # Explicit title year is not a deadline year: allow next-year submission,
+    # but quarantine clearly older/newer dates unless separately reviewed.
+    years=set(re.findall(r"\b20\d{2}\b",item.get("title","")))
+    if key in ("openingDate","deadlineDate") and len(years)==1:
+        year=int(next(iter(years)))
+        kept=[]
+        for e in active:
+            v=str(e.get("value",""))
+            if re.fullmatch(r"20\d{2}-\d{2}-\d{2}",v) and abs(int(v[:4])-year)>1:
+                audit.append(dict(e,reconciliation="date-outside-edition-window"))
+            else:kept.append(e)
+        active=kept
+    # A different edition is never automatically substituted for the current one.
+    if audit and not active:return [],audit
     if key!="deadlineDate":return active,audit
     official=canonical(item.get("official"))
     if not official[0] or not official[1]:return active,audit
