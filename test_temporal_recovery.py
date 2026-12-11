@@ -20,7 +20,7 @@ class TemporalRecoveryTests(unittest.TestCase):
         a={"url":"https://example.org/volontariato-2024","value":"2024-12-07"}
         b={"url":"https://example.org/volontariato-2026","value":"2026-09-30"}
         active,audit=t.reconcile({"title":"Volontariato 2026"},"deadlineDate",[a,b])
-        self.assertEqual(len(active),2)
+        self.assertEqual(active,[b])
         self.assertEqual(audit[0]["reconciliation"],"possible-other-edition")
     def test_no_extension_inferred(self):
         self.assertEqual(t.extension_candidates("Pubblicato il 3 novembre 2025"),[])
@@ -30,3 +30,18 @@ class TemporalRecoveryTests(unittest.TestCase):
         self.assertEqual(t.extension_candidates("Nuova scadenza delle domande: 31 gennaio 2027.")[0]["value"],"2027-01-31")
     def test_other_date_not_extension(self):
         self.assertEqual(t.extension_candidates("Termine di rendicontazione prorogato al 21 dicembre 2026"),[])
+    def test_related_grant_page_quarantined(self):
+        official="https://example.org/bandi/circolare/"
+        a={"url":official,"value":"2024-07-19"}
+        b={"url":"https://example.org/bandi/sofigreen/","value":"2024-11-29"}
+        active,audit=t.reconcile({"official":official},"deadlineDate",[a,b])
+        self.assertEqual(active,[a])
+        self.assertEqual(audit[0]["reconciliation"],"distinct-grant-page")
+    def test_impossible_edition_date(self):
+        a={"url":"https://example.org/bandi/beni","value":"2026-12-10"}
+        active,audit=t.reconcile({"title":"Bando beni confiscati 2023","official":a["url"]},"deadlineDate",[a])
+        self.assertEqual(active,[])
+        self.assertEqual(audit[0]["reconciliation"],"date-outside-edition-window")
+    def test_next_year_deadline_retained(self):
+        a={"url":"https://example.org/bandi/cultura","value":"2027-01-31"}
+        self.assertEqual(t.reconcile({"title":"Bando 2026","official":a["url"]},"deadlineDate",[a])[0],[a])
