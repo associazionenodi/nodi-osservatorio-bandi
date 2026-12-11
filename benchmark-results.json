@@ -1,22 +1,38 @@
 {
-  "sampleRecords": 23,
-  "fields": 43,
+  "sampleRecords": 40,
+  "fields": 68,
   "counts": {
-    "different": 2,
-    "match": 15,
-    "missing": 22,
-    "conflict": 4
+    "match": 24,
+    "missing": 37,
+    "conflict": 4,
+    "different": 3
   },
-  "exactMatchCoverage": 34.88,
-  "precisionOnComparablePredictions": 88.24,
+  "exactMatchCoverage": 35.29,
+  "precisionOnComparablePredictions": 88.89,
   "method": "Corrispondenza esatta normalizzata; estrazione fresca prima di conservazione e revisioni; fonti e ambiti da auditare; non stima generalizzabile",
   "details": [
     {
-      "id": 7,
+      "id": 5,
       "field": "deadlineDate",
       "expected": "2026-12-07",
+      "automatic": "2026-12-07",
+      "status": "match",
+      "referenceStatus": "indexed-only"
+    },
+    {
+      "id": 6,
+      "field": "deadlineDate",
+      "expected": "2026-12-11",
+      "automatic": null,
+      "status": "missing",
+      "referenceStatus": "indexed-only"
+    },
+    {
+      "id": 7,
+      "field": "deadlineDate",
+      "expected": "2026-12-21",
       "automatic": "2026-12-21",
-      "status": "different",
+      "status": "match",
       "referenceStatus": "indexed-only"
     },
     {
@@ -132,6 +148,14 @@
       "referenceStatus": "direct"
     },
     {
+      "id": 15,
+      "field": "target",
+      "expected": "Persone con disabilità di età inferiore a 35 anni",
+      "automatic": null,
+      "status": "missing",
+      "referenceStatus": "indexed-only"
+    },
+    {
       "id": 16,
       "field": "constitutionAge",
       "expected": "2 anni, salvo cooperative e imprese sociali",
@@ -170,6 +194,22 @@
       "automatic": "11:59",
       "status": "match",
       "referenceStatus": "legacy-rechecked-index"
+    },
+    {
+      "id": 21,
+      "field": "openingDate",
+      "expected": "2026-11-03",
+      "automatic": null,
+      "status": "missing",
+      "referenceStatus": "indexed-only"
+    },
+    {
+      "id": 21,
+      "field": "deadlineDate",
+      "expected": "2027-01-31",
+      "automatic": null,
+      "status": "missing",
+      "referenceStatus": "indexed-only"
     },
     {
       "id": 23,
@@ -220,6 +260,38 @@
       "referenceStatus": "direct"
     },
     {
+      "id": 35,
+      "field": "max",
+      "expected": "€ 5.000",
+      "automatic": "€ 5.000",
+      "status": "match",
+      "referenceStatus": "direct"
+    },
+    {
+      "id": 38,
+      "field": "min",
+      "expected": "USD 10.000",
+      "automatic": null,
+      "status": "missing",
+      "referenceStatus": "direct"
+    },
+    {
+      "id": 38,
+      "field": "max",
+      "expected": "USD 900.000",
+      "automatic": null,
+      "status": "missing",
+      "referenceStatus": "direct"
+    },
+    {
+      "id": 38,
+      "field": "duration",
+      "expected": "Fino a 24 mesi",
+      "automatic": null,
+      "status": "missing",
+      "referenceStatus": "direct"
+    },
+    {
       "id": 41,
       "field": "deadlineDate",
       "expected": "2027-03-09",
@@ -231,16 +303,16 @@
       "id": 41,
       "field": "max",
       "expected": "€ 60.000",
-      "automatic": null,
-      "status": "missing",
+      "automatic": "€ 60.000",
+      "status": "match",
       "referenceStatus": "legacy-rechecked-index"
     },
     {
       "id": 41,
       "field": "min",
       "expected": "€ 30.000",
-      "automatic": null,
-      "status": "missing",
+      "automatic": "€ 30.000",
+      "status": "match",
       "referenceStatus": "legacy-rechecked-index"
     },
     {
@@ -276,6 +348,22 @@
       "referenceStatus": "legacy-rechecked-direct"
     },
     {
+      "id": 45,
+      "field": "deadlineDate",
+      "expected": "2027-03-04",
+      "automatic": null,
+      "status": "missing",
+      "referenceStatus": "indexed-only"
+    },
+    {
+      "id": 46,
+      "field": "territory",
+      "expected": "Comuni italiani con meno di 25.000 abitanti",
+      "automatic": null,
+      "status": "missing",
+      "referenceStatus": "indexed-only"
+    },
+    {
       "id": 47,
       "field": "deadlineDate",
       "expected": "2027-02-11",
@@ -306,6 +394,54 @@
       "automatic": null,
       "status": "missing",
       "referenceStatus": "legacy-rechecked-index"
+    },
+    {
+      "id": 52,
+      "field": "deadlineDate",
+      "expected": "2026-12-21",
+      "automatic": "2026-12-21",
+      "status": "match",
+      "referenceStatus": "indexed-only"
+    },
+    {
+      "id": 53,
+      "field": "openingDate",
+      "expected": "2026-08-03",
+      "automatic": null,
+      "status": "missing",
+      "referenceStatus": "direct"
+    },
+    {
+      "id": 53,
+      "field": "deadlineDate",
+      "expected": "2026-09-24",
+      "automatic": null,
+      "status": "missing",
+      "referenceStatus": "direct"
+    },
+    {
+      "id": 53,
+      "field": "closingTime",
+      "expected": "17:00",
+      "automatic": null,
+      "status": "missing",
+      "referenceStatus": "direct"
+    },
+    {
+      "id": 53,
+      "field": "partnership",
+      "expected": "Obbligatorio",
+      "automatic": null,
+      "status": "missing",
+      "referenceStatus": "direct"
+    },
+    {
+      "id": 53,
+      "field": "legalForm",
+      "expected": "ODV, APS e Fondazioni iscritte al RUNTS",
+      "automatic": null,
+      "status": "missing",
+      "referenceStatus": "direct"
     },
     {
       "id": "auto-64ea499646dc829b5967",
@@ -354,23 +490,87 @@
       "automatic": null,
       "status": "conflict",
       "referenceStatus": "direct"
+    },
+    {
+      "id": "auto-3279be71c4bf0ce89c8d",
+      "field": "budget",
+      "expected": "€ 30.000",
+      "automatic": null,
+      "status": "missing",
+      "referenceStatus": "direct"
+    },
+    {
+      "id": "auto-67c3460a5f3145e6dfba",
+      "field": "budget",
+      "expected": "€ 500.000",
+      "automatic": null,
+      "status": "missing",
+      "referenceStatus": "direct"
+    },
+    {
+      "id": "auto-98e12e2ccad3ecd0768f",
+      "field": "budget",
+      "expected": "€ 3.000.000",
+      "automatic": "€ 4.000.000",
+      "status": "different",
+      "referenceStatus": "direct"
+    },
+    {
+      "id": "auto-ab38ed9d59c730b313bd",
+      "field": "deadlineDate",
+      "expected": "2023-09-14",
+      "automatic": "2026-12-10",
+      "status": "different",
+      "referenceStatus": "direct"
+    },
+    {
+      "id": "auto-8067647d7c1558e89b12",
+      "field": "budget",
+      "expected": "€ 10.000.000",
+      "automatic": null,
+      "status": "missing",
+      "referenceStatus": "direct"
+    },
+    {
+      "id": "auto-8067647d7c1558e89b12",
+      "field": "deadlineDate",
+      "expected": "2022-09-30",
+      "automatic": "2022-09-30",
+      "status": "match",
+      "referenceStatus": "direct"
+    },
+    {
+      "id": "auto-432c68a9288a0fd30ac9",
+      "field": "deadlineDate",
+      "expected": "2027-04-30",
+      "automatic": "2027-04-30",
+      "status": "match",
+      "referenceStatus": "indexed-only"
+    },
+    {
+      "id": "auto-8474e4943e6db404068a",
+      "field": "deadlineDate",
+      "expected": "2026-12-18",
+      "automatic": "2026-12-18",
+      "status": "match",
+      "referenceStatus": "indexed-only"
     }
   ],
   "comparison": {
     "groups": {
       "all": {
-        "fields": 40,
+        "fields": 39,
         "beforeMatches": 7,
-        "afterMatches": 15,
-        "beforePercent": 17.5,
-        "afterPercent": 37.5
+        "afterMatches": 17,
+        "beforePercent": 17.95,
+        "afterPercent": 43.59
       },
       "legacy10": {
         "fields": 19,
         "beforeMatches": 5,
-        "afterMatches": 9,
+        "afterMatches": 11,
         "beforePercent": 26.32,
-        "afterPercent": 47.37
+        "afterPercent": 57.89
       },
       "directNew": {
         "fields": 5,
@@ -380,11 +580,11 @@
         "afterPercent": 0.0
       },
       "indexedOnly": {
-        "fields": 16,
+        "fields": 15,
         "beforeMatches": 2,
         "afterMatches": 6,
-        "beforePercent": 12.5,
-        "afterPercent": 37.5
+        "beforePercent": 13.33,
+        "afterPercent": 40.0
       }
     },
     "note": "Baseline campione esteso da indice 16.0; provenienza non integralmente verificabile. Estratti indicizzati e riscontri diretti separati. Campione legacy da rivalidare; corrispondenza non equivale ad accuratezza generale."
