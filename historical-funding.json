@@ -1,4 +1,41 @@
 {
+  "16": {
+    "issuer": "Intesa Sanpaolo – Fondo di beneficenza",
+    "reportIndex": "https://group.intesasanpaolo.com/it/sociale/fondo-di-beneficenza/linee-guida",
+    "reportUrls": [
+      "https://group.intesasanpaolo.com/content/dam/portalgroup/repository-documenti/sociale/fondo-di-beneficenza/FB_Resoconto_2025.pdf"
+    ],
+    "observations": [],
+    "aggregateEvidence": [
+      {
+        "year": 2025,
+        "paidTotal": 24310300,
+        "source": "https://group.intesasanpaolo.com/content/dam/portalgroup/repository-documenti/sociale/fondo-di-beneficenza/FB_Resoconto_2025.pdf#page=1",
+        "evidenceStatus": "indexed-only",
+        "quote": "Il totale delle erogazioni nel 2025 ammonta a € 24.310.300",
+        "scope": "Totale annuo; non contributo individuale"
+      }
+    ],
+    "questions": [
+      "Verificare distribuzione delle liberalità territoriali e centrali, senza inferire massimali da aggregati."
+    ],
+    "contactPage": "https://group.intesasanpaolo.com/it/sociale/fondo-di-beneficenza/linee-guida",
+    "missing": {}
+  },
+  "18": {
+    "issuer": "Fondo per la Repubblica Digitale",
+    "reportIndex": "https://www.fondorepubblicadigitale.it/bilancio-sociale/bilancio-sociale-2023/",
+    "reportUrls": [
+      "https://www.fondorepubblicadigitale.it/wp-content/uploads/2025/07/Bilancio-Sociale-2024.pdf"
+    ],
+    "projectIndex": "https://www.fondorepubblicadigitale.it/bandi-onlife-e-futura-sono-21-i-progetti-selezionati/",
+    "observations": [],
+    "questions": [
+      "Raccogliere contributi deliberati per progetto e distinguere bandi Futura/Onlife da Polaris."
+    ],
+    "contactPage": "https://www.fondorepubblicadigitale.it/bandi/bando-polaris-2/",
+    "missing": {}
+  },
   "32": {
     "issuer": "Enel Cuore",
     "reportIndex": "https://www.enelcuore.it/chi-siamo/bilanci",
@@ -83,5 +120,17 @@
       "https://www.enelcuore.it/content/dam/enel-cuore/documenti/bilanci/2025/BILANCIOSOCIALE_2025__.pdf",
       "https://www.enelcuore.it/content/dam/enel-cuore/documenti/bilanci/2024/Enelcuore_Bilancio_Sociale_2024.pdf"
     ]
+  },
+  "33": {
+    "issuer": "Fondazione CON IL SUD",
+    "reportIndex": "https://www.fondazioneconilsud.it/2026/07/10/online-il-bilancio-di-missione-2025/",
+    "reportUrls": [],
+    "projectIndex": "https://www.fondazioneconilsud.it/progetti/",
+    "observations": [],
+    "questions": [
+      "Verificare precedenti per APS e importi deliberati, non sommare risorse di bando ai singoli contributi."
+    ],
+    "contactPage": "https://www.fondazioneconilsud.it/bandi/iniziative-in-cofinanziamento/",
+    "missing": {}
   }
 }
