@@ -45,3 +45,12 @@ for name,pairs in (("all",paired),("legacy10",[p for p in paired if p[0]["baseli
     after=sum(b["status"]=="match" for a,b in pairs)
     assert groups[name]==dict(fields=n,beforeMatches=before,afterMatches=after,beforePercent=round(100*before/n,2) if n else None,afterPercent=round(100*after/n,2) if n else None), name
 print(f"Benchmark: {len(reference)} schede, {len(details)} campi, {len(paired)} confronti storici appaiati")
+
+assert all(x.get("fascicolo",{}).get("version")=="16.4" for x in data)
+assert stats.get("informationQuality",{}).get("uniqueRecords")==sum(x.get("archiveQuality",{}).get("duplicateOf") is None and x.get("archiveQuality",{}).get("kind")!="indice generico" for x in data)
+for x in data:
+    h=x.get("historicalFunding",{})
+    if h:
+        assert h["statistics"]["representative"] is False
+        assert h["statistics"]["metric"]=="Contributi deliberati; non massimali ufficiali"
+        assert h["statistics"]["count"]==len(h["statistics"]["observations"])
