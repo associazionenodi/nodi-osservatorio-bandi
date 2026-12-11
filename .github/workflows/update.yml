@@ -45,6 +45,11 @@ on:
       - 'reference-indexed-candidates.json'
       - 'benchmark-baseline-160.json'
       - 'financial_temporal.py'
+      - 'historical_funding.py'
+      - 'historical-funding.json'
+      - 'test_historical_funding.py'
+      - 'workflow_recovery.py'
+      - 'test_workflow_recovery.py'
       - 'legal_intelligence.py'
       - 'test_legal_intelligence.py'
       - 'test_financial_temporal.py'
@@ -59,8 +64,14 @@ jobs:
   update:
     runs-on: ubuntu-latest
     timeout-minutes: 90
+    outputs:
+      revision: ${{ steps.revision.outputs.sha }}
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: main
+      - id: revision
+        run: echo "sha=$(git rev-parse HEAD)" >> "$GITHUB_OUTPUT"
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
@@ -82,10 +93,14 @@ jobs:
           NODI_GENERATIVE: '1'
           OMP_NUM_THREADS: '2'
           MKL_NUM_THREADS: '2'
+      - name: Generate archive manifest
+        run: python workflow_recovery.py manifest "${{ steps.revision.outputs.sha }}"
       - name: Archive acquisition result
         uses: actions/upload-artifact@v4
         with:
           name: nodi-data
+          retention-days: 14
+          if-no-files-found: error
           path: |
             bandi.json
             source-status.json
@@ -93,15 +108,33 @@ jobs:
             review-index.json
             benchmark-results.json
             research-queue.json
+            archive-manifest.json
+      - name: Preserve partial output
+        if: failure()
+        uses: actions/upload-artifact@v4
+        with:
+          name: nodi-recovery-partial
+          retention-days: 14
+          path: |
+            bandi.json
+            source-status.json
+            document-status.json
+            review-index.json
+            benchmark-results.json
+            research-queue.json
+            archive-manifest.json
   quality:
     needs: update
     runs-on: ubuntu-latest
     timeout-minutes: 10
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: ${{ needs.update.outputs.revision }}
       - uses: actions/download-artifact@v4
         with:
           name: nodi-data
+      - run: python workflow_recovery.py verify "${{ needs.update.outputs.revision }}"
       - run: python quality_check.py
   interface:
     needs: update
@@ -109,12 +142,15 @@ jobs:
     timeout-minutes: 15
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: ${{ needs.update.outputs.revision }}
       - uses: actions/download-artifact@v4
         with:
           name: nodi-data
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
+      - run: python workflow_recovery.py verify "${{ needs.update.outputs.revision }}"
       - run: pip install playwright
       - run: python -m playwright install --with-deps chromium
       - run: node test_template.cjs
@@ -133,33 +169,37 @@ jobs:
         with:
           path: public
   archive:
-    needs: [quality, interface]
+    needs: [update, quality, interface]
     runs-on: ubuntu-latest
     timeout-minutes: 10
+    outputs:
+      revision: ${{ steps.save.outputs.sha }}
     steps:
       - uses: actions/checkout@v4
         with:
-          ref: main
+          ref: ${{ needs.update.outputs.revision }}
       - uses: actions/download-artifact@v4
         with:
           name: nodi-data
+      - run: python workflow_recovery.py verify "${{ needs.update.outputs.revision }}"
       - run: python quality_check.py
-      - name: Commit validated snapshot atomically
+      - id: save
+        name: Commit validated snapshot atomically
         run: |
-          git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add bandi.json source-status.json document-status.json review-index.json benchmark-results.json research-queue.json
-          if ! git diff --cached --quiet; then
-            git commit -m "Aggiornamento NODI validato"
-            git push origin HEAD:main
-          fi
+          sha=$(python workflow_recovery.py persist "${{ needs.update.outputs.revision }}")
+          echo "sha=$sha" >> "$GITHUB_OUTPUT"
   deploy:
-    needs: [quality, interface, archive]
+    needs: [update, quality, interface, archive]
     runs-on: ubuntu-latest
     environment:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
     steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ needs.archive.outputs.revision }}
+      - name: Verify published revision is current
+        run: python workflow_recovery.py current "${{ needs.archive.outputs.revision }}"
       - name: Publish
         id: deployment
         uses: actions/deploy-pages@v4
@@ -182,3 +222,17 @@ jobs:
             done
             test "$ok" = 1 || { echo "::error::Published file mismatch: $file"; exit 1; }
           done
+  report:
+    needs: [update, quality, interface, archive, deploy]
+    if: always()
+    runs-on: ubuntu-latest
+    steps:
+      - name: Record workflow outcome
+        run: |
+          echo "### Esito aggiornamento NODI" >> "$GITHUB_STEP_SUMMARY"
+          echo "Acquisizione: ${{ needs.update.result }}" >> "$GITHUB_STEP_SUMMARY"
+          echo "Qualità: ${{ needs.quality.result }}" >> "$GITHUB_STEP_SUMMARY"
+          echo "Interfaccia: ${{ needs.interface.result }}" >> "$GITHUB_STEP_SUMMARY"
+          echo "Archivio: ${{ needs.archive.result }}" >> "$GITHUB_STEP_SUMMARY"
+          echo "Pubblicazione: ${{ needs.deploy.result }}" >> "$GITHUB_STEP_SUMMARY"
+          echo "In caso di errore, consultare gli artifact; nessun force push." >> "$GITHUB_STEP_SUMMARY"
