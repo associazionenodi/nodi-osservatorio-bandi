@@ -380,6 +380,17 @@
       "recheckedSource": "https://erasmus-plus.ec.europa.eu/programme-guide/part-b/key-action-2/cooperation-partnerships"
     }
   },
+  "45": {
+    "deadlineDate": {
+      "value": "2027-03-04",
+      "source": "https://youth.europa.eu/solidarity/organisations/calls-for-proposals_en/",
+      "quote": "Volunteer teams in high-priority areas | 4 March 2027",
+      "scope": "Invito 2027",
+      "reviewed": "2026-12-11",
+      "referenceStatus": "indexed-only",
+      "reviewMethod": "Riscontro puntuale; fascicolo non integralmente validato"
+    }
+  },
   "47": {
     "deadlineDate": {
       "value": "2027-02-11",
@@ -538,6 +549,81 @@
       "reviewed": "2026-12-04",
       "referenceStatus": "direct",
       "scope": "Pagina ufficiale consultata; fascicolo non integralmente validato"
+    }
+  },
+  "auto-3279be71c4bf0ce89c8d": {
+    "budget": {
+      "value": "€ 30.000",
+      "source": "https://www.fondazioneconilsud.it/bandi/avviso-per-la-valorizzazione-della-biblioteca-multimediale-peter-mozino-di-montebello-jonico-rc/",
+      "quote": "A disposizione complessivamente 30 mila euro per il triennio 2025-2027.",
+      "scope": "Dotazione triennale",
+      "reviewed": "2026-12-11",
+      "referenceStatus": "direct",
+      "reviewMethod": "Riscontro puntuale; fascicolo non integralmente validato"
+    }
+  },
+  "auto-67c3460a5f3145e6dfba": {
+    "budget": {
+      "value": "€ 500.000",
+      "source": "https://www.fondazioneconilsud.it/bandi/avviso-pubblico-per-la-valorizzazione-del-complesso-monumentale-del-san-giovanni-di-catanzaro/",
+      "quote": "con un contributo di 500 mila euro",
+      "scope": "Iniziativa specifica",
+      "reviewed": "2026-12-11",
+      "referenceStatus": "direct",
+      "reviewMethod": "Riscontro puntuale; fascicolo non integralmente validato"
+    }
+  },
+  "auto-98e12e2ccad3ecd0768f": {
+    "budget": {
+      "value": "€ 3.000.000",
+      "source": "https://www.fondazioneconilsud.it/bandi/bando-volontariato-2024/",
+      "quote": "L’iniziativa mette a disposizione 3 milioni di euro",
+      "scope": "Edizione 2024",
+      "reviewed": "2026-12-11",
+      "referenceStatus": "direct",
+      "reviewMethod": "Riscontro puntuale; fascicolo non integralmente validato"
+    }
+  },
+  "auto-ab38ed9d59c730b313bd": {
+    "deadlineDate": {
+      "value": "2023-09-14",
+      "source": "https://www.fondazioneconilsud.it/bandi/bando-per-la-valorizzazione-dei-beni-confiscati-alle-mafie/",
+      "quote": "Il Bando scade il 14 settembre 2023",
+      "scope": "Edizione 2023",
+      "reviewed": "2026-12-11",
+      "referenceStatus": "direct",
+      "reviewMethod": "Riscontro puntuale; fascicolo non integralmente validato"
+    }
+  },
+  "auto-8067647d7c1558e89b12": {
+    "budget": {
+      "value": "€ 10.000.000",
+      "source": "https://www.politichegiovanili.gov.it/politiche-giovanili/avvisi-pubblici-e-progetti-di-politiche-giovanili/bando-play-district/",
+      "quote": "un budget complessivo pari a 10 milioni di euro",
+      "scope": "Edizione 2022",
+      "reviewed": "2026-12-11",
+      "referenceStatus": "direct",
+      "reviewMethod": "Riscontro puntuale; fascicolo non integralmente validato"
+    },
+    "deadlineDate": {
+      "value": "2022-09-30",
+      "source": "https://www.politichegiovanili.gov.it/politiche-giovanili/avvisi-pubblici-e-progetti-di-politiche-giovanili/bando-play-district/",
+      "quote": "Scade il 30/09/2022 12:00",
+      "scope": "Edizione 2022",
+      "reviewed": "2026-12-11",
+      "referenceStatus": "direct",
+      "reviewMethod": "Riscontro puntuale; fascicolo non integralmente validato"
+    }
+  },
+  "auto-432c68a9288a0fd30ac9": {
+    "deadlineDate": {
+      "value": "2027-04-30",
+      "source": "https://culture.ec.europa.eu/culture-moves-europe/call-for-individual-mobility",
+      "quote": "Deadline: 30 April 2027",
+      "scope": "Mobilità individuale; non candidatura APS",
+      "reviewed": "2026-12-11",
+      "referenceStatus": "indexed-only",
+      "reviewMethod": "Riscontro puntuale; fascicolo non integralmente validato"
     }
   }
 }
