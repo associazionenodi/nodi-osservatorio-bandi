@@ -8,7 +8,7 @@ def canonical(url):
     return (p.hostname or "").removeprefix("www."),p.path.rstrip("/")
 def extension_candidates(text,article=""):
     t=" ".join(text.split())
-    pattern=r"(?:scadenza|termine(?: di presentazione)?|application deadline)\s+(?:è |è |viene |has been |is )?(?:stat[oa] |been )?(?:prorogat[oa]|posticipat[oa]|extended)\s+(?:al|fino al|to|until)\s*("+ft.DATE+r")"
+    pattern=r"(?:\b(?:scadenza|termine(?: (?:di|per la) presentazione)?(?: delle domande)?|application deadline|deadline)\s+(?:è |è |viene |has been |is |was )?(?:stat[oa] |been )?(?:prorogat[oa]|posticipat[oa]|extended)\s+(?:al|fino al|to|until)|\b(?:nuova scadenza(?: delle domande)?|nuovo termine(?: di presentazione)?|new application deadline|new deadline)\s*(?:[:è]|is|al|il)?)\s*("+ft.DATE+r")"
     out=[]
     for m in re.finditer(pattern,t,re.I):
         d=ft.iso(m[1])
