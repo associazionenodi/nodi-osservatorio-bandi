@@ -38,6 +38,8 @@ def discover_reports(ledger,fetch,deadline,max_reports=12):
     import time,hashlib,urllib.parse
     from bs4 import BeautifulSoup
     result={}
+    # Fair allocation: each issuer gets an opportunity before the next round.
+    per_issuer=max(1,max_reports//max(1,len(ledger)))
     for id_,h in ledger.items():
         urls=list(h.get("reportUrls",[]))
         index=h.get("reportIndex")
@@ -52,7 +54,7 @@ def discover_reports(ledger,fetch,deadline,max_reports=12):
                     if p.scheme=="https" and p.hostname==origin and p.path.lower().endswith(".pdf") and any(w in u.lower() for w in ("bilanc","report")):urls.append(u)
             except Exception:pass
         inventory=[]
-        for u in list(dict.fromkeys(urls))[:max_reports]:
+        for u in list(dict.fromkeys(urls))[:per_issuer]:
             if time.monotonic()>=deadline:break
             row=dict(url=u,status="da acquisire")
             try:
