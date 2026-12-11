@@ -1,6 +1,12 @@
 name: Aggiornamento NODI
 on:
   workflow_dispatch:
+    inputs:
+      recovery_attempt:
+        description: 'Tentativo automatico di recupero (0-2)'
+        required: false
+        default: '0'
+        type: string
   schedule:
     - cron: '0 9 * * *'
       timezone: Europe/Rome
@@ -60,6 +66,7 @@ permissions:
   contents: write
   pages: write
   id-token: write
+  actions: write
 concurrency:
   group: nodi-live
   cancel-in-progress: false
@@ -230,7 +237,24 @@ jobs:
     if: always()
     runs-on: ubuntu-latest
     steps:
+      - name: Retry on stale revision (bounded, fresh acquisition)
+        if: ${{ needs.archive.result == 'failure' || needs.deploy.result == 'failure' }}
+        env:
+          GH_TOKEN: ${{ github.token }}
+          SOURCE_REV: ${{ needs.update.outputs.revision }}
+          SAVED_REV: ${{ needs.archive.outputs.revision }}
+          ATTEMPT: ${{ inputs.recovery_attempt || '0' }}
+        run: |
+          set -eu
+          case "$ATTEMPT" in 0|1) ;; *) echo "Recovery limit reached"; exit 0 ;; esac
+          current=$(gh api "repos/$GITHUB_REPOSITORY/git/ref/heads/main" --jq .object.sha)
+          expected=${SAVED_REV:-$SOURCE_REV}
+          if [ -n "$expected" ] && [ "$current" != "$expected" ]; then
+            gh workflow run update.yml --repo "$GITHUB_REPOSITORY" --ref main -f recovery_attempt="$((ATTEMPT+1))"
+            echo "Fresh recovery dispatched for $current" >> "$GITHUB_STEP_SUMMARY"
+          fi
       - name: Record workflow outcome
+        if: always()
         run: |
           echo "### Esito aggiornamento NODI" >> "$GITHUB_STEP_SUMMARY"
           echo "Acquisizione: ${{ needs.update.result }}" >> "$GITHUB_STEP_SUMMARY"
