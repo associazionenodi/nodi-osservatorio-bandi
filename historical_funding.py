@@ -26,7 +26,7 @@ def apply(data,ledger):
                 f[k]["references"]=f[k]["references"][:5]
             f[k]["missingAssessment"]=r
         if h:
-            x["historicalFunding"]=dict(issuer=h.get("issuer"),reportIndex=h.get("reportIndex"),statistics=summarize(h.get("observations",[]),"APS"),questions=h.get("questions",[]),contactPage=h.get("contactPage"),missing=h.get("missing",{}))
+            x["historicalFunding"]=dict(issuer=h.get("issuer"),reportIndex=h.get("reportIndex"),projectIndex=h.get("projectIndex"),aggregateEvidence=h.get("aggregateEvidence",[]),statistics=summarize(h.get("observations",[]),"APS"),questions=h.get("questions",[]),contactPage=h.get("contactPage"),missing=h.get("missing",{}))
         x.get("fascicolo",{})["statusCounts"]=dict(Counter(v["status"] for v in f.values()))
     for x in catalog:
         counts.update(v["status"] for v in x.get("fascicolo",{}).get("fields",{}).values())
