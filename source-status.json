@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-12T01:19:34+00:00",
+  "checked": "2026-12-12T23:51:08+00:00",
   "sources": [
     {
       "name": "CSVnet",
@@ -143,9 +143,12 @@
     },
     {
       "name": "Corpo europeo solidarietà",
-      "status": "accesso non riuscito: ValueError",
+      "status": "nessun candidato nel campione",
       "found": 0,
-      "errors": 1
+      "errors": 0,
+      "seedsReached": 1,
+      "seedsTotal": 1,
+      "candidates": 0
     },
     {
       "name": "Otto per Mille Valdese",
@@ -252,12 +255,9 @@
     },
     {
       "name": "Politiche della Famiglia",
-      "status": "campione esaminato",
+      "status": "accesso non riuscito: ValueError",
       "found": 0,
-      "errors": 0,
-      "seedsReached": 1,
-      "seedsTotal": 1,
-      "candidates": 2
+      "errors": 1
     },
     {
       "name": "AICS",
