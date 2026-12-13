@@ -2,13 +2,13 @@
   "sampleRecords": 40,
   "fields": 68,
   "counts": {
-    "match": 20,
-    "missing": 43,
+    "match": 23,
+    "missing": 40,
     "conflict": 1,
     "different": 4
   },
-  "exactMatchCoverage": 29.41,
-  "precisionOnComparablePredictions": 83.33,
+  "exactMatchCoverage": 33.82,
+  "precisionOnComparablePredictions": 85.19,
   "method": "Corrispondenza esatta normalizzata; estrazione fresca prima di conservazione e revisioni; fonti e ambiti da auditare; non stima generalizzabile",
   "details": [
     {
@@ -31,24 +31,24 @@
       "id": 7,
       "field": "deadlineDate",
       "expected": "2026-12-21",
-      "automatic": null,
-      "status": "missing",
+      "automatic": "2026-12-21",
+      "status": "match",
       "referenceStatus": "indexed-only"
     },
     {
       "id": 7,
       "field": "openingDate",
       "expected": "2026-09-23",
-      "automatic": null,
-      "status": "missing",
+      "automatic": "2026-09-23",
+      "status": "match",
       "referenceStatus": "indexed-only"
     },
     {
       "id": 7,
       "field": "unitGrant",
       "expected": "€ 900 per partecipante",
-      "automatic": null,
-      "status": "missing",
+      "automatic": "€ 900 per partecipante",
+      "status": "match",
       "referenceStatus": "indexed-only"
     },
     {
@@ -561,9 +561,9 @@
       "all": {
         "fields": 39,
         "beforeMatches": 7,
-        "afterMatches": 14,
+        "afterMatches": 16,
         "beforePercent": 17.95,
-        "afterPercent": 35.9
+        "afterPercent": 41.03
       },
       "legacy10": {
         "fields": 19,
@@ -582,9 +582,9 @@
       "indexedOnly": {
         "fields": 15,
         "beforeMatches": 2,
-        "afterMatches": 4,
+        "afterMatches": 6,
         "beforePercent": 13.33,
-        "afterPercent": 26.67
+        "afterPercent": 40.0
       }
     },
     "note": "Baseline campione esteso da indice 16.0; provenienza non integralmente verificabile. Estratti indicizzati e riscontri diretti separati. Campione legacy da rivalidare; corrispondenza non equivale ad accuratezza generale."
