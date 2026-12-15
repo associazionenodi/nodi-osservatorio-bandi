@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-13T23:37:02+00:00",
+  "checked": "2026-12-15T04:43:48+00:00",
   "sources": [
     {
       "name": "CSVnet",
@@ -9,7 +9,7 @@
       "seedsReached": 6,
       "seedsTotal": 6,
       "candidates": 16,
-      "rechecked": 14
+      "rechecked": 13
     },
     {
       "name": "Regione Campania",
@@ -18,8 +18,7 @@
       "errors": 0,
       "seedsReached": 2,
       "seedsTotal": 2,
-      "candidates": 9,
-      "rechecked": 1
+      "candidates": 8
     },
     {
       "name": "BURC",
@@ -56,7 +55,7 @@
       "errors": 0,
       "seedsReached": 2,
       "seedsTotal": 2,
-      "candidates": 11,
+      "candidates": 12,
       "rechecked": 2
     },
     {
