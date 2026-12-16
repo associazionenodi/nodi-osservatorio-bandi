@@ -1,20 +1,20 @@
 {
-  "checked": "2026-12-15T05:09:40+00:00",
+  "checked": "2026-12-16T03:57:53+00:00",
   "total": 82,
   "reviewedThisRun": 82,
   "everReviewed": 82,
   "fields": {
-    "max": 17,
+    "max": 16,
     "grant": 7,
     "co": 6,
     "min": 9,
     "budget": 22,
     "procedure": 9
   },
-  "readable": 75,
-  "semanticReviewed": 71,
+  "readable": 76,
+  "semanticReviewed": 72,
   "coveragePercent": {
-    "max": 20.73,
+    "max": 19.51,
     "grant": 8.54,
     "co": 7.32,
     "min": 10.98,
@@ -22,16 +22,16 @@
     "procedure": 10.98
   },
   "operationalCoverage": {
-    "requirements": 47,
-    "costs": 28,
-    "opening": 12,
+    "requirements": 45,
+    "costs": 29,
+    "opening": 8,
     "duration": 18,
-    "advance": 14,
+    "advance": 10,
     "guarantee": 7,
-    "partnership": 23
+    "partnership": 20
   },
   "moneyCandidateCoverage": 67,
-  "percentageCandidateCoverage": 48,
+  "percentageCandidateCoverage": 49,
   "financialAnyClassified": 36,
   "questionnaireCoverage": 82,
   "generativeExperiments": 1,
@@ -57,11 +57,11 @@
     "uniqueRecords": 75,
     "fields": 4500,
     "statuses": {
-      "Da analizzare": 1436,
-      "Non individuato": 2232,
+      "Da analizzare": 1430,
+      "Non individuato": 2239,
       "Estratto automaticamente": 763,
       "Revisione registrata": 52,
-      "Discordante": 17
+      "Discordante": 16
     },
     "documentedResponsePercent": 1.16,
     "applicableResolvedPercent": 1.16,
@@ -77,35 +77,35 @@
   "protocolFields": 60,
   "protocolRecords": 82,
   "protocolStatuses": {
-    "Da analizzare": 1587,
-    "Non individuato": 2354,
+    "Da analizzare": 1625,
+    "Non individuato": 2317,
     "Estratto automaticamente": 901,
     "Revisione registrata": 59,
-    "Discordante": 19
+    "Discordante": 18
   },
-  "protocolPending": 292,
+  "protocolPending": 337,
   "protocolComplete": 0,
   "acquisitionFormats": {
     "HTML": 270,
-    "non classificato": 33,
-    "PDF": 323,
+    "non classificato": 74,
+    "PDF": 285,
     "DOCX": 21,
     "ZIP": 9,
-    "XLSX": 5,
+    "XLSX": 3,
     "IMAGE": 2
   },
   "acquisitionReadableFormats": {
-    "HTML": 264,
-    "PDF": 323,
+    "HTML": 263,
+    "PDF": 285,
     "DOCX": 21,
     "ZIP": 9,
-    "XLSX": 5,
+    "XLSX": 3,
     "IMAGE": 2
   },
   "archiveMembers": 68,
   "archiveMembersRead": 48,
-  "documentVersionChanges": 124,
-  "dynamicPages": 52,
+  "documentVersionChanges": 142,
+  "dynamicPages": 55,
   "benchmark": {
     "sampleRecords": 40,
     "fields": 68,

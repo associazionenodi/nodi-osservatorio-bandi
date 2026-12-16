@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-15T04:43:48+00:00",
+  "checked": "2026-12-16T03:34:50+00:00",
   "sources": [
     {
       "name": "CSVnet",
@@ -9,7 +9,7 @@
       "seedsReached": 6,
       "seedsTotal": 6,
       "candidates": 16,
-      "rechecked": 13
+      "rechecked": 14
     },
     {
       "name": "Regione Campania",
@@ -18,7 +18,7 @@
       "errors": 0,
       "seedsReached": 2,
       "seedsTotal": 2,
-      "candidates": 8
+      "candidates": 7
     },
     {
       "name": "BURC",
@@ -36,7 +36,7 @@
       "errors": 0,
       "seedsReached": 1,
       "seedsTotal": 1,
-      "candidates": 7
+      "candidates": 6
     },
     {
       "name": "Fondazione CON IL SUD",
@@ -74,7 +74,7 @@
       "errors": 0,
       "seedsReached": 1,
       "seedsTotal": 1,
-      "candidates": 11
+      "candidates": 8
     },
     {
       "name": "Ministero Lavoro",
@@ -105,13 +105,9 @@
     },
     {
       "name": "Agenzia Italiana Gioventù",
-      "status": "campione esaminato",
+      "status": "accesso non riuscito: ValueError",
       "found": 0,
-      "errors": 0,
-      "seedsReached": 2,
-      "seedsTotal": 2,
-      "candidates": 4,
-      "rechecked": 1
+      "errors": 2
     },
     {
       "name": "Erasmus+",
@@ -263,12 +259,9 @@
     },
     {
       "name": "AICS",
-      "status": "nessun candidato nel campione",
+      "status": "accesso non riuscito: ValueError",
       "found": 0,
-      "errors": 0,
-      "seedsReached": 1,
-      "seedsTotal": 1,
-      "candidates": 0
+      "errors": 1
     },
     {
       "name": "Camera di Commercio Irpinia Sannio",
@@ -296,7 +289,7 @@
       "errors": 0,
       "seedsReached": 1,
       "seedsTotal": 1,
-      "candidates": 5,
+      "candidates": 4,
       "rechecked": 2
     }
   ]
