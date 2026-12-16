@@ -1,8 +1,8 @@
 {
-  "checked": "2026-12-16T03:57:53+00:00",
-  "total": 82,
-  "reviewedThisRun": 82,
-  "everReviewed": 82,
+  "checked": "2026-12-16T19:08:22+00:00",
+  "total": 84,
+  "reviewedThisRun": 84,
+  "everReviewed": 84,
   "fields": {
     "max": 16,
     "grant": 7,
@@ -11,60 +11,60 @@
     "budget": 22,
     "procedure": 9
   },
-  "readable": 76,
-  "semanticReviewed": 72,
+  "readable": 78,
+  "semanticReviewed": 75,
   "coveragePercent": {
-    "max": 19.51,
-    "grant": 8.54,
-    "co": 7.32,
-    "min": 10.98,
-    "budget": 26.83,
-    "procedure": 10.98
+    "max": 19.05,
+    "grant": 8.33,
+    "co": 7.14,
+    "min": 10.71,
+    "budget": 26.19,
+    "procedure": 10.71
   },
   "operationalCoverage": {
-    "requirements": 45,
-    "costs": 29,
-    "opening": 8,
+    "requirements": 50,
+    "costs": 28,
+    "opening": 13,
     "duration": 18,
-    "advance": 10,
-    "guarantee": 7,
-    "partnership": 20
+    "advance": 15,
+    "guarantee": 8,
+    "partnership": 25
   },
-  "moneyCandidateCoverage": 67,
-  "percentageCandidateCoverage": 49,
-  "financialAnyClassified": 36,
-  "questionnaireCoverage": 82,
+  "moneyCandidateCoverage": 69,
+  "percentageCandidateCoverage": 51,
+  "financialAnyClassified": 37,
+  "questionnaireCoverage": 84,
   "generativeExperiments": 1,
   "decisions": {
-    "DA VERIFICARE": 82
+    "DA VERIFICARE": 84
   },
   "duplicates": 6,
   "generic": 1,
   "eligibilityComplete": 0,
   "availability": {
-    "Da verificare": 78,
+    "Da verificare": 80,
     "In apertura": 1,
     "Scaduto": 3
   },
-  "missingOfficial": 31,
-  "classificationIncomplete": 82,
-  "legalAssessed": 82,
+  "missingOfficial": 33,
+  "classificationIncomplete": 84,
+  "legalAssessed": 84,
   "legalWithCandidates": 5,
   "legalWithThemes": 33,
   "legalRoleObstacles": 2,
   "legalComplete": 0,
   "informationQuality": {
-    "uniqueRecords": 75,
-    "fields": 4500,
+    "uniqueRecords": 77,
+    "fields": 4620,
     "statuses": {
-      "Da analizzare": 1430,
-      "Non individuato": 2239,
-      "Estratto automaticamente": 763,
+      "Da analizzare": 1350,
+      "Non individuato": 2420,
+      "Estratto automaticamente": 780,
       "Revisione registrata": 52,
-      "Discordante": 16
+      "Discordante": 18
     },
-    "documentedResponsePercent": 1.16,
-    "applicableResolvedPercent": 1.16,
+    "documentedResponsePercent": 1.13,
+    "applicableResolvedPercent": 1.13,
     "historyRecords": 1,
     "note": "Revisioni registrate non equivalgono a validazione indipendente; storico e stime esclusi dalla copertura ufficiale."
   },
@@ -75,57 +75,57 @@
     "33": 0
   },
   "protocolFields": 60,
-  "protocolRecords": 82,
+  "protocolRecords": 84,
   "protocolStatuses": {
-    "Da analizzare": 1625,
-    "Non individuato": 2317,
-    "Estratto automaticamente": 901,
+    "Da analizzare": 1501,
+    "Non individuato": 2542,
+    "Estratto automaticamente": 918,
     "Revisione registrata": 59,
-    "Discordante": 18
+    "Discordante": 20
   },
-  "protocolPending": 337,
+  "protocolPending": 322,
   "protocolComplete": 0,
   "acquisitionFormats": {
-    "HTML": 270,
-    "non classificato": 74,
-    "PDF": 285,
-    "DOCX": 21,
-    "ZIP": 9,
+    "HTML": 271,
+    "non classificato": 64,
+    "ZIP": 11,
+    "PDF": 301,
+    "DOCX": 23,
     "XLSX": 3,
     "IMAGE": 2
   },
   "acquisitionReadableFormats": {
-    "HTML": 263,
-    "PDF": 285,
-    "DOCX": 21,
-    "ZIP": 9,
+    "HTML": 264,
+    "ZIP": 11,
+    "PDF": 301,
+    "DOCX": 23,
     "XLSX": 3,
     "IMAGE": 2
   },
-  "archiveMembers": 68,
-  "archiveMembersRead": 48,
-  "documentVersionChanges": 142,
-  "dynamicPages": 55,
+  "archiveMembers": 79,
+  "archiveMembersRead": 55,
+  "documentVersionChanges": 129,
+  "dynamicPages": 56,
   "benchmark": {
     "sampleRecords": 40,
     "fields": 68,
     "counts": {
-      "match": 20,
-      "missing": 43,
+      "match": 23,
+      "missing": 40,
       "conflict": 1,
       "different": 4
     },
-    "exactMatchCoverage": 29.41,
-    "precisionOnComparablePredictions": 83.33,
+    "exactMatchCoverage": 33.82,
+    "precisionOnComparablePredictions": 85.19,
     "method": "Corrispondenza esatta normalizzata; estrazione fresca prima di conservazione e revisioni; fonti e ambiti da auditare; non stima generalizzabile",
     "comparison": {
       "groups": {
         "all": {
           "fields": 39,
           "beforeMatches": 7,
-          "afterMatches": 14,
+          "afterMatches": 16,
           "beforePercent": 17.95,
-          "afterPercent": 35.9
+          "afterPercent": 41.03
         },
         "legacy10": {
           "fields": 19,
@@ -144,15 +144,15 @@
         "indexedOnly": {
           "fields": 15,
           "beforeMatches": 2,
-          "afterMatches": 4,
+          "afterMatches": 6,
           "beforePercent": 13.33,
-          "afterPercent": 26.67
+          "afterPercent": 40.0
         }
       },
       "note": "Baseline campione esteso da indice 16.0; provenienza non integralmente verificabile. Estratti indicizzati e riscontri diretti separati. Campione legacy da rivalidare; corrispondenza non equivale ad accuratezza generale."
     }
   },
-  "profileAssessed": 82,
+  "profileAssessed": 84,
   "verifiedFields": 62,
   "possibleBlocks": 0
 }
