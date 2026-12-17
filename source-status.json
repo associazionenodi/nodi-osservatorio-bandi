@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-16T18:45:07+00:00",
+  "checked": "2026-12-17T14:57:56+00:00",
   "sources": [
     {
       "name": "CSVnet",
@@ -74,7 +74,7 @@
       "errors": 0,
       "seedsReached": 1,
       "seedsTotal": 1,
-      "candidates": 8
+      "candidates": 7
     },
     {
       "name": "Ministero Lavoro",
@@ -273,12 +273,12 @@
     {
       "name": "Camera di Commercio Irpinia Sannio",
       "status": "campione esaminato",
-      "found": 2,
+      "found": 0,
       "errors": 0,
       "seedsReached": 1,
       "seedsTotal": 1,
       "candidates": 16,
-      "rechecked": 2
+      "rechecked": 4
     },
     {
       "name": "Fondazione Cariplo",
