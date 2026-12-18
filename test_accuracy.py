@@ -95,3 +95,16 @@ class AccuracyTests(unittest.TestCase):
     def test_participation_window(self):
         phrase='1 ottobre 2026 – 3 gennaio 2027: presentazione delle richieste di partecipazione al bando'
         self.assertEqual([x['value'] for x in a.clauses(phrase)],['2026-10-01','2027-01-03'])
+
+    def test_supplement_priority(self):
+        official='https://youth.europa.eu/solidarity/organisations/calls-for-proposals_en/'
+        item=dict(id=45,title='Squadre in aree prioritarie',official=official,
+                  documentReview=dict(pendingDocuments=[dict(url=official+str(i),role='pending') for i in range(25)]))
+        pdf=a.supplement(item)
+        self.assertIsNone(a.supplement(dict(item,id=46)))
+        self.assertIsNone(a.supplement(dict(item,official=URL)))
+        page=dict(page=63,method='testo',tables=0,text='Part B – Volunteering Teams in High Priority Areas Proposals must be submitted by 12 March 2027 at 17.00 (Brussels time)')
+        with patch.object(d,'fetch_bytes',side_effect=OSError):
+            result=d.review(item,{pdf:(pdf,'abc',[page],1,[])},float('inf'))
+        self.assertEqual(result['fields']['deadlineDate']['value'],'2027-03-12')
+        self.assertEqual(len(result['documents']),16)
