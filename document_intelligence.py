@@ -173,8 +173,6 @@ def review(item,cache,deadline,discovered=(),persistent=None):
     evidence=[]; records=[]; attempted=set(); passages=[]; monetary=[]; protocol={}; checked=trace.now(); old=item.get('documentReview',{}); pending=[]; metadata={}
     # Do not treat portal indexes as the actual call.
     queue=[(u,"riferimento ufficiale riportato" if k=="official" else "segnalazione") for k in ("official","url") if (u:=item.get(k)) and specific(u)]
-    if temporal.canonical(item.get("official"))==("politichegiovanili.pcm.gov.it","/comunicazione/avvisi-e-bandi/politiche-giovanili/fabbrica"):
-        queue.append(("https://www.politichegiovanili.gov.it/comunicazione/avvisi-e-bandi/politiche-giovanili/fabbrica/","pagina ufficiale aggiornata"))
     queue += [(u,"riferimento candidato da ricerca titolo") for u in discovered]
     queue += [(u,"allegato già censito") for u in item.get("documents",[]) if specific(u)]
     # Resume previously queued URLs before repeated links; never interpret a failed fetch as completion.
@@ -182,6 +180,9 @@ def review(item,cache,deadline,discovered=(),persistent=None):
     official=item.get("official")
     excluded=[]
     edition=accuracy.guide_context(item,cache,fetch_bytes)
+    supplement=accuracy.supplement(item)
+    if supplement:
+        queue.insert(0,(supplement,"fonte ufficiale integrativa"))
     if official and specific(official):
         queue.insert(0,(official,"riferimento ufficiale riportato"))
     queue=list(dict.fromkeys(queue))
@@ -260,7 +261,7 @@ def review(item,cache,deadline,discovered=(),persistent=None):
                 candidates=extract(p,final)
                 if edition and temporal.canonical(final)==temporal.canonical(official):
                     candidates.extend(accuracy.guide_deadlines(" ".join(p["text"].split()),edition))
-                if (temporal.canonical(final)[0]=="youth.europa.eu" and
+                if (supplement and temporal.canonical(final)==temporal.canonical(supplement) and temporal.canonical(final)[0]=="youth.europa.eu" and
                         re.search(r"squadre in aree prioritarie|teams in high priority areas",item.get("title",""),re.I)):
                     section=" ".join(p["text"].split())
                     if re.match(r"Part B\s*[-–]\s*Volunteering Teams in High Priority Areas",section,re.I):
