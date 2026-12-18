@@ -1,0 +1,1330 @@
+{
+  "date": "2026-12-18",
+  "scope": "Collaudo locale su fonti congelate, esclusi i valori conservati e le revisioni manuali. Nessun aggiornamento in produzione.",
+  "sampleRecords": 40,
+  "fields": 68,
+  "oldPublished": {
+    "counts": {
+      "match": 23,
+      "missing": 40,
+      "conflict": 1,
+      "different": 4
+    },
+    "exactMatchCoverage": 33.82,
+    "precisionOnComparablePredictions": 85.19
+  },
+  "pairedBefore": {
+    "counts": {
+      "match": 21,
+      "missing": 42,
+      "conflict": 1,
+      "different": 4
+    },
+    "exactMatchCoverage": 30.88,
+    "precisionOnComparablePredictions": 84.0
+  },
+  "pairedAfter": {
+    "counts": {
+      "match": 63,
+      "missing": 4,
+      "different": 1
+    },
+    "exactMatchCoverage": 92.65,
+    "precisionOnComparablePredictions": 98.44
+  },
+  "integration": {
+    "counts": {
+      "match": 63,
+      "missing": 4,
+      "different": 1
+    },
+    "exactMatchCoverage": 92.65,
+    "precisionOnComparablePredictions": 98.44
+  },
+  "details": [
+    {
+      "id": 5,
+      "field": "deadlineDate",
+      "expected": "2026-12-07",
+      "automatic": "2026-12-07",
+      "status": "match",
+      "referenceStatus": "indexed-only",
+      "before": "2026-12-07",
+      "beforeStatus": "match",
+      "evidence": {
+        "url": "https://www.transfund.org/news/11th-cycle-deadline-extended-to-7th-december",
+        "sha256": "5e08879466fa5ad6d1ed7cd76d1dc6d87deb8895234a2ffc87e0396ba60f1669"
+      }
+    },
+    {
+      "id": 6,
+      "field": "deadlineDate",
+      "expected": "2026-12-11",
+      "automatic": "2026-12-11",
+      "status": "match",
+      "referenceStatus": "indexed-only",
+      "before": null,
+      "beforeStatus": "missing",
+      "evidence": {
+        "url": "https://www.eraseindifference.org/challenge/",
+        "sha256": "1db37a83250204ed2b9e8526b612705b1097bc8967b3b0617233ba1ffa27aa5b"
+      }
+    },
+    {
+      "id": 7,
+      "field": "deadlineDate",
+      "expected": "2026-12-21",
+      "automatic": null,
+      "status": "missing",
+      "referenceStatus": "indexed-only",
+      "before": null,
+      "beforeStatus": "missing",
+      "reason": "Controllo di accesso Nave Italia",
+      "retained": true
+    },
+    {
+      "id": 7,
+      "field": "openingDate",
+      "expected": "2026-09-23",
+      "automatic": null,
+      "status": "missing",
+      "referenceStatus": "indexed-only",
+      "before": null,
+      "beforeStatus": "missing",
+      "reason": "Controllo di accesso Nave Italia",
+      "retained": true
+    },
+    {
+      "id": 7,
+      "field": "unitGrant",
+      "expected": "€ 900 per partecipante",
+      "automatic": null,
+      "status": "missing",
+      "referenceStatus": "indexed-only",
+      "before": null,
+      "beforeStatus": "missing",
+      "reason": "Controllo di accesso Nave Italia",
+      "retained": true
+    },
+    {
+      "id": 7,
+      "field": "co",
+      "expected": "50% del costo a bordo, oltre ai trasferimenti",
+      "automatic": null,
+      "status": "missing",
+      "referenceStatus": "indexed-only",
+      "before": null,
+      "beforeStatus": "missing",
+      "reason": "Controllo di accesso Nave Italia",
+      "retained": false
+    },
+    {
+      "id": 8,
+      "field": "budget",
+      "expected": "€ 2.000.000",
+      "automatic": "€ 2.000.000",
+      "status": "match",
+      "referenceStatus": "direct",
+      "before": null,
+      "beforeStatus": "missing",
+      "evidence": {
+        "url": "https://fondazioneconilsud.it/bandi/iniziativa-2026-per-la-valorizzazione-dei-beni-confiscati-alle-mafie/",
+        "sha256": "21b35581468af53eff8ab53a5ba0eabf2dcfe3bb495ec7fb0da8984c407ca147"
+      }
+    },
+    {
+      "id": 8,
+      "field": "procedure",
+      "expected": "A sportello",
+      "automatic": "A sportello",
+      "status": "match",
+      "referenceStatus": "indexed-only",
+      "before": null,
+      "beforeStatus": "missing",
+      "evidence": {
+        "url": "https://www.fondazioneconilsud.it/wp-content/uploads/2026/02/Iniziativa-Beni-confiscati-2026.pdf",
+        "page": 2,
+        "sha256": "a3854621b447cb576c22725f4b3a661266ca33e689fba2dd648afdcc59577c3a",
+        "scope": "ordine cronologico fino a esaurimento"
+      }
+    },
+    {
+      "id": 10,
+      "field": "min",
+      "expected": "€ 150.000",
+      "automatic": "€ 150.000",
+      "status": "match",
+      "referenceStatus": "indexed-only",
+      "before": "€ 150.000",
+      "beforeStatus": "match",
+      "evidence": {
+        "url": "https://www.politichegiovanili.gov.it/comunicazione/avvisi-e-bandi/politiche-giovanili/fabbrica/",
+        "sha256": "2fa732b35369a7bdf86ea94479f6248e1fa5055935e79466fe4d02fbbc8e2c72"
+      }
+    },
+    {
+      "id": 10,
+      "field": "max",
+      "expected": "€ 250.000",
+      "automatic": "€ 250.000",
+      "status": "match",
+      "referenceStatus": "indexed-only",
+      "before": "€ 250.000",
+      "beforeStatus": "match",
+      "evidence": {
+        "url": "https://www.politichegiovanili.gov.it/comunicazione/avvisi-e-bandi/politiche-giovanili/fabbrica/",
+        "sha256": "2fa732b35369a7bdf86ea94479f6248e1fa5055935e79466fe4d02fbbc8e2c72"
+      }
+    },
+    {
+      "id": 10,
+      "field": "duration",
+      "expected": "18–24 mesi",
+      "automatic": "18–24 mesi",
+      "status": "match",
+      "referenceStatus": "indexed-only",
+      "before": "18–24 mesi",
+      "beforeStatus": "match",
+      "evidence": {
+        "url": "https://www.politichegiovanili.gov.it/comunicazione/avvisi-e-bandi/politiche-giovanili/fabbrica/",
+        "sha256": "2fa732b35369a7bdf86ea94479f6248e1fa5055935e79466fe4d02fbbc8e2c72"
+      }
+    },
+    {
+      "id": 10,
+      "field": "openingDate",
+      "expected": "2026-11-04",
+      "automatic": "2026-11-04",
+      "status": "match",
+      "referenceStatus": "indexed-only",
+      "before": "2026-11-04",
+      "beforeStatus": "match",
+      "evidence": {
+        "url": "https://www.politichegiovanili.gov.it/comunicazione/avvisi-e-bandi/politiche-giovanili/fabbrica/",
+        "sha256": "2fa732b35369a7bdf86ea94479f6248e1fa5055935e79466fe4d02fbbc8e2c72"
+      }
+    },
+    {
+      "id": 10,
+      "field": "deadlineDate",
+      "expected": "2026-12-18",
+      "automatic": "2026-12-18",
+      "status": "match",
+      "referenceStatus": "indexed-only",
+      "before": "2026-12-18",
+      "beforeStatus": "match",
+      "evidence": {
+        "url": "https://www.politichegiovanili.gov.it/comunicazione/avvisi-e-bandi/politiche-giovanili/fabbrica/",
+        "sha256": "2fa732b35369a7bdf86ea94479f6248e1fa5055935e79466fe4d02fbbc8e2c72"
+      }
+    },
+    {
+      "id": 10,
+      "field": "closingTime",
+      "expected": "12:00",
+      "automatic": "12:00",
+      "status": "match",
+      "referenceStatus": "indexed-only",
+      "before": "12:00",
+      "beforeStatus": "match",
+      "evidence": {
+        "url": "https://www.politichegiovanili.gov.it/comunicazione/avvisi-e-bandi/politiche-giovanili/fabbrica/",
+        "sha256": "2fa732b35369a7bdf86ea94479f6248e1fa5055935e79466fe4d02fbbc8e2c72"
+      }
+    },
+    {
+      "id": 10,
+      "field": "budget",
+      "expected": "€ 27.000.000",
+      "automatic": "€ 27.000.000",
+      "status": "match",
+      "referenceStatus": "indexed-only",
+      "before": "€ 27.000.000",
+      "beforeStatus": "match",
+      "evidence": {
+        "url": "https://www.politichegiovanili.gov.it/comunicazione/avvisi-e-bandi/politiche-giovanili/fabbrica/",
+        "sha256": "2fa732b35369a7bdf86ea94479f6248e1fa5055935e79466fe4d02fbbc8e2c72"
+      }
+    },
+    {
+      "id": 14,
+      "field": "budget",
+      "expected": "Circa € 9.500.000",
+      "automatic": "€ 9.480.452",
+      "status": "different",
+      "referenceStatus": "direct",
+      "before": null,
+      "beforeStatus": "conflict",
+      "evidence": {
+        "url": "https://infobandi.csvnet.it/iniziative-in-cofinanziamento-per-linclusione-digitale-regolamento-2026/",
+        "sha256": "79328d5a9f9fbaa1639754419a67c4d3df292e81beaa595c4dbb500484dd4053"
+      }
+    },
+    {
+      "id": 14,
+      "field": "co",
+      "expected": "50% minimo da enti cofinanziatori",
+      "automatic": "50% minimo da enti cofinanziatori",
+      "status": "match",
+      "referenceStatus": "direct",
+      "before": null,
+      "beforeStatus": "missing",
+      "evidence": {
+        "url": "https://www.fondorepubblicadigitale.it/iniziative-cofinanziamento/",
+        "sha256": "21be31b58b2d5ace9f9b74dc853ec17becc977237961844c621cec95f21b8541",
+        "scope": "progetti sostenuti da cofinanziatori"
+      }
+    },
+    {
+      "id": 15,
+      "field": "target",
+      "expected": "Persone con disabilità di età inferiore a 35 anni",
+      "automatic": "Persone con disabilità di età inferiore a 35 anni",
+      "status": "match",
+      "referenceStatus": "indexed-only",
+      "before": null,
+      "beforeStatus": "missing",
+      "evidence": {
+        "url": "https://disabilita.governo.it/it/avvisi-e-bandi/pubblicato-il-decreto-per-gli-incentivi-al-lavoro-delle-persone-con-disabilita-negli-enti-del-terzo-settore/",
+        "sha256": "c9f2e0df4378f863e4ebb8eab5f056f75053429065b02ea9ba5b76273dbb2b67"
+      }
+    },
+    {
+      "id": 16,
+      "field": "constitutionAge",
+      "expected": "2 anni, salvo cooperative e imprese sociali",
+      "automatic": "2 anni, salvo cooperative e imprese sociali",
+      "status": "match",
+      "referenceStatus": "direct",
+      "before": null,
+      "beforeStatus": "missing",
+      "evidence": {
+        "url": "https://group.intesasanpaolo.com/it/sociale/fondo-di-beneficenza/linee-guida",
+        "sha256": "01441b1d477d19921bab66b0595b7b649e24ef38e6d76448602cf7a0c8dc7eeb"
+      }
+    },
+    {
+      "id": 18,
+      "field": "budget",
+      "expected": "€ 25.000.000",
+      "automatic": "€ 25.000.000",
+      "status": "match",
+      "referenceStatus": "legacy-rechecked-index",
+      "before": "€ 25.000.000",
+      "beforeStatus": "match",
+      "evidence": {
+        "url": "https://www.fondorepubblicadigitale.it/bandi/bando-polaris-2/",
+        "sha256": "1f7da8aa22751eab60376e8029c661857eafe0c14aefeefaf978d2b560f5cc8c"
+      }
+    },
+    {
+      "id": 20,
+      "field": "openingDate",
+      "expected": "2027-01-07",
+      "automatic": "2027-01-07",
+      "status": "match",
+      "referenceStatus": "legacy-rechecked-index",
+      "before": "2027-01-07",
+      "beforeStatus": "match",
+      "evidence": {
+        "url": "https://www.ottopermillevaldese.org/wp-content/uploads/2026/11/LG-01-Linee-guida-per-la-richiesta-di-finanziamento-2027-REV.09-1.pdf",
+        "page": 3,
+        "sha256": "334905a7a37273dee68c24904fe1f0298c4fd59a68db9ea4d72f499823ae3338"
+      }
+    },
+    {
+      "id": 20,
+      "field": "deadlineDate",
+      "expected": "2027-01-29",
+      "automatic": "2027-01-29",
+      "status": "match",
+      "referenceStatus": "legacy-rechecked-index",
+      "before": "2027-01-29",
+      "beforeStatus": "match",
+      "evidence": {
+        "url": "https://www.ottopermillevaldese.org/wp-content/uploads/2026/11/LG-01-Linee-guida-per-la-richiesta-di-finanziamento-2027-REV.09-1.pdf",
+        "page": 3,
+        "sha256": "334905a7a37273dee68c24904fe1f0298c4fd59a68db9ea4d72f499823ae3338"
+      }
+    },
+    {
+      "id": 20,
+      "field": "closingTime",
+      "expected": "11:59",
+      "automatic": "11:59",
+      "status": "match",
+      "referenceStatus": "legacy-rechecked-index",
+      "before": "11:59",
+      "beforeStatus": "match",
+      "evidence": {
+        "url": "https://www.ottopermillevaldese.org/wp-content/uploads/2026/11/LG-01-Linee-guida-per-la-richiesta-di-finanziamento-2027-REV.09-1.pdf",
+        "page": 3,
+        "sha256": "334905a7a37273dee68c24904fe1f0298c4fd59a68db9ea4d72f499823ae3338"
+      }
+    },
+    {
+      "id": 21,
+      "field": "openingDate",
+      "expected": "2026-11-03",
+      "automatic": "2026-11-03",
+      "status": "match",
+      "referenceStatus": "indexed-only",
+      "before": null,
+      "beforeStatus": "missing",
+      "evidence": {
+        "url": "https://spettacolo.cultura.gov.it/bando-fondo-nazionale-rievocazione-storica-2027-attivazione-della-modulistica-online-per-la-presentazione-delle-domande-di-contributo/",
+        "sha256": "814dbf5db93a0cd8a2df024376399b83525a554b23601a0bddb4dccf1be28fde"
+      }
+    },
+    {
+      "id": 21,
+      "field": "deadlineDate",
+      "expected": "2027-01-31",
+      "automatic": "2027-01-31",
+      "status": "match",
+      "referenceStatus": "indexed-only",
+      "before": null,
+      "beforeStatus": "missing",
+      "evidence": {
+        "url": "https://spettacolo.cultura.gov.it/bando-fondo-nazionale-rievocazione-storica-2027-attivazione-della-modulistica-online-per-la-presentazione-delle-domande-di-contributo/",
+        "sha256": "814dbf5db93a0cd8a2df024376399b83525a554b23601a0bddb4dccf1be28fde"
+      }
+    },
+    {
+      "id": 23,
+      "field": "deadlineDate",
+      "expected": "2027-02-11",
+      "automatic": "2027-02-11",
+      "status": "match",
+      "referenceStatus": "indexed-only",
+      "before": null,
+      "beforeStatus": "missing",
+      "evidence": {
+        "url": "https://erasmus-plus.ec.europa.eu/programme-guide/part-b/key-action-1/sports-staff",
+        "sha256": "22eda3c79290d7ff17653564e709d9d9a117ecbc275f11e2f6581348a29f8194",
+        "editionEvidence": {
+          "year": "2027",
+          "url": "https://erasmus-plus.ec.europa.eu/erasmus-programme-guide",
+          "quote": "The Programme Guide is an integral part of the 2027 Erasmus+ Call for Proposals",
+          "sha256": "ba64494ef68b2841556803a69a159e6c7f0d9f2f218905ffe630b3de41f26a93"
+        },
+        "scope": "first-round"
+      }
+    },
+    {
+      "id": 25,
+      "field": "deadlineDate",
+      "expected": "2027-02-18",
+      "automatic": "2027-02-18",
+      "status": "match",
+      "referenceStatus": "indexed-only",
+      "before": null,
+      "beforeStatus": "missing",
+      "evidence": {
+        "url": "https://erasmus-plus.ec.europa.eu/programme-guide/part-b/key-action-1/vet-learners-and-staff",
+        "sha256": "1044ff0cd849e8bc3f9b802c5d9df734aa4d0e75d1349afd052be16c05cc661b",
+        "editionEvidence": {
+          "year": "2027",
+          "url": "https://erasmus-plus.ec.europa.eu/erasmus-programme-guide",
+          "quote": "The Programme Guide is an integral part of the 2027 Erasmus+ Call for Proposals",
+          "sha256": "ba64494ef68b2841556803a69a159e6c7f0d9f2f218905ffe630b3de41f26a93"
+        },
+        "scope": "first-round"
+      }
+    },
+    {
+      "id": 26,
+      "field": "deadlineDate",
+      "expected": "2027-02-18",
+      "automatic": "2027-02-18",
+      "status": "match",
+      "referenceStatus": "indexed-only",
+      "before": null,
+      "beforeStatus": "missing",
+      "evidence": {
+        "url": "https://erasmus-plus.ec.europa.eu/programme-guide/part-b/key-action-1/adult-learners-and-staff",
+        "sha256": "bd276c93cb33629476a8d1f6f11ea6e5989bb336ba38470e1928ea002b74fe9e",
+        "editionEvidence": {
+          "year": "2027",
+          "url": "https://erasmus-plus.ec.europa.eu/erasmus-programme-guide",
+          "quote": "The Programme Guide is an integral part of the 2027 Erasmus+ Call for Proposals",
+          "sha256": "ba64494ef68b2841556803a69a159e6c7f0d9f2f218905ffe630b3de41f26a93"
+        },
+        "scope": "first-round"
+      }
+    },
+    {
+      "id": 27,
+      "field": "deadlineDate",
+      "expected": "2027-02-18",
+      "automatic": "2027-02-18",
+      "status": "match",
+      "referenceStatus": "indexed-only",
+      "before": null,
+      "beforeStatus": "missing",
+      "evidence": {
+        "url": "https://erasmus-plus.ec.europa.eu/programme-guide/part-b/key-action-1/school-pupils-and-staff",
+        "sha256": "ca0dd0f81bb0e4bc63463e11655627a3e1aabd86db9a2b0121b2da97a12c3db3",
+        "editionEvidence": {
+          "year": "2027",
+          "url": "https://erasmus-plus.ec.europa.eu/erasmus-programme-guide",
+          "quote": "The Programme Guide is an integral part of the 2027 Erasmus+ Call for Proposals",
+          "sha256": "ba64494ef68b2841556803a69a159e6c7f0d9f2f218905ffe630b3de41f26a93"
+        },
+        "scope": "first-round"
+      }
+    },
+    {
+      "id": 32,
+      "field": "submission",
+      "expected": "Piattaforma digitale dedicata",
+      "automatic": "Piattaforma digitale dedicata",
+      "status": "match",
+      "referenceStatus": "legacy-rechecked-direct",
+      "before": null,
+      "beforeStatus": "missing",
+      "evidence": {
+        "url": "https://www.enelcuore.it/supporto-presentazione-progetti-terzo-settore",
+        "sha256": "bc6d2427f589e909ee1665da9feb4d95005e34b952501b13e1f92ae85f24814b"
+      }
+    },
+    {
+      "id": 33,
+      "field": "requirements",
+      "expected": "Enti erogatori e soggetti non profit",
+      "automatic": "Enti erogatori e soggetti non profit",
+      "status": "match",
+      "referenceStatus": "direct",
+      "before": null,
+      "beforeStatus": "missing",
+      "evidence": {
+        "url": "https://www.fondazioneconilsud.it/bandi/iniziative-in-cofinanziamento/",
+        "sha256": "470fd8c39117dba776575f59871291af4c050b9c7f71ff5e91bbf60c901217a7"
+      }
+    },
+    {
+      "id": 35,
+      "field": "max",
+      "expected": "€ 5.000",
+      "automatic": "€ 5.000",
+      "status": "match",
+      "referenceStatus": "direct",
+      "before": "€ 5.000",
+      "beforeStatus": "match",
+      "evidence": {
+        "url": "https://www.caritas.it/microprogetti-di-sviluppo/",
+        "sha256": "f0b9e2f8c4d085261ec206913d242096fca774a23a7cbe4f2f4f2f66b7bec527"
+      }
+    },
+    {
+      "id": 38,
+      "field": "min",
+      "expected": "USD 10.000",
+      "automatic": "USD 10.000",
+      "status": "match",
+      "referenceStatus": "direct",
+      "before": null,
+      "beforeStatus": "missing",
+      "evidence": {
+        "url": "https://www.opentech.fund/funds/internet-freedom-fund/",
+        "sha256": "a8fa4729972da8051c0473c734ff3aa4160fdec62c35e650dc92e50ec97a9b4d"
+      }
+    },
+    {
+      "id": 38,
+      "field": "max",
+      "expected": "USD 900.000",
+      "automatic": "USD 900.000",
+      "status": "match",
+      "referenceStatus": "direct",
+      "before": null,
+      "beforeStatus": "missing",
+      "evidence": {
+        "url": "https://www.opentech.fund/funds/internet-freedom-fund/",
+        "sha256": "a8fa4729972da8051c0473c734ff3aa4160fdec62c35e650dc92e50ec97a9b4d"
+      }
+    },
+    {
+      "id": 38,
+      "field": "duration",
+      "expected": "Fino a 24 mesi",
+      "automatic": "Fino a 24 mesi",
+      "status": "match",
+      "referenceStatus": "direct",
+      "before": null,
+      "beforeStatus": "missing",
+      "evidence": {
+        "url": "https://www.opentech.fund/funds/internet-freedom-fund/",
+        "sha256": "a8fa4729972da8051c0473c734ff3aa4160fdec62c35e650dc92e50ec97a9b4d"
+      }
+    },
+    {
+      "id": 41,
+      "field": "deadlineDate",
+      "expected": "2027-03-09",
+      "automatic": "2027-03-09",
+      "status": "match",
+      "referenceStatus": "legacy-rechecked-index",
+      "before": null,
+      "beforeStatus": "missing",
+      "evidence": {
+        "url": "https://erasmus-plus.ec.europa.eu/programme-guide/part-b/key-action-2/small-scale-partnerships",
+        "sha256": "ac10cff55c8038702d3a6c9d01ccaa601419b0200a3d78e13b0f183c9f541006",
+        "editionEvidence": {
+          "year": "2027",
+          "url": "https://erasmus-plus.ec.europa.eu/erasmus-programme-guide",
+          "quote": "The Programme Guide is an integral part of the 2027 Erasmus+ Call for Proposals",
+          "sha256": "ba64494ef68b2841556803a69a159e6c7f0d9f2f218905ffe630b3de41f26a93"
+        },
+        "scope": "first-round"
+      }
+    },
+    {
+      "id": 41,
+      "field": "max",
+      "expected": "€ 60.000",
+      "automatic": "€ 60.000",
+      "status": "match",
+      "referenceStatus": "legacy-rechecked-index",
+      "before": "€ 60.000",
+      "beforeStatus": "match",
+      "evidence": {
+        "url": "https://erasmus-plus.ec.europa.eu/programme-guide/part-b/key-action-2/small-scale-partnerships",
+        "sha256": "ac10cff55c8038702d3a6c9d01ccaa601419b0200a3d78e13b0f183c9f541006"
+      }
+    },
+    {
+      "id": 41,
+      "field": "min",
+      "expected": "€ 30.000",
+      "automatic": "€ 30.000",
+      "status": "match",
+      "referenceStatus": "legacy-rechecked-index",
+      "before": "€ 30.000",
+      "beforeStatus": "match",
+      "evidence": {
+        "url": "https://erasmus-plus.ec.europa.eu/programme-guide/part-b/key-action-2/small-scale-partnerships",
+        "sha256": "ac10cff55c8038702d3a6c9d01ccaa601419b0200a3d78e13b0f183c9f541006"
+      }
+    },
+    {
+      "id": 42,
+      "field": "max",
+      "expected": "€ 400.000",
+      "automatic": "€ 400.000",
+      "status": "match",
+      "referenceStatus": "legacy-rechecked-index",
+      "before": "€ 400.000",
+      "beforeStatus": "match",
+      "evidence": {
+        "url": "https://erasmus-plus.ec.europa.eu/programme-guide/part-b/key-action-2/cooperation-partnerships",
+        "sha256": "72bec740f2d6aac10f934d13245ce80d3410a6e16e1c91f17956d3eb171bc037"
+      }
+    },
+    {
+      "id": 42,
+      "field": "min",
+      "expected": "€ 120.000",
+      "automatic": "€ 120.000",
+      "status": "match",
+      "referenceStatus": "legacy-rechecked-index",
+      "before": "€ 120.000",
+      "beforeStatus": "match",
+      "evidence": {
+        "url": "https://erasmus-plus.ec.europa.eu/programme-guide/part-b/key-action-2/cooperation-partnerships",
+        "sha256": "72bec740f2d6aac10f934d13245ce80d3410a6e16e1c91f17956d3eb171bc037"
+      }
+    },
+    {
+      "id": 42,
+      "field": "constitutionAge",
+      "expected": "2 anni per il coordinatore",
+      "automatic": "2 anni per il coordinatore",
+      "status": "match",
+      "referenceStatus": "legacy-rechecked-index",
+      "before": "2 anni per il coordinatore",
+      "beforeStatus": "match",
+      "evidence": {
+        "url": "https://erasmus-plus.ec.europa.eu/programme-guide/part-b/key-action-2/cooperation-partnerships",
+        "sha256": "72bec740f2d6aac10f934d13245ce80d3410a6e16e1c91f17956d3eb171bc037"
+      }
+    },
+    {
+      "id": 42,
+      "field": "duration",
+      "expected": "12–36 mesi",
+      "automatic": "12–36 mesi",
+      "status": "match",
+      "referenceStatus": "legacy-rechecked-direct",
+      "before": "12–36 mesi",
+      "beforeStatus": "match",
+      "evidence": {
+        "url": "https://erasmus-plus.ec.europa.eu/programme-guide/part-b/key-action-2/cooperation-partnerships",
+        "sha256": "72bec740f2d6aac10f934d13245ce80d3410a6e16e1c91f17956d3eb171bc037"
+      }
+    },
+    {
+      "id": 45,
+      "field": "deadlineDate",
+      "expected": "2027-03-04",
+      "automatic": "2027-03-04",
+      "status": "match",
+      "referenceStatus": "indexed-only",
+      "before": null,
+      "beforeStatus": "missing",
+      "evidence": {
+        "url": "https://youth.europa.eu/sites/default/files/inline-files/european_solidarity_corps_guide_2027_EN.pdf",
+        "page": 63,
+        "sha256": "e4d0c2e0e40b25ab55f9e7f84d56c5434b01a1fb45df8d20e40b9156dede8a33"
+      }
+    },
+    {
+      "id": 46,
+      "field": "territory",
+      "expected": "Comuni italiani con meno di 25.000 abitanti",
+      "automatic": "Comuni italiani con meno di 25.000 abitanti",
+      "status": "match",
+      "referenceStatus": "indexed-only",
+      "before": null,
+      "beforeStatus": "missing",
+      "evidence": {
+        "url": "https://pianoolivetti.cultura.gov.it/news/apertura-band-cultura-nei-piccoli-comuni-seconda-edizione",
+        "sha256": "460545619f75f79c72c263ab4a4e81f3ae88afebf9ca2a46a0a7b114f4f6ba38"
+      }
+    },
+    {
+      "id": 47,
+      "field": "deadlineDate",
+      "expected": "2027-02-11",
+      "automatic": "2027-02-11",
+      "status": "match",
+      "referenceStatus": "legacy-rechecked-index",
+      "before": null,
+      "beforeStatus": "missing",
+      "evidence": {
+        "url": "https://erasmus-plus.ec.europa.eu/programme-guide/part-b/key-action-1/youth-exchanges",
+        "sha256": "d10f82242ef95b53b953528ff478d5afab52f7904034d1623ed8d8bfcd63f0b3",
+        "editionEvidence": {
+          "year": "2027",
+          "url": "https://erasmus-plus.ec.europa.eu/erasmus-programme-guide",
+          "quote": "The Programme Guide is an integral part of the 2027 Erasmus+ Call for Proposals",
+          "sha256": "ba64494ef68b2841556803a69a159e6c7f0d9f2f218905ffe630b3de41f26a93"
+        },
+        "scope": "first-round"
+      }
+    },
+    {
+      "id": 48,
+      "field": "deadlineDate",
+      "expected": "2027-02-11",
+      "automatic": "2027-02-11",
+      "status": "match",
+      "referenceStatus": "legacy-rechecked-index",
+      "before": null,
+      "beforeStatus": "missing",
+      "evidence": {
+        "url": "https://erasmus-plus.ec.europa.eu/programme-guide/part-b/key-action-1/mobility-youth-workers",
+        "sha256": "e86c046b9d4809aaf6b869276cbcc93f939ac1b6a8a4cbbe53d2805e5f6c9951",
+        "editionEvidence": {
+          "year": "2027",
+          "url": "https://erasmus-plus.ec.europa.eu/erasmus-programme-guide",
+          "quote": "The Programme Guide is an integral part of the 2027 Erasmus+ Call for Proposals",
+          "sha256": "ba64494ef68b2841556803a69a159e6c7f0d9f2f218905ffe630b3de41f26a93"
+        },
+        "scope": "first-round"
+      }
+    },
+    {
+      "id": 49,
+      "field": "deadlineDate",
+      "expected": "2027-02-11",
+      "automatic": "2027-02-11",
+      "status": "match",
+      "referenceStatus": "legacy-rechecked-index",
+      "before": null,
+      "beforeStatus": "missing",
+      "evidence": {
+        "url": "https://erasmus-plus.ec.europa.eu/programme-guide/part-b/key-action-1/youth-participation",
+        "sha256": "613e7082cc297bbfa56dc5779959730009d84c86f13f0d5a45b861c39c33cb63",
+        "editionEvidence": {
+          "year": "2027",
+          "url": "https://erasmus-plus.ec.europa.eu/erasmus-programme-guide",
+          "quote": "The Programme Guide is an integral part of the 2027 Erasmus+ Call for Proposals",
+          "sha256": "ba64494ef68b2841556803a69a159e6c7f0d9f2f218905ffe630b3de41f26a93"
+        },
+        "scope": "first-round"
+      }
+    },
+    {
+      "id": 50,
+      "field": "deadlineDate",
+      "expected": "2027-02-11",
+      "automatic": "2027-02-11",
+      "status": "match",
+      "referenceStatus": "legacy-rechecked-index",
+      "before": null,
+      "beforeStatus": "missing",
+      "evidence": {
+        "url": "https://erasmus-plus.ec.europa.eu/programme-guide/part-b/key-action-1/discovereu",
+        "sha256": "93ac3b0aa1b4a1390360119bf03a874e1ff45183f0e990e34953a98765264827",
+        "editionEvidence": {
+          "year": "2027",
+          "url": "https://erasmus-plus.ec.europa.eu/erasmus-programme-guide",
+          "quote": "The Programme Guide is an integral part of the 2027 Erasmus+ Call for Proposals",
+          "sha256": "ba64494ef68b2841556803a69a159e6c7f0d9f2f218905ffe630b3de41f26a93"
+        },
+        "scope": "first-round"
+      }
+    },
+    {
+      "id": 52,
+      "field": "deadlineDate",
+      "expected": "2026-12-21",
+      "automatic": "2026-12-21",
+      "status": "match",
+      "referenceStatus": "indexed-only",
+      "before": "2026-12-21",
+      "beforeStatus": "match",
+      "evidence": {
+        "url": "https://bandi.sportesalute.eu/bandi/6ac4fb40dc055c152ef00b7c",
+        "sha256": "a7248b5fdea4d633454e50dc6e55c52c12a4140df9419d886794621b9d24c180"
+      }
+    },
+    {
+      "id": 53,
+      "field": "openingDate",
+      "expected": "2026-08-03",
+      "automatic": "2026-08-03",
+      "status": "match",
+      "referenceStatus": "direct",
+      "before": null,
+      "beforeStatus": "missing",
+      "evidence": {
+        "url": "https://www.regione.campania.it/regione-informa/notizie/terzo-settore-richiesta-contributi-iniziative-rilevanza-locale-al-servizio-digitale",
+        "sha256": "f9e31a5336b58533156f5c8107be96ff21db1ee5203383c6389d1071d5513036"
+      }
+    },
+    {
+      "id": 53,
+      "field": "deadlineDate",
+      "expected": "2026-09-24",
+      "automatic": "2026-09-24",
+      "status": "match",
+      "referenceStatus": "direct",
+      "before": null,
+      "beforeStatus": "missing",
+      "evidence": {
+        "url": "https://www.regione.campania.it/regione-informa/notizie/terzo-settore-richiesta-contributi-iniziative-rilevanza-locale-al-servizio-digitale",
+        "sha256": "f9e31a5336b58533156f5c8107be96ff21db1ee5203383c6389d1071d5513036"
+      }
+    },
+    {
+      "id": 53,
+      "field": "closingTime",
+      "expected": "17:00",
+      "automatic": "17:00",
+      "status": "match",
+      "referenceStatus": "direct",
+      "before": null,
+      "beforeStatus": "missing",
+      "evidence": {
+        "url": "https://www.regione.campania.it/regione-informa/notizie/terzo-settore-richiesta-contributi-iniziative-rilevanza-locale-al-servizio-digitale",
+        "sha256": "f9e31a5336b58533156f5c8107be96ff21db1ee5203383c6389d1071d5513036"
+      }
+    },
+    {
+      "id": 53,
+      "field": "partnership",
+      "expected": "Obbligatorio",
+      "automatic": "Obbligatorio",
+      "status": "match",
+      "referenceStatus": "direct",
+      "before": null,
+      "beforeStatus": "missing",
+      "evidence": {
+        "url": "https://www.regione.campania.it/regione-informa/notizie/terzo-settore-richiesta-contributi-iniziative-rilevanza-locale-al-servizio-digitale",
+        "sha256": "f9e31a5336b58533156f5c8107be96ff21db1ee5203383c6389d1071d5513036"
+      }
+    },
+    {
+      "id": 53,
+      "field": "legalForm",
+      "expected": "ODV, APS e Fondazioni iscritte al RUNTS",
+      "automatic": "ODV, APS e Fondazioni iscritte al RUNTS",
+      "status": "match",
+      "referenceStatus": "direct",
+      "before": null,
+      "beforeStatus": "missing",
+      "evidence": {
+        "url": "https://www.regione.campania.it/regione-informa/notizie/terzo-settore-richiesta-contributi-iniziative-rilevanza-locale-al-servizio-digitale",
+        "sha256": "f9e31a5336b58533156f5c8107be96ff21db1ee5203383c6389d1071d5513036"
+      }
+    },
+    {
+      "id": "auto-64ea499646dc829b5967",
+      "field": "budget",
+      "expected": "€ 4.000.000",
+      "automatic": "€ 4.000.000",
+      "status": "match",
+      "referenceStatus": "legacy-rechecked-index",
+      "before": null,
+      "beforeStatus": "missing",
+      "evidence": {
+        "url": "https://fondazioneconilsud.it/bandi/bando-volontariato-2026/",
+        "sha256": "4dffd336d6f9b7656fd4bb5393696d979d133c29d0d5b2e485341b70e949b289"
+      }
+    },
+    {
+      "id": "auto-64ea499646dc829b5967",
+      "field": "deadlineDate",
+      "expected": "2026-09-30",
+      "automatic": "2026-09-30",
+      "status": "match",
+      "referenceStatus": "legacy-rechecked-index",
+      "before": null,
+      "beforeStatus": "missing",
+      "evidence": {
+        "url": "https://fondazioneconilsud.it/bandi/bando-volontariato-2026/",
+        "sha256": "4dffd336d6f9b7656fd4bb5393696d979d133c29d0d5b2e485341b70e949b289"
+      }
+    },
+    {
+      "id": "auto-64ea499646dc829b5967",
+      "field": "territory",
+      "expected": "Piccoli comuni delle aree interne del Mezzogiorno, massimo 5.000 abitanti",
+      "automatic": "Piccoli comuni delle aree interne del Mezzogiorno, massimo 5.000 abitanti",
+      "status": "match",
+      "referenceStatus": "legacy-rechecked-index",
+      "before": null,
+      "beforeStatus": "missing",
+      "evidence": {
+        "url": "https://fondazioneconilsud.it/bandi/bando-volontariato-2026/",
+        "sha256": "4dffd336d6f9b7656fd4bb5393696d979d133c29d0d5b2e485341b70e949b289"
+      }
+    },
+    {
+      "id": "auto-b7c1303433601022c068",
+      "field": "deadlineDate",
+      "expected": "2026-03-18",
+      "automatic": "2026-03-18",
+      "status": "match",
+      "referenceStatus": "direct",
+      "before": "2025-11-03",
+      "beforeStatus": "different",
+      "evidence": {
+        "url": "https://www.fondazioneconilsud.it/bandi/bando-storico-artistico-e-culturale/",
+        "sha256": "a4bc7edf84629ece8c9818b35999864be72d6d473cfa874ac00f6c88f22fdacc"
+      }
+    },
+    {
+      "id": "auto-aecd83976c7751153986",
+      "field": "deadlineDate",
+      "expected": "2024-11-29",
+      "automatic": "2024-11-29",
+      "status": "match",
+      "referenceStatus": "direct",
+      "before": "2024-07-19",
+      "beforeStatus": "different",
+      "evidence": {
+        "url": "https://www.fondazioneconilsud.it/bandi/bando-per-leconomia-circolare-al-sud/",
+        "sha256": "7a4ad0f26317e241f2fca8644a8646a8667c41096c7d7b7b5a3c0f6d298e4612"
+      }
+    },
+    {
+      "id": "auto-2b0b23332c9b7f67094c",
+      "field": "deadlineDate",
+      "expected": "2023-07-28",
+      "automatic": "2023-07-28",
+      "status": "match",
+      "referenceStatus": "direct",
+      "before": "2026-03-18",
+      "beforeStatus": "different",
+      "evidence": {
+        "url": "https://www.fondazioneconilsud.it/bandi/bando-biblioteche-e-comunita-terza-edizione/",
+        "sha256": "6041e6309c85e3cdb6eac2777da060b7567156b723e6c94cc3b8c4e4ec2c4529"
+      }
+    },
+    {
+      "id": "auto-3279be71c4bf0ce89c8d",
+      "field": "budget",
+      "expected": "€ 30.000",
+      "automatic": "€ 30.000",
+      "status": "match",
+      "referenceStatus": "direct",
+      "before": null,
+      "beforeStatus": "missing",
+      "evidence": {
+        "url": "https://www.fondazioneconilsud.it/bandi/avviso-per-la-valorizzazione-della-biblioteca-multimediale-peter-mozino-di-montebello-jonico-rc/",
+        "sha256": "a8d7e9bfdec40b561916f80a97050aee64b7cd018f5bd3c2286dd7df8fa5e354"
+      }
+    },
+    {
+      "id": "auto-67c3460a5f3145e6dfba",
+      "field": "budget",
+      "expected": "€ 500.000",
+      "automatic": "€ 500.000",
+      "status": "match",
+      "referenceStatus": "direct",
+      "before": null,
+      "beforeStatus": "missing",
+      "evidence": {
+        "url": "https://www.fondazioneconilsud.it/bandi/avviso-pubblico-per-la-valorizzazione-del-complesso-monumentale-del-san-giovanni-di-catanzaro/",
+        "sha256": "988aab192fa8a46c3979fb4edcd8dbb9380310537f423e0329e0fc415d0b316e"
+      }
+    },
+    {
+      "id": "auto-98e12e2ccad3ecd0768f",
+      "field": "budget",
+      "expected": "€ 3.000.000",
+      "automatic": "€ 3.000.000",
+      "status": "match",
+      "referenceStatus": "direct",
+      "before": "€ 4.000.000",
+      "beforeStatus": "different",
+      "evidence": {
+        "url": "https://www.fondazioneconilsud.it/bandi/bando-volontariato-2024/",
+        "sha256": "8556b8214098b90208136c94c4f2ce1b5b6763c386e58696ee6d3912def97608"
+      }
+    },
+    {
+      "id": "auto-ab38ed9d59c730b313bd",
+      "field": "deadlineDate",
+      "expected": "2023-09-14",
+      "automatic": "2023-09-14",
+      "status": "match",
+      "referenceStatus": "direct",
+      "before": null,
+      "beforeStatus": "missing",
+      "evidence": {
+        "url": "https://www.fondazioneconilsud.it/bandi/bando-per-la-valorizzazione-dei-beni-confiscati-alle-mafie/",
+        "sha256": "e506fa1fd7c554a349b4107f4fe5162d65723ae3d826e243cb845ab005108ed1"
+      }
+    },
+    {
+      "id": "auto-8067647d7c1558e89b12",
+      "field": "budget",
+      "expected": "€ 10.000.000",
+      "automatic": "€ 10.000.000",
+      "status": "match",
+      "referenceStatus": "direct",
+      "before": null,
+      "beforeStatus": "missing",
+      "evidence": {
+        "url": "https://www.politichegiovanili.gov.it/politiche-giovanili/avvisi-pubblici-e-progetti-di-politiche-giovanili/bando-play-district/",
+        "sha256": "86ef58cc1e57b7ba88e874cd5a493ad06705879a04cb6a87da850d08a8ae9a61"
+      }
+    },
+    {
+      "id": "auto-8067647d7c1558e89b12",
+      "field": "deadlineDate",
+      "expected": "2022-09-30",
+      "automatic": "2022-09-30",
+      "status": "match",
+      "referenceStatus": "direct",
+      "before": null,
+      "beforeStatus": "missing",
+      "evidence": {
+        "url": "https://www.politichegiovanili.gov.it/politiche-giovanili/avvisi-pubblici-e-progetti-di-politiche-giovanili/bando-play-district/",
+        "sha256": "86ef58cc1e57b7ba88e874cd5a493ad06705879a04cb6a87da850d08a8ae9a61"
+      }
+    },
+    {
+      "id": "auto-432c68a9288a0fd30ac9",
+      "field": "deadlineDate",
+      "expected": "2027-04-30",
+      "automatic": "2027-04-30",
+      "status": "match",
+      "referenceStatus": "indexed-only",
+      "before": null,
+      "beforeStatus": "missing",
+      "evidence": {
+        "url": "https://culture.ec.europa.eu/culture-moves-europe/call-for-individual-mobility",
+        "sha256": "a21852747b13086dba63343da1d52ee03fad6b2ec2ddeb919a73a7346dce25aa",
+        "scope": "final-rolling-deadline",
+        "windows": [
+          "2026-10-31",
+          "2026-11-30",
+          "2027-01-31",
+          "2027-02-28",
+          "2027-03-31",
+          "2027-04-30"
+        ]
+      }
+    },
+    {
+      "id": "auto-8474e4943e6db404068a",
+      "field": "deadlineDate",
+      "expected": "2026-12-18",
+      "automatic": "2026-12-18",
+      "status": "match",
+      "referenceStatus": "indexed-only",
+      "before": "2026-12-18",
+      "beforeStatus": "match",
+      "evidence": {
+        "url": "https://www.compagniadisanpaolo.it/it/news/intelligenza-artificiale-ed-economia-sociale-al-via-un-nuovo-bando-per-gli-enti/",
+        "sha256": "7b5ea12debe8e838e51c6e350bad5c40b83832982e1e29489de2e9584c2b3206"
+      }
+    }
+  ],
+  "sources": {
+    "5": {
+      "sha256": "5e08879466fa5ad6d1ed7cd76d1dc6d87deb8895234a2ffc87e0396ba60f1669",
+      "pages": 1,
+      "url": "https://www.transfund.org/news/11th-cycle-deadline-extended-to-7th-december"
+    },
+    "6": {
+      "sha256": "1db37a83250204ed2b9e8526b612705b1097bc8967b3b0617233ba1ffa27aa5b",
+      "pages": 1,
+      "url": "https://www.eraseindifference.org/challenge/"
+    },
+    "7": {
+      "sha256": "b065e9fabb9e75a2b5c7985a2b463ea23a99ffdef02ea5e24e6ea8e279934e8f",
+      "pages": 1,
+      "url": "https://www.naveitalia.org/progetti/presenta-il-tuo-progetto/"
+    },
+    "8": {
+      "sha256": "21b35581468af53eff8ab53a5ba0eabf2dcfe3bb495ec7fb0da8984c407ca147",
+      "pages": 1,
+      "url": "https://fondazioneconilsud.it/bandi/iniziativa-2026-per-la-valorizzazione-dei-beni-confiscati-alle-mafie/"
+    },
+    "8__19": {
+      "sha256": "a3854621b447cb576c22725f4b3a661266ca33e689fba2dd648afdcc59577c3a",
+      "pages": 6,
+      "url": "https://www.fondazioneconilsud.it/wp-content/uploads/2026/02/Iniziativa-Beni-confiscati-2026.pdf"
+    },
+    "10__0": {
+      "sha256": "270730ad281ab16d01cb9169d3961cb95eb3b8534cd018fcda5442ae950cb0f3",
+      "pages": 1,
+      "url": "https://bandi.sportesalute.eu/bandi/6a99495d253e6e2d6f8c49ed"
+    },
+    "10__19": {
+      "sha256": "2fa732b35369a7bdf86ea94479f6248e1fa5055935e79466fe4d02fbbc8e2c72",
+      "pages": 1,
+      "url": "https://www.politichegiovanili.gov.it/comunicazione/avvisi-e-bandi/politiche-giovanili/fabbrica/"
+    },
+    "14": {
+      "sha256": "21be31b58b2d5ace9f9b74dc853ec17becc977237961844c621cec95f21b8541",
+      "pages": 1,
+      "url": "https://www.fondorepubblicadigitale.it/iniziative-cofinanziamento/"
+    },
+    "14__1": {
+      "sha256": "79328d5a9f9fbaa1639754419a67c4d3df292e81beaa595c4dbb500484dd4053",
+      "pages": 1,
+      "url": "https://infobandi.csvnet.it/iniziative-in-cofinanziamento-per-linclusione-digitale-regolamento-2026/"
+    },
+    "14__2": {
+      "sha256": "05de216f2be81dbffb097944bd4001eae2e62f81334a24872385178776f86465",
+      "pages": 7,
+      "url": "https://www.fondorepubblicadigitale.it/wp-content/uploads/2026/03/Regolamento-iniziative-in-cofinanziamento_Seconda-edizione.pdf"
+    },
+    "15": {
+      "sha256": "c9f2e0df4378f863e4ebb8eab5f056f75053429065b02ea9ba5b76273dbb2b67",
+      "pages": 1,
+      "url": "https://disabilita.governo.it/it/avvisi-e-bandi/pubblicato-il-decreto-per-gli-incentivi-al-lavoro-delle-persone-con-disabilita-negli-enti-del-terzo-settore/"
+    },
+    "16": {
+      "sha256": "01441b1d477d19921bab66b0595b7b649e24ef38e6d76448602cf7a0c8dc7eeb",
+      "pages": 1,
+      "url": "https://group.intesasanpaolo.com/it/sociale/fondo-di-beneficenza/linee-guida"
+    },
+    "18": {
+      "sha256": "1f7da8aa22751eab60376e8029c661857eafe0c14aefeefaf978d2b560f5cc8c",
+      "pages": 1,
+      "url": "https://www.fondorepubblicadigitale.it/bandi/bando-polaris-2/"
+    },
+    "20": {
+      "sha256": "8c909a067d6c6ef61ad4307c075a487ee84be09ae65e5292f116a8940d7d53cf",
+      "pages": 1,
+      "url": "https://www.ottopermillevaldese.org/bando-ordinario/"
+    },
+    "20__3": {
+      "sha256": "334905a7a37273dee68c24904fe1f0298c4fd59a68db9ea4d72f499823ae3338",
+      "pages": 15,
+      "url": "https://www.ottopermillevaldese.org/wp-content/uploads/2026/11/LG-01-Linee-guida-per-la-richiesta-di-finanziamento-2027-REV.09-1.pdf"
+    },
+    "21": {
+      "sha256": "814dbf5db93a0cd8a2df024376399b83525a554b23601a0bddb4dccf1be28fde",
+      "pages": 1,
+      "url": "https://spettacolo.cultura.gov.it/bando-fondo-nazionale-rievocazione-storica-2027-attivazione-della-modulistica-online-per-la-presentazione-delle-domande-di-contributo/"
+    },
+    "23": {
+      "sha256": "22eda3c79290d7ff17653564e709d9d9a117ecbc275f11e2f6581348a29f8194",
+      "pages": 1,
+      "url": "https://erasmus-plus.ec.europa.eu/programme-guide/part-b/key-action-1/sports-staff"
+    },
+    "25": {
+      "sha256": "1044ff0cd849e8bc3f9b802c5d9df734aa4d0e75d1349afd052be16c05cc661b",
+      "pages": 1,
+      "url": "https://erasmus-plus.ec.europa.eu/programme-guide/part-b/key-action-1/vet-learners-and-staff"
+    },
+    "26": {
+      "sha256": "bd276c93cb33629476a8d1f6f11ea6e5989bb336ba38470e1928ea002b74fe9e",
+      "pages": 1,
+      "url": "https://erasmus-plus.ec.europa.eu/programme-guide/part-b/key-action-1/adult-learners-and-staff"
+    },
+    "27": {
+      "sha256": "ca0dd0f81bb0e4bc63463e11655627a3e1aabd86db9a2b0121b2da97a12c3db3",
+      "pages": 1,
+      "url": "https://erasmus-plus.ec.europa.eu/programme-guide/part-b/key-action-1/school-pupils-and-staff"
+    },
+    "32": {
+      "sha256": "bc6d2427f589e909ee1665da9feb4d95005e34b952501b13e1f92ae85f24814b",
+      "pages": 1,
+      "url": "https://www.enelcuore.it/supporto-presentazione-progetti-terzo-settore"
+    },
+    "33": {
+      "sha256": "470fd8c39117dba776575f59871291af4c050b9c7f71ff5e91bbf60c901217a7",
+      "pages": 1,
+      "url": "https://www.fondazioneconilsud.it/bandi/iniziative-in-cofinanziamento/"
+    },
+    "35": {
+      "sha256": "f0b9e2f8c4d085261ec206913d242096fca774a23a7cbe4f2f4f2f66b7bec527",
+      "pages": 1,
+      "url": "https://www.caritas.it/microprogetti-di-sviluppo/"
+    },
+    "38": {
+      "sha256": "a8fa4729972da8051c0473c734ff3aa4160fdec62c35e650dc92e50ec97a9b4d",
+      "pages": 1,
+      "url": "https://www.opentech.fund/funds/internet-freedom-fund/"
+    },
+    "41": {
+      "sha256": "ac10cff55c8038702d3a6c9d01ccaa601419b0200a3d78e13b0f183c9f541006",
+      "pages": 1,
+      "url": "https://erasmus-plus.ec.europa.eu/programme-guide/part-b/key-action-2/small-scale-partnerships"
+    },
+    "42": {
+      "sha256": "72bec740f2d6aac10f934d13245ce80d3410a6e16e1c91f17956d3eb171bc037",
+      "pages": 1,
+      "url": "https://erasmus-plus.ec.europa.eu/programme-guide/part-b/key-action-2/cooperation-partnerships"
+    },
+    "45__12": {
+      "sha256": "e4d0c2e0e40b25ab55f9e7f84d56c5434b01a1fb45df8d20e40b9156dede8a33",
+      "pages": 154,
+      "url": "https://youth.europa.eu/sites/default/files/inline-files/european_solidarity_corps_guide_2027_EN.pdf"
+    },
+    "46": {
+      "sha256": "460545619f75f79c72c263ab4a4e81f3ae88afebf9ca2a46a0a7b114f4f6ba38",
+      "pages": 1,
+      "url": "https://pianoolivetti.cultura.gov.it/news/apertura-band-cultura-nei-piccoli-comuni-seconda-edizione"
+    },
+    "47": {
+      "sha256": "d10f82242ef95b53b953528ff478d5afab52f7904034d1623ed8d8bfcd63f0b3",
+      "pages": 1,
+      "url": "https://erasmus-plus.ec.europa.eu/programme-guide/part-b/key-action-1/youth-exchanges"
+    },
+    "48": {
+      "sha256": "e86c046b9d4809aaf6b869276cbcc93f939ac1b6a8a4cbbe53d2805e5f6c9951",
+      "pages": 1,
+      "url": "https://erasmus-plus.ec.europa.eu/programme-guide/part-b/key-action-1/mobility-youth-workers"
+    },
+    "49": {
+      "sha256": "613e7082cc297bbfa56dc5779959730009d84c86f13f0d5a45b861c39c33cb63",
+      "pages": 1,
+      "url": "https://erasmus-plus.ec.europa.eu/programme-guide/part-b/key-action-1/youth-participation"
+    },
+    "50": {
+      "sha256": "93ac3b0aa1b4a1390360119bf03a874e1ff45183f0e990e34953a98765264827",
+      "pages": 1,
+      "url": "https://erasmus-plus.ec.europa.eu/programme-guide/part-b/key-action-1/discovereu"
+    },
+    "52": {
+      "sha256": "a7248b5fdea4d633454e50dc6e55c52c12a4140df9419d886794621b9d24c180",
+      "pages": 1,
+      "url": "https://bandi.sportesalute.eu/bandi/6ac4fb40dc055c152ef00b7c"
+    },
+    "53": {
+      "sha256": "f9e31a5336b58533156f5c8107be96ff21db1ee5203383c6389d1071d5513036",
+      "pages": 1,
+      "url": "https://www.regione.campania.it/regione-informa/notizie/terzo-settore-richiesta-contributi-iniziative-rilevanza-locale-al-servizio-digitale"
+    },
+    "auto-64ea499646dc829b5967": {
+      "sha256": "4dffd336d6f9b7656fd4bb5393696d979d133c29d0d5b2e485341b70e949b289",
+      "pages": 1,
+      "url": "https://fondazioneconilsud.it/bandi/bando-volontariato-2026/"
+    },
+    "auto-b7c1303433601022c068": {
+      "sha256": "a4bc7edf84629ece8c9818b35999864be72d6d473cfa874ac00f6c88f22fdacc",
+      "pages": 1,
+      "url": "https://www.fondazioneconilsud.it/bandi/bando-storico-artistico-e-culturale/"
+    },
+    "auto-3279be71c4bf0ce89c8d": {
+      "sha256": "a8d7e9bfdec40b561916f80a97050aee64b7cd018f5bd3c2286dd7df8fa5e354",
+      "pages": 1,
+      "url": "https://www.fondazioneconilsud.it/bandi/avviso-per-la-valorizzazione-della-biblioteca-multimediale-peter-mozino-di-montebello-jonico-rc/"
+    },
+    "auto-67c3460a5f3145e6dfba": {
+      "sha256": "988aab192fa8a46c3979fb4edcd8dbb9380310537f423e0329e0fc415d0b316e",
+      "pages": 1,
+      "url": "https://www.fondazioneconilsud.it/bandi/avviso-pubblico-per-la-valorizzazione-del-complesso-monumentale-del-san-giovanni-di-catanzaro/"
+    },
+    "auto-aecd83976c7751153986": {
+      "sha256": "7a4ad0f26317e241f2fca8644a8646a8667c41096c7d7b7b5a3c0f6d298e4612",
+      "pages": 1,
+      "url": "https://www.fondazioneconilsud.it/bandi/bando-per-leconomia-circolare-al-sud/"
+    },
+    "auto-432c68a9288a0fd30ac9": {
+      "sha256": "a21852747b13086dba63343da1d52ee03fad6b2ec2ddeb919a73a7346dce25aa",
+      "pages": 1,
+      "url": "https://culture.ec.europa.eu/culture-moves-europe/call-for-individual-mobility"
+    },
+    "auto-98e12e2ccad3ecd0768f": {
+      "sha256": "8556b8214098b90208136c94c4f2ce1b5b6763c386e58696ee6d3912def97608",
+      "pages": 1,
+      "url": "https://www.fondazioneconilsud.it/bandi/bando-volontariato-2024/"
+    },
+    "auto-2b0b23332c9b7f67094c": {
+      "sha256": "6041e6309c85e3cdb6eac2777da060b7567156b723e6c94cc3b8c4e4ec2c4529",
+      "pages": 1,
+      "url": "https://www.fondazioneconilsud.it/bandi/bando-biblioteche-e-comunita-terza-edizione/"
+    },
+    "auto-ab38ed9d59c730b313bd": {
+      "sha256": "e506fa1fd7c554a349b4107f4fe5162d65723ae3d826e243cb845ab005108ed1",
+      "pages": 1,
+      "url": "https://www.fondazioneconilsud.it/bandi/bando-per-la-valorizzazione-dei-beni-confiscati-alle-mafie/"
+    },
+    "auto-8474e4943e6db404068a": {
+      "sha256": "7b5ea12debe8e838e51c6e350bad5c40b83832982e1e29489de2e9584c2b3206",
+      "pages": 1,
+      "url": "https://www.compagniadisanpaolo.it/it/news/intelligenza-artificiale-ed-economia-sociale-al-via-un-nuovo-bando-per-gli-enti/"
+    },
+    "auto-8474e4943e6db404068a__0": {
+      "sha256": "70090234c2f2b42d3e12bd3e999e05fb13e2575430b2e4b39bbadde865208953",
+      "pages": 1,
+      "url": "https://www.compagniadisanpaolo.it/it/contributi/bando-per-lo-sviluppo-di-strategie-e-percorsi-di-uso-responsabile-e-sicuro-dellintelligenza-artificiale-nelleconomia-sociale/"
+    },
+    "auto-8474e4943e6db404068a__1": {
+      "sha256": "75e30ef7e259affe83d4524ae09c200c01194041b018f313c9ee005b1677d47c",
+      "pages": 1,
+      "url": "https://www.compagniadisanpaolo.it/wp-content/uploads/Bando-MISSIONE-Accelerare-linnovazione-Bando-per-lo-sviluppo-di-strategie-e-percorsi-di-uso-responsabile-e-sicuro-dellintelligenza-artificiale-nelleconomia-sociale-formazione.pdf"
+    },
+    "auto-8474e4943e6db404068a__2": {
+      "sha256": "ca00e16a3b8b2f0c1bd2f1fc17da55b1d930a9f3b07cfa8d7b59a09b9632b35e",
+      "pages": 27,
+      "url": "https://www.compagniadisanpaolo.it/wp-content/uploads/CSP-Bando-uso-responsabile-e-sicuro-dellAI-nelleconomia-sociale.pdf"
+    },
+    "auto-8474e4943e6db404068a__3": {
+      "sha256": "cd6eaec13f12b7ae681a19c6dc7886640d4048112aa3c0c8979cda6ac0e89348",
+      "pages": 23,
+      "url": "https://www.compagniadisanpaolo.it/wp-content/uploads/CSP_SLIDE_Webinar-bando-AI-economia-sociale-30.10.2026-def.pdf"
+    },
+    "auto-8474e4943e6db404068a__4": {
+      "sha256": "9119bc2bde76193ceafdb2603af1f152ceb371540a124ec07cd70fa30734d09b",
+      "pages": 22,
+      "url": "https://www.compagniadisanpaolo.it/wp-content/uploads/Bando-per-lo-sviluppo-di-strategie-e-percorsi-di-uso-responsabile-e-sicuro-dellintelligenza-artificiale-nelleconomia-sociale_FAQ_vF.pdf"
+    },
+    "auto-8474e4943e6db404068a__5": {
+      "sha256": "27f86a481c450fe28f7b6791047928210ee6d60253339f099e99d11bf2e6fb75",
+      "pages": 8,
+      "url": "https://www.compagniadisanpaolo.it/wp-content/uploads/Bando-per-lo-sviluppo-di-strategie-e-percorsi-di-uso-responsabile-e-sicuro-dellintelligenza-artificiale-nelleconomia-sociale_Glossario_vF.pdf"
+    },
+    "auto-8067647d7c1558e89b12": {
+      "sha256": "86ef58cc1e57b7ba88e874cd5a493ad06705879a04cb6a87da850d08a8ae9a61",
+      "pages": 1,
+      "url": "https://www.politichegiovanili.gov.it/politiche-giovanili/avvisi-pubblici-e-progetti-di-politiche-giovanili/bando-play-district/"
+    },
+    "guide": {
+      "sha256": "ba64494ef68b2841556803a69a159e6c7f0d9f2f218905ffe630b3de41f26a93",
+      "url": "https://erasmus-plus.ec.europa.eu/erasmus-programme-guide"
+    }
+  }
+}

@@ -20,6 +20,7 @@ import legal_intelligence as legal
 import historical_funding as historical
 import financial_temporal as ft
 import temporal_recovery as temporal
+import accuracy
 from difflib import SequenceMatcher
 from docx import Document
 ROOT=Path(__file__).resolve().parent
@@ -64,11 +65,12 @@ def procedure_evidence(t):
         found=[v for v in found if v["value"]!="A sportello"]
     return found
 
-def extract(page):
+def extract(page,url=""):
+    page=dict(page,text=accuracy.paired_dates(page["text"]))
     t=" ".join(page["text"].split())
     # Tables may separate labels and values by vertical bars.
     t=t.replace(" | "," ")
-    out=[]
+    out=procedure_evidence(t)+accuracy.clauses(t,url)
     for article,part in sem.chunks(page["text"]):
         out.extend(sem.extract_rules(part,article))
         out.extend(research.contextual(part,article))
@@ -128,23 +130,18 @@ def specific(u):
     return p.scheme=="https" and bool(p.hostname) and p.path.strip("/") not in ("","home/bandi-attivi","bandi","screen/home")
 def links(raw,url):
     soup=BeautifulSoup(raw,"html.parser")
-    body=soup.select_one("article") or soup.select_one("main") or soup.body
+    body=accuracy.notice(soup,url)
     if not body: return "",[]
     for n in body.select("nav,footer,script,style"): n.decompose()
-    # Related-call cards are not part of the current notice. On the issuer
-    # pages they follow a dedicated heading; truncate at that boundary.
-    if temporal.canonical(url)[0]=="fondazioneconilsud.it":
-        heading=next((h for h in body.select("h2,h3,h4") if h.get_text(" ",strip=True).casefold()=="bandi correlati"),None)
-        if heading is not None:
-            for node in list(heading.find_all_next()):
-                if node.parent is not None:node.extract()
-            heading.extract()
     docs=[]
     for a in body.select("a[href]"):
         u=urllib.parse.urljoin(url,a["href"])
-        if not specific(u) or u in docs: continue
+        if (u.startswith("http://") and temporal.canonical(u)[0]==temporal.canonical(url)[0]
+                and urllib.parse.urlsplit(u).path.lower().endswith(".pdf")):
+            u="https://"+u[7:]
+        if not specific(u) or u in docs or accuracy.sibling(url,u): continue
         label=u+" "+a.get_text(" ",strip=True)
-        if re.search(r"\.(pdf|docx|xlsx|xls|zip|p7m|png|jpe?g|tiff?|webp)$",urllib.parse.urlsplit(u).path,re.I) or re.search(r"bando|avviso|regolamento|proroga|rettifica|decreto|call|guideline|allegato|notice|faq|formulario|piano economico",a.get_text(" ",strip=True),re.I):
+        if (urllib.parse.urlsplit(u).hostname!=urllib.parse.urlsplit(url).hostname and re.search(r"official|sito (?:ufficiale|web)|ente erogatore",label,re.I)) or re.search(r"\.(pdf|docx|xlsx|xls|zip|p7m|png|jpe?g|tiff?|webp)$",urllib.parse.urlsplit(u).path,re.I) or re.search(r"bando|avviso|regolamento|proroga|rettifica|decreto|call|guideline|allegato|notice|faq|formulario|piano economico",a.get_text(" ",strip=True),re.I):
             docs.append(u)
     docs.sort(key=lambda u:0 if re.search(r"bando|avviso|call",u,re.I) else 1)
     return " ".join(body.stripped_strings),docs[:40]
@@ -180,11 +177,22 @@ def review(item,cache,deadline,discovered=(),persistent=None):
     queue += [(u,"allegato già censito") for u in item.get("documents",[]) if specific(u)]
     # Resume previously queued URLs before repeated links; never interpret a failed fetch as completion.
     queue=[(v["url"],v["role"]) for v in old.get("pendingDocuments",[]) if v.get("url") and specific(v["url"])]+queue
+    official=item.get("official")
+    excluded=[]
+    edition=accuracy.guide_context(item,cache,fetch_bytes)
+    supplement=accuracy.supplement(item)
+    if supplement:
+        queue.insert(0,(supplement,"fonte ufficiale integrativa"))
+    if official and specific(official):
+        queue.insert(0,(official,"riferimento ufficiale riportato"))
     queue=list(dict.fromkeys(queue))
     while queue and len(attempted)<16 and time.monotonic()<deadline:
         url,role=queue.pop(0)
         if url in attempted: continue
         attempted.add(url)
+        if accuracy.sibling(official,url):
+            excluded.append(dict(url=url,role=role,reconciliation="distinct-grant-page"))
+            continue
         try:
             if url not in cache:
                 raw,final,kind=fetch_bytes(url)
@@ -219,12 +227,6 @@ def review(item,cache,deadline,discovered=(),persistent=None):
                     cache[url]=(final,digest,pages,total,[])
                 elif fmt=="HTML":
                     text,docs=links(raw,final)
-                    soup=BeautifulSoup(raw,"html.parser")
-                    for a in soup.select("article a[href], main a[href]"):
-                        u=urllib.parse.urljoin(final,a["href"]); label=a.get_text(" ",strip=True)
-                        if specific(u) and re.search(r"bando|avviso|official|regolamento|call|sito (?:ufficiale|web)|ente erogatore",label,re.I) and urllib.parse.urlsplit(u).hostname!=urllib.parse.urlsplit(final).hostname:
-                            docs.append(u)
-                    docs=list(dict.fromkeys(docs))[:50]
                     if (not docs or len(text)<500) and time.monotonic()+15<deadline:
                         rendered=universal.render_public(final,core.UA,core.robots,deadline)
                         if rendered:
@@ -236,11 +238,14 @@ def review(item,cache,deadline,discovered=(),persistent=None):
                     cache[url]=(final,digest,[dict(page=None,text=text,method="HTML",tables=0)],1,docs)
                 else: raise ValueError("formato non supportato")
             final,digest,pages,total,docs=cache[url]
+            if accuracy.sibling(official,final):
+                excluded.append(dict(url=final,role=role,reconciliation="redirect-other-grant"))
+                continue
             meta=metadata.get(url) or persistent.get(url,{}).get("metadata",{})
             incomplete=any(m.get("partial") for m in meta.get("inventory",[]))
             # Store extracted public text locally across runs via Actions cache, never in the published site.
             persistent[url]=dict(version=2,sha256=digest,pages=pages,total=total,links=docs,metadata=meta,complete=bool(pages) and len(pages)>=total and not incomplete and all((len(p["text"].strip())>=70 or p.get("ocrRetried")) and not p.get("partial") for p in pages))
-            queue.extend((u,"allegato collegato") for u in docs)
+            queue.extend((u,role if role.startswith("riferimento candidato") else "allegato collegato") for u in docs if not accuracy.sibling(official,u))
             method=pages[0]["method"] if pages else ""
             records.append(dict(url=final,role=role,**meta,kind=trace.doc_kind(final,role,method),sha256=digest,checked=checked,pagesRead=len(pages),pagesTotal=total,ocrPages=sum(p["method"]=="OCR" for p in pages),tableRows=sum(p["tables"] for p in pages),unreadPages=[p["page"] for p in pages if len(p["text"].strip())<70],status="letto" if any(p["text"].strip() for p in pages) else "testo assente",partial=incomplete or len(pages)<total or any(len(p["text"].strip())<70 or p.get("partial") for p in pages)))
             if records[-1]["partial"]:pending.append(dict(url=url,role=role))
@@ -252,9 +257,23 @@ def review(item,cache,deadline,discovered=(),persistent=None):
                         for ref in refs:
                             if len(target)<12 and not any(v["quote"]==ref["quote"] and v["url"]==ref["url"] for v in target):target.append(dict(ref,member=p.get("member"),locator=p.get("locator"),contentSha256=p.get("contentSha256")))
                 for e in deep.scan(p["text"])+hybrid.extract(p["text"],final):
-                    monetary.append(dict(e,url=final,page=p["page"],role=role,documentMethod=p["method"],sha256=digest,member=p.get("member"),locator=p.get("locator"),contentSha256=p.get("contentSha256")))
-                for e in extract(p):
-                    evidence.append(dict(e,url=final,page=p["page"],method=p["method"],role=role,sha256=digest,checked=checked,member=p.get("member"),locator=p.get("locator"),contentSha256=p.get("contentSha256")))
+                    monetary.append(dict(e,noticeScoped=True,url=final,page=p["page"],role=role,documentMethod=p["method"],sha256=digest,member=p.get("member"),locator=p.get("locator"),contentSha256=p.get("contentSha256")))
+                candidates=extract(p,final)
+                if edition and temporal.canonical(final)==temporal.canonical(official):
+                    candidates.extend(accuracy.guide_deadlines(" ".join(p["text"].split()),edition))
+                if (supplement and temporal.canonical(final)==temporal.canonical(supplement) and temporal.canonical(final)[0]=="youth.europa.eu" and
+                        re.search(r"squadre in aree prioritarie|teams in high priority areas",item.get("title",""),re.I)):
+                    section=" ".join(p["text"].split())
+                    if re.match(r"Part B\s*[-–]\s*Volunteering Teams in High Priority Areas",section,re.I):
+                        for m in re.finditer(r"Proposals must be submitted by ("+ft.DATE+r") at ([01]?\d|2[0-3])[.:]([0-5]\d) \(Brussels time\)",section,re.I):
+                            date=ft.iso(m[1])
+                            if date and date[:4] in urllib.parse.urlsplit(final).path:
+                                candidates.append(dict(field="deadlineDate",value=date,quote=m[0],extractionMethod="clausola esplicita"))
+                for e in candidates:
+                    if e.get("field")=="closingTime" and not e.get("associatedDate"):
+                        dates=re.findall(ft.DATE,e.get("quote",""),re.I)
+                        if dates:e["associatedDate"]=ft.iso(dates[-1])
+                    evidence.append(dict(e,noticeScoped=True,url=final,page=p["page"],method=p["method"],role=role,sha256=digest,checked=checked,member=p.get("member"),locator=p.get("locator"),contentSha256=p.get("contentSha256")))
         except Exception as e:
             records.append(dict(url=url,role=role,checked=checked,status="errore: "+type(e).__name__))
             pending.append(dict(url=url,role=role))
@@ -262,20 +281,36 @@ def review(item,cache,deadline,discovered=(),persistent=None):
     for e in monetary:
         if e["field"] in ("max","min","budget","grant","co") and not e["role"].startswith("riferimento candidato"):
             evidence.append(e)
-    fields={}; temporal_audit=[]
-    for key in ("max","grant","co","min","budget","costs","excludedCosts","requirements","territory","duration","objective","deadline","payment","procedure","opening","advance","guarantee","partnership","exhaustion","constitutionAge","openingDate","deadlineDate","closingTime","sal","balance","unitGrant","costLimit","loan"):
+    fields={}; temporal_audit=excluded
+    structured={"target","submission","legalForm","requirements","territory","partnership"}
+    for key in ("target","submission","legalForm","max","grant","co","min","budget","costs","excludedCosts","requirements","territory","duration","objective","deadline","payment","procedure","opening","advance","guarantee","partnership","exhaustion","constitutionAge","openingDate","deadlineDate","closingTime","sal","balance","unitGrant","costLimit","loan"):
         matches=[e for e in evidence if e["field"]==key]
+        if key in structured:
+            explicit=[e for e in matches if e.get("extractionMethod")=="clausola esplicita"]
+            if not explicit:
+                if matches:fields[key]={"references":matches[:4]}
+                continue
+            matches=explicit
+        matches=[e for e in matches if not e.get("role","").startswith("riferimento candidato")]
+        if key=="budget":
+            matches,filtered=temporal.reconcile(item,key,matches)
+            temporal_audit.extend(filtered)
+            matches,audit=accuracy.budget_scope(item,matches)
+            temporal_audit.extend(audit)
+        if key=="closingTime":
+            closing=fields.get("deadlineDate",{}).get("value")
+            matches=[e for e in matches if closing and e.get("associatedDate",closing)==closing]
         # Multiple values are not silently resolved; prefer no numeric value to a wrong one.
-        if key in ("max","grant","co","min","budget","procedure","constitutionAge","openingDate","deadlineDate","closingTime","duration","advance","sal","balance","unitGrant","costLimit","loan"):
+        if key in structured or key in ("max","grant","co","min","budget","procedure","constitutionAge","openingDate","deadlineDate","closingTime","duration","advance","sal","balance","unitGrant","costLimit","loan"):
             if key in ("duration","advance","sal","balance","openingDate","deadlineDate","closingTime","unitGrant","costLimit","loan"):
-                typed=[e for e in matches if e.get("extractionMethod") in ("contesto 16.2","orario associato a scadenza","proroga esplicita")]
+                typed=[e for e in matches if e.get("extractionMethod") in ("clausola esplicita","contesto 16.2","orario associato a scadenza","proroga esplicita")]
                 if not typed:
                     if matches:fields[key]={"references":matches[:4]}
                     continue
                 matches=typed
             if key in ("openingDate","deadlineDate","closingTime","duration","advance","sal","balance","unitGrant","costLimit","loan"):
                 matches=[e for e in matches if not e.get("role","").startswith("riferimento candidato")]
-            matches,audit=temporal.reconcile(item,key,matches)
+            matches,audit=temporal.reconcile(item,key,matches) if key!="budget" else (matches,[])
             temporal_audit.extend(audit)
             vals={e.get("value") for e in matches if e.get("value")}
             conflict=any(e.get("conflict") for e in matches) or len(vals)>1
@@ -326,15 +361,18 @@ def run():
             fresh["financialCandidates"]=[dict(e,carriedForward=True) for e in old["financialCandidates"]]
             fresh["financialCandidateCount"]=old.get("financialCandidateCount",len(fresh["financialCandidates"]))
         # Preserve evidence from earlier batches with its original acquisition date.
+        previous=accuracy.prior_fields(old,fresh,x)
         for k,refs in old.get("protocolHits",{}).items():
             target=fresh["protocolHits"].setdefault(k,[])
             for ref in refs:
+                if accuracy.sibling(x.get("official"),ref.get("url")):continue
+                if previous is not old and temporal.canonical(ref.get("url"))==temporal.canonical(x.get("official")):continue
                 if len(target)<12 and not any(v["quote"]==ref["quote"] and v["url"]==ref["url"] for v in target):target.append(dict(ref,carriedForward=True))
         # Retain previously inventoried documents separately from the current scan.
         previous_docs={d.get("url"):dict(d,carriedForward=True) for d in old.get("documents",[]) if d.get("url")}
         previous_docs.update({d.get("url"):d for d in fresh["documents"] if d.get("url")})
         fresh["documents"]=list(previous_docs.values())
-        x["documentReview"]=smart.preserve(old,fresh)
+        x["documentReview"]=smart.preserve(previous,fresh)
         x["profileAssessment"]=smart.assess(x)
         smart.apply_verified(x,ledger)
         x["documentReview"]["financialQuestionnaire"]=hybrid.questionnaire(x["documentReview"])
