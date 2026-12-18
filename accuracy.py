@@ -212,3 +212,16 @@ def paired_dates(text):
             return 'Date tabellari da verificare'
         return f'Apertura {m[1]} ore {m[2]}:{m[3]} Scadenza {m[4]} ore {m[5]}:{m[6]}'
     return re.sub(pattern,replace,text,flags=re.I)
+
+
+# Reviewed source routes, never field values. Keep them ahead of stale pending links.
+SUPPLEMENTS = {
+    ('10', 'politichegiovanili.pcm.gov.it', '/comunicazione/avvisi-e-bandi/politiche-giovanili/fabbrica'):
+        'https://www.politichegiovanili.gov.it/comunicazione/avvisi-e-bandi/politiche-giovanili/fabbrica/',
+    ('45', 'youth.europa.eu', '/solidarity/organisations/calls-for-proposals_en'):
+        'https://youth.europa.eu/sites/default/files/inline-files/european_solidarity_corps_guide_2027_EN.pdf',
+}
+
+
+def supplement(item):
+    return SUPPLEMENTS.get((str(item.get('id')), *canonical(item.get('official'))))
