@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-18T14:48:32+00:00",
+  "checked": "2026-12-19T13:56:56+00:00",
   "sources": [
     {
       "name": "CSVnet",
@@ -22,9 +22,12 @@
     },
     {
       "name": "BURC",
-      "status": "accesso non riuscito: ValueError",
+      "status": "nessun candidato nel campione",
       "found": 0,
-      "errors": 1
+      "errors": 0,
+      "seedsReached": 1,
+      "seedsTotal": 1,
+      "candidates": 0
     },
     {
       "name": "Monitoraggio Campania",
@@ -47,9 +50,13 @@
     },
     {
       "name": "Politiche Giovanili",
-      "status": "accesso non riuscito: ValueError",
+      "status": "campione esaminato",
       "found": 0,
-      "errors": 2
+      "errors": 0,
+      "seedsReached": 2,
+      "seedsTotal": 2,
+      "candidates": 12,
+      "rechecked": 2
     },
     {
       "name": "Sport e Salute",
@@ -62,9 +69,12 @@
     },
     {
       "name": "Ministero Cultura",
-      "status": "accesso non riuscito: ValueError",
+      "status": "campione esaminato",
       "found": 0,
-      "errors": 1
+      "errors": 0,
+      "seedsReached": 1,
+      "seedsTotal": 1,
+      "candidates": 7
     },
     {
       "name": "Ministero Lavoro",
@@ -132,21 +142,15 @@
     },
     {
       "name": "Corpo europeo solidarietà",
-      "status": "nessun candidato nel campione",
+      "status": "accesso non riuscito: ValueError",
       "found": 0,
-      "errors": 0,
-      "seedsReached": 1,
-      "seedsTotal": 1,
-      "candidates": 0
+      "errors": 1
     },
     {
       "name": "Otto per Mille Valdese",
-      "status": "nessun candidato nel campione",
+      "status": "accesso non riuscito: ValueError",
       "found": 0,
-      "errors": 0,
-      "seedsReached": 2,
-      "seedsTotal": 2,
-      "candidates": 0
+      "errors": 2
     },
     {
       "name": "Intesa Sanpaolo",
@@ -238,15 +242,21 @@
     },
     {
       "name": "Pari Opportunità",
-      "status": "accesso non riuscito: ValueError",
+      "status": "nessun candidato nel campione",
       "found": 0,
-      "errors": 1
+      "errors": 0,
+      "seedsReached": 1,
+      "seedsTotal": 1,
+      "candidates": 0
     },
     {
       "name": "Politiche della Famiglia",
-      "status": "accesso non riuscito: ValueError",
+      "status": "campione esaminato",
       "found": 0,
-      "errors": 1
+      "errors": 0,
+      "seedsReached": 1,
+      "seedsTotal": 1,
+      "candidates": 2
     },
     {
       "name": "AICS",

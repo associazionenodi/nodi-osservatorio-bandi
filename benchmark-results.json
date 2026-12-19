@@ -2,13 +2,13 @@
   "sampleRecords": 40,
   "fields": 68,
   "counts": {
-    "match": 22,
-    "missing": 41,
+    "match": 23,
+    "missing": 40,
     "conflict": 1,
     "different": 4
   },
-  "exactMatchCoverage": 32.35,
-  "precisionOnComparablePredictions": 84.62,
+  "exactMatchCoverage": 33.82,
+  "precisionOnComparablePredictions": 85.19,
   "method": "Corrispondenza esatta normalizzata; estrazione fresca prima di conservazione e revisioni; fonti e ambiti da auditare; non stima generalizzabile",
   "details": [
     {
@@ -535,8 +535,8 @@
       "id": "auto-8067647d7c1558e89b12",
       "field": "deadlineDate",
       "expected": "2022-09-30",
-      "automatic": null,
-      "status": "missing",
+      "automatic": "2022-09-30",
+      "status": "match",
       "referenceStatus": "direct"
     },
     {
