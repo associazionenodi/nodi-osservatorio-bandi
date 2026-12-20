@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-19T14:18:56+00:00",
+  "checked": "2026-12-20T14:31:58+00:00",
   "total": 84,
   "reviewedThisRun": 84,
   "everReviewed": 84,
@@ -12,7 +12,7 @@
     "procedure": 9
   },
   "readable": 77,
-  "semanticReviewed": 74,
+  "semanticReviewed": 75,
   "coveragePercent": {
     "max": 19.05,
     "grant": 8.33,
@@ -22,11 +22,11 @@
     "procedure": 10.71
   },
   "operationalCoverage": {
-    "requirements": 51,
+    "requirements": 50,
     "costs": 28,
-    "opening": 13,
+    "opening": 12,
     "duration": 18,
-    "advance": 16,
+    "advance": 15,
     "guarantee": 8,
     "partnership": 25
   },
@@ -50,7 +50,7 @@
   "classificationIncomplete": 84,
   "legalAssessed": 84,
   "legalWithCandidates": 5,
-  "legalWithThemes": 35,
+  "legalWithThemes": 34,
   "legalRoleObstacles": 2,
   "legalComplete": 0,
   "informationQuality": {
@@ -58,8 +58,8 @@
     "fields": 4620,
     "statuses": {
       "Da analizzare": 1410,
-      "Non individuato": 2356,
-      "Estratto automaticamente": 785,
+      "Non individuato": 2357,
+      "Estratto automaticamente": 784,
       "Revisione registrata": 52,
       "Discordante": 17
     },
@@ -78,34 +78,34 @@
   "protocolRecords": 84,
   "protocolStatuses": {
     "Da analizzare": 1586,
-    "Non individuato": 2454,
-    "Estratto automaticamente": 923,
+    "Non individuato": 2455,
+    "Estratto automaticamente": 918,
     "Revisione registrata": 59,
-    "Discordante": 18
+    "Discordante": 22
   },
-  "protocolPending": 274,
+  "protocolPending": 340,
   "protocolComplete": 0,
   "acquisitionFormats": {
-    "non classificato": 87,
-    "HTML": 250,
+    "non classificato": 70,
+    "HTML": 265,
     "ZIP": 11,
-    "PDF": 301,
+    "PDF": 303,
     "DOCX": 23,
     "XLSX": 5,
     "IMAGE": 2
   },
   "acquisitionReadableFormats": {
-    "HTML": 247,
+    "HTML": 253,
     "ZIP": 11,
-    "PDF": 301,
+    "PDF": 303,
     "DOCX": 23,
     "XLSX": 5,
     "IMAGE": 2
   },
   "archiveMembers": 79,
   "archiveMembersRead": 55,
-  "documentVersionChanges": 134,
-  "dynamicPages": 67,
+  "documentVersionChanges": 119,
+  "dynamicPages": 52,
   "benchmark": {
     "sampleRecords": 40,
     "fields": 68,
