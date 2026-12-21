@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-20T14:11:11+00:00",
+  "checked": "2026-12-21T17:43:03+00:00",
   "sources": [
     {
       "name": "CSVnet",
@@ -9,7 +9,7 @@
       "seedsReached": 6,
       "seedsTotal": 6,
       "candidates": 16,
-      "rechecked": 12
+      "rechecked": 14
     },
     {
       "name": "Regione Campania",
@@ -50,13 +50,9 @@
     },
     {
       "name": "Politiche Giovanili",
-      "status": "campione esaminato",
+      "status": "accesso non riuscito: ValueError",
       "found": 0,
-      "errors": 0,
-      "seedsReached": 2,
-      "seedsTotal": 2,
-      "candidates": 12,
-      "rechecked": 2
+      "errors": 2
     },
     {
       "name": "Sport e Salute",
@@ -70,7 +66,7 @@
     {
       "name": "Ministero Cultura",
       "status": "campione esaminato",
-      "found": 0,
+      "found": 1,
       "errors": 0,
       "seedsReached": 1,
       "seedsTotal": 1,
@@ -92,7 +88,7 @@
       "errors": 0,
       "seedsReached": 1,
       "seedsTotal": 1,
-      "candidates": 2
+      "candidates": 3
     },
     {
       "name": "Fondo Repubblica Digitale",
@@ -105,13 +101,9 @@
     },
     {
       "name": "Agenzia Italiana Gioventù",
-      "status": "campione esaminato",
+      "status": "accesso non riuscito: ValueError",
       "found": 0,
-      "errors": 0,
-      "seedsReached": 2,
-      "seedsTotal": 2,
-      "candidates": 4,
-      "rechecked": 1
+      "errors": 2
     },
     {
       "name": "Erasmus+",
@@ -197,12 +189,9 @@
     },
     {
       "name": "Comune Avellino",
-      "status": "nessun candidato nel campione",
+      "status": "accesso non riuscito: ValueError",
       "found": 0,
-      "errors": 0,
-      "seedsReached": 1,
-      "seedsTotal": 1,
-      "candidates": 0
+      "errors": 1
     },
     {
       "name": "Centro per il libro",
@@ -233,12 +222,9 @@
     },
     {
       "name": "ACLI",
-      "status": "campione esaminato",
+      "status": "accesso non riuscito: ValueError",
       "found": 0,
-      "errors": 0,
-      "seedsReached": 1,
-      "seedsTotal": 1,
-      "candidates": 2
+      "errors": 1
     },
     {
       "name": "ANCI",
@@ -248,21 +234,15 @@
     },
     {
       "name": "Pari Opportunità",
-      "status": "nessun candidato nel campione",
+      "status": "accesso non riuscito: ValueError",
       "found": 0,
-      "errors": 0,
-      "seedsReached": 1,
-      "seedsTotal": 1,
-      "candidates": 0
+      "errors": 1
     },
     {
       "name": "Politiche della Famiglia",
-      "status": "campione esaminato",
+      "status": "accesso non riuscito: ValueError",
       "found": 0,
-      "errors": 0,
-      "seedsReached": 1,
-      "seedsTotal": 1,
-      "candidates": 2
+      "errors": 1
     },
     {
       "name": "AICS",
@@ -271,7 +251,7 @@
       "errors": 0,
       "seedsReached": 1,
       "seedsTotal": 1,
-      "candidates": 1
+      "candidates": 2
     },
     {
       "name": "Camera di Commercio Irpinia Sannio",
