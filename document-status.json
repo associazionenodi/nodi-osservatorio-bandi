@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-21T18:10:43+00:00",
+  "checked": "2026-12-22T16:04:49+00:00",
   "total": 85,
   "reviewedThisRun": 85,
   "everReviewed": 85,
@@ -12,7 +12,7 @@
     "procedure": 9
   },
   "readable": 78,
-  "semanticReviewed": 70,
+  "semanticReviewed": 75,
   "coveragePercent": {
     "max": 18.82,
     "grant": 8.24,
@@ -24,15 +24,15 @@
   "operationalCoverage": {
     "requirements": 48,
     "costs": 28,
-    "opening": 9,
+    "opening": 8,
     "duration": 18,
-    "advance": 12,
+    "advance": 11,
     "guarantee": 7,
-    "partnership": 22
+    "partnership": 20
   },
   "moneyCandidateCoverage": 70,
   "percentageCandidateCoverage": 51,
-  "financialAnyClassified": 36,
+  "financialAnyClassified": 37,
   "questionnaireCoverage": 85,
   "generativeExperiments": 1,
   "decisions": {
@@ -57,9 +57,9 @@
     "uniqueRecords": 78,
     "fields": 4680,
     "statuses": {
-      "Da analizzare": 1859,
-      "Non individuato": 1957,
-      "Estratto automaticamente": 795,
+      "Da analizzare": 1661,
+      "Non individuato": 2156,
+      "Estratto automaticamente": 794,
       "Revisione registrata": 52,
       "Discordante": 17
     },
@@ -77,46 +77,46 @@
   "protocolFields": 60,
   "protocolRecords": 85,
   "protocolStatuses": {
-    "Da analizzare": 2133,
-    "Non individuato": 1957,
-    "Estratto automaticamente": 928,
+    "Da analizzare": 1881,
+    "Non individuato": 2210,
+    "Estratto automaticamente": 931,
     "Revisione registrata": 59,
-    "Discordante": 23
+    "Discordante": 19
   },
-  "protocolPending": 382,
+  "protocolPending": 363,
   "protocolComplete": 0,
   "acquisitionFormats": {
-    "non classificato": 91,
-    "HTML": 283,
-    "PDF": 284,
+    "non classificato": 96,
+    "HTML": 302,
+    "PDF": 278,
     "DOCX": 23,
-    "ZIP": 8,
+    "ZIP": 9,
     "IMAGE": 2,
     "XLSX": 4
   },
   "acquisitionReadableFormats": {
-    "HTML": 259,
-    "PDF": 284,
+    "HTML": 284,
+    "PDF": 278,
     "DOCX": 23,
-    "ZIP": 8,
+    "ZIP": 9,
     "IMAGE": 2,
     "XLSX": 4
   },
-  "archiveMembers": 58,
-  "archiveMembersRead": 38,
-  "documentVersionChanges": 125,
-  "dynamicPages": 57,
+  "archiveMembers": 60,
+  "archiveMembersRead": 40,
+  "documentVersionChanges": 121,
+  "dynamicPages": 66,
   "benchmark": {
     "sampleRecords": 40,
     "fields": 68,
     "counts": {
-      "match": 19,
-      "missing": 44,
+      "match": 20,
+      "missing": 43,
       "conflict": 1,
       "different": 4
     },
-    "exactMatchCoverage": 27.94,
-    "precisionOnComparablePredictions": 82.61,
+    "exactMatchCoverage": 29.41,
+    "precisionOnComparablePredictions": 83.33,
     "method": "Corrispondenza esatta normalizzata; estrazione fresca prima di conservazione e revisioni; fonti e ambiti da auditare; non stima generalizzabile",
     "comparison": {
       "groups": {
