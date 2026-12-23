@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-22T15:40:27+00:00",
+  "checked": "2026-12-23T15:38:32+00:00",
   "sources": [
     {
       "name": "CSVnet",
@@ -9,7 +9,7 @@
       "seedsReached": 6,
       "seedsTotal": 6,
       "candidates": 16,
-      "rechecked": 14
+      "rechecked": 13
     },
     {
       "name": "Regione Campania",
@@ -18,7 +18,7 @@
       "errors": 0,
       "seedsReached": 2,
       "seedsTotal": 2,
-      "candidates": 8,
+      "candidates": 9,
       "rechecked": 1
     },
     {
@@ -107,9 +107,13 @@
     },
     {
       "name": "Agenzia Italiana Gioventù",
-      "status": "accesso non riuscito: ValueError",
+      "status": "campione esaminato",
       "found": 0,
-      "errors": 2
+      "errors": 0,
+      "seedsReached": 2,
+      "seedsTotal": 2,
+      "candidates": 4,
+      "rechecked": 1
     },
     {
       "name": "Erasmus+",

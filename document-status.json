@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-22T16:04:49+00:00",
+  "checked": "2026-12-23T16:01:35+00:00",
   "total": 85,
   "reviewedThisRun": 85,
   "everReviewed": 85,
@@ -8,31 +8,31 @@
     "grant": 7,
     "co": 6,
     "min": 9,
-    "budget": 24,
+    "budget": 23,
     "procedure": 9
   },
   "readable": 78,
-  "semanticReviewed": 75,
+  "semanticReviewed": 76,
   "coveragePercent": {
     "max": 18.82,
     "grant": 8.24,
     "co": 7.06,
     "min": 10.59,
-    "budget": 28.24,
+    "budget": 27.06,
     "procedure": 10.59
   },
   "operationalCoverage": {
-    "requirements": 48,
-    "costs": 28,
-    "opening": 8,
+    "requirements": 51,
+    "costs": 27,
+    "opening": 12,
     "duration": 18,
-    "advance": 11,
+    "advance": 16,
     "guarantee": 7,
-    "partnership": 20
+    "partnership": 26
   },
   "moneyCandidateCoverage": 70,
-  "percentageCandidateCoverage": 51,
-  "financialAnyClassified": 37,
+  "percentageCandidateCoverage": 50,
+  "financialAnyClassified": 36,
   "questionnaireCoverage": 85,
   "generativeExperiments": 1,
   "decisions": {
@@ -57,11 +57,11 @@
     "uniqueRecords": 78,
     "fields": 4680,
     "statuses": {
-      "Da analizzare": 1661,
-      "Non individuato": 2156,
-      "Estratto automaticamente": 794,
+      "Da analizzare": 1561,
+      "Non individuato": 2252,
+      "Estratto automaticamente": 796,
       "Revisione registrata": 52,
-      "Discordante": 17
+      "Discordante": 19
     },
     "documentedResponsePercent": 1.11,
     "applicableResolvedPercent": 1.11,
@@ -77,55 +77,55 @@
   "protocolFields": 60,
   "protocolRecords": 85,
   "protocolStatuses": {
-    "Da analizzare": 1881,
-    "Non individuato": 2210,
-    "Estratto automaticamente": 931,
+    "Da analizzare": 1791,
+    "Non individuato": 2296,
+    "Estratto automaticamente": 934,
     "Revisione registrata": 59,
-    "Discordante": 19
+    "Discordante": 20
   },
-  "protocolPending": 363,
+  "protocolPending": 353,
   "protocolComplete": 0,
   "acquisitionFormats": {
-    "non classificato": 96,
-    "HTML": 302,
-    "PDF": 278,
+    "non classificato": 64,
+    "HTML": 307,
+    "ZIP": 11,
+    "PDF": 311,
     "DOCX": 23,
-    "ZIP": 9,
-    "IMAGE": 2,
-    "XLSX": 4
+    "XLSX": 5,
+    "IMAGE": 2
   },
   "acquisitionReadableFormats": {
-    "HTML": 284,
-    "PDF": 278,
+    "HTML": 295,
+    "ZIP": 11,
+    "PDF": 311,
     "DOCX": 23,
-    "ZIP": 9,
-    "IMAGE": 2,
-    "XLSX": 4
+    "XLSX": 5,
+    "IMAGE": 2
   },
-  "archiveMembers": 60,
-  "archiveMembersRead": 40,
-  "documentVersionChanges": 121,
+  "archiveMembers": 71,
+  "archiveMembersRead": 47,
+  "documentVersionChanges": 132,
   "dynamicPages": 66,
   "benchmark": {
     "sampleRecords": 40,
     "fields": 68,
     "counts": {
-      "match": 20,
-      "missing": 43,
+      "match": 22,
+      "missing": 40,
       "conflict": 1,
-      "different": 4
+      "different": 5
     },
-    "exactMatchCoverage": 29.41,
-    "precisionOnComparablePredictions": 83.33,
+    "exactMatchCoverage": 32.35,
+    "precisionOnComparablePredictions": 81.48,
     "method": "Corrispondenza esatta normalizzata; estrazione fresca prima di conservazione e revisioni; fonti e ambiti da auditare; non stima generalizzabile",
     "comparison": {
       "groups": {
         "all": {
           "fields": 39,
           "beforeMatches": 7,
-          "afterMatches": 14,
+          "afterMatches": 16,
           "beforePercent": 17.95,
-          "afterPercent": 35.9
+          "afterPercent": 41.03
         },
         "legacy10": {
           "fields": 19,
@@ -144,9 +144,9 @@
         "indexedOnly": {
           "fields": 15,
           "beforeMatches": 2,
-          "afterMatches": 4,
+          "afterMatches": 6,
           "beforePercent": 13.33,
-          "afterPercent": 26.67
+          "afterPercent": 40.0
         }
       },
       "note": "Baseline campione esteso da indice 16.0; provenienza non integralmente verificabile. Estratti indicizzati e riscontri diretti separati. Campione legacy da rivalidare; corrispondenza non equivale ad accuratezza generale."
