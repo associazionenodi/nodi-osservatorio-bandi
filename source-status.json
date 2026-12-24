@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-23T15:38:32+00:00",
+  "checked": "2026-12-24T15:31:51+00:00",
   "sources": [
     {
       "name": "CSVnet",
@@ -80,12 +80,9 @@
     },
     {
       "name": "Ministero Lavoro",
-      "status": "campione esaminato",
+      "status": "accesso non riuscito: ValueError",
       "found": 0,
-      "errors": 0,
-      "seedsReached": 1,
-      "seedsTotal": 1,
-      "candidates": 1
+      "errors": 1
     },
     {
       "name": "Con i Bambini",
