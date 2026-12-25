@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-24T15:31:51+00:00",
+  "checked": "2026-12-25T15:34:13+00:00",
   "sources": [
     {
       "name": "CSVnet",
@@ -15,10 +15,10 @@
       "name": "Regione Campania",
       "status": "campione esaminato",
       "found": 0,
-      "errors": 0,
-      "seedsReached": 2,
+      "errors": 1,
+      "seedsReached": 1,
       "seedsTotal": 2,
-      "candidates": 9,
+      "candidates": 2,
       "rechecked": 1
     },
     {
@@ -32,12 +32,9 @@
     },
     {
       "name": "Monitoraggio Campania",
-      "status": "campione esaminato",
+      "status": "accesso non riuscito: ValueError",
       "found": 0,
-      "errors": 0,
-      "seedsReached": 1,
-      "seedsTotal": 1,
-      "candidates": 7
+      "errors": 1
     },
     {
       "name": "Fondazione CON IL SUD",
