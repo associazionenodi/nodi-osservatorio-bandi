@@ -68,7 +68,7 @@
         "page": null,
         "role": "allegato collegato",
         "documentMethod": "HTML",
-        "sha256": "f167854ceb9c57cbb048ef1c5678df6f730caec1adbc40fae262c606c35e7e37",
+        "sha256": "fd8318087c435b42d744ca507701e821d8bf9320dd9b6bee3452196bfba9635f",
         "member": null,
         "locator": null,
         "contentSha256": null
@@ -103,7 +103,7 @@
         "page": null,
         "role": "riferimento ufficiale riportato",
         "documentMethod": "HTML",
-        "sha256": "561e5d0bc5dc826be28b63bf59aef142d699a7628d139868f8feafd157794990",
+        "sha256": "6f654ede7867928fe754f6f80912bf98df16e58e6498e3f0ed3f06f8efef1b87",
         "member": null,
         "locator": null,
         "contentSha256": null
@@ -118,7 +118,7 @@
         "page": null,
         "role": "riferimento ufficiale riportato",
         "documentMethod": "HTML",
-        "sha256": "561e5d0bc5dc826be28b63bf59aef142d699a7628d139868f8feafd157794990",
+        "sha256": "6f654ede7867928fe754f6f80912bf98df16e58e6498e3f0ed3f06f8efef1b87",
         "member": null,
         "locator": null,
         "contentSha256": null
@@ -133,7 +133,7 @@
         "page": null,
         "role": "riferimento ufficiale riportato",
         "documentMethod": "HTML",
-        "sha256": "561e5d0bc5dc826be28b63bf59aef142d699a7628d139868f8feafd157794990",
+        "sha256": "6f654ede7867928fe754f6f80912bf98df16e58e6498e3f0ed3f06f8efef1b87",
         "member": null,
         "locator": null,
         "contentSha256": null
@@ -229,7 +229,7 @@
         "page": null,
         "role": "riferimento ufficiale riportato",
         "documentMethod": "HTML",
-        "sha256": "8c45123028c01e4279ddbdf4502e818acda0a651eed9530f901629a4d518c7dc",
+        "sha256": "1339b66bf7c0c440ce5abd3f74e95a92dd247e379274b42ab14f25c9fcbe6b18",
         "member": null,
         "locator": null,
         "contentSha256": null
@@ -324,7 +324,7 @@
         "page": null,
         "role": "segnalazione",
         "documentMethod": "HTML",
-        "sha256": "1fc0ca13341e98dddd581f9de16a4581c562def29723b5d5acd5be1c4b87f691",
+        "sha256": "361643b3305fc53edd58499f6a60d5b083c4ea918bfda29fa9ff4b9c44cf1a46",
         "member": null,
         "locator": null,
         "contentSha256": null
@@ -339,7 +339,7 @@
         "page": null,
         "role": "segnalazione",
         "documentMethod": "HTML",
-        "sha256": "1fc0ca13341e98dddd581f9de16a4581c562def29723b5d5acd5be1c4b87f691",
+        "sha256": "361643b3305fc53edd58499f6a60d5b083c4ea918bfda29fa9ff4b9c44cf1a46",
         "member": null,
         "locator": null,
         "contentSha256": null
@@ -355,7 +355,7 @@
         "page": null,
         "role": "segnalazione",
         "documentMethod": "HTML",
-        "sha256": "1fc0ca13341e98dddd581f9de16a4581c562def29723b5d5acd5be1c4b87f691",
+        "sha256": "361643b3305fc53edd58499f6a60d5b083c4ea918bfda29fa9ff4b9c44cf1a46",
         "member": null,
         "locator": null,
         "contentSha256": null
@@ -390,7 +390,7 @@
         "page": null,
         "role": "riferimento ufficiale riportato",
         "documentMethod": "HTML",
-        "sha256": "1fee9d83480250f45b6adc9d27b6e3b3b44880d252c8e579b58009b6f45bc2f8",
+        "sha256": "345121cd7095bbc36ae375a63e6f8f3d36917d48a8dda3fc086408c64abb03f4",
         "member": null,
         "locator": null,
         "contentSha256": null
@@ -405,7 +405,7 @@
         "page": null,
         "role": "riferimento ufficiale riportato",
         "documentMethod": "HTML",
-        "sha256": "1fee9d83480250f45b6adc9d27b6e3b3b44880d252c8e579b58009b6f45bc2f8",
+        "sha256": "345121cd7095bbc36ae375a63e6f8f3d36917d48a8dda3fc086408c64abb03f4",
         "member": null,
         "locator": null,
         "contentSha256": null
@@ -420,7 +420,7 @@
         "page": null,
         "role": "riferimento ufficiale riportato",
         "documentMethod": "HTML",
-        "sha256": "1fee9d83480250f45b6adc9d27b6e3b3b44880d252c8e579b58009b6f45bc2f8",
+        "sha256": "345121cd7095bbc36ae375a63e6f8f3d36917d48a8dda3fc086408c64abb03f4",
         "member": null,
         "locator": null,
         "contentSha256": null
@@ -541,7 +541,7 @@
         "page": null,
         "role": "riferimento ufficiale riportato",
         "documentMethod": "HTML",
-        "sha256": "43d202b4a020ddcf61a814c91c49f70fd00b27126e39d875651ec90322a4f19d",
+        "sha256": "44364b6b61301cf8f09404c06b4d96fa5e3dad6bace9ac86ed030fb26c784a3e",
         "member": null,
         "locator": null,
         "contentSha256": null
@@ -556,7 +556,7 @@
         "page": null,
         "role": "riferimento ufficiale riportato",
         "documentMethod": "HTML",
-        "sha256": "43d202b4a020ddcf61a814c91c49f70fd00b27126e39d875651ec90322a4f19d",
+        "sha256": "44364b6b61301cf8f09404c06b4d96fa5e3dad6bace9ac86ed030fb26c784a3e",
         "member": null,
         "locator": null,
         "contentSha256": null
@@ -571,7 +571,7 @@
         "page": null,
         "role": "segnalazione",
         "documentMethod": "HTML",
-        "sha256": "9e8e206a65f8f45d069a3867ebfed324950133f2a6ba6dbddff66d0fcca5bb54",
+        "sha256": "e4ff0b6a1c00e94a64eb3018f83999d19530f5845bf0bc1b75a5cd3e0bb6e473",
         "member": null,
         "locator": null,
         "contentSha256": null
@@ -609,7 +609,7 @@
         "page": null,
         "role": "segnalazione",
         "documentMethod": "HTML",
-        "sha256": "6f5b924d49f153b0dd714d0f7d83e6a12c0d0b4820d7e37d0bbfb88f6a64452d",
+        "sha256": "774c33d6c777bec99bbf79f2ad649d0e92205e6385c4ac3852272856514e12a8",
         "member": null,
         "locator": null,
         "contentSha256": null
@@ -624,7 +624,7 @@
         "page": null,
         "role": "segnalazione",
         "documentMethod": "HTML",
-        "sha256": "6f5b924d49f153b0dd714d0f7d83e6a12c0d0b4820d7e37d0bbfb88f6a64452d",
+        "sha256": "774c33d6c777bec99bbf79f2ad649d0e92205e6385c4ac3852272856514e12a8",
         "member": null,
         "locator": null,
         "contentSha256": null
@@ -743,7 +743,7 @@
         "page": null,
         "role": "segnalazione",
         "documentMethod": "HTML",
-        "sha256": "9158b804a216b49d7000ebb973f389a3704cc79c458ecc1918b55993a41b8701",
+        "sha256": "ebd5211d1a0d0cba8cae3c51e1939675205bf0c9f24d79a8edb119a0e0977aab",
         "member": null,
         "locator": null,
         "contentSha256": null
@@ -758,7 +758,7 @@
         "page": null,
         "role": "segnalazione",
         "documentMethod": "HTML",
-        "sha256": "9158b804a216b49d7000ebb973f389a3704cc79c458ecc1918b55993a41b8701",
+        "sha256": "ebd5211d1a0d0cba8cae3c51e1939675205bf0c9f24d79a8edb119a0e0977aab",
         "member": null,
         "locator": null,
         "contentSha256": null
@@ -773,7 +773,7 @@
         "page": null,
         "role": "segnalazione",
         "documentMethod": "HTML",
-        "sha256": "9158b804a216b49d7000ebb973f389a3704cc79c458ecc1918b55993a41b8701",
+        "sha256": "ebd5211d1a0d0cba8cae3c51e1939675205bf0c9f24d79a8edb119a0e0977aab",
         "member": null,
         "locator": null,
         "contentSha256": null
@@ -884,7 +884,7 @@
         "page": null,
         "role": "segnalazione",
         "documentMethod": "HTML",
-        "sha256": "3514186e6ceefd24fe8a8cff4b240bc17b16de200f79e26e63feb8ae512766d4",
+        "sha256": "7bdf57f581366caf170b407e159161e9754dfb8ece7cc923ff225329b21532fa",
         "member": null,
         "locator": null,
         "contentSha256": null
@@ -899,7 +899,7 @@
         "page": null,
         "role": "segnalazione",
         "documentMethod": "HTML",
-        "sha256": "3514186e6ceefd24fe8a8cff4b240bc17b16de200f79e26e63feb8ae512766d4",
+        "sha256": "7bdf57f581366caf170b407e159161e9754dfb8ece7cc923ff225329b21532fa",
         "member": null,
         "locator": null,
         "contentSha256": null
@@ -914,7 +914,7 @@
         "page": null,
         "role": "allegato collegato",
         "documentMethod": "HTML",
-        "sha256": "b6f5619221cbe2cf751aaf658c803d4eda5912faff25d955fbf9c1682b086532",
+        "sha256": "d3679bcdfc37d96bba270201802e53157c4cdbad852ac06e07f6a465bc7b86dd",
         "member": null,
         "locator": null,
         "contentSha256": null
@@ -1081,45 +1081,45 @@
     "candidates": [
       {
         "field": "unclassified",
-        "value": "€ 5.490",
-        "quote": "richiamata domanda n. 78635 e determinato l’importo del ristoro riconosciuto all’organismo beneficiario nella misura di € 5.490,00 (euro cinquemilaquattronovanta/00) al lordo dell’imposta di bollo. DECRETA Art. 1 Le domande n. DOM",
+        "value": "€ 500.000",
+        "quote": "ienze territoriali e associative, anche online; DETERMINA art. 1 Sono oggetto di interventi finanziari, per complessivi € 500.000,00 (cinquecentomila/00) di cui alle premesse del presente Avviso pubblico, i progetti di organismi pub",
         "kind": "money",
         "method": "importo prima del contesto",
-        "url": "https://spettacolo.cultura.gov.it/wp-content/uploads/2022/09/Integrazione_D.M.-369_2021_EDITORIA_MUSICALE_D.D.G._ammessi-con-riserva__-signed-Rep.-1130.pdf",
-        "page": 3,
+        "url": "https://spettacolo.cultura.gov.it/wp-content/uploads/2014/11/AVVISO-Lotto-Jazz.pdf",
+        "page": 1,
         "role": "allegato collegato",
         "documentMethod": "testo",
-        "sha256": "4c413fadb10320edb6aeda18d04d2e2eb2123473e24389e2d12415b8a60f88d8",
+        "sha256": "77d25edb8cb98ae70d10fb7709c9ec17588ba4f876c62738c77385253ef4661d",
         "member": null,
         "locator": null,
         "contentSha256": null
       },
       {
         "field": "unclassified",
-        "value": "€ 5.490",
-        "quote": "cui all’articolo 183, comma 2, del decreto-legge n. 34 del 2020 per il sostegno dell’editoria musicale per l’importo di € 5.490,00 (euro cinquemilaquattronovanta/00) al lordo dell’imposta di bollo. Art. 3 (Imputazione a Bilancio)",
-        "kind": "money",
+        "value": "20%",
+        "quote": "2. L'importo del contributo sarà proporzionalmente ridotto in caso di scostamento dei costi a consuntivo superiore del 20 per cento rispetto al progetto presentato a preventivo. 3. Il Direttore generale Spettacolo, in presenza di u",
+        "kind": "percent",
         "method": "importo prima del contesto",
-        "url": "https://spettacolo.cultura.gov.it/wp-content/uploads/2022/09/Integrazione_D.M.-369_2021_EDITORIA_MUSICALE_D.D.G._ammessi-con-riserva__-signed-Rep.-1130.pdf",
-        "page": 3,
+        "url": "https://spettacolo.cultura.gov.it/wp-content/uploads/2026/11/BANDO-DM-20.03.2025-n.-75_Accesso-modalita-e-criteri-attribuzione-e-erogazione-risorse-a-valere-sul-Fondo-nazionale-rievocazione-storica-signed.pdf",
+        "page": 5,
         "role": "allegato collegato",
         "documentMethod": "testo",
-        "sha256": "4c413fadb10320edb6aeda18d04d2e2eb2123473e24389e2d12415b8a60f88d8",
+        "sha256": "e1bd3209330a6c3e928e3bf9c8bf7377fd5eefba13d580e5987c3c34a187749d",
         "member": null,
         "locator": null,
         "contentSha256": null
       },
       {
         "field": "unclassified",
-        "value": "€ 5.490",
-        "quote": "spesa di cui al presente decreto, relativamente a quanto assegnato all’ organismo ammesso è pari complessivamente ad € € 5.490,00 (euro cinquemilaquattronovanta/00) al lordo dell’imposta di bollo, graverà sul capitolo 6683, pg 1,",
+        "value": "€ 43.860",
+        "quote": "essi a contributo e dei rispettivi progetti. Ass. cult. Jazz Network di Ravenna (Emilia Romagna) – A Iazz Educational – € 43.860 Ass. cult. Mulab di Torvaianica di Roma (Lazio) – WinJazz – Woman in Jazz – € 54.094 Ass. Centro St",
         "kind": "money",
         "method": "importo prima del contesto",
-        "url": "https://spettacolo.cultura.gov.it/wp-content/uploads/2022/09/Integrazione_D.M.-369_2021_EDITORIA_MUSICALE_D.D.G._ammessi-con-riserva__-signed-Rep.-1130.pdf",
-        "page": 3,
+        "url": "https://spettacolo.cultura.gov.it/musica-jazz-italiana-2015-assegnazione-contributi/",
+        "page": null,
         "role": "allegato collegato",
-        "documentMethod": "testo",
-        "sha256": "4c413fadb10320edb6aeda18d04d2e2eb2123473e24389e2d12415b8a60f88d8",
+        "documentMethod": "HTML",
+        "sha256": "3813b371577bb32d1c9da88175391975a8d102187706ed178bc4bf279fc79f49",
         "member": null,
         "locator": null,
         "contentSha256": null
@@ -1159,7 +1159,7 @@
         "page": null,
         "role": "riferimento ufficiale riportato",
         "documentMethod": "HTML",
-        "sha256": "4709a86da6f84cf240995ea9fdcc348f9c69ed8c0f259de8946d22a54da9f657",
+        "sha256": "f8af0b60c3eacbba6483c57b6ab907d414879c2ef4d912564314e34f2fe3cdd7",
         "member": null,
         "locator": null,
         "contentSha256": null
@@ -1174,7 +1174,7 @@
         "page": null,
         "role": "riferimento ufficiale riportato",
         "documentMethod": "HTML",
-        "sha256": "4709a86da6f84cf240995ea9fdcc348f9c69ed8c0f259de8946d22a54da9f657",
+        "sha256": "f8af0b60c3eacbba6483c57b6ab907d414879c2ef4d912564314e34f2fe3cdd7",
         "member": null,
         "locator": null,
         "contentSha256": null
@@ -1189,7 +1189,7 @@
         "page": null,
         "role": "riferimento ufficiale riportato",
         "documentMethod": "HTML",
-        "sha256": "4709a86da6f84cf240995ea9fdcc348f9c69ed8c0f259de8946d22a54da9f657",
+        "sha256": "f8af0b60c3eacbba6483c57b6ab907d414879c2ef4d912564314e34f2fe3cdd7",
         "member": null,
         "locator": null,
         "contentSha256": null
@@ -1285,7 +1285,7 @@
         "page": null,
         "role": "riferimento ufficiale riportato",
         "documentMethod": "HTML",
-        "sha256": "c55753640c740fde66aa9e14247501d5ce5e48dd4f1e370cd080b9679442d030",
+        "sha256": "1c54e806a2120ece9fecdc7fe70223384ee8c2e495d2b55d277547b462225f0d",
         "member": null,
         "locator": null,
         "contentSha256": null
@@ -1300,7 +1300,7 @@
         "page": null,
         "role": "riferimento ufficiale riportato",
         "documentMethod": "HTML",
-        "sha256": "c55753640c740fde66aa9e14247501d5ce5e48dd4f1e370cd080b9679442d030",
+        "sha256": "1c54e806a2120ece9fecdc7fe70223384ee8c2e495d2b55d277547b462225f0d",
         "member": null,
         "locator": null,
         "contentSha256": null
@@ -1315,7 +1315,7 @@
         "page": null,
         "role": "riferimento ufficiale riportato",
         "documentMethod": "HTML",
-        "sha256": "c55753640c740fde66aa9e14247501d5ce5e48dd4f1e370cd080b9679442d030",
+        "sha256": "1c54e806a2120ece9fecdc7fe70223384ee8c2e495d2b55d277547b462225f0d",
         "member": null,
         "locator": null,
         "contentSha256": null
@@ -1344,7 +1344,7 @@
         "page": null,
         "role": "riferimento ufficiale riportato",
         "documentMethod": "HTML",
-        "sha256": "7d69519b088d288c20611971062eaebaeaab1a24af4e0b199ab2600d4f56841d",
+        "sha256": "b1183d8141f490a136d75baa4539cfbd8776cd1d6cecf291bfe017762962ca6a",
         "member": null,
         "locator": null,
         "contentSha256": null
@@ -1359,7 +1359,7 @@
         "page": null,
         "role": "riferimento ufficiale riportato",
         "documentMethod": "HTML",
-        "sha256": "7d69519b088d288c20611971062eaebaeaab1a24af4e0b199ab2600d4f56841d",
+        "sha256": "b1183d8141f490a136d75baa4539cfbd8776cd1d6cecf291bfe017762962ca6a",
         "member": null,
         "locator": null,
         "contentSha256": null
@@ -1374,7 +1374,7 @@
         "page": null,
         "role": "riferimento ufficiale riportato",
         "documentMethod": "HTML",
-        "sha256": "7d69519b088d288c20611971062eaebaeaab1a24af4e0b199ab2600d4f56841d",
+        "sha256": "b1183d8141f490a136d75baa4539cfbd8776cd1d6cecf291bfe017762962ca6a",
         "member": null,
         "locator": null,
         "contentSha256": null
@@ -1407,7 +1407,7 @@
         "page": null,
         "role": "riferimento ufficiale riportato",
         "documentMethod": "HTML",
-        "sha256": "706c1fc9fde885c3a084fe11d1be37e792ee538c3e6645ac03cab8f0ed93b524",
+        "sha256": "13036a51e4cc80de4281902bdbb94a7a6cce9828c849ba81418a2b7334b6d251",
         "member": null,
         "locator": null,
         "contentSha256": null
@@ -1422,7 +1422,7 @@
         "page": null,
         "role": "riferimento ufficiale riportato",
         "documentMethod": "HTML",
-        "sha256": "706c1fc9fde885c3a084fe11d1be37e792ee538c3e6645ac03cab8f0ed93b524",
+        "sha256": "13036a51e4cc80de4281902bdbb94a7a6cce9828c849ba81418a2b7334b6d251",
         "member": null,
         "locator": null,
         "contentSha256": null
@@ -1437,7 +1437,7 @@
         "page": null,
         "role": "riferimento ufficiale riportato",
         "documentMethod": "HTML",
-        "sha256": "706c1fc9fde885c3a084fe11d1be37e792ee538c3e6645ac03cab8f0ed93b524",
+        "sha256": "13036a51e4cc80de4281902bdbb94a7a6cce9828c849ba81418a2b7334b6d251",
         "member": null,
         "locator": null,
         "contentSha256": null
@@ -1467,7 +1467,7 @@
         "page": null,
         "role": "riferimento candidato da ricerca titolo",
         "documentMethod": "HTML",
-        "sha256": "a445de0400204e9b76c513b8b03bbdfd174d92974b8d31e4e6e2f5f7cef61cc5",
+        "sha256": "e225d82130fb7b3ad532b3e1d3cf6ee82e1da52c3d9a1f1b48aa6aff5e3180fa",
         "member": null,
         "locator": null,
         "contentSha256": null
@@ -1482,7 +1482,7 @@
         "page": null,
         "role": "riferimento candidato da ricerca titolo",
         "documentMethod": "HTML",
-        "sha256": "a445de0400204e9b76c513b8b03bbdfd174d92974b8d31e4e6e2f5f7cef61cc5",
+        "sha256": "e225d82130fb7b3ad532b3e1d3cf6ee82e1da52c3d9a1f1b48aa6aff5e3180fa",
         "member": null,
         "locator": null,
         "contentSha256": null
@@ -1497,7 +1497,7 @@
         "page": null,
         "role": "riferimento candidato da ricerca titolo",
         "documentMethod": "HTML",
-        "sha256": "a445de0400204e9b76c513b8b03bbdfd174d92974b8d31e4e6e2f5f7cef61cc5",
+        "sha256": "e225d82130fb7b3ad532b3e1d3cf6ee82e1da52c3d9a1f1b48aa6aff5e3180fa",
         "member": null,
         "locator": null,
         "contentSha256": null
@@ -1569,51 +1569,51 @@
       "budget": "€ 0",
       "duration": "2–12 mesi",
       "procedure": "A graduatoria",
-      "balance": "20%",
-      "deadlineDate": "2022-02-23"
+      "deadlineDate": "2022-02-23",
+      "balance": "20%"
     },
     "candidates": [
       {
         "field": "unclassified",
-        "value": "€ 6",
-        "quote": "promoted. 4 https://eur-lex.europa.eu/legal-content/en/TXT/?uri=CELEX:52018DC0269 5 https://youth.europa.eu/strategy_en 6 EUR-Lex - 32022H0411(01) - EN - EUR-Lex (europa.eu) 7 Joint Statement by the Council and the Representa",
-        "kind": "money",
+        "value": "25%",
+        "quote": "associati al programma28 può essere limitato, in quanto i beneficiari delle sovvenzioni possono utilizzare solo fino al 25 % della sovvenzione del progetto per coinvolgere partecipanti di tali paesi29. Le attività nei paesi",
+        "kind": "percent",
         "method": "importo prima del contesto",
-        "url": "https://agenziagioventu.gov.it/wp-content/uploads/2022/12/european_solidarity_corps_guide_2023_en.pdf",
-        "page": 8,
+        "url": "https://agenziagioventu.gov.it/wp-content/uploads/2026/11/european_solidarity_corps_guide_2027_IT_0.pdf",
+        "page": 16,
         "role": "allegato collegato",
         "documentMethod": "testo",
-        "sha256": "59b53f479234ce967d7c1b460aed46dc63fab1d0592de074428f972fadd7ca08",
+        "sha256": "70a8a20b366abdb7a4621b00b65bd38b65c6d72309843626441ed81403b6c8a2",
         "member": null,
         "locator": null,
         "contentSha256": null
       },
       {
         "field": "unclassified",
-        "value": "€ 1.009.000.000.000",
-        "quote": "– What is the budget WHAT IS THE BUDGET? The European Solidarity Corps has an overall indicative financial envelope of EUR 1.009 billion of the EU Budget for the period 2021-2027. The annual budget is adopted by the Budgetary Authority.",
-        "kind": "money",
+        "value": "25%",
+        "quote": "tari che sono cittadini ucraini (che soggiornano legalmente nell'UE o in Ucraina) sono esentati da tale limitazione del 25 %. Ai fini dell'applicazione della limitazione, essi sono considerati partecipanti provenienti da uno",
+        "kind": "percent",
         "method": "importo prima del contesto",
-        "url": "https://agenziagioventu.gov.it/wp-content/uploads/2022/12/european_solidarity_corps_guide_2023_en.pdf",
-        "page": 14,
+        "url": "https://agenziagioventu.gov.it/wp-content/uploads/2026/11/european_solidarity_corps_guide_2027_IT_0.pdf",
+        "page": 16,
         "role": "allegato collegato",
         "documentMethod": "testo",
-        "sha256": "59b53f479234ce967d7c1b460aed46dc63fab1d0592de074428f972fadd7ca08",
+        "sha256": "70a8a20b366abdb7a4621b00b65bd38b65c6d72309843626441ed81403b6c8a2",
         "member": null,
         "locator": null,
         "contentSha256": null
       },
       {
         "field": "unclassified",
-        "value": "€ 1.009.000.000.000",
-        "quote": "ns/reference-documents-resources_en ). 11 The European Solidarity Corps has an overall indicative financial envelope of EUR 1.009 billion of the EU Budget for the period 2021-2027. The annual budget is adopted by the Budgetary Authority.",
-        "kind": "money",
+        "value": "25%",
+        "quote": "tezione temporanea sarà prorogata oltre tale data). 29 Nel caso di progetti con quattro volontari o meno, il limite del 25 % può essere superato per consentire la partecipazione di un volontario di un paese terzo non associa",
+        "kind": "percent",
         "method": "importo prima del contesto",
-        "url": "https://agenziagioventu.gov.it/wp-content/uploads/2022/12/european_solidarity_corps_guide_2023_en.pdf",
-        "page": 14,
+        "url": "https://agenziagioventu.gov.it/wp-content/uploads/2026/11/european_solidarity_corps_guide_2027_IT_0.pdf",
+        "page": 16,
         "role": "allegato collegato",
         "documentMethod": "testo",
-        "sha256": "59b53f479234ce967d7c1b460aed46dc63fab1d0592de074428f972fadd7ca08",
+        "sha256": "70a8a20b366abdb7a4621b00b65bd38b65c6d72309843626441ed81403b6c8a2",
         "member": null,
         "locator": null,
         "contentSha256": null
@@ -1661,7 +1661,7 @@
         "page": null,
         "role": "allegato collegato",
         "documentMethod": "HTML",
-        "sha256": "dc9cff7a340e502678eeedf0d8312be81979a453b23ca5611dfddd42622d461e",
+        "sha256": "7d963d4ae41b2ca1003dc5db6774668f11d20ce43f482d0f8cb985ab6a3e3269",
         "member": null,
         "locator": null,
         "contentSha256": null
@@ -1716,48 +1716,48 @@
     "candidates": [
       {
         "field": "unclassified",
-        "value": "€ 5.000",
-        "quote": "orma y nombre del proveedor | | | | | | | | | | | | Total en moneda local | | | | Total en Euro (max € 5.000,00) * | | | | Nombre del banco | Dirección del banco | Titular de la cuenta y Dirección (no pued",
+        "value": "€ 651.540",
+        "quote": ". ANNO 2024 Finanziamento: ig Caritas 138 MICROPROGETTI € 651.540 4S Italiana organismo pastorale della CEL 109 in Africa | 11 in America Latina 14 in Asia | 2 in",
         "kind": "money",
         "method": "importo prima del contesto",
-        "url": "https://www.caritas.it/wp-content/uploads/sites/2/2025/12/ESP_Formulario_presentacion_MP.docx",
+        "url": "https://www.caritas.it/wp-content/uploads/sites/2/2024/12/Microprogetti_2024.jpg",
         "page": null,
         "role": "allegato collegato",
-        "documentMethod": "DOCX",
-        "sha256": "4907e6d1180bb7788df9c28361e859560d00c4512e4413cfefaf21e946e66321",
+        "documentMethod": "OCR immagine",
+        "sha256": "51cfa7b4cd39cdf8f30a7002e5c96712a6149449879e62a08a85b4b7c4e21108",
         "member": null,
         "locator": null,
-        "contentSha256": "4907e6d1180bb7788df9c28361e859560d00c4512e4413cfefaf21e946e66321"
+        "contentSha256": "51cfa7b4cd39cdf8f30a7002e5c96712a6149449879e62a08a85b4b7c4e21108"
       },
       {
         "field": "unclassified",
-        "value": "€ 4.945",
-        "quote": "o di favorire la coesione sociale, l'inclusione e il benessere dei bambini ■ Causale: “MP 126/26 REP. CENTRAFRICANA ” | 4.945 euro TANZANIA | DIOCESI DI DAR ES SALAAM Formazione e supporto per l’autonomia delle donne rurali IIl mi",
+        "value": "€ 10.000",
+        "quote": "smo pastorale della CEL 109 in Africa | 11 in America Latina 14 in Asia | 2 in Europa | 2 in Medio Oriente SERBIA 2MP-€ 10.000 LIBANO 2 MP -€ 9.900 SENEGAL CUBA 4 MP -€ 19.300 1 MP -€ 4.800 GUINEA BISSAU 1 MP-€ 5.000 GUIN",
         "kind": "money",
         "method": "importo prima del contesto",
-        "url": "https://www.caritas.it/wp-content/uploads/sites/2/2026/10/Lista-Micro_ottobre_Caritas_Italiana.pdf",
-        "page": 1,
+        "url": "https://www.caritas.it/wp-content/uploads/sites/2/2024/12/Microprogetti_2024.jpg",
+        "page": null,
         "role": "allegato collegato",
-        "documentMethod": "testo",
-        "sha256": "ce5e9d7b8cf85ecd6cf6085ecab94a02299673c9d5e55a9eaddb898659021bca",
+        "documentMethod": "OCR immagine",
+        "sha256": "51cfa7b4cd39cdf8f30a7002e5c96712a6149449879e62a08a85b4b7c4e21108",
         "member": null,
         "locator": null,
-        "contentSha256": null
+        "contentSha256": "51cfa7b4cd39cdf8f30a7002e5c96712a6149449879e62a08a85b4b7c4e21108"
       },
       {
         "field": "unclassified",
-        "value": "€ 3.700",
-        "quote": "elle perdite post-raccolta e l'avvio di processi di trasformazione a valore aggiunto. ■ Causale: “MP 122/26 TANZANIA” | 3.700 euro | | | | | COMUNICAZIONI MMMIIICCCRRROOOPPPRRROOOGGGEEETTTTTTIII DDDIII SSSVVVIIILLLUUUPPPPPPO",
+        "value": "€ 9.900",
+        "quote": "109 in Africa | 11 in America Latina 14 in Asia | 2 in Europa | 2 in Medio Oriente SERBIA 2MP-€ 10.000 LIBANO 2 MP -€ 9.900 SENEGAL CUBA 4 MP -€ 19.300 1 MP -€ 4.800 GUINEA BISSAU 1 MP-€ 5.000 GUINEA CONAKRY \\) 3MP-€14.",
         "kind": "money",
         "method": "importo prima del contesto",
-        "url": "https://www.caritas.it/wp-content/uploads/sites/2/2026/10/Lista-Micro_ottobre_Caritas_Italiana.pdf",
-        "page": 1,
+        "url": "https://www.caritas.it/wp-content/uploads/sites/2/2024/12/Microprogetti_2024.jpg",
+        "page": null,
         "role": "allegato collegato",
-        "documentMethod": "testo",
-        "sha256": "ce5e9d7b8cf85ecd6cf6085ecab94a02299673c9d5e55a9eaddb898659021bca",
+        "documentMethod": "OCR immagine",
+        "sha256": "51cfa7b4cd39cdf8f30a7002e5c96712a6149449879e62a08a85b4b7c4e21108",
         "member": null,
         "locator": null,
-        "contentSha256": null
+        "contentSha256": "51cfa7b4cd39cdf8f30a7002e5c96712a6149449879e62a08a85b4b7c4e21108"
       }
     ]
   },
@@ -1783,7 +1783,7 @@
         "page": null,
         "role": "riferimento candidato da ricerca titolo",
         "documentMethod": "HTML",
-        "sha256": "3659794a118d5a11a13484a038e5ff1331c4f5e7937c5d65836b54f863b97aba",
+        "sha256": "2e26b891c4ac7ab6ee3f9dae069d92dae2605f6a7e30b609c0e8e2bed5c8b617",
         "member": null,
         "locator": null,
         "contentSha256": null
@@ -1798,7 +1798,7 @@
         "page": null,
         "role": "riferimento candidato da ricerca titolo",
         "documentMethod": "HTML",
-        "sha256": "3659794a118d5a11a13484a038e5ff1331c4f5e7937c5d65836b54f863b97aba",
+        "sha256": "2e26b891c4ac7ab6ee3f9dae069d92dae2605f6a7e30b609c0e8e2bed5c8b617",
         "member": null,
         "locator": null,
         "contentSha256": null
@@ -1813,7 +1813,7 @@
         "page": null,
         "role": "riferimento candidato da ricerca titolo",
         "documentMethod": "HTML",
-        "sha256": "3659794a118d5a11a13484a038e5ff1331c4f5e7937c5d65836b54f863b97aba",
+        "sha256": "2e26b891c4ac7ab6ee3f9dae069d92dae2605f6a7e30b609c0e8e2bed5c8b617",
         "member": null,
         "locator": null,
         "contentSha256": null
@@ -1844,7 +1844,7 @@
         "page": null,
         "role": "riferimento candidato da ricerca titolo",
         "documentMethod": "HTML",
-        "sha256": "06dbbb6c64350537806770d907a602b613b83fce5884fecae31d689510666cdd",
+        "sha256": "e6a95b94908f7f9d9ccf87ef0f185a40c6cb15c4a9e40257e410aeb4a90c4aa6",
         "member": null,
         "locator": null,
         "contentSha256": null
@@ -1929,7 +1929,7 @@
         "page": null,
         "role": "riferimento candidato da ricerca titolo",
         "documentMethod": "HTML",
-        "sha256": "9a46b8191efca4d108099105da02490fba566422824cc31ff0fc5270ef17e98c",
+        "sha256": "d2236cab0c23a6f41d9696739eb4ff5cfed7e4355c6abc2138e77be929cd09d6",
         "member": null,
         "locator": null,
         "contentSha256": null
@@ -1962,7 +1962,7 @@
         "page": null,
         "role": "riferimento ufficiale riportato",
         "documentMethod": "HTML",
-        "sha256": "ae332405ba4224688486692452b5571094d444fe62dbc67511da639695788314",
+        "sha256": "7ebd09200678427ae78b773c29fbfcef9fed1f1ab9e330853f24485500bb60a1",
         "member": null,
         "locator": null,
         "contentSha256": null
@@ -1977,7 +1977,7 @@
         "page": null,
         "role": "riferimento ufficiale riportato",
         "documentMethod": "HTML",
-        "sha256": "ae332405ba4224688486692452b5571094d444fe62dbc67511da639695788314",
+        "sha256": "7ebd09200678427ae78b773c29fbfcef9fed1f1ab9e330853f24485500bb60a1",
         "member": null,
         "locator": null,
         "contentSha256": null
@@ -1992,7 +1992,7 @@
         "page": null,
         "role": "riferimento ufficiale riportato",
         "documentMethod": "HTML",
-        "sha256": "ae332405ba4224688486692452b5571094d444fe62dbc67511da639695788314",
+        "sha256": "7ebd09200678427ae78b773c29fbfcef9fed1f1ab9e330853f24485500bb60a1",
         "member": null,
         "locator": null,
         "contentSha256": null
@@ -2026,7 +2026,7 @@
         "page": null,
         "role": "riferimento ufficiale riportato",
         "documentMethod": "HTML",
-        "sha256": "c8b4bc345bd72ee1dabfb30c2d7a732311a73c2e5166fc9e97e99c6c78f4a16b",
+        "sha256": "f54c62217b67a1421825e51d3800fb2e86f5a0c22548d8271921714242dbb8eb",
         "member": null,
         "locator": null,
         "contentSha256": null
@@ -2041,7 +2041,7 @@
         "page": null,
         "role": "riferimento ufficiale riportato",
         "documentMethod": "HTML",
-        "sha256": "c8b4bc345bd72ee1dabfb30c2d7a732311a73c2e5166fc9e97e99c6c78f4a16b",
+        "sha256": "f54c62217b67a1421825e51d3800fb2e86f5a0c22548d8271921714242dbb8eb",
         "member": null,
         "locator": null,
         "contentSha256": null
@@ -2056,7 +2056,7 @@
         "page": null,
         "role": "riferimento ufficiale riportato",
         "documentMethod": "HTML",
-        "sha256": "c8b4bc345bd72ee1dabfb30c2d7a732311a73c2e5166fc9e97e99c6c78f4a16b",
+        "sha256": "f54c62217b67a1421825e51d3800fb2e86f5a0c22548d8271921714242dbb8eb",
         "member": null,
         "locator": null,
         "contentSha256": null
@@ -2113,6 +2113,7 @@
       "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3AC2018%2F281%2F07&qid=1732115905650",
       "https://youth.europa.eu/sites/default/files/inline-files/european_solidarity_corps_guide_2027_EN.pdf",
       "https://youth.europa.eu/sites/default/files/inline-files/european_solidarity_corps_guide_2026_EN.pdf",
+      "https://youth.europa.eu/sites/default/files/inline-files/european_solidarity_corps_guide_2024_en_v2.pdf",
       "https://youth.europa.eu/sites/default/files/inline-files/European_solidarity_corps_guide_2024_en.pdf",
       "https://youth.europa.eu/sites/default/files/inline-files/european_solidarity_corps_guide_2023_en.pdf",
       "https://youth.europa.eu/sites/default/files/european_solidarity_corps_guide_2022_en_v2.pdf",
@@ -2133,51 +2134,51 @@
       "budget": "€ 0",
       "duration": "2–12 mesi",
       "procedure": "A graduatoria",
-      "deadlineDate": "2022-02-23",
-      "balance": "20%"
+      "balance": "20%",
+      "deadlineDate": "2022-02-23"
     },
     "candidates": [
       {
         "field": "unclassified",
-        "value": "€ 145.000.000",
-        "quote": "ta dei progetti La dotazione di bilancio complessiva stanziata per il presente invito a presentare proposte è stimata a 145 000 000 EUR. La dotazione di bilancio complessiva stanziata per l'invito a presentare proposte nonché la sua ri",
+        "value": "€ 23",
+        "quote": "In caso di viaggio Costi ammissibili Importo Norma di assegnazione finanziamento ecologico Per distanze tra 0 e 99 km: 23 EUR per partecipante. Per distanze tra 100 e 499 km: 180 EUR per 210 EUR partecipante. Per distanze tra",
         "kind": "money",
         "method": "importo prima del contesto",
-        "url": "https://agenziagioventu.gov.it/wp-content/uploads/2023/12/OJ_C_202301263_IT_TXT.pdf",
-        "page": 1,
+        "url": "https://agenziagioventu.gov.it/wp-content/uploads/2021/08/2021_ESC-GUIDE_V.2_ITA.pdf",
+        "page": 25,
         "role": "allegato collegato",
         "documentMethod": "testo",
-        "sha256": "e3f366fd387fe77973dd544803f3c9dfe96cb0308c00420ecab27a73cae6f9c1",
+        "sha256": "fdd3d4794ffee6baeb82f9b2fca809c72fee675ea5ec250d905fe92bebfc9ce2",
         "member": null,
         "locator": null,
         "contentSha256": null
       },
       {
         "field": "unclassified",
-        "value": "€ 142.200.000",
-        "quote": "ta dei progetti La dotazione di bilancio complessiva stanziata per il presente invito a presentare proposte è stimata a 142 200 000EUR. La dotazione di bilancio complessiva stanziata per l'invito a presentare proposte nonché la sua ri",
+        "value": "€ 180",
+        "quote": "ssegnazione finanziamento ecologico Per distanze tra 0 e 99 km: 23 EUR per partecipante. Per distanze tra 100 e 499 km: 180 EUR per 210 EUR partecipante. Per distanze tra 500 e 1 999 km: 275 EUR per 320 EUR In base alle distanz",
         "kind": "money",
         "method": "importo prima del contesto",
-        "url": "https://agenziagioventu.gov.it/wp-content/uploads/2022/12/CELEX_C2022_446_06_IT_TXT.pdf",
-        "page": 2,
+        "url": "https://agenziagioventu.gov.it/wp-content/uploads/2021/08/2021_ESC-GUIDE_V.2_ITA.pdf",
+        "page": 25,
         "role": "allegato collegato",
         "documentMethod": "testo",
-        "sha256": "ca30045f35f357a4235e93178a702285c32986e155d4195068a94e6b81944171",
+        "sha256": "fdd3d4794ffee6baeb82f9b2fca809c72fee675ea5ec250d905fe92bebfc9ce2",
         "member": null,
         "locator": null,
         "contentSha256": null
       },
       {
         "field": "unclassified",
-        "value": "€ 138.800.000",
-        "quote": "ta dei progetti La dotazione di bilancio complessiva stanziata per il presente invito a presentare proposte è stimata a 138 800 000EUR. La dotazione di bilancio complessiva stanziata per l’invito a presentare proposte, nonché la sua r",
+        "value": "€ 210",
+        "quote": "finanziamento ecologico Per distanze tra 0 e 99 km: 23 EUR per partecipante. Per distanze tra 100 e 499 km: 180 EUR per 210 EUR partecipante. Per distanze tra 500 e 1 999 km: 275 EUR per 320 EUR In base alle distanze di viaggio",
         "kind": "money",
         "method": "importo prima del contesto",
-        "url": "https://agenziagioventu.gov.it/wp-content/uploads/2021/11/CELEX_C2021_464_05_IT_TXT.pdf",
-        "page": 2,
+        "url": "https://agenziagioventu.gov.it/wp-content/uploads/2021/08/2021_ESC-GUIDE_V.2_ITA.pdf",
+        "page": 25,
         "role": "allegato collegato",
         "documentMethod": "testo",
-        "sha256": "14f0fa0da663ad377b812de102f23607783b1a0791c11670a9f832882b082af5",
+        "sha256": "fdd3d4794ffee6baeb82f9b2fca809c72fee675ea5ec250d905fe92bebfc9ce2",
         "member": null,
         "locator": null,
         "contentSha256": null
@@ -2240,7 +2241,6 @@
       "https://youth.europa.eu/sites/default/files/european_solidarity_corps_guide_2021_v2.pdf",
       "https://youth.europa.eu/sites/default/files/european_solidarity_corps_guide_2021.pdf",
       "https://youth.europa.eu/sites/default/files/european-solidarity-corps-guide_2020_en.pdf",
-      "https://youth.europa.eu/sites/default/files/european-solidarity-corps-guide-2019_en.pdf",
       "https://youth.europa.eu/sites/default/files/european-solidarity-corps-guide-2018_en.pdf",
       "https://youth.europa.eu/sites/default/files/inline-files/ESC51-VTJ-5B8C2150_watermark.pdf",
       "https://youth.europa.eu/sites/default/files/inline-files/ESC30-SOL-236FC38A_watermark.pdf",
@@ -2251,53 +2251,54 @@
     ],
     "fields": {
       "min": "€ 1.968.272,70",
+      "budget": "€ 0",
       "duration": "2–12 mesi",
       "procedure": "A graduatoria",
-      "balance": "20%",
-      "deadlineDate": "2022-02-23"
+      "deadlineDate": "2022-02-23",
+      "balance": "20%"
     },
     "candidates": [
       {
         "field": "unclassified",
-        "value": "€ 6",
-        "quote": "in 2025. 4 https://eur-lex.europa.eu/legal-content/en/TXT/?uri=CELEX:52018DC0269 5 https://youth.europa.eu/strategy_en 6 EUR-Lex -– 32022H0411(01) -– EN -– EUR-Lex (europa.eu) 7 Joint Statement by the Council and the Represe",
+        "value": "€ 60.000",
+        "quote": "− if the grant requested is less than or equal to EUR 60.000, the application will be assessed by minimum 1 expert (internal or external); − if the grant reques",
         "kind": "money",
         "method": "importo prima del contesto",
-        "url": "https://youth.europa.eu/sites/default/files/inline-files/European_solidarity_corps_guide_2025.pdf",
-        "page": 8,
+        "url": "https://agenziagioventu.gov.it/wp-content/uploads/2022/03/european_solidarity_corps_2022_-_guide_for_experts.pdf",
+        "page": 5,
         "role": "allegato collegato",
         "documentMethod": "testo",
-        "sha256": "5805c163d2c7893665471fc984bc93cf5b4cdcd3e8ee10c3189697a3ad1ec6da",
+        "sha256": "81db649b2fa0543400cfb0fb54daacd02960c89124ab63e48717651cf56e827e",
         "member": null,
         "locator": null,
         "contentSha256": null
       },
       {
         "field": "unclassified",
-        "value": "€ 1.009.000.000.000",
-        "quote": "– What is the budget WHAT IS THE BUDGET? The European Solidarity Corps has an overall indicative financial envelope of EUR 1.009 billion of the EU Budget for the period 2021-2027. The annual budget is adopted by the Budgetary Authority.",
+        "value": "€ 60.000",
+        "quote": "0, the application will be assessed by minimum 1 expert (internal or external); − if the grant requested is higher than EUR 60.000, the application will be assessed by minimum 2 experts (internal or external). The NAs are advised",
         "kind": "money",
         "method": "importo prima del contesto",
-        "url": "https://youth.europa.eu/sites/default/files/inline-files/European_solidarity_corps_guide_2025.pdf",
-        "page": 15,
+        "url": "https://agenziagioventu.gov.it/wp-content/uploads/2022/03/european_solidarity_corps_2022_-_guide_for_experts.pdf",
+        "page": 5,
         "role": "allegato collegato",
         "documentMethod": "testo",
-        "sha256": "5805c163d2c7893665471fc984bc93cf5b4cdcd3e8ee10c3189697a3ad1ec6da",
+        "sha256": "81db649b2fa0543400cfb0fb54daacd02960c89124ab63e48717651cf56e827e",
         "member": null,
         "locator": null,
         "contentSha256": null
       },
       {
         "field": "unclassified",
-        "value": "€ 16.530.000",
-        "quote": ": (https://youth.europa.eu/solidarity/organisations/reference-documents-resources_en). 20 This contribution amounted to EUR 16.53 million in 2023 and EUR 12.71 million in 2024. 12 The European Solidarity Corps has an overall indicative f",
+        "value": "€ 10.857.194",
+        "quote": "a dotazione finanziaria assegnata all’Italia per il 2022 per attuare il Programma Corpo Europeo di Solidarietà è pari a € 10.857.194,00, di cui € 8.275.192,00 destinati ai Progetti di Volontariato e ai Progetti di solidarietà. La resta",
         "kind": "money",
         "method": "importo prima del contesto",
-        "url": "https://youth.europa.eu/sites/default/files/inline-files/European_solidarity_corps_guide_2025.pdf",
-        "page": 15,
+        "url": "https://agenziagioventu.gov.it/wp-content/uploads/2022/02/Nota_Allocazione-fondi-ESC_QL_2022.pdf",
+        "page": 1,
         "role": "allegato collegato",
         "documentMethod": "testo",
-        "sha256": "5805c163d2c7893665471fc984bc93cf5b4cdcd3e8ee10c3189697a3ad1ec6da",
+        "sha256": "b4a3fe6510763c15f87e9df21deb57a8c0ddd5caf61a670daa0cc0e404bba0b9",
         "member": null,
         "locator": null,
         "contentSha256": null
@@ -2325,13 +2326,12 @@
       "https://youth.europa.eu/sites/default/files/inline-files/european_solidarity_corps_guide_2027_EN.pdf",
       "https://youth.europa.eu/sites/default/files/inline-files/european_solidarity_corps_guide_2026_EN.pdf",
       "https://youth.europa.eu/sites/default/files/inline-files/European_solidarity_corps_guide_2025.pdf",
+      "https://youth.europa.eu/sites/default/files/inline-files/european_solidarity_corps_guide_2024_en_v2.pdf",
       "https://youth.europa.eu/sites/default/files/inline-files/European_solidarity_corps_guide_2024_en.pdf",
       "https://youth.europa.eu/sites/default/files/inline-files/european_solidarity_corps_guide_2023_en.pdf",
       "https://youth.europa.eu/sites/default/files/european_solidarity_corps_guide_2022_en_v2.pdf",
-      "https://youth.europa.eu/sites/default/files/european_solidarity_corps_guide_2021_v2.pdf",
       "https://youth.europa.eu/sites/default/files/european_solidarity_corps_guide_2021.pdf",
       "https://youth.europa.eu/sites/default/files/european-solidarity-corps-guide_2020_en.pdf",
-      "https://youth.europa.eu/sites/default/files/european-solidarity-corps-guide-2019_en.pdf",
       "https://youth.europa.eu/sites/default/files/european-solidarity-corps-guide-2018_en.pdf",
       "https://youth.europa.eu/sites/default/files/inline-files/ESC-Declaration-of-Honour-for-Lead-Applicant-%28Coordinator%29.pdf",
       "https://youth.europa.eu/solidarity/organisations/calls-for-proposals",
@@ -2342,45 +2342,45 @@
     "candidates": [
       {
         "field": "unclassified",
-        "value": "€ 375.600.000",
-        "quote": "e the digital divide. WHAT IS THE BUDGET? The European Solidarity Corps has an overall indicative financial envelope of EUR 375.6 million of the EU Budget for the period 2018-2020. The annual budget is adopted by the Budgetary Authority.",
+        "value": "€ 6",
+        "quote": "in 2024. 4 https://eur-lex.europa.eu/legal-content/en/TXT/?uri=CELEX:52018DC0269 5 https://youth.europa.eu/strategy_en 6 EUR-Lex - 32022H0411(01) - EN - EUR-Lex (europa.eu) 7 Joint Statement by the Council and the Representa",
         "kind": "money",
         "method": "importo prima del contesto",
-        "url": "https://youth.europa.eu/sites/default/files/european-solidarity-corps-guide-2018_en.pdf",
-        "page": 11,
+        "url": "https://youth.europa.eu/sites/default/files/inline-files/european_solidarity_corps_guide_2024_en_v2.pdf",
+        "page": 8,
         "role": "allegato collegato",
         "documentMethod": "testo",
-        "sha256": "51564c6d9e2b2e7b932fd38f863745f19500ad192fe728ac150df90f229dc384",
+        "sha256": "c9ee47ed6d87bd4eee88bf0819ab844d2de683ad057f49e7e2d41711e27288a8",
         "member": null,
         "locator": null,
         "contentSha256": null
       },
       {
         "field": "unclassified",
-        "value": "€ 375.600.000",
-        "quote": "the need to overcome the digital divide. The European Solidarity Corps has an overall indicative financial envelope of EUR 375.6 million of the EU Budget for the period 2018-2020. The annual budget is adopted by the Budgetary Authority.",
+        "value": "€ 1.009.000.000.000",
+        "quote": "– What is the budget WHAT IS THE BUDGET? The European Solidarity Corps has an overall indicative financial envelope of EUR 1.009 billion of the EU Budget for the period 2021-2027. The annual budget is adopted by the Budgetary Authority.",
         "kind": "money",
         "method": "importo prima del contesto",
-        "url": "https://youth.europa.eu/sites/default/files/european-solidarity-corps-guide-2018_en.pdf",
-        "page": 11,
+        "url": "https://youth.europa.eu/sites/default/files/inline-files/european_solidarity_corps_guide_2024_en_v2.pdf",
+        "page": 14,
         "role": "allegato collegato",
         "documentMethod": "testo",
-        "sha256": "51564c6d9e2b2e7b932fd38f863745f19500ad192fe728ac150df90f229dc384",
+        "sha256": "c9ee47ed6d87bd4eee88bf0819ab844d2de683ad057f49e7e2d41711e27288a8",
         "member": null,
         "locator": null,
         "contentSha256": null
       },
       {
         "field": "unclassified",
-        "value": "10%",
-        "quote": "could include: job shadowing, meetings, workshops, conferences, seminars, training courses, coaching, etc. A maximum of 10 % of the total project budget can be allocated to complementary activities. HOW ARE VOLUNTEERING ACTI",
-        "kind": "percent",
+        "value": "€ 16,53",
+        "quote": ": (https://youth.europa.eu/solidarity/organisations/reference-documents-resources_en). 15 This contribution amounted to EUR 16.53 millions in 2023. 11 The European Solidarity Corps has an overall indicative financial envelope of",
+        "kind": "money",
         "method": "importo prima del contesto",
-        "url": "https://youth.europa.eu/sites/default/files/european-solidarity-corps-guide-2018_en.pdf",
-        "page": 25,
+        "url": "https://youth.europa.eu/sites/default/files/inline-files/european_solidarity_corps_guide_2024_en_v2.pdf",
+        "page": 14,
         "role": "allegato collegato",
         "documentMethod": "testo",
-        "sha256": "51564c6d9e2b2e7b932fd38f863745f19500ad192fe728ac150df90f229dc384",
+        "sha256": "c9ee47ed6d87bd4eee88bf0819ab844d2de683ad057f49e7e2d41711e27288a8",
         "member": null,
         "locator": null,
         "contentSha256": null
@@ -2473,7 +2473,7 @@
         "page": null,
         "role": "riferimento ufficiale riportato",
         "documentMethod": "HTML",
-        "sha256": "4a42b3de079a0c599061cac5415188cc28b753b4bc0464907870c09679c57669",
+        "sha256": "1374b56e1c30e3c45eeaa807378ed3905fe3e1e6f41fd6828ddfa81ce267b281",
         "member": null,
         "locator": null,
         "contentSha256": null
@@ -2488,7 +2488,7 @@
         "page": null,
         "role": "riferimento ufficiale riportato",
         "documentMethod": "HTML",
-        "sha256": "4a42b3de079a0c599061cac5415188cc28b753b4bc0464907870c09679c57669",
+        "sha256": "1374b56e1c30e3c45eeaa807378ed3905fe3e1e6f41fd6828ddfa81ce267b281",
         "member": null,
         "locator": null,
         "contentSha256": null
@@ -2503,7 +2503,7 @@
         "page": null,
         "role": "riferimento ufficiale riportato",
         "documentMethod": "HTML",
-        "sha256": "4a42b3de079a0c599061cac5415188cc28b753b4bc0464907870c09679c57669",
+        "sha256": "1374b56e1c30e3c45eeaa807378ed3905fe3e1e6f41fd6828ddfa81ce267b281",
         "member": null,
         "locator": null,
         "contentSha256": null
@@ -2532,7 +2532,7 @@
         "page": null,
         "role": "riferimento ufficiale riportato",
         "documentMethod": "HTML",
-        "sha256": "117dc5487ce35e9c5318f11c6de5224b46ec3243ccc60a4f4352bbdc8cfa9c18",
+        "sha256": "17555e85bcf516def8fb7f2f33afdb01c4ab5d055d42abe9ff5c5c84e1c8b473",
         "member": null,
         "locator": null,
         "contentSha256": null
@@ -2547,7 +2547,7 @@
         "page": null,
         "role": "riferimento ufficiale riportato",
         "documentMethod": "HTML",
-        "sha256": "117dc5487ce35e9c5318f11c6de5224b46ec3243ccc60a4f4352bbdc8cfa9c18",
+        "sha256": "17555e85bcf516def8fb7f2f33afdb01c4ab5d055d42abe9ff5c5c84e1c8b473",
         "member": null,
         "locator": null,
         "contentSha256": null
@@ -2562,7 +2562,7 @@
         "page": null,
         "role": "riferimento ufficiale riportato",
         "documentMethod": "HTML",
-        "sha256": "117dc5487ce35e9c5318f11c6de5224b46ec3243ccc60a4f4352bbdc8cfa9c18",
+        "sha256": "17555e85bcf516def8fb7f2f33afdb01c4ab5d055d42abe9ff5c5c84e1c8b473",
         "member": null,
         "locator": null,
         "contentSha256": null
@@ -2593,7 +2593,7 @@
         "page": null,
         "role": "riferimento ufficiale riportato",
         "documentMethod": "HTML",
-        "sha256": "21065ebb203288cee3616f5ad45e6bdce2d2f4aec5d767c0579e1db69778d403",
+        "sha256": "523fc038b9cf30049298dffc78dc0711bc272b10aeddcda87662407bec7b861b",
         "member": null,
         "locator": null,
         "contentSha256": null
@@ -2608,7 +2608,7 @@
         "page": null,
         "role": "riferimento ufficiale riportato",
         "documentMethod": "HTML",
-        "sha256": "21065ebb203288cee3616f5ad45e6bdce2d2f4aec5d767c0579e1db69778d403",
+        "sha256": "523fc038b9cf30049298dffc78dc0711bc272b10aeddcda87662407bec7b861b",
         "member": null,
         "locator": null,
         "contentSha256": null
@@ -2623,7 +2623,7 @@
         "page": null,
         "role": "riferimento ufficiale riportato",
         "documentMethod": "HTML",
-        "sha256": "21065ebb203288cee3616f5ad45e6bdce2d2f4aec5d767c0579e1db69778d403",
+        "sha256": "523fc038b9cf30049298dffc78dc0711bc272b10aeddcda87662407bec7b861b",
         "member": null,
         "locator": null,
         "contentSha256": null
@@ -2653,7 +2653,7 @@
         "page": null,
         "role": "riferimento ufficiale riportato",
         "documentMethod": "HTML",
-        "sha256": "4486b6ca04841e1578de419ddcbab030e6605954aa40e04a4ea2471067706909",
+        "sha256": "158e9cfb98d8703822290c9691614204837af2a85925adf2fc988fd56c09d5ea",
         "member": null,
         "locator": null,
         "contentSha256": null
@@ -2668,7 +2668,7 @@
         "page": null,
         "role": "riferimento ufficiale riportato",
         "documentMethod": "HTML",
-        "sha256": "4486b6ca04841e1578de419ddcbab030e6605954aa40e04a4ea2471067706909",
+        "sha256": "158e9cfb98d8703822290c9691614204837af2a85925adf2fc988fd56c09d5ea",
         "member": null,
         "locator": null,
         "contentSha256": null
@@ -2683,7 +2683,7 @@
         "page": null,
         "role": "riferimento ufficiale riportato",
         "documentMethod": "HTML",
-        "sha256": "4486b6ca04841e1578de419ddcbab030e6605954aa40e04a4ea2471067706909",
+        "sha256": "158e9cfb98d8703822290c9691614204837af2a85925adf2fc988fd56c09d5ea",
         "member": null,
         "locator": null,
         "contentSha256": null
@@ -2784,7 +2784,7 @@
         "page": null,
         "role": "riferimento ufficiale riportato",
         "documentMethod": "HTML",
-        "sha256": "0ea360128c2cd4fb5aab1ea17f99752f79c4093f22656a14e319c00971cc4225",
+        "sha256": "2c0dbb46a6fcb045cc223841ff48a099553cf754ea8de15e1be4029ee39ed5ca",
         "member": null,
         "locator": null,
         "contentSha256": null
@@ -2799,7 +2799,7 @@
         "page": null,
         "role": "riferimento ufficiale riportato",
         "documentMethod": "HTML",
-        "sha256": "0ea360128c2cd4fb5aab1ea17f99752f79c4093f22656a14e319c00971cc4225",
+        "sha256": "2c0dbb46a6fcb045cc223841ff48a099553cf754ea8de15e1be4029ee39ed5ca",
         "member": null,
         "locator": null,
         "contentSha256": null
@@ -2814,7 +2814,7 @@
         "page": null,
         "role": "riferimento ufficiale riportato",
         "documentMethod": "HTML",
-        "sha256": "0ea360128c2cd4fb5aab1ea17f99752f79c4093f22656a14e319c00971cc4225",
+        "sha256": "2c0dbb46a6fcb045cc223841ff48a099553cf754ea8de15e1be4029ee39ed5ca",
         "member": null,
         "locator": null,
         "contentSha256": null
@@ -2855,7 +2855,7 @@
         "page": null,
         "role": "riferimento ufficiale riportato",
         "documentMethod": "HTML",
-        "sha256": "7a5c69dcaa5187b434d400c736ff7ba451888771564d300ec0408b6b403dad0e",
+        "sha256": "ccbe7262f0442c9180ca91fce4785b65852f519dd9678a43880d271bdf01fe65",
         "member": null,
         "locator": null,
         "contentSha256": null
@@ -2870,7 +2870,7 @@
         "page": null,
         "role": "riferimento ufficiale riportato",
         "documentMethod": "HTML",
-        "sha256": "7a5c69dcaa5187b434d400c736ff7ba451888771564d300ec0408b6b403dad0e",
+        "sha256": "ccbe7262f0442c9180ca91fce4785b65852f519dd9678a43880d271bdf01fe65",
         "member": null,
         "locator": null,
         "contentSha256": null
@@ -2885,7 +2885,7 @@
         "page": null,
         "role": "riferimento ufficiale riportato",
         "documentMethod": "HTML",
-        "sha256": "7a5c69dcaa5187b434d400c736ff7ba451888771564d300ec0408b6b403dad0e",
+        "sha256": "ccbe7262f0442c9180ca91fce4785b65852f519dd9678a43880d271bdf01fe65",
         "member": null,
         "locator": null,
         "contentSha256": null
@@ -2917,7 +2917,7 @@
         "page": null,
         "role": "riferimento ufficiale riportato",
         "documentMethod": "HTML",
-        "sha256": "2b1f546df40a46b8820916acd3cc1b4d38eb07c039d9f5b91a44cf8e92b559b2",
+        "sha256": "3d96ff15d89e07389ece5be428b2197efb95bfb57578c774ad42b3c6b51efe7f",
         "member": null,
         "locator": null,
         "contentSha256": null
@@ -2949,7 +2949,7 @@
         "page": null,
         "role": "riferimento ufficiale riportato",
         "documentMethod": "HTML",
-        "sha256": "02fc14f0b3f9f62d8f8ce69d8f1d3c7f6e8c5a486e48a4041c9080a1a2640e9e",
+        "sha256": "ac2bd1385ea7d99acf0eb384a27739b87d1af7c7c44dda1da069dde0b3cf1034",
         "member": null,
         "locator": null,
         "contentSha256": null
@@ -2964,7 +2964,7 @@
         "page": null,
         "role": "segnalazione",
         "documentMethod": "HTML",
-        "sha256": "375062313cb6d675788102735e30bb69ac507ffb93c52f1ebe82fbcc64c685f8",
+        "sha256": "fb650cae5d57e723ba4b9d9890294334db9dbb14dd64e297b6f1b38c5324d535",
         "member": null,
         "locator": null,
         "contentSha256": null
@@ -2998,7 +2998,7 @@
         "page": null,
         "role": "riferimento ufficiale riportato",
         "documentMethod": "HTML",
-        "sha256": "3b289e01f6c5806fe4be14a1fb27fa78027d25e1066c254423ebaca3b763a089",
+        "sha256": "f48b8e088bde799e946c4579098ea924ddc335f73b5dea35969082040dcca7f5",
         "member": null,
         "locator": null,
         "contentSha256": null
@@ -3013,7 +3013,7 @@
         "page": null,
         "role": "segnalazione",
         "documentMethod": "HTML",
-        "sha256": "d7e41450773aba33b390e51f72d2c989ff569323964786cb4bf4fcb07340e227",
+        "sha256": "7bf4eaff2ad4dbc9cae218e6a25d6f624b253b00e450592d32bdf9dd5866d9d8",
         "member": null,
         "locator": null,
         "contentSha256": null
@@ -3028,7 +3028,7 @@
         "page": null,
         "role": "allegato collegato",
         "documentMethod": "HTML",
-        "sha256": "02fc14f0b3f9f62d8f8ce69d8f1d3c7f6e8c5a486e48a4041c9080a1a2640e9e",
+        "sha256": "ac2bd1385ea7d99acf0eb384a27739b87d1af7c7c44dda1da069dde0b3cf1034",
         "member": null,
         "locator": null,
         "contentSha256": null
@@ -3062,7 +3062,7 @@
         "page": null,
         "role": "riferimento ufficiale riportato",
         "documentMethod": "HTML",
-        "sha256": "b1e40e3eccc954be9b2c6a387baefc4d5ae29ddc0e43ced305bbb0ca49f4884d",
+        "sha256": "9d15db280a5ccaffa04cbbff1fde2294cc4f8235623b84c8f37e22fc86a7503c",
         "member": null,
         "locator": null,
         "contentSha256": null
@@ -3077,7 +3077,7 @@
         "page": null,
         "role": "segnalazione",
         "documentMethod": "HTML",
-        "sha256": "255e5f19ed03d3a968adfde935329265226b6e82b1cb930e8c0ab7bf7883da31",
+        "sha256": "67ebbd1e7b6ddf8951469045b37d5afc95d415ec6b022bc4c93420570ec566a4",
         "member": null,
         "locator": null,
         "contentSha256": null
@@ -3092,7 +3092,7 @@
         "page": null,
         "role": "allegato collegato",
         "documentMethod": "HTML",
-        "sha256": "02fc14f0b3f9f62d8f8ce69d8f1d3c7f6e8c5a486e48a4041c9080a1a2640e9e",
+        "sha256": "ac2bd1385ea7d99acf0eb384a27739b87d1af7c7c44dda1da069dde0b3cf1034",
         "member": null,
         "locator": null,
         "contentSha256": null
@@ -3126,7 +3126,7 @@
         "page": null,
         "role": "allegato collegato",
         "documentMethod": "HTML",
-        "sha256": "052d9d829fca0c3e407b6c7d95738814317d8d3720a8c76e1c4eb8dfc382fe60",
+        "sha256": "7a1d15fd736b047bfe8a078fe4ec08766956b0340df39aa5af81597e879c195b",
         "member": null,
         "locator": null,
         "contentSha256": null
@@ -3141,7 +3141,7 @@
         "page": null,
         "role": "allegato collegato",
         "documentMethod": "HTML",
-        "sha256": "465b8a388405915a6b2905c5978a368ea8c7028cb8d5daa276040b3cd00520c0",
+        "sha256": "0de14e9bf1dbd93b2538c65823f801f26b2e0ab2449e67bc6dfb143f55838ee3",
         "member": null,
         "locator": null,
         "contentSha256": null
@@ -3234,11 +3234,8 @@
       "https://www.politichegiovanili.gov.it/media/rivlhmfw/disposizioni_enti_-volontari_2019_sito.pdf"
     ],
     "fields": {
-      "max": "€ 250.000",
       "min": "€ 150.000",
-      "budget": "€ 27.000.000",
       "duration": "18–24 mesi",
-      "procedure": "A graduatoria",
       "openingDate": "2026-11-04",
       "deadlineDate": "2026-12-18",
       "closingTime": "12:00"
@@ -3246,45 +3243,45 @@
     "candidates": [
       {
         "field": "unclassified",
-        "value": "€ 39",
-        "quote": "www.agid.gov.it/it/piattaforme/posta-elettronica-certificata/elenco-gestori-pec ). Il costo del servizio varia dai 5 ai 39 euro+IVA l’anno. Le differenze nei prezzi sono legate prevalentemente alla capienza dello spazio della c",
-        "kind": "money",
-        "method": "importo prima del contesto",
-        "url": "https://www.politichegiovanili.gov.it/politiche-giovanili/avvisi-pubblici-e-progetti-di-politiche-giovanili/bando-fermenti/faq/",
-        "page": null,
-        "role": "allegato collegato",
-        "documentMethod": "HTML",
-        "sha256": "fd16393b71caed6967bd8b5440c47fd83bd7de0248d561606919a20516bce512",
-        "member": null,
-        "locator": null,
-        "contentSha256": null
-      },
-      {
-        "field": "unclassified",
-        "value": "€ 200.000",
-        "quote": "sociati, ha ottenuto negli ultimi tre anni contributi in regime “de minimis”, ma non ha superato l’ammontare massimo di 200.000,00 euro, può partecipare al Bando? Qualora uno dei soggetti componenti l’ATS eserciti attività economica ed",
-        "kind": "money",
-        "method": "importo prima del contesto",
-        "url": "https://www.politichegiovanili.gov.it/politiche-giovanili/avvisi-pubblici-e-progetti-di-politiche-giovanili/bando-fermenti/faq/",
-        "page": null,
-        "role": "allegato collegato",
-        "documentMethod": "HTML",
-        "sha256": "fd16393b71caed6967bd8b5440c47fd83bd7de0248d561606919a20516bce512",
-        "member": null,
-        "locator": null,
-        "contentSha256": null
-      },
-      {
-        "field": "unclassified",
-        "value": "10%",
-        "quote": "ndo perduto. C7 - In caso di ATS cosa significa che la quota di partecipazione finanziaria non deve essere inferiore al 10% del costo totale della proposta progettuale? Si intende fare riferimento alla gestione diretta dall",
+        "value": "75%",
+        "quote": "nto indicato allart. 4 punti 2, 3 e 4 dellAvviso, nel caso in cui il costo totale del progetto sia dato dalla somma del 75% del finanziamento pubblico + il 25% a carico del capofila/ATS (escluso eventuale incremento support",
         "kind": "percent",
         "method": "importo prima del contesto",
-        "url": "https://www.politichegiovanili.gov.it/politiche-giovanili/avvisi-pubblici-e-progetti-di-politiche-giovanili/bando-fermenti/faq/",
+        "url": "https://www.politichegiovanili.gov.it/faq/?c=90095",
         "page": null,
         "role": "allegato collegato",
         "documentMethod": "HTML",
-        "sha256": "fd16393b71caed6967bd8b5440c47fd83bd7de0248d561606919a20516bce512",
+        "sha256": "2ce97c8e90290bc45883103fc4ff6a385ce9e83b5a01d73503c061a52302fabf",
+        "member": null,
+        "locator": null,
+        "contentSha256": null
+      },
+      {
+        "field": "unclassified",
+        "value": "25%",
+        "quote": "4 dellAvviso, nel caso in cui il costo totale del progetto sia dato dalla somma del 75% del finanziamento pubblico + il 25% a carico del capofila/ATS (escluso eventuale incremento supportato da associati esterni), è da inte",
+        "kind": "percent",
+        "method": "importo prima del contesto",
+        "url": "https://www.politichegiovanili.gov.it/faq/?c=90095",
+        "page": null,
+        "role": "allegato collegato",
+        "documentMethod": "HTML",
+        "sha256": "2ce97c8e90290bc45883103fc4ff6a385ce9e83b5a01d73503c061a52302fabf",
+        "member": null,
+        "locator": null,
+        "contentSha256": null
+      },
+      {
+        "field": "co",
+        "value": "25%",
+        "quote": "+ 25%di cofinanziamento? Il costo totale del progetto è da intendersi pari al cofinanziamento pubblico richiesto più il 25% di cofinanziamento a carico del proponente, fermo restando quanto stabilito dallart. 4, punto 4. (R",
+        "kind": "percent",
+        "method": "importo prima del contesto",
+        "url": "https://www.politichegiovanili.gov.it/faq/?c=90095",
+        "page": null,
+        "role": "allegato collegato",
+        "documentMethod": "HTML",
+        "sha256": "2ce97c8e90290bc45883103fc4ff6a385ce9e83b5a01d73503c061a52302fabf",
         "member": null,
         "locator": null,
         "contentSha256": null
@@ -3388,7 +3385,7 @@
         "page": null,
         "role": "riferimento ufficiale riportato",
         "documentMethod": "HTML",
-        "sha256": "1fc0ca13341e98dddd581f9de16a4581c562def29723b5d5acd5be1c4b87f691",
+        "sha256": "361643b3305fc53edd58499f6a60d5b083c4ea918bfda29fa9ff4b9c44cf1a46",
         "member": null,
         "locator": null,
         "contentSha256": null
@@ -3403,7 +3400,7 @@
         "page": null,
         "role": "riferimento ufficiale riportato",
         "documentMethod": "HTML",
-        "sha256": "1fc0ca13341e98dddd581f9de16a4581c562def29723b5d5acd5be1c4b87f691",
+        "sha256": "361643b3305fc53edd58499f6a60d5b083c4ea918bfda29fa9ff4b9c44cf1a46",
         "member": null,
         "locator": null,
         "contentSha256": null
@@ -3419,7 +3416,7 @@
         "page": null,
         "role": "riferimento ufficiale riportato",
         "documentMethod": "HTML",
-        "sha256": "1fc0ca13341e98dddd581f9de16a4581c562def29723b5d5acd5be1c4b87f691",
+        "sha256": "361643b3305fc53edd58499f6a60d5b083c4ea918bfda29fa9ff4b9c44cf1a46",
         "member": null,
         "locator": null,
         "contentSha256": null
@@ -3510,52 +3507,51 @@
       "https://spettacolo.cultura.gov.it/wp-content/uploads/2023/02/Verbale-rep.-n.-1-2023-1-e-2-febbraio.pdf"
     ],
     "fields": {
-      "budget": "€ 130.000.000",
       "deadlineDate": "2027-01-31",
       "closingTime": "16:00"
     },
     "candidates": [
       {
         "field": "unclassified",
-        "value": "40%",
-        "quote": "nno potuto completare il programma approvato, per motivi loro non imputabili, di accogliere la proposta di aumentare al 40% la tolleranza prevista dall'art. 5, comma 2, dell'Avviso pubblico 11 novembre 2019, per andare inco",
-        "kind": "percent",
+        "value": "€ 4.000",
+        "quote": "020 rep. n. 515 e, in particolare l’articolo 2, comma 4 che dispone che le risorse sono ripartite fino ad un massimo di € 4.000,00 tra tutti i richiedenti ammessi, comprensivo dell’importo eventualmente maturato ai sensi del d.M.",
+        "kind": "money",
         "method": "importo prima del contesto",
-        "url": "https://spettacolo.cultura.gov.it/wp-content/uploads/2020/11/Bando-Jazz-2020-INTEGRAZIONE-AVVISO-DDG-16-novembre-2020-n.-1962.pdf",
+        "url": "https://spettacolo.cultura.gov.it/wp-content/uploads/2022/12/Decreto-di-revoca-d.m.515_2020-14.12.2022_-signed.pdf",
         "page": 2,
         "role": "allegato collegato",
         "documentMethod": "testo",
-        "sha256": "7d4f9287357b36e6fa1f2923a57b498a7ea25ee417a3496a79bd1f84468e0f33",
+        "sha256": "3f2b20305857044d82ec7011ca71a5d52da70bd367f7c0eeffe2c9fb6e133b5c",
         "member": null,
         "locator": null,
         "contentSha256": null
       },
       {
         "field": "unclassified",
-        "value": "40%",
-        "quote": "er la Musica, ogni valutazione circa la possibilità di elevare l'attuale soglia di tolleranza fino al tetto massimo del 40%; INFORMATA preliminarmente la Commissione Musica nella persona del Presidente – Dr. Valerio Toniolo",
-        "kind": "percent",
+        "value": "€ 4.000",
+        "quote": "ti; CONSIDERATO che il titolare della domanda n. DOM-2020-49147-SCRMDC-0001, è risultato beneficiario del contributo di € 4.000,00 (euro quattromila/00) al lordo della ritenuta di bollo e che lo stesso non risulta erogato; CONSIDE",
+        "kind": "money",
         "method": "importo prima del contesto",
-        "url": "https://spettacolo.cultura.gov.it/wp-content/uploads/2020/11/Bando-Jazz-2020-INTEGRAZIONE-AVVISO-DDG-16-novembre-2020-n.-1962.pdf",
+        "url": "https://spettacolo.cultura.gov.it/wp-content/uploads/2022/12/Decreto-di-revoca-d.m.515_2020-14.12.2022_-signed.pdf",
         "page": 3,
         "role": "allegato collegato",
         "documentMethod": "testo",
-        "sha256": "7d4f9287357b36e6fa1f2923a57b498a7ea25ee417a3496a79bd1f84468e0f33",
+        "sha256": "3f2b20305857044d82ec7011ca71a5d52da70bd367f7c0eeffe2c9fb6e133b5c",
         "member": null,
         "locator": null,
         "contentSha256": null
       },
       {
         "field": "unclassified",
-        "value": "20%",
-        "quote": "ncessione dei contributi ad un numero massimo di quindici progetti per la valorizzazione della musica jazz, le parole: “20 per cento” sono sostituite da: “40 per cento”; 2. L’articolo 5, comma 2 del Decreto del Direttore generale Sp",
-        "kind": "percent",
+        "value": "€ 2.915,10",
+        "quote": "NSIDERATO che il titolare della domanda n. DOM-2020-52430-SCRMDC-0001, è risultato beneficiario del contributo netto di € 2.915,10 (euro duemilanovecentoquindici/10) al lordo della ritenuta di bollo e che lo stesso non risulta ero",
+        "kind": "money",
         "method": "importo prima del contesto",
-        "url": "https://spettacolo.cultura.gov.it/wp-content/uploads/2020/11/Bando-Jazz-2020-INTEGRAZIONE-AVVISO-DDG-16-novembre-2020-n.-1962.pdf",
+        "url": "https://spettacolo.cultura.gov.it/wp-content/uploads/2022/12/Decreto-di-revoca-d.m.515_2020-14.12.2022_-signed.pdf",
         "page": 3,
         "role": "allegato collegato",
         "documentMethod": "testo",
-        "sha256": "7d4f9287357b36e6fa1f2923a57b498a7ea25ee417a3496a79bd1f84468e0f33",
+        "sha256": "3f2b20305857044d82ec7011ca71a5d52da70bd367f7c0eeffe2c9fb6e133b5c",
         "member": null,
         "locator": null,
         "contentSha256": null
@@ -3652,7 +3648,7 @@
         "page": null,
         "role": "segnalazione",
         "documentMethod": "HTML",
-        "sha256": "a445de0400204e9b76c513b8b03bbdfd174d92974b8d31e4e6e2f5f7cef61cc5",
+        "sha256": "e225d82130fb7b3ad532b3e1d3cf6ee82e1da52c3d9a1f1b48aa6aff5e3180fa",
         "member": null,
         "locator": null,
         "contentSha256": null
@@ -3667,7 +3663,7 @@
         "page": null,
         "role": "segnalazione",
         "documentMethod": "HTML",
-        "sha256": "a445de0400204e9b76c513b8b03bbdfd174d92974b8d31e4e6e2f5f7cef61cc5",
+        "sha256": "e225d82130fb7b3ad532b3e1d3cf6ee82e1da52c3d9a1f1b48aa6aff5e3180fa",
         "member": null,
         "locator": null,
         "contentSha256": null
@@ -3682,7 +3678,7 @@
         "page": null,
         "role": "segnalazione",
         "documentMethod": "HTML",
-        "sha256": "a445de0400204e9b76c513b8b03bbdfd174d92974b8d31e4e6e2f5f7cef61cc5",
+        "sha256": "e225d82130fb7b3ad532b3e1d3cf6ee82e1da52c3d9a1f1b48aa6aff5e3180fa",
         "member": null,
         "locator": null,
         "contentSha256": null
@@ -3716,7 +3712,7 @@
         "page": null,
         "role": "segnalazione",
         "documentMethod": "HTML",
-        "sha256": "a442ed8b0ec8484b2f8d2518e7c73e6d75584f37d6b8370c9b11b1a822de439c",
+        "sha256": "3fb60d3f16d2002d1e247a86bab3d0db7bd24f78052d1fdddb1695c9538ef6ed",
         "member": null,
         "locator": null,
         "contentSha256": null
@@ -3731,7 +3727,7 @@
         "page": null,
         "role": "segnalazione",
         "documentMethod": "HTML",
-        "sha256": "a442ed8b0ec8484b2f8d2518e7c73e6d75584f37d6b8370c9b11b1a822de439c",
+        "sha256": "3fb60d3f16d2002d1e247a86bab3d0db7bd24f78052d1fdddb1695c9538ef6ed",
         "member": null,
         "locator": null,
         "contentSha256": null
@@ -3765,7 +3761,7 @@
         "page": null,
         "role": "riferimento ufficiale riportato",
         "documentMethod": "HTML",
-        "sha256": "bba9357843c86ab71fd3abe957b2ba1bf497b886de2db5e5a9894ddeb21027cd",
+        "sha256": "8ecbb4c7b6f6bb18e807e8e894d0d6087dc52f9e2cf416efd7b70610daee693f",
         "member": null,
         "locator": null,
         "contentSha256": null
@@ -3780,7 +3776,7 @@
         "page": null,
         "role": "riferimento ufficiale riportato",
         "documentMethod": "HTML",
-        "sha256": "bba9357843c86ab71fd3abe957b2ba1bf497b886de2db5e5a9894ddeb21027cd",
+        "sha256": "8ecbb4c7b6f6bb18e807e8e894d0d6087dc52f9e2cf416efd7b70610daee693f",
         "member": null,
         "locator": null,
         "contentSha256": null
@@ -3795,7 +3791,7 @@
         "page": null,
         "role": "riferimento ufficiale riportato",
         "documentMethod": "HTML",
-        "sha256": "bba9357843c86ab71fd3abe957b2ba1bf497b886de2db5e5a9894ddeb21027cd",
+        "sha256": "8ecbb4c7b6f6bb18e807e8e894d0d6087dc52f9e2cf416efd7b70610daee693f",
         "member": null,
         "locator": null,
         "contentSha256": null
@@ -3825,7 +3821,7 @@
         "page": null,
         "role": "segnalazione",
         "documentMethod": "HTML",
-        "sha256": "5577160d9ad7f72dae82280de4eff79c8f2219ae8f63ced053acb610c2278bce",
+        "sha256": "08de759e10b9d360e9821fb64a8f197042b515bd3082dd2f8c4e4b08a7de79b7",
         "member": null,
         "locator": null,
         "contentSha256": null
@@ -3840,7 +3836,7 @@
         "page": null,
         "role": "allegato collegato",
         "documentMethod": "HTML",
-        "sha256": "375062313cb6d675788102735e30bb69ac507ffb93c52f1ebe82fbcc64c685f8",
+        "sha256": "fb650cae5d57e723ba4b9d9890294334db9dbb14dd64e297b6f1b38c5324d535",
         "member": null,
         "locator": null,
         "contentSha256": null
@@ -3874,7 +3870,7 @@
         "page": null,
         "role": "allegato collegato",
         "documentMethod": "HTML",
-        "sha256": "dc9cff7a340e502678eeedf0d8312be81979a453b23ca5611dfddd42622d461e",
+        "sha256": "7d963d4ae41b2ca1003dc5db6774668f11d20ce43f482d0f8cb985ab6a3e3269",
         "member": null,
         "locator": null,
         "contentSha256": null
@@ -3889,7 +3885,7 @@
         "page": null,
         "role": "allegato collegato",
         "documentMethod": "HTML",
-        "sha256": "2b1f546df40a46b8820916acd3cc1b4d38eb07c039d9f5b91a44cf8e92b559b2",
+        "sha256": "3d96ff15d89e07389ece5be428b2197efb95bfb57578c774ad42b3c6b51efe7f",
         "member": null,
         "locator": null,
         "contentSha256": null
@@ -3923,7 +3919,7 @@
         "page": null,
         "role": "riferimento ufficiale riportato",
         "documentMethod": "HTML",
-        "sha256": "c49de6fba1f3d5877e1920d3e33dabca074f162f3e3ac46a9701c2df8775a2ea",
+        "sha256": "50aaebbdf2bee932ec4577d7132cb5ccc848e3030842b6b6d0ab0f4d40d9ae4b",
         "member": null,
         "locator": null,
         "contentSha256": null
@@ -3938,7 +3934,7 @@
         "page": null,
         "role": "segnalazione",
         "documentMethod": "HTML",
-        "sha256": "0dd7e625f589f3c422775b4dc06801d369a5bc3ad438f3e97ee69ae930b6022e",
+        "sha256": "e17ca0f2d94eade9f659a45e267847819bc1e945e153e0a2d08c232f2912d49a",
         "member": null,
         "locator": null,
         "contentSha256": null
@@ -3953,7 +3949,7 @@
         "page": null,
         "role": "allegato collegato",
         "documentMethod": "HTML",
-        "sha256": "02fc14f0b3f9f62d8f8ce69d8f1d3c7f6e8c5a486e48a4041c9080a1a2640e9e",
+        "sha256": "ac2bd1385ea7d99acf0eb384a27739b87d1af7c7c44dda1da069dde0b3cf1034",
         "member": null,
         "locator": null,
         "contentSha256": null
@@ -3985,7 +3981,7 @@
         "page": null,
         "role": "riferimento ufficiale riportato",
         "documentMethod": "HTML",
-        "sha256": "2dd93ff60798ee7a39e19a1ddca653a5ffe6b8f606d49293d72f95341a48ffa0",
+        "sha256": "88685f9e13f268d480ae8a7f48d6f1b1805b97dca40c9493081ee8004580ab66",
         "member": null,
         "locator": null,
         "contentSha256": null
@@ -4000,7 +3996,7 @@
         "page": null,
         "role": "segnalazione",
         "documentMethod": "HTML",
-        "sha256": "def1742c9e69e512cb0a49464138a06d8b4e3a0a6b26b35a23121ea35f63d1d3",
+        "sha256": "0f9f7524cb67e99db5153cd3c0ab4fc3201191d0d37d4c53539ad5721befb6a4",
         "member": null,
         "locator": null,
         "contentSha256": null
@@ -4076,10 +4072,7 @@
     "official": "",
     "url": "https://www.irpiniasannio.camcom.it/notizie/pubblicato-lavviso-partecipazione-cibodintorni-programma-salerno-dall11-al-13-settembre-2026",
     "funding": "Non verificato",
-    "documents": [
-      "https://www.irpiniasannio.camcom.it/notizie/pubblicato-lavviso-partecipazione-cibodintorni-programma-salerno-dall11-al-13-settembre-2026",
-      "https://www.irpiniasannio.camcom.it/sites/default/files/contenuto_redazione/notizie/file/Avviso%20partecipazione%20Cibo%20%26%20Dintorni%202026.pdf"
-    ],
+    "documents": [],
     "fields": {
       "procedure": "A sportello"
     },
@@ -4097,7 +4090,8 @@
         "sha256": "f63a24f3e06beedb3ef4cccd4049326ef6597aab21ab9323b04301ceb9dcacb3",
         "member": null,
         "locator": null,
-        "contentSha256": null
+        "contentSha256": null,
+        "carriedForward": true
       },
       {
         "field": "unclassified",
@@ -4112,7 +4106,8 @@
         "sha256": "843f7b6830a8e2c298bb88b4873d9c1b3695b601c67ca678176f90753fcef226",
         "member": null,
         "locator": null,
-        "contentSha256": null
+        "contentSha256": null,
+        "carriedForward": true
       }
     ]
   },
@@ -4123,9 +4118,7 @@
     "official": "",
     "url": "https://www.irpiniasannio.camcom.it/notizie/bando-voucher-fieristico-ii-semestre-2026",
     "funding": "Non verificato",
-    "documents": [
-      "https://www.irpiniasannio.camcom.it/notizie/bando-voucher-fieristico-ii-semestre-2026"
-    ],
+    "documents": [],
     "fields": {
       "grant": "50%",
       "procedure": "A sportello valutativo"
@@ -4144,7 +4137,8 @@
         "sha256": "5a7c6a918f7cc13b8427ccc391a1da09517cdc41c1e4bc069768b618fb0dba5d",
         "member": null,
         "locator": null,
-        "contentSha256": null
+        "contentSha256": null,
+        "carriedForward": true
       }
     ]
   },
@@ -4156,8 +4150,6 @@
     "url": "https://www.irpiniasannio.camcom.it/notizie/avviso-pubblico-lassegnazione-del-marchio-ospitalita-italiana-anno-2026",
     "funding": "Non verificato",
     "documents": [
-      "https://www.irpiniasannio.camcom.it/notizie/avviso-pubblico-lassegnazione-del-marchio-ospitalita-italiana-anno-2026",
-      "https://www.irpiniasannio.camcom.it/sites/default/files/contenuto_redazione/notizie/file/Avviso%20Ospitalit%C3%A0%20Italiana%20CCIAA%20IS%20-%202026.pdf",
       "https://www.irpiniasannio.camcom.it/bandi/bando-voucher-turismo-anno-2026",
       "https://www.irpiniasannio.camcom.it/notizie/bando-voucher-turismo-2026-al-via-contributi-fondo-perduto-imprese-irpinia-sannio-lunedi-9-novembre-alle-ore-1130-webinar-presentazione",
       "https://www.irpiniasannio.camcom.it/bando-voucher-turismo-anno-2026",
@@ -4190,7 +4182,8 @@
         "sha256": "4a662852f97c28751a8c04b44104077ced965cdfc2b4113720f510e144f2f29c",
         "member": null,
         "locator": null,
-        "contentSha256": null
+        "contentSha256": null,
+        "carriedForward": true
       },
       {
         "field": "unclassified",
@@ -4205,7 +4198,8 @@
         "sha256": "cbd3aa459ed63dbe3f51c65c2b550c3f7ba47dee9015971a9f22bfb553215a35",
         "member": null,
         "locator": null,
-        "contentSha256": null
+        "contentSha256": null,
+        "carriedForward": true
       },
       {
         "field": "unclassified",
@@ -4220,7 +4214,8 @@
         "sha256": "cbd3aa459ed63dbe3f51c65c2b550c3f7ba47dee9015971a9f22bfb553215a35",
         "member": null,
         "locator": null,
-        "contentSha256": null
+        "contentSha256": null,
+        "carriedForward": true
       }
     ]
   },
@@ -4321,7 +4316,7 @@
         "page": null,
         "role": "segnalazione",
         "documentMethod": "HTML",
-        "sha256": "1d8352d63766511e85187c9b21e0bf315fdefd0198cbe8a893f1a852c0aa0bde",
+        "sha256": "b93a68a3fb601554020ef24854897584be7a2d0ac69ebcc5ab38e427b1855887",
         "member": null,
         "locator": null,
         "contentSha256": null
@@ -4336,7 +4331,7 @@
         "page": null,
         "role": "segnalazione",
         "documentMethod": "HTML",
-        "sha256": "1d8352d63766511e85187c9b21e0bf315fdefd0198cbe8a893f1a852c0aa0bde",
+        "sha256": "b93a68a3fb601554020ef24854897584be7a2d0ac69ebcc5ab38e427b1855887",
         "member": null,
         "locator": null,
         "contentSha256": null
@@ -4351,7 +4346,7 @@
         "page": null,
         "role": "segnalazione",
         "documentMethod": "HTML",
-        "sha256": "1d8352d63766511e85187c9b21e0bf315fdefd0198cbe8a893f1a852c0aa0bde",
+        "sha256": "b93a68a3fb601554020ef24854897584be7a2d0ac69ebcc5ab38e427b1855887",
         "member": null,
         "locator": null,
         "contentSha256": null
@@ -4447,7 +4442,7 @@
         "page": null,
         "role": "segnalazione",
         "documentMethod": "HTML",
-        "sha256": "97f3a8d14c11f62874d7da2759644f0c0a2e773f382a6edd6e98d063a4578ece",
+        "sha256": "5123ce9d36c47c6dae251f55dfd74acf47cae8772c673d26ac775eb2baa58167",
         "member": null,
         "locator": null,
         "contentSha256": null
@@ -4462,7 +4457,7 @@
         "page": null,
         "role": "segnalazione",
         "documentMethod": "HTML",
-        "sha256": "97f3a8d14c11f62874d7da2759644f0c0a2e773f382a6edd6e98d063a4578ece",
+        "sha256": "5123ce9d36c47c6dae251f55dfd74acf47cae8772c673d26ac775eb2baa58167",
         "member": null,
         "locator": null,
         "contentSha256": null
@@ -4477,7 +4472,7 @@
         "page": null,
         "role": "segnalazione",
         "documentMethod": "HTML",
-        "sha256": "97f3a8d14c11f62874d7da2759644f0c0a2e773f382a6edd6e98d063a4578ece",
+        "sha256": "5123ce9d36c47c6dae251f55dfd74acf47cae8772c673d26ac775eb2baa58167",
         "member": null,
         "locator": null,
         "contentSha256": null
@@ -4508,7 +4503,7 @@
         "page": null,
         "role": "segnalazione",
         "documentMethod": "HTML",
-        "sha256": "326bbce38d57e859fe56b63904834f9825e5ef31db5535e5bf735b69b8450946",
+        "sha256": "2de78e9ffecc6a6680811e5855653f9266b1c97c620821939964910dcc2e0c29",
         "member": null,
         "locator": null,
         "contentSha256": null
@@ -4545,7 +4540,7 @@
         "page": null,
         "role": "segnalazione",
         "documentMethod": "HTML",
-        "sha256": "37528261999e65adf419f1ae414f7a35eafe36b609fd7e99f586e61671719dfc",
+        "sha256": "f018bb9e196663eb3c224214a8e13b77a8fc311411eeeeb2301379cd937499a9",
         "member": null,
         "locator": null,
         "contentSha256": null
@@ -4560,7 +4555,7 @@
         "page": null,
         "role": "segnalazione",
         "documentMethod": "HTML",
-        "sha256": "37528261999e65adf419f1ae414f7a35eafe36b609fd7e99f586e61671719dfc",
+        "sha256": "f018bb9e196663eb3c224214a8e13b77a8fc311411eeeeb2301379cd937499a9",
         "member": null,
         "locator": null,
         "contentSha256": null
@@ -4575,7 +4570,7 @@
         "page": null,
         "role": "segnalazione",
         "documentMethod": "HTML",
-        "sha256": "37528261999e65adf419f1ae414f7a35eafe36b609fd7e99f586e61671719dfc",
+        "sha256": "f018bb9e196663eb3c224214a8e13b77a8fc311411eeeeb2301379cd937499a9",
         "member": null,
         "locator": null,
         "contentSha256": null
@@ -4729,7 +4724,6 @@
     "url": "https://www.irpiniasannio.camcom.it/notizie/proroga-al-29-gennaio-2027-bando-sui-servizi-finanziari-gratuiti-innexta",
     "funding": "Non verificato",
     "documents": [
-      "https://www.irpiniasannio.camcom.it/notizie/proroga-al-29-gennaio-2027-bando-sui-servizi-finanziari-gratuiti-innexta",
       "https://www.irpiniasannio.camcom.it/progetto-finanza-2026-bando-lassegnazione-gratuita-servizi-finanza-dimpresa",
       "https://www.irpiniasannio.camcom.it/sites/default/files/contenuto_redazione/pagina_base/allegati/Bando%20servizi%20finanza%202026.pdf",
       "https://www.irpiniasannio.camcom.it/sites/default/files/contenuto_redazione/pagina_base/allegati/Avviso_riapertura_Bando_Finanza_2026.pdf",
@@ -4752,7 +4746,8 @@
         "sha256": "9ac47e011eeb494532607308a2ee51567123d37caeab012b7915835ca722dba8",
         "member": null,
         "locator": null,
-        "contentSha256": null
+        "contentSha256": null,
+        "carriedForward": true
       },
       {
         "field": "unclassified",
@@ -4767,7 +4762,8 @@
         "sha256": "e09f8014e825fbfc5b41acf3adcd95ac9ccde9ae0558a304200bce3d0d666f18",
         "member": null,
         "locator": null,
-        "contentSha256": null
+        "contentSha256": null,
+        "carriedForward": true
       },
       {
         "field": "unclassified",
@@ -4782,7 +4778,8 @@
         "sha256": "e09f8014e825fbfc5b41acf3adcd95ac9ccde9ae0558a304200bce3d0d666f18",
         "member": null,
         "locator": null,
-        "contentSha256": null
+        "contentSha256": null,
+        "carriedForward": true
       }
     ]
   },
@@ -4794,9 +4791,6 @@
     "url": "https://www.irpiniasannio.camcom.it/notizie/progetto-finanza-2026-bando-lassegnazione-gratuita-servizi-finanza-dimpresa-domande-entro-29-gennaio-2027",
     "funding": "Non verificato",
     "documents": [
-      "https://www.irpiniasannio.camcom.it/notizie/progetto-finanza-2026-bando-lassegnazione-gratuita-servizi-finanza-dimpresa-domande-entro-29-gennaio-2027",
-      "https://www.irpiniasannio.camcom.it/sites/default/files/contenuto_redazione/notizie/file/Bando%20servizi%20finanza%202026.pdf",
-      "https://www.irpiniasannio.camcom.it/sites/default/files/contenuto_redazione/notizie/file/Avviso_riapertura_Bando_Finanza_2026.pdf",
       "https://www.irpiniasannio.camcom.it/sites/default/files/contenuto_redazione/notizie/file/Modulo_domanda_servizi_finanza_2026.docx"
     ],
     "fields": {},
@@ -4814,7 +4808,8 @@
         "sha256": "cda357bb0abe8d10010ec74adfe5d9ab8b16b230e99ad95c76bd639d2db211e3",
         "member": null,
         "locator": null,
-        "contentSha256": null
+        "contentSha256": null,
+        "carriedForward": true
       },
       {
         "field": "unclassified",
@@ -4829,7 +4824,8 @@
         "sha256": "e09f8014e825fbfc5b41acf3adcd95ac9ccde9ae0558a304200bce3d0d666f18",
         "member": null,
         "locator": null,
-        "contentSha256": null
+        "contentSha256": null,
+        "carriedForward": true
       },
       {
         "field": "unclassified",
@@ -4844,7 +4840,8 @@
         "sha256": "e09f8014e825fbfc5b41acf3adcd95ac9ccde9ae0558a304200bce3d0d666f18",
         "member": null,
         "locator": null,
-        "contentSha256": null
+        "contentSha256": null,
+        "carriedForward": true
       }
     ]
   },
@@ -4936,45 +4933,45 @@
     "candidates": [
       {
         "field": "unclassified",
-        "value": "€ 70.000",
-        "quote": "egnazione dei contributi - a favore di progetti per la promozione e la valorizzazione della musica jazz, per non più di 70 mila euro ciascuno - previa acquisizione di un parere tecnico, espresso in punti, da parte della Commissione",
+        "value": "€ 50.000",
+        "quote": "la modulistica per la compilazione e la presentazione delle domande. Possono essere finanziati progetti per non più di 50 mila euro ciascuno, volti a sostenere le attività di spettacolo a carattere professionale negli ambiti della",
         "kind": "money",
         "method": "importo prima del contesto",
-        "url": "https://spettacolo.cultura.gov.it/wp-content/uploads/2022/06/Delbera-Jazz-23.6.2022_-signed_Rep.-412-1.pdf",
+        "url": "https://spettacolo.cultura.gov.it/bando-per-la-valorizzazione-delle-attivita-di-spettacolo-dal-vivo-in-istituti-e-luoghi-della-cultura-anno-2027-avviso-pubblico-e-apertura-dei-termini-di-presentazione-delle-domande/",
+        "page": null,
+        "role": "segnalazione",
+        "documentMethod": "HTML",
+        "sha256": "dcabc42a896de94c466a6758ae7768d27107e3f6d8c9d123e9792764ada3cb33",
+        "member": null,
+        "locator": null,
+        "contentSha256": null
+      },
+      {
+        "field": "unclassified",
+        "value": "€ 1.000.000",
+        "quote": "a 5 ottobre 2026, al n. 1921 tra l’altro, per il corrente esercizio finanziario, la riassegnazione di un importo pari a euro 1.000.000,00, in termini di competenza e di cassa, sul capitolo 8770, piano gestionale 3; RILEVATA l’esigenza di",
+        "kind": "money",
+        "method": "importo prima del contesto",
+        "url": "https://spettacolo.cultura.gov.it/wp-content/uploads/2026/12/DDG-Rep.-n.-2719-del-21.12.2026-Bando-Musei_2027_signed.pdf",
         "page": 2,
-        "role": "allegato collegato",
+        "role": "allegato già censito",
         "documentMethod": "testo",
-        "sha256": "feb2e6d1452c6fa4eecd2d96a082988f9178649efb7ed726c1856bef3765cb93",
+        "sha256": "ae830bd67520b6eaead64fec3b8f96bf05c7cc1eb38836522f26e44071304a4b",
         "member": null,
         "locator": null,
         "contentSha256": null
       },
       {
         "field": "unclassified",
-        "value": "€ 36.972,04",
-        "quote": "ottoindicati organismi il contributo a fianco di ciascuno indicato: N. COMUNE SOGGETTO CONTRIBUTO 1 Ancona Spaziomusica € 36.972,04 2 Berchidda Associazione culturale Time in Jazz € 39.612,90 3 Bologna Associazione Bologna in Music",
+        "value": "€ 50.000",
+        "quote": "lisce criteri e modalità per la concessione di contributi a favore di progetti innovativi fino ad un importo massimo di euro 50.000,00 ciascuno, presentati da istituti e luoghi della cultura statali di cui all’articolo 101 del decreto",
         "kind": "money",
         "method": "importo prima del contesto",
-        "url": "https://spettacolo.cultura.gov.it/wp-content/uploads/2022/06/Delbera-Jazz-23.6.2022_-signed_Rep.-412-1.pdf",
-        "page": 21,
-        "role": "allegato collegato",
+        "url": "https://spettacolo.cultura.gov.it/wp-content/uploads/2026/12/DDG-Rep.-n.-2719-del-21.12.2026-Bando-Musei_2027_signed.pdf",
+        "page": 2,
+        "role": "allegato già censito",
         "documentMethod": "testo",
-        "sha256": "feb2e6d1452c6fa4eecd2d96a082988f9178649efb7ed726c1856bef3765cb93",
-        "member": null,
-        "locator": null,
-        "contentSha256": null
-      },
-      {
-        "field": "unclassified",
-        "value": "€ 39.612,90",
-        "quote": "dicato: N. COMUNE SOGGETTO CONTRIBUTO 1 Ancona Spaziomusica € 36.972,04 2 Berchidda Associazione culturale Time in Jazz € 39.612,90 3 Bologna Associazione Bologna in Musica € 34.331,18 4 Cagliari Festival Internazionale Jazz in Sar",
-        "kind": "money",
-        "method": "importo prima del contesto",
-        "url": "https://spettacolo.cultura.gov.it/wp-content/uploads/2022/06/Delbera-Jazz-23.6.2022_-signed_Rep.-412-1.pdf",
-        "page": 21,
-        "role": "allegato collegato",
-        "documentMethod": "testo",
-        "sha256": "feb2e6d1452c6fa4eecd2d96a082988f9178649efb7ed726c1856bef3765cb93",
+        "sha256": "ae830bd67520b6eaead64fec3b8f96bf05c7cc1eb38836522f26e44071304a4b",
         "member": null,
         "locator": null,
         "contentSha256": null
