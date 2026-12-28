@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-27T15:11:58+00:00",
+  "checked": "2026-12-28T18:46:06+00:00",
   "sources": [
     {
       "name": "CSVnet",
@@ -14,12 +14,11 @@
     {
       "name": "Regione Campania",
       "status": "campione esaminato",
-      "found": 0,
-      "errors": 1,
-      "seedsReached": 1,
+      "found": 1,
+      "errors": 0,
+      "seedsReached": 2,
       "seedsTotal": 2,
-      "candidates": 2,
-      "rechecked": 1
+      "candidates": 8
     },
     {
       "name": "BURC",
@@ -32,9 +31,12 @@
     },
     {
       "name": "Monitoraggio Campania",
-      "status": "accesso non riuscito: ValueError",
+      "status": "campione esaminato",
       "found": 0,
-      "errors": 1
+      "errors": 0,
+      "seedsReached": 1,
+      "seedsTotal": 1,
+      "candidates": 7
     },
     {
       "name": "Fondazione CON IL SUD",
@@ -53,7 +55,7 @@
       "errors": 0,
       "seedsReached": 2,
       "seedsTotal": 2,
-      "candidates": 10,
+      "candidates": 9,
       "rechecked": 2
     },
     {
@@ -216,7 +218,7 @@
       "errors": 0,
       "seedsReached": 1,
       "seedsTotal": 1,
-      "candidates": 2
+      "candidates": 3
     },
     {
       "name": "Fondazione Cattolica",
@@ -271,9 +273,13 @@
     },
     {
       "name": "Camera di Commercio Irpinia Sannio",
-      "status": "accesso non riuscito: ValueError",
+      "status": "campione esaminato",
       "found": 0,
-      "errors": 1
+      "errors": 0,
+      "seedsReached": 1,
+      "seedsTotal": 1,
+      "candidates": 16,
+      "rechecked": 4
     },
     {
       "name": "Fondazione Cariplo",

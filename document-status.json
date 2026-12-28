@@ -1,70 +1,70 @@
 {
-  "checked": "2026-12-27T15:35:48+00:00",
-  "total": 85,
-  "reviewedThisRun": 85,
-  "everReviewed": 85,
+  "checked": "2026-12-28T19:07:55+00:00",
+  "total": 86,
+  "reviewedThisRun": 86,
+  "everReviewed": 86,
   "fields": {
-    "max": 16,
+    "max": 17,
     "grant": 7,
     "co": 6,
     "min": 9,
-    "budget": 24,
+    "budget": 23,
     "procedure": 9
   },
-  "readable": 76,
-  "semanticReviewed": 71,
+  "readable": 79,
+  "semanticReviewed": 77,
   "coveragePercent": {
-    "max": 18.82,
-    "grant": 8.24,
-    "co": 7.06,
-    "min": 10.59,
-    "budget": 28.24,
-    "procedure": 10.59
+    "max": 19.77,
+    "grant": 8.14,
+    "co": 6.98,
+    "min": 10.47,
+    "budget": 26.74,
+    "procedure": 10.47
   },
   "operationalCoverage": {
-    "requirements": 52,
-    "costs": 29,
-    "opening": 13,
-    "duration": 18,
-    "advance": 16,
-    "guarantee": 8,
-    "partnership": 26
+    "requirements": 51,
+    "costs": 26,
+    "opening": 10,
+    "duration": 19,
+    "advance": 15,
+    "guarantee": 7,
+    "partnership": 24
   },
   "moneyCandidateCoverage": 70,
-  "percentageCandidateCoverage": 50,
+  "percentageCandidateCoverage": 51,
   "financialAnyClassified": 37,
-  "questionnaireCoverage": 85,
+  "questionnaireCoverage": 86,
   "generativeExperiments": 1,
   "decisions": {
-    "DA VERIFICARE": 85
+    "DA VERIFICARE": 86
   },
   "duplicates": 6,
   "generic": 1,
   "eligibilityComplete": 0,
   "availability": {
-    "Da verificare": 81,
+    "Da verificare": 82,
     "In apertura": 1,
     "Scaduto": 3
   },
-  "missingOfficial": 34,
-  "classificationIncomplete": 85,
-  "legalAssessed": 85,
+  "missingOfficial": 35,
+  "classificationIncomplete": 86,
+  "legalAssessed": 86,
   "legalWithCandidates": 5,
   "legalWithThemes": 34,
   "legalRoleObstacles": 2,
   "legalComplete": 0,
   "informationQuality": {
-    "uniqueRecords": 78,
-    "fields": 4680,
+    "uniqueRecords": 79,
+    "fields": 4740,
     "statuses": {
-      "Da analizzare": 1748,
-      "Non individuato": 2055,
-      "Estratto automaticamente": 808,
+      "Da analizzare": 1534,
+      "Non individuato": 2307,
+      "Estratto automaticamente": 829,
       "Revisione registrata": 52,
-      "Discordante": 17
+      "Discordante": 18
     },
-    "documentedResponsePercent": 1.11,
-    "applicableResolvedPercent": 1.11,
+    "documentedResponsePercent": 1.1,
+    "applicableResolvedPercent": 1.1,
     "historyRecords": 1,
     "note": "Revisioni registrate non equivalgono a validazione indipendente; storico e stime esclusi dalla copertura ufficiale."
   },
@@ -75,37 +75,37 @@
     "33": 0
   },
   "protocolFields": 60,
-  "protocolRecords": 85,
+  "protocolRecords": 86,
   "protocolStatuses": {
-    "Da analizzare": 1924,
-    "Non individuato": 2153,
-    "Estratto automaticamente": 941,
+    "Da analizzare": 1710,
+    "Non individuato": 2405,
+    "Estratto automaticamente": 967,
     "Revisione registrata": 59,
-    "Discordante": 23
+    "Discordante": 19
   },
-  "protocolPending": 385,
+  "protocolPending": 370,
   "protocolComplete": 0,
   "acquisitionFormats": {
-    "non classificato": 45,
-    "HTML": 307,
+    "non classificato": 41,
+    "HTML": 313,
     "ZIP": 12,
-    "PDF": 366,
-    "DOCX": 23,
+    "PDF": 373,
+    "DOCX": 24,
     "XLSX": 5,
     "IMAGE": 2
   },
   "acquisitionReadableFormats": {
-    "HTML": 300,
+    "HTML": 304,
     "ZIP": 12,
-    "PDF": 366,
-    "DOCX": 23,
+    "PDF": 373,
+    "DOCX": 24,
     "XLSX": 5,
     "IMAGE": 2
   },
   "archiveMembers": 81,
   "archiveMembersRead": 57,
-  "documentVersionChanges": 136,
-  "dynamicPages": 76,
+  "documentVersionChanges": 109,
+  "dynamicPages": 73,
   "benchmark": {
     "sampleRecords": 40,
     "fields": 68,
@@ -152,7 +152,7 @@
       "note": "Baseline campione esteso da indice 16.0; provenienza non integralmente verificabile. Estratti indicizzati e riscontri diretti separati. Campione legacy da rivalidare; corrispondenza non equivale ad accuratezza generale."
     }
   },
-  "profileAssessed": 85,
+  "profileAssessed": 86,
   "verifiedFields": 62,
   "possibleBlocks": 0
 }
