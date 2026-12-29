@@ -43,10 +43,12 @@ def queue(data):
         if x.get("archiveQuality",{}).get("duplicateOf") is not None or x.get("archiveQuality",{}).get("kind")=="indice generico":continue
         f=x.get("fascicolo",{}).get("fields",{})
         gaps=[k for k in FIELDS if f.get(k,{}).get("status") not in ("Revisione registrata","Non applicabile","Esplicitamente non previsto","Non pubblicato","Definito caso per caso")]
+        targets=x.get("completeness",{}).get("priorities",[])
+        gaps=list(dict.fromkeys(targets+gaps))
         if not gaps:continue
         state=x.get("dataQuality",{}).get("status")
         priority=(0 if state=="Aperto" else 1 if state=="In apertura" else 3 if state=="Scaduto" else 2,0 if x.get("priority")=="Alta" else 1,0 if not x.get("official") else 1)
-        out.append(dict(id=x["id"],title=x["title"],official=x.get("official"),url=x.get("url"),status=state,priority=list(priority),missing=gaps,queries=[x["title"]+" "+FIELDS[k][1]+" fonte ufficiale" for k in gaps[:8]]))
+        out.append(dict(id=x["id"],title=x["title"],official=x.get("official"),url=x.get("url"),issuerCandidate=x.get("issuerCandidate"),status=state,priority=list(priority),missing=gaps,queries=[x["title"]+" "+FIELDS[k][1]+" fonte ufficiale" for k in gaps[:8]]))
     return sorted(out,key=lambda r:(r["priority"],-len(r["missing"]),r["title"]))
 
 def compare_baseline(current,baseline):

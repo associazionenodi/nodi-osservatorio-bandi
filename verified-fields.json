@@ -551,5 +551,130 @@
       "referenceStatus": "direct",
       "reviewMethod": "Riscontro puntuale; fascicolo non integralmente validato"
     }
+  },
+  "17": {
+    "openingDate": {
+      "value": "2026-10-22",
+      "source": "https://digital-strategy.ec.europa.eu/en/funding/call-proposals-cross-border-media-literacy-2027",
+      "quote": "Opening: 22 October 2026",
+      "scope": "Creative Europe 2027, Media Literacy",
+      "reviewed": "2026-12-29",
+      "referenceStatus": "direct",
+      "reviewMethod": "Pagina ufficiale consultata"
+    },
+    "deadlineDate": {
+      "value": "2027-01-20",
+      "source": "https://digital-strategy.ec.europa.eu/en/funding/call-proposals-cross-border-media-literacy-2027",
+      "quote": "Closing: 20 January 2027",
+      "scope": "Creative Europe 2027, Media Literacy",
+      "reviewed": "2026-12-29",
+      "referenceStatus": "direct",
+      "reviewMethod": "Pagina ufficiale consultata"
+    },
+    "budget": {
+      "value": "€ 3.500.000",
+      "source": "https://digital-strategy.ec.europa.eu/en/funding/call-proposals-cross-border-media-literacy-2027",
+      "quote": "EUR 3 500 000",
+      "scope": "Creative Europe 2027, Media Literacy · dotazione complessiva",
+      "reviewed": "2026-12-29",
+      "referenceStatus": "direct",
+      "reviewMethod": "Pagina ufficiale consultata"
+    },
+    "grant": {
+      "value": "70%",
+      "source": "https://digital-strategy.ec.europa.eu/en/funding/call-proposals-cross-border-media-literacy-2027",
+      "quote": "maximum co-financing rate is 70%",
+      "scope": "Creative Europe 2027, Media Literacy · quota UE massima dei costi ammissibili",
+      "reviewed": "2026-12-29",
+      "referenceStatus": "direct",
+      "reviewMethod": "Pagina ufficiale consultata"
+    },
+    "partnerCount": {
+      "value": "Almeno 3 enti di altrettanti Paesi distinti",
+      "source": "https://digital-strategy.ec.europa.eu/en/funding/call-proposals-cross-border-media-literacy-2027",
+      "quote": "at least three entities from a minimum of three different",
+      "scope": "Creative Europe 2027, Media Literacy · minimo complessivo del consorzio, capofila incluso",
+      "reviewed": "2026-12-29",
+      "referenceStatus": "direct",
+      "reviewMethod": "Pagina ufficiale consultata"
+    },
+    "max": {
+      "value": "€ 500.000",
+      "source": "https://digital-strategy.ec.europa.eu/en/funding/call-proposals-cross-border-media-literacy-2027",
+      "quote": "up to EUR 500 000",
+      "scope": "Media Literacy 2027 · per progetto",
+      "reviewed": "2026-12-29",
+      "referenceStatus": "direct",
+      "reviewMethod": "Pagina ufficiale consultata"
+    }
+  },
+  "19": {
+    "openingDate": {
+      "value": "2026-10-22",
+      "source": "https://digital-strategy.ec.europa.eu/en/funding/call-proposals-media-freedom-rapid-response-mechanism-2027",
+      "quote": "Opening: 22 October 2026",
+      "scope": "Creative Europe 2027, Media Freedom Rapid Response",
+      "reviewed": "2026-12-29",
+      "referenceStatus": "direct",
+      "reviewMethod": "Pagina ufficiale consultata"
+    },
+    "deadlineDate": {
+      "value": "2027-01-27",
+      "source": "https://digital-strategy.ec.europa.eu/en/funding/call-proposals-media-freedom-rapid-response-mechanism-2027",
+      "quote": "Closing: 27 January 2027",
+      "scope": "Creative Europe 2027, Media Freedom Rapid Response",
+      "reviewed": "2026-12-29",
+      "referenceStatus": "direct",
+      "reviewMethod": "Pagina ufficiale consultata"
+    },
+    "budget": {
+      "value": "€ 3.000.000",
+      "source": "https://digital-strategy.ec.europa.eu/en/funding/call-proposals-media-freedom-rapid-response-mechanism-2027",
+      "quote": "EUR 3 000 000",
+      "scope": "Creative Europe 2027, Media Freedom Rapid Response · dotazione complessiva",
+      "reviewed": "2026-12-29",
+      "referenceStatus": "direct",
+      "reviewMethod": "Pagina ufficiale consultata"
+    },
+    "grant": {
+      "value": "90%",
+      "source": "https://digital-strategy.ec.europa.eu/en/funding/call-proposals-media-freedom-rapid-response-mechanism-2027",
+      "quote": "maximum co-financing rate is 90%",
+      "scope": "Creative Europe 2027, Media Freedom Rapid Response · quota UE massima dei costi ammissibili",
+      "reviewed": "2026-12-29",
+      "referenceStatus": "direct",
+      "reviewMethod": "Pagina ufficiale consultata"
+    },
+    "partnerCount": {
+      "value": "Almeno 2 enti di altrettanti Paesi distinti",
+      "source": "https://digital-strategy.ec.europa.eu/en/funding/call-proposals-media-freedom-rapid-response-mechanism-2027",
+      "quote": "at least 2 entities from a minimum of 2 different",
+      "scope": "Creative Europe 2027, Media Freedom Rapid Response · minimo complessivo del consorzio, capofila incluso",
+      "reviewed": "2026-12-29",
+      "referenceStatus": "direct",
+      "reviewMethod": "Pagina ufficiale consultata"
+    }
+  },
+  "4": {
+    "deadlineDate": {
+      "value": "2026-11-30",
+      "source": "https://8xmille.induismo.it/presenta-un-progetto/",
+      "quote": "al 30 novembre 2026",
+      "scope": "Progetti 2027 · presentazione 2026",
+      "reviewed": "2026-12-29",
+      "referenceStatus": "direct",
+      "reviewMethod": "Pagina ufficiale consultata"
+    }
+  },
+  "40": {
+    "openingDate": {
+      "value": "2027-01-01",
+      "source": "https://thepollinationproject.org/apply/",
+      "quote": "They will re-open on January 1st, 2027",
+      "scope": "Riapertura delle candidature, verificare disponibilità",
+      "reviewed": "2026-12-29",
+      "referenceStatus": "direct",
+      "reviewMethod": "Pagina ufficiale consultata"
+    }
   }
 }
