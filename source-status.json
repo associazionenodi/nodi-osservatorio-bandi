@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-28T18:46:06+00:00",
+  "checked": "2026-12-29T16:19:55+00:00",
   "sources": [
     {
       "name": "CSVnet",
@@ -14,11 +14,11 @@
     {
       "name": "Regione Campania",
       "status": "campione esaminato",
-      "found": 1,
-      "errors": 0,
+      "found": 0,
+      "errors": 1,
       "seedsReached": 2,
       "seedsTotal": 2,
-      "candidates": 8
+      "candidates": 10
     },
     {
       "name": "BURC",
@@ -33,10 +33,10 @@
       "name": "Monitoraggio Campania",
       "status": "campione esaminato",
       "found": 0,
-      "errors": 0,
+      "errors": 1,
       "seedsReached": 1,
       "seedsTotal": 1,
-      "candidates": 7
+      "candidates": 8
     },
     {
       "name": "Fondazione CON IL SUD",
@@ -218,7 +218,7 @@
       "errors": 0,
       "seedsReached": 1,
       "seedsTotal": 1,
-      "candidates": 3
+      "candidates": 4
     },
     {
       "name": "Fondazione Cattolica",
