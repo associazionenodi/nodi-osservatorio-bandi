@@ -51,7 +51,7 @@ for name,pairs in (("all",paired),("legacy10",[p for p in paired if p[0]["baseli
     assert groups[name]==dict(fields=n,beforeMatches=before,afterMatches=after,beforePercent=round(100*before/n,2) if n else None,afterPercent=round(100*after/n,2) if n else None), name
 print(f"Benchmark: {len(reference)} schede, {len(details)} campi, {len(paired)} confronti storici appaiati")
 
-assert all(x.get("fascicolo",{}).get("version")=="16.4.1" for x in data)
+assert all(x.get("fascicolo",{}).get("version")=="16.5" for x in data)
 assert stats.get("informationQuality",{}).get("uniqueRecords")==sum(x.get("archiveQuality",{}).get("duplicateOf") is None and x.get("archiveQuality",{}).get("kind")!="indice generico" for x in data)
 for x in data:
     h=x.get("historicalFunding",{})
@@ -59,3 +59,16 @@ for x in data:
         assert h["statistics"]["representative"] is False
         assert h["statistics"]["metric"]=="Contributi deliberati; non massimali ufficiali"
         assert h["statistics"]["count"]==len(h["statistics"]["observations"])
+
+coverage=stats["completeness"]
+assert coverage["version"]=="16.5"
+assert coverage["records"]==stats["informationQuality"]["uniqueRecords"]
+assert all(sum(counts.values())==coverage["records"] for counts in coverage["fields"].values())
+assert all(set(x["completeness"]["status"])==set(x["fascicolo"]["fields"]) for x in data)
+supp=benchmark["supplement"]
+extension=json.loads(Path("sample-165.json").read_text())
+assert not extension.keys() & reference.keys()
+assert supp["sampleRecords"]==len(extension)
+assert supp["fields"]==len(supp["details"])==sum(len(v) for v in extension.values())
+assert supp["counts"]==dict(Counter(d["status"] for d in supp["details"]))
+assert all(extension[str(d["id"])][d["field"]]["value"]==d["expected"] for d in supp["details"])

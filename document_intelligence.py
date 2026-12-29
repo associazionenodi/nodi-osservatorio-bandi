@@ -16,6 +16,7 @@ import data_quality as quality
 import traceability as trace
 import universal_acquisition as universal
 import hybrid_research as research
+import completeness as comp
 import legal_intelligence as legal
 import historical_funding as historical
 import financial_temporal as ft
@@ -180,10 +181,25 @@ def review(item,cache,deadline,discovered=(),persistent=None):
     queue += [(u,"allegato già censito") for u in item.get("documents",[]) if specific(u)]
     # Resume previously queued URLs before repeated links; never interpret a failed fetch as completion.
     queue=[(v["url"],v["role"]) for v in old.get("pendingDocuments",[]) if v.get("url") and specific(v["url"])]+queue
-    queue=list(dict.fromkeys(queue))
+    previous={v["url"]:v for v in old.get("pendingDocuments",[]) if v.get("url")}
+    today=datetime.date.today()
+    gaps=set(item.get("completeness",{}).get("priorities",comp.PRIORITY))
+    def order(pair):
+        u,r=pair
+        return (0 if u==item.get("official") else 1 if u==item.get("url") else 2,
+                comp.rank(u,gaps),u not in previous)
+    queue=sorted(dict.fromkeys(queue),key=order)
+    def retry(entry):
+        if entry["url"] in (item.get("official"),item.get("url")):
+            return dict(entry,monitor=True)
+        return comp.next_attempt(entry,previous.get(entry["url"],{}),today)
     while queue and len(attempted)<16 and time.monotonic()<deadline:
         url,role=queue.pop(0)
         if url in attempted: continue
+        if url==item.get("official"):role="riferimento ufficiale riportato"
+        if url not in (item.get("official"),item.get("url")) and comp.blocked(previous.get(url,{}),today):
+            pending.append(previous[url])
+            continue
         attempted.add(url)
         try:
             if url not in cache:
@@ -240,10 +256,14 @@ def review(item,cache,deadline,discovered=(),persistent=None):
             incomplete=any(m.get("partial") for m in meta.get("inventory",[]))
             # Store extracted public text locally across runs via Actions cache, never in the published site.
             persistent[url]=dict(version=2,sha256=digest,pages=pages,total=total,links=docs,metadata=meta,complete=bool(pages) and len(pages)>=total and not incomplete and all((len(p["text"].strip())>=70 or p.get("ocrRetried")) and not p.get("partial") for p in pages))
-            queue.extend((u,"allegato collegato") for u in docs)
+            queue.extend((u,role if role.startswith("riferimento candidato") else "allegato collegato") for u in docs)
+            queue.sort(key=order)
             method=pages[0]["method"] if pages else ""
             records.append(dict(url=final,role=role,**meta,kind=trace.doc_kind(final,role,method),sha256=digest,checked=checked,pagesRead=len(pages),pagesTotal=total,ocrPages=sum(p["method"]=="OCR" for p in pages),tableRows=sum(p["tables"] for p in pages),unreadPages=[p["page"] for p in pages if len(p["text"].strip())<70],status="letto" if any(p["text"].strip() for p in pages) else "testo assente",partial=incomplete or len(pages)<total or any(len(p["text"].strip())<70 or p.get("partial") for p in pages)))
-            if records[-1]["partial"]:pending.append(dict(url=url,role=role))
+            if records[-1]["partial"]:
+                entry=dict(url=url,role=role,pagesRead=len(pages))
+                pending.append(entry if len(pages)>previous.get(url,{}).get("pagesRead",0)
+                               else retry(entry))
             for p in pages:
                 for article,part in sem.chunks(p["text"]):
                     passages.append((article,part,final,p["page"],role))
@@ -253,22 +273,28 @@ def review(item,cache,deadline,discovered=(),persistent=None):
                             if len(target)<12 and not any(v["quote"]==ref["quote"] and v["url"]==ref["url"] for v in target):target.append(dict(ref,member=p.get("member"),locator=p.get("locator"),contentSha256=p.get("contentSha256")))
                 for e in deep.scan(p["text"])+hybrid.extract(p["text"],final):
                     monetary.append(dict(e,url=final,page=p["page"],role=role,documentMethod=p["method"],sha256=digest,member=p.get("member"),locator=p.get("locator"),contentSha256=p.get("contentSha256")))
-                for e in extract(p):
+                extra=comp.explicit(p["text"]) if final==item.get("official") else []
+                if urllib.parse.urlsplit(final).hostname!="digital-strategy.ec.europa.eu":
+                    extra=[e for e in extra if e["field"]!="grant"]
+                for e in extract(p)+extra:
                     evidence.append(dict(e,url=final,page=p["page"],method=p["method"],role=role,sha256=digest,checked=checked,member=p.get("member"),locator=p.get("locator"),contentSha256=p.get("contentSha256")))
         except Exception as e:
             records.append(dict(url=url,role=role,checked=checked,status="errore: "+type(e).__name__))
-            pending.append(dict(url=url,role=role))
+            pending.append(retry(dict(url=url,role=role)))
+    for e in monetary+evidence:
+        if comp.eu_share(e):
+            e.update(field="grant",previousClassification="co")
     # Promote only unambiguous contextual matches; keep all other numbers as candidates.
     for e in monetary:
         if e["field"] in ("max","min","budget","grant","co") and not e["role"].startswith("riferimento candidato"):
             evidence.append(e)
     fields={}; temporal_audit=[]
-    for key in ("max","grant","co","min","budget","costs","excludedCosts","requirements","territory","duration","objective","deadline","payment","procedure","opening","advance","guarantee","partnership","exhaustion","constitutionAge","openingDate","deadlineDate","closingTime","sal","balance","unitGrant","costLimit","loan"):
-        matches=[e for e in evidence if e["field"]==key]
+    for key in ("partnerCount","max","grant","co","min","budget","costs","excludedCosts","requirements","territory","duration","objective","deadline","payment","procedure","opening","advance","guarantee","partnership","exhaustion","constitutionAge","openingDate","deadlineDate","closingTime","sal","balance","unitGrant","costLimit","loan"):
+        matches=[e for e in evidence if e["field"]==key and not e.get("role","").startswith("riferimento candidato")]
         # Multiple values are not silently resolved; prefer no numeric value to a wrong one.
-        if key in ("max","grant","co","min","budget","procedure","constitutionAge","openingDate","deadlineDate","closingTime","duration","advance","sal","balance","unitGrant","costLimit","loan"):
+        if key in ("partnerCount","max","grant","co","min","budget","procedure","constitutionAge","openingDate","deadlineDate","closingTime","duration","advance","sal","balance","unitGrant","costLimit","loan"):
             if key in ("duration","advance","sal","balance","openingDate","deadlineDate","closingTime","unitGrant","costLimit","loan"):
-                typed=[e for e in matches if e.get("extractionMethod") in ("contesto 16.2","orario associato a scadenza","proroga esplicita")]
+                typed=[e for e in matches if e.get("extractionMethod") in ("contesto 16.2","orario associato a scadenza","proroga esplicita","clausola 16.5")]
                 if not typed:
                     if matches:fields[key]={"references":matches[:4]}
                     continue
@@ -294,13 +320,23 @@ def review(item,cache,deadline,discovered=(),persistent=None):
     for e in monetary:
         unique.setdefault((e["field"],e["value"],e["url"],e["page"],e["quote"]),e)
     candidates=list(unique.values())
-    pending=[dict(url=u,role=r) for u,r in queue if u not in attempted]+pending
+    pending=[previous.get(u,dict(url=u,role=r)) for u,r in queue if u not in attempted]+pending
     pending=list({v["url"]:v for v in pending}.values())
     return dict(temporalAudit=temporal_audit,versionChanges=universal.versions(old.get("documents",[]),records),protocolHits=protocol,pendingDocuments=pending,financialCandidates=candidates[:160],financialCandidateCount=len(candidates),financialCandidatesTruncated=len(candidates)>160,semanticCandidates=semantic,checked=datetime.datetime.now(datetime.timezone.utc).isoformat(timespec="seconds"),status="riesame tentato" if attempted else "nessun riferimento specifico",documents=records,fields=fields,partial=bool(pending) or any(d.get("partial") for d in records),validation="estrazione automatica da verificare")
 def run():
     data=json.loads((ROOT/"bandi.json").read_text())
     ledger=json.loads((ROOT/"verified-fields.json").read_text())
     source_map=json.loads((ROOT/"official-sources.json").read_text())
+    sources=json.loads((ROOT/"sources.json").read_text())
+    for x in data:
+        if not x.get("official") and str(x["id"]) in source_map:
+            x["official"]=source_map[str(x["id"])]
+        x.pop("issuerCandidate",None)
+        if not x.get("official"):
+            link=comp.candidate(x,sources)
+            if link:
+                x["issuerCandidate"]=link
+        smart.apply_verified(x,ledger)
     experiment_done=False
     cache={}; discovery_cache={}; end=time.monotonic()+1800
     cachefile=ROOT/".nodi-cache"/"documents.json"
@@ -318,7 +354,10 @@ def run():
         if str(x["id"]) in source_map and not x.get("official"):x["official"]=source_map[str(x["id"])]
         fresh=review(x,cache,end,discover(x,data,discovery_cache) if not x.get("official") else [],persistent)
         fresh_automatic[str(x["id"])]=json.loads(json.dumps(fresh.get("fields",{})))
-        old=x.get("documentReview",{})
+        original=x.get("documentReview",{})
+        old=comp.prior(original)
+        if old is not original:
+            fresh["temporalAudit"].append(dict(field="co",previous=original["fields"]["co"],reconciliation="EU-share"))
         if old.get("fields") and not any(d.get("status")=="letto" for d in fresh["documents"]):
             fresh["fields"]={k:dict(v,carriedForward=True) for k,v in old["fields"].items()}
             fresh["status"]+="; riscontri precedenti conservati"
@@ -371,10 +410,19 @@ def run():
         if str(x["id"]) in report_inventory and x.get("historicalFunding"):
             x["historicalFunding"]["reportInventory"]=report_inventory[str(x["id"])]
     stats["historicalReports"]={k:len(v) for k,v in report_inventory.items()}
+    eligibility=json.loads((ROOT/"eligibility-ledger.json").read_text())
+    for x in data:
+        comp.describe(x,eligibility.get(str(x["id"]),{}))
+    comp.edition_index(data)
+    stats["completeness"]=comp.metrics(data)
     stats.update(trace.stats(data))
     stats.update(universal.metrics(data))
     reference=json.loads((ROOT/"reference-sample.json").read_text())
     evaluation=research.evaluate([dict(id=x["id"],documentReview={"fields":fresh_automatic.get(str(x["id"]),{})}) for x in data],reference)
+    extra_sample=json.loads((ROOT/"sample-165.json").read_text())
+    assert not reference.keys() & extra_sample.keys()
+    evaluation["supplement"]=research.evaluate(
+        [dict(id=x["id"],documentReview={"fields":fresh_automatic.get(str(x["id"]),{})}) for x in data],extra_sample)
     baseline=json.loads((ROOT/"benchmark-baseline-160.json").read_text())
     evaluation["comparison"]=research.compare_baseline(evaluation,baseline)
     (ROOT/"benchmark-results.json").write_text(json.dumps(evaluation,ensure_ascii=False,indent=2)+"\n")
