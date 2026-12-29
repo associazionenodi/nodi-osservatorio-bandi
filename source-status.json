@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-29T16:19:55+00:00",
+  "checked": "2026-12-29T17:01:58+00:00",
   "sources": [
     {
       "name": "CSVnet",
@@ -50,13 +50,9 @@
     },
     {
       "name": "Politiche Giovanili",
-      "status": "campione esaminato",
+      "status": "accesso non riuscito: ValueError",
       "found": 0,
-      "errors": 0,
-      "seedsReached": 2,
-      "seedsTotal": 2,
-      "candidates": 9,
-      "rechecked": 2
+      "errors": 2
     },
     {
       "name": "Sport e Salute",
@@ -103,13 +99,9 @@
     },
     {
       "name": "Agenzia Italiana Gioventù",
-      "status": "campione esaminato",
+      "status": "accesso non riuscito: ValueError",
       "found": 0,
-      "errors": 0,
-      "seedsReached": 2,
-      "seedsTotal": 2,
-      "candidates": 4,
-      "rechecked": 1
+      "errors": 2
     },
     {
       "name": "Erasmus+",
@@ -195,12 +187,9 @@
     },
     {
       "name": "Comune Avellino",
-      "status": "nessun candidato nel campione",
+      "status": "accesso non riuscito: ValueError",
       "found": 0,
-      "errors": 0,
-      "seedsReached": 1,
-      "seedsTotal": 1,
-      "candidates": 0
+      "errors": 1
     },
     {
       "name": "Centro per il libro",
@@ -246,21 +235,15 @@
     },
     {
       "name": "Pari Opportunità",
-      "status": "nessun candidato nel campione",
+      "status": "accesso non riuscito: ValueError",
       "found": 0,
-      "errors": 0,
-      "seedsReached": 1,
-      "seedsTotal": 1,
-      "candidates": 0
+      "errors": 1
     },
     {
       "name": "Politiche della Famiglia",
-      "status": "campione esaminato",
+      "status": "accesso non riuscito: ValueError",
       "found": 0,
-      "errors": 0,
-      "seedsReached": 1,
-      "seedsTotal": 1,
-      "candidates": 2
+      "errors": 1
     },
     {
       "name": "AICS",

@@ -1,37 +1,37 @@
 {
-  "checked": "2026-12-29T16:43:42+00:00",
+  "checked": "2026-12-29T17:29:30+00:00",
   "total": 86,
   "reviewedThisRun": 86,
   "everReviewed": 86,
   "fields": {
-    "max": 18,
+    "max": 17,
     "grant": 7,
-    "co": 6,
+    "co": 4,
     "min": 9,
     "budget": 24,
     "procedure": 9
   },
-  "readable": 79,
-  "semanticReviewed": 77,
+  "readable": 80,
+  "semanticReviewed": 76,
   "coveragePercent": {
-    "max": 20.93,
+    "max": 19.77,
     "grant": 8.14,
-    "co": 6.98,
+    "co": 4.65,
     "min": 10.47,
     "budget": 27.91,
     "procedure": 10.47
   },
   "operationalCoverage": {
-    "requirements": 51,
-    "costs": 27,
-    "opening": 11,
+    "requirements": 47,
+    "costs": 29,
+    "opening": 9,
     "duration": 19,
-    "advance": 16,
+    "advance": 13,
     "guarantee": 7,
-    "partnership": 25
+    "partnership": 21
   },
-  "moneyCandidateCoverage": 71,
-  "percentageCandidateCoverage": 53,
+  "moneyCandidateCoverage": 70,
+  "percentageCandidateCoverage": 52,
   "financialAnyClassified": 38,
   "questionnaireCoverage": 86,
   "generativeExperiments": 1,
@@ -42,11 +42,12 @@
   "generic": 1,
   "eligibilityComplete": 0,
   "availability": {
-    "Da verificare": 82,
-    "In apertura": 1,
-    "Scaduto": 3
+    "Da verificare": 78,
+    "Scaduto": 4,
+    "Aperto": 2,
+    "In apertura": 2
   },
-  "missingOfficial": 35,
+  "missingOfficial": 31,
   "classificationIncomplete": 86,
   "legalAssessed": 86,
   "legalWithCandidates": 5,
@@ -57,14 +58,14 @@
     "uniqueRecords": 79,
     "fields": 4740,
     "statuses": {
-      "Da analizzare": 1498,
-      "Non individuato": 2343,
-      "Estratto automaticamente": 829,
-      "Revisione registrata": 52,
+      "Da analizzare": 1635,
+      "Estratto automaticamente": 823,
+      "Revisione registrata": 65,
+      "Non individuato": 2199,
       "Discordante": 18
     },
-    "documentedResponsePercent": 1.1,
-    "applicableResolvedPercent": 1.1,
+    "documentedResponsePercent": 1.37,
+    "applicableResolvedPercent": 1.37,
     "historyRecords": 1,
     "note": "Revisioni registrate non equivalgono a validazione indipendente; storico e stime esclusi dalla copertura ufficiale."
   },
@@ -74,50 +75,247 @@
     "32": 9,
     "33": 0
   },
+  "completeness": {
+    "version": "16.5",
+    "records": 79,
+    "officialLinks": 52,
+    "eligibility": {
+      "Informazioni insufficienti": 79
+    },
+    "manualDocuments": 0,
+    "fields": {
+      "deadlineDate": {
+        "Da recuperare": 14,
+        "Verificato": 12,
+        "Da verificare": 46,
+        "In conflitto": 7
+      },
+      "openingDate": {
+        "Da recuperare": 60,
+        "Da verificare": 14,
+        "Verificato": 5
+      },
+      "requirements": {
+        "Da recuperare": 32,
+        "Da verificare": 46,
+        "Verificato": 1
+      },
+      "partnerCount": {
+        "Da recuperare": 71,
+        "Da verificare": 6,
+        "Verificato": 2
+      },
+      "partnership": {
+        "Da recuperare": 58,
+        "Da verificare": 20,
+        "Verificato": 1
+      },
+      "budget": {
+        "Da recuperare": 39,
+        "Da verificare": 29,
+        "Verificato": 10,
+        "In conflitto": 1
+      },
+      "max": {
+        "Da recuperare": 53,
+        "Verificato": 8,
+        "In conflitto": 7,
+        "Da verificare": 11
+      },
+      "grant": {
+        "Da recuperare": 70,
+        "Da verificare": 5,
+        "Verificato": 4
+      },
+      "co": {
+        "Da recuperare": 52,
+        "Da verificare": 22,
+        "Verificato": 3,
+        "In conflitto": 2
+      },
+      "excludedCosts": {
+        "Da recuperare": 72,
+        "Da verificare": 7
+      },
+      "advance": {
+        "Da recuperare": 60,
+        "Da verificare": 19
+      },
+      "guarantee": {
+        "Da recuperare": 68,
+        "Da verificare": 11
+      },
+      "reporting": {
+        "Da recuperare": 72,
+        "Da verificare": 7
+      },
+      "submission": {
+        "Da recuperare": 67,
+        "Da verificare": 11,
+        "Verificato": 1
+      }
+    }
+  },
   "protocolFields": 60,
   "protocolRecords": 86,
   "protocolStatuses": {
-    "Da analizzare": 1674,
-    "Non individuato": 2441,
-    "Estratto automaticamente": 967,
-    "Revisione registrata": 59,
-    "Discordante": 19
+    "Da analizzare": 1855,
+    "Estratto automaticamente": 960,
+    "Revisione registrata": 72,
+    "Non individuato": 2253,
+    "Discordante": 20
   },
-  "protocolPending": 321,
+  "protocolPending": 331,
   "protocolComplete": 0,
   "acquisitionFormats": {
-    "non classificato": 37,
-    "HTML": 313,
+    "non classificato": 88,
+    "HTML": 308,
     "ZIP": 12,
-    "PDF": 377,
-    "DOCX": 24,
+    "PDF": 335,
+    "DOCX": 23,
     "XLSX": 5,
     "IMAGE": 2
   },
   "acquisitionReadableFormats": {
-    "HTML": 305,
+    "HTML": 303,
     "ZIP": 12,
-    "PDF": 377,
-    "DOCX": 24,
+    "PDF": 335,
+    "DOCX": 23,
     "XLSX": 5,
     "IMAGE": 2
   },
   "archiveMembers": 81,
   "archiveMembersRead": 57,
-  "documentVersionChanges": 108,
-  "dynamicPages": 75,
+  "documentVersionChanges": 87,
+  "dynamicPages": 68,
   "benchmark": {
     "sampleRecords": 40,
     "fields": 68,
     "counts": {
-      "match": 22,
-      "missing": 40,
+      "match": 21,
+      "missing": 41,
       "conflict": 1,
       "different": 5
     },
-    "exactMatchCoverage": 32.35,
-    "precisionOnComparablePredictions": 81.48,
+    "exactMatchCoverage": 30.88,
+    "precisionOnComparablePredictions": 80.77,
     "method": "Corrispondenza esatta normalizzata; estrazione fresca prima di conservazione e revisioni; fonti e ambiti da auditare; non stima generalizzabile",
+    "supplement": {
+      "sampleRecords": 4,
+      "fields": 13,
+      "counts": {
+        "match": 13
+      },
+      "exactMatchCoverage": 100.0,
+      "precisionOnComparablePredictions": 100.0,
+      "method": "Corrispondenza esatta normalizzata; estrazione fresca prima di conservazione e revisioni; fonti e ambiti da auditare; non stima generalizzabile",
+      "details": [
+        {
+          "id": 17,
+          "field": "openingDate",
+          "expected": "2026-10-22",
+          "automatic": "2026-10-22",
+          "status": "match",
+          "referenceStatus": "direct"
+        },
+        {
+          "id": 17,
+          "field": "deadlineDate",
+          "expected": "2027-01-20",
+          "automatic": "2027-01-20",
+          "status": "match",
+          "referenceStatus": "direct"
+        },
+        {
+          "id": 17,
+          "field": "budget",
+          "expected": "€ 3.500.000",
+          "automatic": "€ 3.500.000",
+          "status": "match",
+          "referenceStatus": "direct"
+        },
+        {
+          "id": 17,
+          "field": "grant",
+          "expected": "70%",
+          "automatic": "70%",
+          "status": "match",
+          "referenceStatus": "direct"
+        },
+        {
+          "id": 17,
+          "field": "partnerCount",
+          "expected": "Almeno 3 enti di altrettanti Paesi distinti",
+          "automatic": "Almeno 3 enti di altrettanti Paesi distinti",
+          "status": "match",
+          "referenceStatus": "direct"
+        },
+        {
+          "id": 17,
+          "field": "max",
+          "expected": "€ 500.000",
+          "automatic": "€ 500.000",
+          "status": "match",
+          "referenceStatus": "direct"
+        },
+        {
+          "id": 19,
+          "field": "openingDate",
+          "expected": "2026-10-22",
+          "automatic": "2026-10-22",
+          "status": "match",
+          "referenceStatus": "direct"
+        },
+        {
+          "id": 19,
+          "field": "deadlineDate",
+          "expected": "2027-01-27",
+          "automatic": "2027-01-27",
+          "status": "match",
+          "referenceStatus": "direct"
+        },
+        {
+          "id": 19,
+          "field": "budget",
+          "expected": "€ 3.000.000",
+          "automatic": "€ 3.000.000",
+          "status": "match",
+          "referenceStatus": "direct"
+        },
+        {
+          "id": 19,
+          "field": "grant",
+          "expected": "90%",
+          "automatic": "90%",
+          "status": "match",
+          "referenceStatus": "direct"
+        },
+        {
+          "id": 19,
+          "field": "partnerCount",
+          "expected": "Almeno 2 enti di altrettanti Paesi distinti",
+          "automatic": "Almeno 2 enti di altrettanti Paesi distinti",
+          "status": "match",
+          "referenceStatus": "direct"
+        },
+        {
+          "id": 4,
+          "field": "deadlineDate",
+          "expected": "2026-11-30",
+          "automatic": "2026-11-30",
+          "status": "match",
+          "referenceStatus": "direct"
+        },
+        {
+          "id": 40,
+          "field": "openingDate",
+          "expected": "2027-01-01",
+          "automatic": "2027-01-01",
+          "status": "match",
+          "referenceStatus": "direct"
+        }
+      ]
+    },
     "comparison": {
       "groups": {
         "all": {
@@ -153,6 +351,6 @@
     }
   },
   "profileAssessed": 86,
-  "verifiedFields": 62,
+  "verifiedFields": 75,
   "possibleBlocks": 0
 }
