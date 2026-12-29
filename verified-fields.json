@@ -37,13 +37,24 @@
   },
   "14": {
     "budget": {
-      "value": "Circa € 9.500.000",
-      "source": "https://www.fondorepubblicadigitale.it/iniziative-cofinanziamento/",
-      "quote": "attualmente mette a disposizione circa 9,5 milioni di euro",
-      "scope": "Seconda edizione; importo indicativo, non massimale",
-      "reviewed": "2026-12-04",
-      "reviewMethod": "Pagina ufficiale consultata",
-      "referenceStatus": "direct"
+      "value": "€ 9.480.452",
+      "source": "https://www.fondorepubblicadigitale.it/wp-content/uploads/2026/03/Regolamento-iniziative-in-cofinanziamento_Seconda-edizione.pdf",
+      "page": 2,
+      "quote": "stanziamento complessivo pari a 9.480.452 di euro",
+      "scope": "Seconda edizione, dotazione totale. La pagina informativa arrotonda a circa 9,5 milioni.",
+      "reviewed": "2026-12-18",
+      "reviewMethod": "Regolamento, pagina 2",
+      "referenceStatus": "direct",
+      "sha256": "05de216f2be81dbffb097944bd4001eae2e62f81334a24872385178776f86465",
+      "previous": {
+        "value": "Circa € 9.500.000",
+        "source": "https://www.fondorepubblicadigitale.it/iniziative-cofinanziamento/",
+        "quote": "attualmente mette a disposizione circa 9,5 milioni di euro",
+        "scope": "Seconda edizione; importo indicativo, non massimale",
+        "reviewed": "2026-12-04",
+        "reviewMethod": "Pagina ufficiale consultata",
+        "referenceStatus": "direct"
+      }
     },
     "co": {
       "value": "50% minimo da enti cofinanziatori",
