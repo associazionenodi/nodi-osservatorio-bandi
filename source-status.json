@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-30T16:18:11+00:00",
+  "checked": "2026-12-31T16:06:42+00:00",
   "sources": [
     {
       "name": "CSVnet",
@@ -9,7 +9,7 @@
       "seedsReached": 6,
       "seedsTotal": 6,
       "candidates": 16,
-      "rechecked": 13
+      "rechecked": 12
     },
     {
       "name": "Regione Campania",
@@ -18,7 +18,7 @@
       "errors": 1,
       "seedsReached": 2,
       "seedsTotal": 2,
-      "candidates": 10
+      "candidates": 11
     },
     {
       "name": "BURC",
@@ -36,7 +36,7 @@
       "errors": 1,
       "seedsReached": 1,
       "seedsTotal": 1,
-      "candidates": 8
+      "candidates": 10
     },
     {
       "name": "Fondazione CON IL SUD",
