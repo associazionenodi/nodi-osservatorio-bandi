@@ -1,37 +1,37 @@
 {
-  "checked": "2026-12-31T16:30:33+00:00",
+  "checked": "2027-01-01T16:52:28+00:00",
   "total": 86,
   "reviewedThisRun": 86,
   "everReviewed": 86,
   "fields": {
-    "max": 19,
+    "max": 18,
     "grant": 7,
     "co": 4,
     "min": 9,
-    "budget": 25,
+    "budget": 23,
     "procedure": 9
   },
   "readable": 80,
-  "semanticReviewed": 78,
+  "semanticReviewed": 75,
   "coveragePercent": {
-    "max": 22.09,
+    "max": 20.93,
     "grant": 8.14,
     "co": 4.65,
     "min": 10.47,
-    "budget": 29.07,
+    "budget": 26.74,
     "procedure": 10.47
   },
   "operationalCoverage": {
     "requirements": 50,
     "costs": 29,
-    "opening": 13,
+    "opening": 12,
     "duration": 19,
     "advance": 16,
     "guarantee": 8,
-    "partnership": 25
+    "partnership": 24
   },
-  "moneyCandidateCoverage": 70,
-  "percentageCandidateCoverage": 53,
+  "moneyCandidateCoverage": 71,
+  "percentageCandidateCoverage": 52,
   "financialAnyClassified": 39,
   "questionnaireCoverage": 86,
   "generativeExperiments": 1,
@@ -42,10 +42,10 @@
   "generic": 1,
   "eligibilityComplete": 0,
   "availability": {
-    "Da verificare": 78,
+    "Da verificare": 79,
     "Scaduto": 4,
     "Aperto": 2,
-    "In apertura": 2
+    "In apertura": 1
   },
   "missingOfficial": 31,
   "classificationIncomplete": 86,
@@ -58,11 +58,11 @@
     "uniqueRecords": 79,
     "fields": 4740,
     "statuses": {
-      "Da analizzare": 1494,
-      "Estratto automaticamente": 825,
+      "Da analizzare": 1640,
+      "Estratto automaticamente": 820,
       "Revisione registrata": 65,
-      "Non individuato": 2339,
-      "Discordante": 17
+      "Non individuato": 2195,
+      "Discordante": 20
     },
     "documentedResponsePercent": 1.37,
     "applicableResolvedPercent": 1.37,
@@ -82,7 +82,7 @@
     "eligibility": {
       "Informazioni insufficienti": 79
     },
-    "manualDocuments": 0,
+    "manualDocuments": 6,
     "fields": {
       "deadlineDate": {
         "Da recuperare": 14,
@@ -106,21 +106,21 @@
         "Verificato": 2
       },
       "partnership": {
-        "Da recuperare": 57,
-        "Da verificare": 21,
+        "Da recuperare": 58,
+        "Da verificare": 20,
         "Verificato": 1
       },
       "budget": {
         "Da recuperare": 39,
-        "Da verificare": 29,
+        "Da verificare": 27,
         "Verificato": 10,
-        "In conflitto": 1
+        "In conflitto": 3
       },
       "max": {
         "Da recuperare": 53,
         "Verificato": 8,
-        "In conflitto": 6,
-        "Da verificare": 12
+        "In conflitto": 7,
+        "Da verificare": 11
       },
       "grant": {
         "Da recuperare": 70,
@@ -159,35 +159,35 @@
   "protocolFields": 60,
   "protocolRecords": 86,
   "protocolStatuses": {
-    "Da analizzare": 1670,
-    "Estratto automaticamente": 961,
+    "Da analizzare": 1816,
+    "Estratto automaticamente": 956,
     "Revisione registrata": 72,
-    "Non individuato": 2437,
-    "Discordante": 20
+    "Non individuato": 2293,
+    "Discordante": 23
   },
   "protocolPending": 394,
   "protocolComplete": 0,
   "acquisitionFormats": {
-    "non classificato": 61,
-    "HTML": 316,
+    "non classificato": 62,
+    "HTML": 312,
     "ZIP": 12,
-    "PDF": 354,
+    "PDF": 357,
     "DOCX": 23,
     "XLSX": 5,
     "IMAGE": 2
   },
   "acquisitionReadableFormats": {
-    "HTML": 298,
+    "HTML": 294,
     "ZIP": 12,
-    "PDF": 354,
+    "PDF": 357,
     "DOCX": 23,
     "XLSX": 5,
     "IMAGE": 2
   },
   "archiveMembers": 81,
   "archiveMembersRead": 57,
-  "documentVersionChanges": 123,
-  "dynamicPages": 68,
+  "documentVersionChanges": 159,
+  "dynamicPages": 66,
   "benchmark": {
     "sampleRecords": 40,
     "fields": 68,
